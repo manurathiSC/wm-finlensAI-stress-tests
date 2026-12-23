@@ -1,0 +1,35 @@
+{
+  "historical_questions": 60,
+  "new_questions": 120,
+  "new_tickers": [
+    "WAAREERTL",
+    "POLYCAB",
+    "ADANIENT",
+    "STLTECH",
+    "BBOX",
+    "E2E",
+    "TATAPOWER",
+    "SAIL",
+    "DLF",
+    "INOXWIND",
+    "CENTURYPLY",
+    "AURIONPRO"
+  ],
+  "selection_seed": 20260911,
+  "source_window": [
+    "2026-03-11",
+    "2026-09-11"
+  ],
+  "new_full_agent_answers_executed": 0,
+  "historical_role": "failure inventory and regression inputs; not a calibrated quality baseline",
+  "new_role": "routing, coverage-aware single-company answers, and cross-layer checks",
+  "required_execution": [
+    "record source commit, hosted build, tool schemas, prompt and playbook hashes",
+    "coverage-gate each requested source and quarter",
+    "run identical prompts on pinned old and new builds with identical model/settings",
+    "do not manually assign the expected route to the responder",
+    "save every tool argument, result, error, latency and selected route",
+    "judge blinded to build and prior grades using required-deliverable gates",
+    "report coverage and answer completeness separately; do not fold abstentions into resolved answers"
+  ]
+}

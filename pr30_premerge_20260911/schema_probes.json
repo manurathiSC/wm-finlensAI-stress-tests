@@ -1,0 +1,27 @@
+{
+  "name": "schema_probes",
+  "passed": true,
+  "result": {
+    "merged_historical_data_with_rics": null,
+    "index_price_data": null,
+    "scores_quality_clean_scores": null,
+    "scores_momentum_clean_scores": null,
+    "scores_momentum_rs_one_yr": null,
+    "scores_value_clean_scores": null,
+    "scores_short_term_growth_clean_scores": null,
+    "rebal_data_bank": null,
+    "shareholding_tt_factors": null,
+    "negative_list_raw_data": null,
+    "historical_stock_indicators": null,
+    "nse_asm_list": null,
+    "nse_gsm_list": null,
+    "liquidity_check": null,
+    "index_constituents_monthly": null,
+    "mf_universe": null,
+    "mf_nav": null,
+    "mf_constituents": null,
+    "news_themes": null
+  },
+  "elapsed_seconds": 3.562,
+  "checked_at": "2026-09-11T05:46:37.548753+00:00"
+}

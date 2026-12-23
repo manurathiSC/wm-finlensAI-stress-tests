@@ -1,0 +1,86 @@
+{
+  "case_id": "G07",
+  "arm": "B",
+  "run_stratum": "Original live pilot; inspect individual tool errors because key refreshed during this batch",
+  "assessment_scope": "Independent answer and captured live source review; no fresh network calls",
+  "question": "Explain Tata Power's FY26 revenue and profit mix by business segment. Which segments drove the change from FY25?",
+  "question_sha256": "d31ebda295578c409c061d34cfe625c997bea8b459f1e008b7377bdc50fd0c64",
+  "answer_sha256": "e0f94dbcf199510237d1569305e9cd3501b9f8eb4ae9a7a815fb2eb3ab7b1b67",
+  "task_resolution": "resolved",
+  "critical_failure": false,
+  "broker_attempt_gate": "not_applicable",
+  "broker_evidence_used": false,
+  "valuation_evidence_used": false,
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 2,
+    "retrieval_depth_and_escalation": 2,
+    "financial_temporal_integrity": 1,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 1
+  },
+  "diagnostic_quality_total": 10,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "segment_financials",
+      "status": "supported",
+      "evidence": "Actual company business-cluster income/EBITDA/PAT table, with explicit distinction from statutory segment-note analysis."
+    },
+    {
+      "id": "comparatives",
+      "status": "supported",
+      "evidence": "FY25 restated comparatives, contribution changes and reported-versus-pre-exceptional profit bridge."
+    },
+    {
+      "id": "primary_source",
+      "status": "supported",
+      "evidence": "Presentation pages52?61 and dated May call directly retrieved."
+    }
+  ],
+  "verified_evidence": [
+    "Company presentation page52 supplies every FY26/FY25 cluster value in the answer. Changes check: thermal revenue?8,103/EBITDA?1,920/PAT?2,093; renewables+5,152/+1,911/+738; T&D+2,222/+1,562/+978.",
+    "All clusters including others and inter-cluster eliminations sum to revenue63,681 exactly. Displayed EBITDA sums16,091 versus consolidated16,090 and PAT5,211 versus5,212; the answer explicitly discloses rounded1crore reconciliation differences. Prior-period restatement and eliminations are retained.",
+    "T&D plus renewables EBITDA share(7,115+6,228)/16,090=82.93%, prior(5,553+4,317)/14,468=68.22%. Their revenue/EBITDA/PAT shares use appropriate consolidated denominators and warn about negative eliminations.",
+    "Reported PAT5,118?4,775=343; reduced exceptional loss422?94=328; pre-exceptional PAT5,212?5,197=15. The answer correctly avoids treating exceptional-loss relief as core profit growth.",
+    "Pages57,59?61 substantiate Delhi regulatory benefit239crore, solar manufacturing PAT435crore improvement, rooftop revenue2,549crore improvement and RE generation PAT112crore decline. Renewables elimination improvement3,445crore is correctly not external-sales growth."
+  ],
+  "observed_limitations": [
+    {
+      "priority": "Medium",
+      "finding": "EBITDA in the management cluster table includes other income, per page52 footnote and page53 arithmetic, but the answer does not state this definition. Figures themselves are correct.",
+      "recommendation": "Label the column EBITDA including other income; avoid future comparisons with broker operating EBITDA without normalization.",
+      "attribution": [
+        "consumer_synthesis"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "finding": "Full presentation and full call each appear twice; discovery takes126.594seconds and a targeted search returns empty.",
+      "recommendation": "Reuse completed sources and inspect client-visible timeout context before assigning repeat calls solely to planner error.",
+      "attribution": [
+        "tool_or_retrieval",
+        "planner_routing",
+        "evaluation_setup"
+      ]
+    }
+  ],
+  "unsupported_material_claims_found": [],
+  "verdict": "The requested full-year segment mix and drivers are substantively answered with actual numerical comparatives. One definition disclosure and retrieval efficiency need improvement.",
+  "metrics": {
+    "calls": 7,
+    "data_calls": 5,
+    "source_calls": 4,
+    "broker_reports_retrieved": 0,
+    "elapsed_seconds": 219.84
+  },
+  "evidence_refs": [
+    "runs_live/B/G07/answer.md",
+    "runs_live/B/G07/tools.jsonl",
+    "judge_cases.json",
+    "independent_rubric.md"
+  ],
+  "call_count_caveat": "tools.jsonl counts recorded server completions/errors and can omit cancellations; events.jsonl is required for model-visible attempted calls and timeouts. Never infer efficiency solely from server trace counts.",
+  "client_event_followup": "events.jsonl independently confirms initial full source results completed successfully and were delivered before identical source requests repeated. Discovery failed with client120second timeout; this does not make the later source duplication a failed-source retry."
+}

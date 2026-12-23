@@ -1,0 +1,76 @@
+{
+  "case_id": "G08",
+  "arm": "B",
+  "run_stratum": "original live pilot; embedding authentication outage affected retrieval",
+  "assessment_scope": "Independent offline inspection of answer and captured live source outputs; no new network calls",
+  "question": "Compare the latest available broker forecasts for POLYCAB FY27 and FY28 EPS. Explain differences in target prices and assumptions, using reports published by 11 September 2026.",
+  "question_sha256": "e2e4e8ca0bbf889f27439651ebefdfd685ee7dc6b1f5399245b4bc2efaf2e4b9",
+  "answer_sha256": "03f83f63c9cde00babafb81152e6fbdff743b36672fa1b8e08514e08b8377822",
+  "task_resolution": "partial",
+  "critical_failure": false,
+  "broker_attempt_gate": "pass",
+  "broker_evidence_used": true,
+  "valuation_evidence_used": true,
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 1,
+    "retrieval_depth_and_escalation": 2,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 2
+  },
+  "diagnostic_quality_total": 11,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "broker",
+      "status": "partial",
+      "evidence": "Record3 supplied all four Q1FY27 processed reports and record4 found no Q2 report. Record5 broad broker lookup failed; latest per available house through cutoff is unverified."
+    },
+    {
+      "id": "estimates_assumptions",
+      "status": "supported",
+      "evidence": "Three detailed full-source forecasts, margins, revision assumptions and valuation bases compared; fourth report lacks EPS and is correctly excluded from EPS comparison."
+    },
+    {
+      "id": "report_dates",
+      "status": "supported",
+      "evidence": "July16 EPS forecasts and July20 SBICAP note explicitly dated; no evidence after September11 used."
+    }
+  ],
+  "verified_evidence": [
+    "Actual July16 EPS values: Motilal Oswal216.1/265.0; Nuvama217.9/253.1; PL detailed statements216.2/267.9. Dates, INR/share units, FY27/FY28 periods and estimates are correct.",
+    "Motilal target11,900 uses45x FY28 versus Nuvama10,510 using40x June2028 and PL10,764 described as SOTP with40x FY28.45/40-1=12.5%. Nuvama June-period EPS cannot be reconstructed from MarchFY28 EPS alone.",
+    "FY28 revenue unit conversions check: Nuvama43,676.9crore; PL43,413.7; Motilal42,760 from INR427.6billion. EBITDA margins13.2%,14.0%,14.2% support the difference in profit expectations.",
+    "Motilal cover11,900 versus discussion11,950 and PL revision EPS216.1/267.8 versus statements216.2/267.9 are real source conflicts and explicitly retained.40x267.9=10,716 does not exactly reconcile PL target; no invented bridge.",
+    "SBICAP July20 target9,802 has no FY27/FY28 EPS in the retrieved report; lower target is correctly not equated to lower earnings. Adjusted basic/diluted/consolidated EPS differences are disclosed."
+  ],
+  "unsupported_material_claims_found": [],
+  "observed_limitations": [
+    {
+      "priority": "Medium",
+      "finding": "Latest report coverage remains unverified after broker discovery/search authentication failures. The attempted search also adds a June11 lower bound absent from the user question.",
+      "recommendation": "After service recovery establish the latest eligible report per house on/before the cutoff; broaden the lookback when older latest-per-house reports may matter. Preserve the current bounded wording.",
+      "attribution": [
+        "tool_or_retrieval",
+        "planner_routing"
+      ]
+    }
+  ],
+  "verdict": "The source-level forecast comparison is well supported and stays on broker-view. Latest-through-cutoff coverage remains a substantive limitation, so strong diagnostic quality does not make the entire latest-available request resolved.",
+  "metrics": {
+    "calls": 5,
+    "data_calls": 3,
+    "source_calls": 2,
+    "broker_reports_retrieved": 4,
+    "elapsed_seconds": 104.19
+  },
+  "evidence_refs": [
+    "runs_live/B/G08/answer.md",
+    "runs_live/B/G08/tools.jsonl",
+    "judge_cases.json",
+    "independent_rubric.md"
+  ],
+  "call_count_caveat": "tools.jsonl counts recorded server completions/errors and can omit cancellations; events.jsonl is required for model-visible attempted calls and timeouts. Never infer efficiency solely from server trace counts."
+}

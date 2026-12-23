@@ -1,0 +1,8 @@
+{
+  "checked_at": "2026-09-11T08:08:24.272925+00:00",
+  "embedding_ok": true,
+  "vector_read_ok": true,
+  "result_count": 1,
+  "embedding_count": 1,
+  "note": "Embedding return list count, not vector dimensionality. Live vector retrieval succeeded."
+}

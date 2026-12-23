@@ -1,0 +1,37 @@
+{
+  "case_id": "IDEAFORGE_03",
+  "tool": "discover_data",
+  "arguments": {
+    "ticker": "IDEAFORGE",
+    "source": "all"
+  },
+  "started_at": "2026-09-10T11:05:18.152806+00:00",
+  "elapsed_seconds": 34.813,
+  "exit_code": 0,
+  "raw_response": "{\n  \"concall_runs\": [\n    {\n      \"run_name\": \"IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f\",\n      \"ticker\": \"IDEAFORGE\",\n      \"quarter\": \"Q4\",\n      \"fy\": \"FY26\",\n      \"ann_id\": \"6a02a1140149fd943fc4e74f\"\n    },\n    {\n      \"run_name\": \"IDEAFORGE_Q1FY27_6a8525958509acd766ab688d\",\n      \"ticker\": \"IDEAFORGE\",\n      \"quarter\": \"Q1\",\n      \"fy\": \"FY27\",\n      \"ann_id\": \"6a8525958509acd766ab688d\"\n    }\n  ],\n  \"ppt_available\": [],\n  \"broker_coverage\": {},\n  \"news_tickers_with_concall_data\": [\n    \"IDEAFORGE\"\n  ],\n  \"news_note\": \"News data indexed for all tickers; use get_news_data to query\"\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "concall_runs": [
+      {
+        "run_name": "IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f",
+        "ticker": "IDEAFORGE",
+        "quarter": "Q4",
+        "fy": "FY26",
+        "ann_id": "6a02a1140149fd943fc4e74f"
+      },
+      {
+        "run_name": "IDEAFORGE_Q1FY27_6a8525958509acd766ab688d",
+        "ticker": "IDEAFORGE",
+        "quarter": "Q1",
+        "fy": "FY27",
+        "ann_id": "6a8525958509acd766ab688d"
+      }
+    ],
+    "ppt_available": [],
+    "broker_coverage": {},
+    "news_tickers_with_concall_data": [
+      "IDEAFORGE"
+    ],
+    "news_note": "News data indexed for all tickers; use get_news_data to query"
+  }
+}

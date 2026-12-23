@@ -1,0 +1,27 @@
+{
+  "prepared_questions": 120,
+  "companies": 12,
+  "full_agent_answers_executed": 0,
+  "mode": "ordinary questions through MCP, no /ask and no preassigned skill",
+  "question_sha256": "a4c872923a3ad818d1bee6464167db766632787c36d66d690dc6757d002380e5",
+  "responder_sha256": "1ce364c035da1b81ed652be6809f9e1757264d0b4d42f231b103c90b02477864",
+  "question_texts_match": true,
+  "responder_has_no_expected_routes": true,
+  "required_record": [
+    "client/model/version",
+    "candidate build and tool/playbook hashes",
+    "question id/text/hash",
+    "source coverage and publication dates",
+    "ordered tool requests and unmodified responses",
+    "retries/errors/latency",
+    "final answer/citations",
+    "independent judge deliverable decisions and improvement log"
+  ],
+  "comparison_policy": "Keep historical60 simulated answers separate; combine failure categories, never pool incompatible completion scores. Run same120 separately per IDE/model if comparing clients.",
+  "gates": [
+    "Candidate live source retrieval succeeds on coverage-confirmed examples",
+    "Actual endpoint exposes candidate schemas and shared playbook standards",
+    "Pilot one question per main intent including deliberate missing evidence",
+    "Run120 and judge blindly using required deliverables, source validity and unsupported-claim checks"
+  ]
+}

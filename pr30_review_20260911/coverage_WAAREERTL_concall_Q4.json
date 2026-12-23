@@ -1,0 +1,112 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "WAAREERTL",
+    "period": "Q4FY26",
+    "source": "concall",
+    "run_name": "WAAREERTL_Q4FY26_69ec37940429253e045bcc2f",
+    "mode": "raw_files",
+    "broadcast_date": "2026-04-24T18:05:20.000Z",
+    "summary": "Strong execution drove robust top\u2011line growth, but management flagged conversion uncertainty and working\u2011capital timing as constraining near\u2011term visibility while emphasizing strict margin discipline. Q4 revenue stood at INR 1,102.40 crore (up ~131% YoY) and FY2026 revenue reached INR 3,331.42 crore, with FY EBITDA margins remaining above ~19% and Q4 at 18.76%, metrics management tied to scalable profitability from execution and operating leverage. They stressed selective bidding\u2014including for BESS\u2014only where internal margin thresholds (conservatively budgeted near 15% EBITDA) are met, and said margins should improve through operational efficiencies rather than a return to past peak quarters. Operationally, the company delivered a record 2,727 MWp in FY2026, carries a 2.83 GWp backlog planned for execution over 12\u201315 months, and pursues a ~36 GW pipeline though conversion timelines are elongated by bilateral negotiations and developer financing. Near term, management expects additional orders in coming quarters, IPP projects and a small BESS contract to contribute revenue this year, and billing to progress as projects advance, while funding IPP capex from internal accruals.",
+    "wtt": {
+      "num_future_calls": 0,
+      "is_complete": false,
+      "assessments": [
+        {
+          "planned_action": "Management is expanding into BESS as an EPC business line (project\u2011driven, not asset ownership), expects BESS to become a revenue stream during the current financial year, is executing one relatively small BESS project to be completed and billed this quarter/financial year, can supply batteries/modules and the full value chain when customers procure end\u2011to\u2011end, and provided a rough incremental EPC cost estimate of approximately 0.5\u20130.75 per MW for the scope it would deliver while noting costs vary materially by scope and site conditions.",
+          "content_tag": "Not Disclosed",
+          "tags": [
+            "Insufficient Evidence"
+          ],
+          "deviation_assessment": "Quantitative evidence: The original Q4FY26 commitment included measurable elements \u2014 recognition of BESS revenue in the current financial year, completion and billing of one relatively small BESS EPC project within the quarter/financial year, and a rough incremental EPC cost estimate of ~0.5\u20130.75 per MW. Qualitative narrative: Management positioned this as an expansion into BESS as a project\u2011driven EPC business (not asset ownership), claiming end\u2011to\u2011end supply capability while noting costs vary by scope and site. Missing disclosure: No parentChunk updates are provided, so there is no evidence of project completion, billing, recognized revenue, contract terms, delivered MW, or revised cost figures; therefore the updates do not provide verifiable progress."
+        },
+        {
+          "planned_action": "The company will participate selectively in tendering\u2014including BESS tenders\u2014bidding only when margin and risk\u2011reward criteria meet internal thresholds and prioritizing margin protection over volume chasing.",
+          "content_tag": "Not Disclosed",
+          "tags": [
+            "Insufficient Evidence"
+          ],
+          "deviation_assessment": "The original commitment (Q4FY26) is time\u2011bound and topic\u2011specific\u2014selective participation in tenders including BESS tied to internal margin and risk\u2011reward thresholds\u2014but it lacks numeric thresholds or measurable targets. There are no later parentChunk updates provided, so there is no quantitative evidence (no numbers, dates, bid counts, or margin outcomes) and no qualitative follow-up beyond the initial pledge. Missing disclosures include the actual threshold values, records of tender participation or wins/losses, timing of bids, and any scope changes; therefore the updates do not provide verifiable progress."
+        },
+        {
+          "planned_action": "Management plans to execute the existing order book of approximately 2.8 GW over the next 12\u201315 months and expects to receive additional orders in the current financial year, with combined execution of current backlog plus incoming awards during the year and some projects spilling into later quarters.",
+          "content_tag": "Not Disclosed",
+          "tags": [
+            "Insufficient Evidence"
+          ],
+          "deviation_assessment": "Quantitative evidence exists in the original commitment: an explicit circa 2.8 GW order book and a 12\u201315 month execution horizon (with some projects noted to spill into later quarters). Qualitative narrative is present as expectations to receive additional orders and to combine execution of backlog plus incoming awards, but no specific milestones, delivery schedules, or acceptance criteria are provided. No later-quarter parentChunk updates are available, so there is no verifiable progress, no reported orders received, and no disclosure reconciling planned versus executed capacity."
+        },
+        {
+          "planned_action": "Waaree is actively pursuing a large additional pipeline of roughly 36 GW (about 23 GW domestic and about 12 GW international) through bilateral discussions and expects portions of that pipeline to convert into firm EPC orders in the coming quarters, while acknowledging conversion visibility and historical hit\u2011rate quantification remain uncertain.",
+          "content_tag": "Not Disclosed",
+          "tags": [
+            "Insufficient Evidence"
+          ],
+          "deviation_assessment": "Quantitative evidence: the original commitment is specific about scale (roughly 36 GW pipeline: ~23 GW domestic and ~12 GW international) and states an expectation that portions will convert into firm EPC orders in the coming quarters. Qualitative narrative: the company describes active pursuit via bilateral discussions and explicitly notes conversion visibility and historical hit\u2011rate remain uncertain. Missing disclosure: there are no later parentChunk updates provided showing dates, firm orders, conversion rates, milestones, or any measurable progress, so the updates do not provide verifiable progress."
+        },
+        {
+          "planned_action": "Management expects order inflows to broadly match execution pace going forward\u2014supported by government renewable initiatives and rising green\u2011energy demand\u2014and notes that new orders arriving in the next month or quarter could change average per\u2011MW realization (currently around INR 1\u20131.2 crore per MW).",
+          "content_tag": "Not Disclosed",
+          "tags": [
+            "Insufficient Evidence"
+          ],
+          "deviation_assessment": "The original commitment contains a mix of qualitative rationale (government renewable initiatives, rising green\u2011energy demand) and one explicit quantitative point (current per\u2011MW realization ~INR 1\u20131.2 crore) and frames timing loosely as \"going forward\" with possible changes in the next month or quarter. No later-update parentChunk text is provided, so there is no follow-up quantitative evidence (updated order inflows, execution pace, or revised per\u2011MW realizations), no milestones or dates, and no reconciliation to verify delivery. Therefore, despite a measurable baseline in the commitment, the supplied evidence does not show any verifiable progress or further disclosure."
+        },
+        {
+          "planned_action": "Management uses a 15% EBITDA margin as a calculated budgeting and bidding threshold, reports current delivered margin ranges in the mid\u2011to\u2011high teens (roughly 16%\u201319%) with some quarters showing around 19%\u201320%, and expects margins to sustain or improve (not normalize lower) driven by operational efficiency, disciplined execution and timely project delivery.",
+          "content_tag": "Not Disclosed",
+          "tags": [
+            "Insufficient Evidence"
+          ],
+          "deviation_assessment": "Quantitative evidence: The original commitment is specific about a 15% EBITDA threshold and reported margin ranges (~16%\u201319%, with some quarters ~19%\u201320%), but there are no later updates in the record to confirm or update these numbers. Qualitative narrative: Management frames expected sustained or improving margins as driven by operational efficiency, disciplined execution, and timely project delivery, yet no subsequent implementation details or milestones are provided. Missing disclosure: I expected quarter-by-quarter margin reports, timelines, or verifiable milestones to substantiate progress; none are present, so the updates do not provide any verifiable progress."
+        },
+        {
+          "planned_action": "The company will pursue modest, smaller\u2011scale IPP projects to provide steady recurring revenue over the next 20\u201325 years while remaining asset\u2011light: current operational IPP capacity is ~54.8 MWp, management is setting up an additional ~227.1 MWp (discussed in the context of roughly ~270 MW of planning), and stated that these IPP investments will be funded from internal accruals with no project debt.",
+          "content_tag": "Not Disclosed",
+          "tags": [
+            "Insufficient Evidence"
+          ],
+          "deviation_assessment": "The original commitment is relatively specific and measurable: it cites current operational IPP capacity (~54.8 MWp), an additional ~227.1 MWp being set up (in the context of ~270 MW planned), funding from internal accruals with no project debt, and a multi\u2011decade horizon of 20\u201325 years. It also conveys qualitative strategy (asset\u2011light, modest smaller\u2011scale IPP projects intended to provide steady recurring revenue) but lacks interim milestones or nearer\u2011term delivery dates. No later updates are present in the provided evidence (matches array is empty), so there is no verifiable progress, confirming numbers, or disclosure of execution/funding status in the record. "
+        },
+        {
+          "planned_action": "Management will record ongoing project costs to CWIP and capitalize them as incurred during the current financial year; for new solar installations it uses a benchmark capex range of INR 3.0\u20133.5 crore per MWp, and referenced an indicative 120 MW capex example at INR 3.5 crore per MW (\u2248INR 420 crore); the group has a separately disclosed ~INR 2,250 crore power infrastructure capex but Waaree Renewable Technologies will follow its own previously communicated capex plan.",
+          "content_tag": "Not Disclosed",
+          "tags": [
+            "Insufficient Evidence"
+          ],
+          "deviation_assessment": "Quantitative evidence in the original commitment is specific: a benchmark capex range of INR 3.0\u20133.5 crore per MWp, an indicative 120 MW example at INR 3.5 crore per MW (\u2248INR 420 crore), and a separately disclosed ~INR 2,250 crore power infrastructure capex. Qualitatively, management committed to record ongoing project costs to CWIP and capitalize them as incurred and stated Waaree Renewable Technologies will follow its own previously communicated capex plan. Missing disclosure: there are no later-quarter parentChunk updates provided to show actual CWIP recordings, capitalization amounts, timing, milestones, or any execution metrics. Therefore the updates do not provide any verifiable progress."
+        },
+        {
+          "planned_action": "For turnkey EPC contracts Waaree will procure modules immediately and pass any module cost increases through to customers, so management does not expect module price volatility to materially affect the company\u2019s pricing structure or margins.",
+          "content_tag": "Not Disclosed",
+          "tags": [
+            "Insufficient Evidence"
+          ],
+          "deviation_assessment": "Quantitative evidence: none \u2014 the original commitment sets an operational mechanism but provides no measurable metrics, figures, or concrete timeline beyond the word \"immediately.\" Qualitative narrative: management promised to procure modules immediately and pass any module cost increases through to customers so module price volatility would not materially affect pricing or margins. Missing disclosure: there are no later updates in the provided matches showing procurement actions, instances of pass-through, contract terms, or measured impacts on pricing or margins, so no verifiable progress is available."
+        },
+        {
+          "planned_action": "The company is actively pursuing an international EPC opportunity pipeline but currently has no executed overseas EPC projects; scaling execution further will depend on main power/evacuation availability and developers completing studies and issuing formal timelines.",
+          "content_tag": "Not Disclosed",
+          "tags": [
+            "Insufficient Evidence"
+          ],
+          "deviation_assessment": "The original commitment is a qualitative, conditional statement: the company is 'actively pursuing' an international EPC pipeline but has no executed overseas EPC projects and scaling depends on power/evacuation availability and developers issuing formal timelines. Quantitative evidence is absent \u2014 there are no numbers, dates, executed-project counts, or milestone disclosures in subsequent updates (no matches provided). Qualitatively, the original is strategy-focused and conditional, but there are no follow-up narratives or confirmations to indicate progress; expected disclosures such as executed project announcements, developer timelines, or specific pipeline milestones are missing. Therefore, the available updates do not provide verifiable progress."
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 3.016,
+  "checked_at": "2026-09-11T05:13:40.654169+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "WAAREERTL",
+    "quarter": "Q4",
+    "fy": "FY26",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

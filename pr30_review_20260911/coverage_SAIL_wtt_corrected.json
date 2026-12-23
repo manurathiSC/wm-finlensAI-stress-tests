@@ -1,0 +1,54 @@
+{
+  "execution": "OK",
+  "result": {
+    "source": "concall",
+    "total": 2,
+    "results": [
+      {
+        "index": "concall-wtt",
+        "ticker": "SAIL",
+        "broadcast_date_ts": 1762108200,
+        "num_future_calls": "1",
+        "doc_id": "69097592d61f2f29dd8bf9f3",
+        "fy": "FY26",
+        "content_tag": "Liquidity Headroom",
+        "broadcast_date": "2025-11-03",
+        "tags": "Topic Avoidance, Liquidity Focused Messaging, Operational Metrics Emphasis",
+        "run_name": "SAIL_Q2FY26_69097592d61f2f29dd8bf9f3",
+        "quarter": "Q2",
+        "planned_action": "To fund the investment pipeline management intends to use an approximate 50/50 mix of debt and internal accruals, while actively managing leverage to preserve headroom for the planned IISCO CAPEX.",
+        "deviation_assessment": "Quantitative evidence: the update reports current EBITDA per ton of about Rs.6,000\u20137,000, projects post\u2011expansion EBITDA per ton should exceed Rs.10,000, and expects Q4 improvement. Qualitative narrative: management says it has \"materially reduced working\u2011capital borrowings,\" is \"deliberately retaining liquidity headroom,\" and signals a deliberate financing posture to support large CAPEX. Missing disclosure: there is no statement of the approximate 50/50 debt/internal\u2011accrual funding mix, no numeric leverage or funding\u2011mix figures, and no timing or milestones for when specific funding sources will be used. Verifiability: the update shows liquidity management actions and operational projections but does not provide verifiable evidence that the originally stated ~50/50 funding approach for the IISCO CAPEX has been executed.",
+        "future_calls_used": "SAIL_Q3FY26_6986b414fa8bff01a0334cff",
+        "doc_type": "wtt_action"
+      },
+      {
+        "index": "concall-wtt",
+        "fy": "FY26",
+        "quarter": "Q1",
+        "ticker": "SAIL",
+        "doc_id": "6891dc16a16d53713352e216",
+        "run_name": "SAIL_Q1FY26_6891dc16a16d53713352e216",
+        "tags": "Partial Disclosure Follow-Up, Limits On Attribution, Analyst Question Unanswered",
+        "planned_action": "Management will change disclosures and investor communication practices: they plan to split NSR impact and stock-valuation impact separately in future presentations to clarify drivers, and agreed to implement clearer labeling on the production-performance slide to distinguish quarter-specific versus cumulative figures.",
+        "num_future_calls": "2",
+        "doc_type": "wtt_action",
+        "future_calls_used": "SAIL_Q2FY26_69097592d61f2f29dd8bf9f3, SAIL_Q3FY26_6986b414fa8bff01a0334cff",
+        "broadcast_date_ts": 1753986600,
+        "deviation_assessment": "Quantitative evidence: the updates report borrowings (Rs.33,663 crores IndAS; Rs.26,427 crores non-IndAS) and state management agreed to provide NMDC-related quantities and realizations in future presentations. Qualitative narrative: management is cooperative about improving transparency but explicitly says isolating the precise gain from NMDC is not practicable and notes limits to attribution. Missing disclosure: there is no evidence the specific original items (splitting NSR impact vs stock-valuation impact or clearer quarter-vs-cumulative labeling on the production-performance slide) were implemented, and requested scrap-sales data was not answered. Overall, the updates record a commitment to add NMDC disclosures but do not provide verifiable delivery on the original, more specific labeling and split commitments.",
+        "broadcast_date": "2025-08-01",
+        "content_tag": "NMDC Disclosures"
+      }
+    ]
+  },
+  "elapsed_seconds": 1.0,
+  "checked_at": "2026-09-11T05:13:53.734642+00:00",
+  "tool": "filter_vectors",
+  "arguments": {
+    "source": "concall",
+    "ticker": "SAIL",
+    "fy": "FY26",
+    "doc_type": "wtt_action",
+    "top_k": 2
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

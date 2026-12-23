@@ -1,0 +1,428 @@
+{
+  "cases": 60,
+  "baseline_calls": 410,
+  "max_calls_per_case": 12,
+  "all_snapshot_files_unchanged": true,
+  "case_checks": [
+    {
+      "case_id": "BRAHMINFRA_01",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "BRAHMINFRA_02",
+      "calls": 8,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "BRAHMINFRA_03",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "BRAHMINFRA_04",
+      "calls": 7,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "BRAHMINFRA_05",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "FREDUN_01",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "FREDUN_02",
+      "calls": 8,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "FREDUN_03",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "FREDUN_04",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "FREDUN_05",
+      "calls": 8,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "AUTOAXLES_01",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "AUTOAXLES_02",
+      "calls": 8,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "AUTOAXLES_03",
+      "calls": 4,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "AUTOAXLES_04",
+      "calls": 4,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "AUTOAXLES_05",
+      "calls": 4,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "COROMANDEL_01",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "COROMANDEL_02",
+      "calls": 8,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "COROMANDEL_03",
+      "calls": 4,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "COROMANDEL_04",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "COROMANDEL_05",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "SHILPAMED_01",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "SHILPAMED_02",
+      "calls": 10,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "SHILPAMED_03",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "SHILPAMED_04",
+      "calls": 9,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "SHILPAMED_05",
+      "calls": 12,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "INDUSTOWER_01",
+      "calls": 7,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "INDUSTOWER_02",
+      "calls": 11,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "INDUSTOWER_03",
+      "calls": 7,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "INDUSTOWER_04",
+      "calls": 8,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "INDUSTOWER_05",
+      "calls": 4,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "STYL_01",
+      "calls": 7,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "STYL_02",
+      "calls": 11,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "STYL_03",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "STYL_04",
+      "calls": 7,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "STYL_05",
+      "calls": 9,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "IDEAFORGE_01",
+      "calls": 7,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "IDEAFORGE_02",
+      "calls": 11,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "IDEAFORGE_03",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "IDEAFORGE_04",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "IDEAFORGE_05",
+      "calls": 11,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "PCBL_01",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "PCBL_02",
+      "calls": 9,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "PCBL_03",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "PCBL_04",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "PCBL_05",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "FSL_01",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "FSL_02",
+      "calls": 9,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "FSL_03",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "FSL_04",
+      "calls": 9,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "FSL_05",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "WELCORP_01",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "WELCORP_02",
+      "calls": 9,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "WELCORP_03",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "WELCORP_04",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "WELCORP_05",
+      "calls": 11,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "ACUTAAS_01",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "ACUTAAS_02",
+      "calls": 9,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "ACUTAAS_03",
+      "calls": 6,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "ACUTAAS_04",
+      "calls": 5,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    },
+    {
+      "case_id": "ACUTAAS_05",
+      "calls": 4,
+      "answer_matches_question": true,
+      "traces_exist_and_match": true,
+      "score_arithmetic_valid": true
+    }
+  ]
+}

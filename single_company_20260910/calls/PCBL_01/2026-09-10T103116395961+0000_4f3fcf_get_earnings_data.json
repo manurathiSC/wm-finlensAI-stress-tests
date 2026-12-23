@@ -1,0 +1,171 @@
+{
+  "case_id": "PCBL_01",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "PCBL",
+    "since_date": "2026-03-10",
+    "content": [
+      "summary",
+      "themes_positive",
+      "themes_negative"
+    ]
+  },
+  "started_at": "2026-09-10T10:31:16.395961+00:00",
+  "elapsed_seconds": 4.922,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"PCBL\",\n  \"period\": null,\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.3169,\n      \"index\": \"concall-summaries\",\n      \"quarter\": \"Q4\",\n      \"doc_id\": \"69fd5b130429253e0493c192\",\n      \"broadcast_date\": \"2026-04-30\",\n      \"period\": \"Q4FY26\",\n      \"run_name\": \"PCBL_Q4FY26_69fd5b130429253e0493c192\",\n      \"sid\": \"PHIL\",\n      \"text\": \"The call's dominant message was that the company delivered resilience in volumes and strategic progress but saw margin compression as sharp supply\\u2011chain and feedstock inflation hit costs; management reported FY26 consolidated revenue of INR8,189 crore and EBITDA of INR1,081 crore. They stressed maintaining supply continuity despite February West Asia disruptions that lengthened voyages, tightened container availability and pushed freight and packing costs materially higher, and emphasised price pass\\u2011through, contract lags and customer cooperation as top priorities to protect margins. Management balanced near\\u2011term operational fixes \\u2014 brownfield capacity additions, specialty lines ready pending gas availability, Aqua pharm and battery\\u2011chemicals pilots moving toward commissioning \\u2014 with selective feedstock evaluations including a potential coal\\u2011tar distillation capex. They acknowledged clear tension between inflationary input shocks and lagged contract pricing that delayed full recovery of margins. Near term, management expects the contract pass\\u2011through to show through by Q2 FY27, anticipates blended realizations around $1,400\\u2013$1,500 in Q1 FY27, and outlined Aqua pharm and cost\\u2011savings plans to support recovery.\",\n      \"fy\": \"FY26\",\n      \"doc_type\": \"overall_summary\",\n      \"broadcast_date_ts\": 1777487400,\n      \"ticker\": \"PCBL\"\n    },\n    {\n      \"score\": 0.3152,\n      \"index\": \"concall-summaries\",\n      \"run_name\": \"PCBL_Q1FY27_6a74021a4e7abff3c63b837b\",\n      \"broadcast_date\": \"2026-08-05\",\n      \"quarter\": \"Q1\",\n      \"doc_type\": \"overall_summary\",\n      \"sid\": \"PHIL\",\n      \"broadcast_date_ts\": 1785868200,\n      \"ticker\": \"PCBL\",\n      \"fy\": \"FY27\",\n      \"doc_id\": \"6a74021a4e7abff3c63b837b\",\n      \"text\": \"Management described a strong quarter marked by sharp year-on-year gains in revenue, EBITDA and profit, with carbon black volumes steady, specialty sales growing robustly and power generation EBIT improving as realizations rose from INR3.66 to INR5.39. The tone was confident but disciplined: it highlighted effective use of spot-market exposure, formula-based pass-through of input costs, and a firm preference for pricing and margin discipline over chasing volume. At the same time, management acknowledged tension from elevated and erratic freight costs, which temporarily made export realizations unattractive and pushed some volume into the domestic spot market, while only part of those logistics costs could be recovered through surcharges. It also pointed to structural support from India\\u2019s improving trade position, including the India-EU FTA and other agreements, alongside expanding specialty capacity after commissioning the 20,000 MTPA Mundra line and advancing battery materials work. Looking ahead, management said spot-related benefits may moderate if crude normalizes, logistics pressure remains, and it expects INR200 crore to INR250 crore of savings over the next 4 to 6 quarters.\",\n      \"period\": \"Q1FY27\"\n    }\n  ],\n  \"themes_positive\": [\n    {\n      \"score\": 0.2832,\n      \"index\": \"concall-themes\",\n      \"broadcast_date_ts\": 1785868200,\n      \"run_name\": \"PCBL_Q1FY27_6a74021a4e7abff3c63b837b\",\n      \"fy\": \"FY27\",\n      \"sid\": \"PHIL\",\n      \"doc_type\": \"pos_theme\",\n      \"sentiment_label\": \"positive\",\n      \"ticker\": \"PCBL\",\n      \"doc_id\": \"6a74021a4e7abff3c63b837b\",\n      \"quarter\": \"Q1\",\n      \"theme_name\": \"Aquapharm Green Chelates and Water Treatment Expansion\",\n      \"text\": \"Aquapharm Green Chelates and Water Treatment Expansion: Green chelates are emerging as a strong strategic opportunity for Aquapharm, with demand running ahead of current capacity and qualifications progressing with major customers including leading global household and personal care accounts. Management is discussing an additional facility to support this momentum, indicating confidence in the segment\\u2019s durability and profitability. In parallel, water treatment demand remains strong across regions, helped by newer use cases such as data centers, while the company is expanding its phosphonates and polymer portfolio to better match demand trends.\",\n      \"broadcast_date\": \"2026-08-05\"\n    },\n    {\n      \"score\": 0.2828,\n      \"index\": \"concall-themes\",\n      \"broadcast_date\": \"2026-08-05\",\n      \"doc_id\": \"6a74021a4e7abff3c63b837b\",\n      \"text\": \"Aquapharm Operational Recovery and Geographic Expansion: Despite near-term cost and supply pressures, Aquapharm delivered meaningful operational resilience, including elevated EBITDA per kg and a sustainable current-quarter earnings level that management believes can hold on a full-year basis. The company is also positioning for growth in the Gulf and Saudi Arabia through faster approvals, an expanded reverse osmosis portfolio, and a newly secured three-year anti-scaling contract. Additional upside is coming from efforts to diversify into new geographies and de-risk the supply chain through alternative vendors and possible backward integration.\",\n      \"run_name\": \"PCBL_Q1FY27_6a74021a4e7abff3c63b837b\",\n      \"broadcast_date_ts\": 1785868200,\n      \"fy\": \"FY27\",\n      \"ticker\": \"PCBL\",\n      \"sentiment_label\": \"positive\",\n      \"sid\": \"PHIL\",\n      \"theme_name\": \"Aquapharm Operational Recovery and Geographic Expansion\",\n      \"doc_type\": \"pos_theme\",\n      \"quarter\": \"Q1\"\n    }\n  ],\n  \"themes_negative\": [\n    {\n      \"score\": 0.5011,\n      \"index\": \"concall-themes\",\n      \"run_name\": \"PCBL_Q4FY26_69fd5b130429253e0493c192\",\n      \"text\": \"Persistent macro and industry headwinds undermining performance: Management characterized FY26 as a challenging period driven by softer global benchmark spreads, surplus domestic capacity, geopolitical uncertainty and sharp inventory adjustments by international customers; these adverse factors persisted through Q4 and the full fiscal year, materially testing the company\\u2019s operational resilience and constraining recovery momentum.\",\n      \"fy\": \"FY26\",\n      \"sentiment_label\": \"negative\",\n      \"quarter\": \"Q4\",\n      \"broadcast_date_ts\": 1777487400,\n      \"ticker\": \"PCBL\",\n      \"doc_id\": \"69fd5b130429253e0493c192\",\n      \"broadcast_date\": \"2026-04-30\",\n      \"theme_name\": \"Persistent macro and industry headwinds undermining performance\",\n      \"sid\": \"PHIL\",\n      \"doc_type\": \"neg_theme\"\n    },\n    {\n      \"score\": 0.3945,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Temporary Nature of Current Profitability Support\",\n      \"run_name\": \"PCBL_Q1FY27_6a74021a4e7abff3c63b837b\",\n      \"text\": \"Temporary Nature of Current Profitability Support: The quarter benefited from unusually favorable conditions, including low-cost inventory gains and spot-related pricing benefits, but management explicitly warned that these tailwinds may unwind or moderate. With a large portion of the inventory gain expected to reverse and spot upside linked to a specific crude environment, the recent profit level appears partly transitory. This raises the risk of lower normalized earnings ahead.\",\n      \"sid\": \"PHIL\",\n      \"broadcast_date\": \"2026-08-05\",\n      \"fy\": \"FY27\",\n      \"sentiment_label\": \"negative\",\n      \"broadcast_date_ts\": 1785868200,\n      \"doc_id\": \"6a74021a4e7abff3c63b837b\",\n      \"quarter\": \"Q1\",\n      \"doc_type\": \"neg_theme\",\n      \"ticker\": \"PCBL\"\n    },\n    {\n      \"score\": 0.391,\n      \"index\": \"concall-themes\",\n      \"quarter\": \"Q1\",\n      \"broadcast_date_ts\": 1785868200,\n      \"run_name\": \"PCBL_Q1FY27_6a74021a4e7abff3c63b837b\",\n      \"sentiment_label\": \"negative\",\n      \"broadcast_date\": \"2026-08-05\",\n      \"ticker\": \"PCBL\",\n      \"theme_name\": \"Near-Term Weakness from Inventory Normalization and Uneven Run-Rate Visibility\",\n      \"text\": \"Near-Term Weakness from Inventory Normalization and Uneven Run-Rate Visibility: Management expects the next quarter to be somewhat weaker because of inventory adjustment, and indicated that some short-term hiccups remain before a clearer picture emerges. The company also said it is still early to determine the stable EBITDA run rate, which leaves limited visibility on the underlying earnings base. This points to a near-term period of volatility and incomplete earnings clarity.\",\n      \"sid\": \"PHIL\",\n      \"doc_id\": \"6a74021a4e7abff3c63b837b\",\n      \"fy\": \"FY27\",\n      \"doc_type\": \"neg_theme\"\n    },\n    {\n      \"score\": 0.3658,\n      \"index\": \"concall-themes\",\n      \"fy\": \"FY27\",\n      \"sentiment_label\": \"negative\",\n      \"ticker\": \"PCBL\",\n      \"broadcast_date_ts\": 1785868200,\n      \"sid\": \"PHIL\",\n      \"theme_name\": \"Weak and Uncertain Oil and Gas Demand Outlook\",\n      \"text\": \"Weak and Uncertain Oil and Gas Demand Outlook: The oil and gas segment remains under pressure from volatile demand, delayed investment decisions, and customer inventory overhangs. Management said a brief demand spike did not translate into sustained orders, and customers, service companies, and majors are still cautious because of oil-price swings, geopolitical uncertainty, and war-related disruption. The next few quarters are expected to remain rocky before a more durable recovery emerges.\",\n      \"doc_type\": \"neg_theme\",\n      \"quarter\": \"Q1\",\n      \"run_name\": \"PCBL_Q1FY27_6a74021a4e7abff3c63b837b\",\n      \"broadcast_date\": \"2026-08-05\",\n      \"doc_id\": \"6a74021a4e7abff3c63b837b\"\n    },\n    {\n      \"score\": 0.3301,\n      \"index\": \"concall-themes\",\n      \"doc_id\": \"6a74021a4e7abff3c63b837b\",\n      \"theme_name\": \"Elevated Logistics Disruption and Incomplete Cost Recovery\",\n      \"broadcast_date_ts\": 1785868200,\n      \"broadcast_date\": \"2026-08-05\",\n      \"fy\": \"FY27\",\n      \"ticker\": \"PCBL\",\n      \"sid\": \"PHIL\",\n      \"sentiment_label\": \"negative\",\n      \"quarter\": \"Q1\",\n      \"doc_type\": \"neg_theme\",\n      \"text\": \"Elevated Logistics Disruption and Incomplete Cost Recovery: Freight markets remain erratic and expensive because of Middle East-related disruptions, creating persistent inbound and outbound logistics inflation. The company has been able to recover only part of the higher costs through customer surcharges because it must remain competitive on delivered pricing. As a result, logistics remains a continuing drag on profitability and operational predictability.\",\n      \"run_name\": \"PCBL_Q1FY27_6a74021a4e7abff3c63b837b\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "PCBL",
+    "period": null,
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.3169,
+        "index": "concall-summaries",
+        "quarter": "Q4",
+        "doc_id": "69fd5b130429253e0493c192",
+        "broadcast_date": "2026-04-30",
+        "period": "Q4FY26",
+        "run_name": "PCBL_Q4FY26_69fd5b130429253e0493c192",
+        "sid": "PHIL",
+        "text": "The call's dominant message was that the company delivered resilience in volumes and strategic progress but saw margin compression as sharp supply‑chain and feedstock inflation hit costs; management reported FY26 consolidated revenue of INR8,189 crore and EBITDA of INR1,081 crore. They stressed maintaining supply continuity despite February West Asia disruptions that lengthened voyages, tightened container availability and pushed freight and packing costs materially higher, and emphasised price pass‑through, contract lags and customer cooperation as top priorities to protect margins. Management balanced near‑term operational fixes — brownfield capacity additions, specialty lines ready pending gas availability, Aqua pharm and battery‑chemicals pilots moving toward commissioning — with selective feedstock evaluations including a potential coal‑tar distillation capex. They acknowledged clear tension between inflationary input shocks and lagged contract pricing that delayed full recovery of margins. Near term, management expects the contract pass‑through to show through by Q2 FY27, anticipates blended realizations around $1,400–$1,500 in Q1 FY27, and outlined Aqua pharm and cost‑savings plans to support recovery.",
+        "fy": "FY26",
+        "doc_type": "overall_summary",
+        "broadcast_date_ts": 1777487400,
+        "ticker": "PCBL"
+      },
+      {
+        "score": 0.3152,
+        "index": "concall-summaries",
+        "run_name": "PCBL_Q1FY27_6a74021a4e7abff3c63b837b",
+        "broadcast_date": "2026-08-05",
+        "quarter": "Q1",
+        "doc_type": "overall_summary",
+        "sid": "PHIL",
+        "broadcast_date_ts": 1785868200,
+        "ticker": "PCBL",
+        "fy": "FY27",
+        "doc_id": "6a74021a4e7abff3c63b837b",
+        "text": "Management described a strong quarter marked by sharp year-on-year gains in revenue, EBITDA and profit, with carbon black volumes steady, specialty sales growing robustly and power generation EBIT improving as realizations rose from INR3.66 to INR5.39. The tone was confident but disciplined: it highlighted effective use of spot-market exposure, formula-based pass-through of input costs, and a firm preference for pricing and margin discipline over chasing volume. At the same time, management acknowledged tension from elevated and erratic freight costs, which temporarily made export realizations unattractive and pushed some volume into the domestic spot market, while only part of those logistics costs could be recovered through surcharges. It also pointed to structural support from India’s improving trade position, including the India-EU FTA and other agreements, alongside expanding specialty capacity after commissioning the 20,000 MTPA Mundra line and advancing battery materials work. Looking ahead, management said spot-related benefits may moderate if crude normalizes, logistics pressure remains, and it expects INR200 crore to INR250 crore of savings over the next 4 to 6 quarters.",
+        "period": "Q1FY27"
+      }
+    ],
+    "themes_positive": [
+      {
+        "score": 0.2832,
+        "index": "concall-themes",
+        "broadcast_date_ts": 1785868200,
+        "run_name": "PCBL_Q1FY27_6a74021a4e7abff3c63b837b",
+        "fy": "FY27",
+        "sid": "PHIL",
+        "doc_type": "pos_theme",
+        "sentiment_label": "positive",
+        "ticker": "PCBL",
+        "doc_id": "6a74021a4e7abff3c63b837b",
+        "quarter": "Q1",
+        "theme_name": "Aquapharm Green Chelates and Water Treatment Expansion",
+        "text": "Aquapharm Green Chelates and Water Treatment Expansion: Green chelates are emerging as a strong strategic opportunity for Aquapharm, with demand running ahead of current capacity and qualifications progressing with major customers including leading global household and personal care accounts. Management is discussing an additional facility to support this momentum, indicating confidence in the segment’s durability and profitability. In parallel, water treatment demand remains strong across regions, helped by newer use cases such as data centers, while the company is expanding its phosphonates and polymer portfolio to better match demand trends.",
+        "broadcast_date": "2026-08-05"
+      },
+      {
+        "score": 0.2828,
+        "index": "concall-themes",
+        "broadcast_date": "2026-08-05",
+        "doc_id": "6a74021a4e7abff3c63b837b",
+        "text": "Aquapharm Operational Recovery and Geographic Expansion: Despite near-term cost and supply pressures, Aquapharm delivered meaningful operational resilience, including elevated EBITDA per kg and a sustainable current-quarter earnings level that management believes can hold on a full-year basis. The company is also positioning for growth in the Gulf and Saudi Arabia through faster approvals, an expanded reverse osmosis portfolio, and a newly secured three-year anti-scaling contract. Additional upside is coming from efforts to diversify into new geographies and de-risk the supply chain through alternative vendors and possible backward integration.",
+        "run_name": "PCBL_Q1FY27_6a74021a4e7abff3c63b837b",
+        "broadcast_date_ts": 1785868200,
+        "fy": "FY27",
+        "ticker": "PCBL",
+        "sentiment_label": "positive",
+        "sid": "PHIL",
+        "theme_name": "Aquapharm Operational Recovery and Geographic Expansion",
+        "doc_type": "pos_theme",
+        "quarter": "Q1"
+      }
+    ],
+    "themes_negative": [
+      {
+        "score": 0.5011,
+        "index": "concall-themes",
+        "run_name": "PCBL_Q4FY26_69fd5b130429253e0493c192",
+        "text": "Persistent macro and industry headwinds undermining performance: Management characterized FY26 as a challenging period driven by softer global benchmark spreads, surplus domestic capacity, geopolitical uncertainty and sharp inventory adjustments by international customers; these adverse factors persisted through Q4 and the full fiscal year, materially testing the company’s operational resilience and constraining recovery momentum.",
+        "fy": "FY26",
+        "sentiment_label": "negative",
+        "quarter": "Q4",
+        "broadcast_date_ts": 1777487400,
+        "ticker": "PCBL",
+        "doc_id": "69fd5b130429253e0493c192",
+        "broadcast_date": "2026-04-30",
+        "theme_name": "Persistent macro and industry headwinds undermining performance",
+        "sid": "PHIL",
+        "doc_type": "neg_theme"
+      },
+      {
+        "score": 0.3945,
+        "index": "concall-themes",
+        "theme_name": "Temporary Nature of Current Profitability Support",
+        "run_name": "PCBL_Q1FY27_6a74021a4e7abff3c63b837b",
+        "text": "Temporary Nature of Current Profitability Support: The quarter benefited from unusually favorable conditions, including low-cost inventory gains and spot-related pricing benefits, but management explicitly warned that these tailwinds may unwind or moderate. With a large portion of the inventory gain expected to reverse and spot upside linked to a specific crude environment, the recent profit level appears partly transitory. This raises the risk of lower normalized earnings ahead.",
+        "sid": "PHIL",
+        "broadcast_date": "2026-08-05",
+        "fy": "FY27",
+        "sentiment_label": "negative",
+        "broadcast_date_ts": 1785868200,
+        "doc_id": "6a74021a4e7abff3c63b837b",
+        "quarter": "Q1",
+        "doc_type": "neg_theme",
+        "ticker": "PCBL"
+      },
+      {
+        "score": 0.391,
+        "index": "concall-themes",
+        "quarter": "Q1",
+        "broadcast_date_ts": 1785868200,
+        "run_name": "PCBL_Q1FY27_6a74021a4e7abff3c63b837b",
+        "sentiment_label": "negative",
+        "broadcast_date": "2026-08-05",
+        "ticker": "PCBL",
+        "theme_name": "Near-Term Weakness from Inventory Normalization and Uneven Run-Rate Visibility",
+        "text": "Near-Term Weakness from Inventory Normalization and Uneven Run-Rate Visibility: Management expects the next quarter to be somewhat weaker because of inventory adjustment, and indicated that some short-term hiccups remain before a clearer picture emerges. The company also said it is still early to determine the stable EBITDA run rate, which leaves limited visibility on the underlying earnings base. This points to a near-term period of volatility and incomplete earnings clarity.",
+        "sid": "PHIL",
+        "doc_id": "6a74021a4e7abff3c63b837b",
+        "fy": "FY27",
+        "doc_type": "neg_theme"
+      },
+      {
+        "score": 0.3658,
+        "index": "concall-themes",
+        "fy": "FY27",
+        "sentiment_label": "negative",
+        "ticker": "PCBL",
+        "broadcast_date_ts": 1785868200,
+        "sid": "PHIL",
+        "theme_name": "Weak and Uncertain Oil and Gas Demand Outlook",
+        "text": "Weak and Uncertain Oil and Gas Demand Outlook: The oil and gas segment remains under pressure from volatile demand, delayed investment decisions, and customer inventory overhangs. Management said a brief demand spike did not translate into sustained orders, and customers, service companies, and majors are still cautious because of oil-price swings, geopolitical uncertainty, and war-related disruption. The next few quarters are expected to remain rocky before a more durable recovery emerges.",
+        "doc_type": "neg_theme",
+        "quarter": "Q1",
+        "run_name": "PCBL_Q1FY27_6a74021a4e7abff3c63b837b",
+        "broadcast_date": "2026-08-05",
+        "doc_id": "6a74021a4e7abff3c63b837b"
+      },
+      {
+        "score": 0.3301,
+        "index": "concall-themes",
+        "doc_id": "6a74021a4e7abff3c63b837b",
+        "theme_name": "Elevated Logistics Disruption and Incomplete Cost Recovery",
+        "broadcast_date_ts": 1785868200,
+        "broadcast_date": "2026-08-05",
+        "fy": "FY27",
+        "ticker": "PCBL",
+        "sid": "PHIL",
+        "sentiment_label": "negative",
+        "quarter": "Q1",
+        "doc_type": "neg_theme",
+        "text": "Elevated Logistics Disruption and Incomplete Cost Recovery: Freight markets remain erratic and expensive because of Middle East-related disruptions, creating persistent inbound and outbound logistics inflation. The company has been able to recover only part of the higher costs through customer surcharges because it must remain competitive on delivered pricing. As a result, logistics remains a continuing drag on profitability and operational predictability.",
+        "run_name": "PCBL_Q1FY27_6a74021a4e7abff3c63b837b"
+      }
+    ]
+  }
+}

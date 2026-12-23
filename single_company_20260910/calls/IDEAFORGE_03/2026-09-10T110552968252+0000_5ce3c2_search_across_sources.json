@@ -1,0 +1,204 @@
+{
+  "case_id": "IDEAFORGE_03",
+  "tool": "search_across_sources",
+  "arguments": {
+    "ticker": "IDEAFORGE",
+    "query": "drone order backlog conversion supply thermal cameras Q3 delivery QIP funding",
+    "quarters_back": 2,
+    "top_k": 5
+  },
+  "started_at": "2026-09-10T11:05:52.968252+00:00",
+  "elapsed_seconds": 9.078,
+  "exit_code": 0,
+  "raw_response": "{\n  \"query\": \"drone order backlog conversion supply thermal cameras Q3 delivery QIP funding\",\n  \"ticker\": \"IDEAFORGE\",\n  \"quarters_covered\": [\n    \"Q4FY26\",\n    \"Q1FY27\"\n  ],\n  \"timeline\": {\n    \"Q4FY26\": {\n      \"concall\": [\n        {\n          \"score\": 0.5991,\n          \"index\": \"concall-themes\",\n          \"child_count\": \"2\",\n          \"doc_id\": \"6a02a1140149fd943fc4e74f\",\n          \"text\": \"The investor highlighted that the company delivered roughly 40% of open orders in Q4 and management had guided a 40\\u201345% conversion rate for the quarter, asking for clarity on the overall pipeline, win rate and upcoming tenders. The investor also probed supply\\u2011chain vulnerabilities, naming GNSS chips, IMUs and specialized communications modules. Management responded that the global supply chain for thermal imagers remains a constrained challenge for all players due to multiple reasons, without providing numeric win\\u2011rate or pipeline detail in this segment. Voice/connection issues interrupted parts of the exchange.\",\n          \"fy\": \"FY26\",\n          \"doc_type\": \"parent\",\n          \"ticker\": \"IDEAFORGE\",\n          \"broadcast_date_ts\": 1778437800,\n          \"page\": \"8\",\n          \"quarter\": \"Q4\",\n          \"run_name\": \"IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f\",\n          \"broadcast_date\": \"2026-05-11\",\n          \"sid\": \"IDE\"\n        },\n        {\n          \"score\": 0.5946,\n          \"index\": \"concall-themes\",\n          \"ticker\": \"IDEAFORGE\",\n          \"run_name\": \"IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f\",\n          \"doc_id\": \"6a02a1140149fd943fc4e74f\",\n          \"sid\": \"IDE\",\n          \"broadcast_date\": \"2026-05-11\",\n          \"child_count\": \"4\",\n          \"fy\": \"FY26\",\n          \"quarter\": \"Q4\",\n          \"broadcast_date_ts\": 1778437800,\n          \"page\": \"8\",\n          \"text\": \"Management flagged ongoing global supply-chain constraints for thermal imagers as a near-term challenge. The company\\u2019s open orderbook contains a mix across its three core platform families (ZOLT, SWITCH and NETRA/Q6) with defence customers comprising the substantially larger share versus civil customers. Management indicated a growing opportunity pipeline with continued traction, including indications of a very large buying cycle from the Indian Armed Forces and some approvals from the Defence Production Board. These developments suggest pipeline momentum while supply-side limitations may pressure near-term execution.\",\n          \"doc_type\": \"parent\"\n        },\n        {\n          \"score\": 0.577,\n          \"index\": \"concall-themes\",\n          \"doc_type\": \"parent\",\n          \"ticker\": \"IDEAFORGE\",\n          \"broadcast_date\": \"2026-05-11\",\n          \"doc_id\": \"6a02a1140149fd943fc4e74f\",\n          \"fy\": \"FY26\",\n          \"run_name\": \"IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f\",\n          \"sid\": \"IDE\",\n          \"broadcast_date_ts\": 1778437800,\n          \"quarter\": \"Q4\",\n          \"child_count\": \"3\",\n          \"page\": \"11\",\n          \"text\": \"Management reiterated a focused product roadmap centered on a set of UAV categories\\u2014backpackable quadcopters, hybrid VTOLs for the backpackable class, vehicle-portable hybrid VTOLs and very large logistics UAVs\\u2014while allowing airframes to evolve within those categories. The company is broadening its mission scope from pure ISR toward incorporating one-way attack/strike systems, building on its ISR capabilities. Management emphasized that their high-quality ISR position enables integration of strike capability, supporting this strategic pivot. The commentary signals continued R&D and product development efforts to capture both ISR and strike-related opportunities.\"\n        },\n        {\n          \"score\": 0.5698,\n          \"index\": \"concall-themes\",\n          \"doc_type\": \"parent\",\n          \"ticker\": \"IDEAFORGE\",\n          \"text\": \"FY'26 was positioned as a year of rebuilding visibility, strengthening execution readiness, derisking supply chains and continuing investment in technologies for unmanned systems. In Q4 the company converted order-book momentum into execution, culminating in delivery and customer acceptance of an electronic-warfare resilience capability after real-world testing. ideaForge executed roughly 40% of its open Q3 orderbook, delivered its highest-ever quarterly revenue and profit after tax, and closed FY'26 with positive EBITDA as revenue converted into profitability.\",\n          \"run_name\": \"IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f\",\n          \"sid\": \"IDE\",\n          \"child_count\": \"4\",\n          \"broadcast_date_ts\": 1778437800,\n          \"doc_id\": \"6a02a1140149fd943fc4e74f\",\n          \"broadcast_date\": \"2026-05-11\",\n          \"quarter\": \"Q4\",\n          \"fy\": \"FY26\",\n          \"page\": \"2\"\n        },\n        {\n          \"score\": 0.562,\n          \"index\": \"concall-themes\",\n          \"doc_type\": \"parent\",\n          \"sid\": \"IDE\",\n          \"quarter\": \"Q4\",\n          \"doc_id\": \"6a02a1140149fd943fc4e74f\",\n          \"page\": \"4\",\n          \"child_count\": \"3\",\n          \"text\": \"Management said customers increasingly view ISR drone providers as the integration hub for combat drones and autonomous multi\\u2011UAV operations, positioning ideaForge\\u2019s ISR heritage and new combat\\u2011drone augmentation as a natural competitive advantage. The quarter advanced the company\\u2019s international footprint with a first U.S. order from the Lamar Police Department in Texas, framed as validation of product\\u2011market fit, execution capability and referenceability. Management also highlighted a milestone of training NATO forces at a U.S. test institution, underscoring growing defense credibility with sophisticated global users.\",\n          \"ticker\": \"IDEAFORGE\",\n          \"fy\": \"FY26\",\n          \"run_name\": \"IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f\",\n          \"broadcast_date\": \"2026-05-11\",\n          \"broadcast_date_ts\": 1778437800\n        }\n      ]\n    },\n    \"Q1FY27\": {\n      \"concall\": [\n        {\n          \"score\": 0.6457,\n          \"index\": \"concall-themes\",\n          \"broadcast_date_ts\": 1786991400,\n          \"doc_type\": \"parent\",\n          \"fy\": \"FY27\",\n          \"quarter\": \"Q1\",\n          \"page\": \"7\",\n          \"text\": \"Management indicated that several large defense drone opportunities are already in the RFP stage, with conversion from approval to final order placement following a longer, multi-stage process. They also said that revenue from the more routine run-rate business typically starts to materialize around Q3 and Q4 unless an EP-linked program is in place. Overall, the commentary suggests a pipeline that is active but still awaiting procurement and approval milestones before translating into orders.\",\n          \"ticker\": \"IDEAFORGE\",\n          \"broadcast_date\": \"2026-08-18\",\n          \"sid\": \"IDE\",\n          \"child_count\": \"2\",\n          \"doc_id\": \"6a8525958509acd766ab688d\",\n          \"run_name\": \"IDEAFORGE_Q1FY27_6a8525958509acd766ab688d\"\n        },\n        {\n          \"score\": 0.6322,\n          \"index\": \"concall-chunks\",\n          \"neutral\": \"0.3\",\n          \"page\": \"15\",\n          \"sentiment\": \"positive\",\n          \"broadcast_date_ts\": 1786991400,\n          \"doc_id\": \"6a8525958509acd766ab688d\",\n          \"quarter\": \"Q1\",\n          \"text\": \"Fast-track procurements and enhanced Army commander powers are creating a sizable opportunity for the company's drone products, with management expecting these to show up in the order book from Q1 of the next fiscal year and convert into deliveries over the subsequent 18 months.\",\n          \"run_name\": \"IDEAFORGE_Q1FY27_6a8525958509acd766ab688d\",\n          \"ticker\": \"IDEAFORGE\",\n          \"fy\": \"FY27\",\n          \"keywords\": \"procurement,order book,drone demand,Army commander powers,deliveries,18 months\",\n          \"tag\": \"P\",\n          \"doc_type\": \"child\",\n          \"sid\": \"IDE\",\n          \"parent_chunk\": \"The company indicated that its blended gross margin for the current year is expected to remain in the 50% to 55% range. Management said the larger procurement opportunity pool is expanding due to fast-track procurements and enhanced powers for Army commanders, which should support drone demand. These opportunities are expected to begin appearing in the order book from Q1 of the next fiscal year and convert into deliveries over the following 18 months. On capex, management said there is no major expansion plan beyond ongoing product development work, with no factory setup contemplated at present.\",\n          \"negative\": \"0.0\",\n          \"broadcast_date\": \"2026-08-18\",\n          \"positive\": \"0.7\"\n        },\n        {\n          \"score\": 0.5993,\n          \"index\": \"concall-themes\",\n          \"doc_type\": \"parent\",\n          \"run_name\": \"IDEAFORGE_Q1FY27_6a8525958509acd766ab688d\",\n          \"text\": \"Management highlighted a large and rapidly expanding U.S. defense drone opportunity, citing multiple programs in the pipeline and one live program of about USD 30 million, but noted that certification timing remains the gating factor for participation. The company also said that adoption in defense is accelerating and that it intends to pursue these programs once the required certifications are secured. In India, management explained that several large opportunities are already at the RFP or approval stage, while the timing of order conversion for run-rate business typically falls into Q3 and Q4 unless there is an EP-linked program. Overall, the commentary pointed to a sizeable demand environment, but with order flow constrained by approval and conversion cycles rather than lack of market interest.\",\n          \"child_count\": \"3\",\n          \"page\": \"7\",\n          \"quarter\": \"Q1\",\n          \"broadcast_date\": \"2026-08-18\",\n          \"sid\": \"IDE\",\n          \"broadcast_date_ts\": 1786991400,\n          \"fy\": \"FY27\",\n          \"ticker\": \"IDEAFORGE\",\n          \"doc_id\": \"6a8525958509acd766ab688d\"\n        },\n        {\n          \"score\": 0.5992,\n          \"index\": \"concall-themes\",\n          \"doc_id\": \"6a8525958509acd766ab688d\",\n          \"child_count\": \"3\",\n          \"fy\": \"FY27\",\n          \"broadcast_date\": \"2026-08-18\",\n          \"run_name\": \"IDEAFORGE_Q1FY27_6a8525958509acd766ab688d\",\n          \"text\": \"ideaForge highlighted continued momentum in FY27, with the deployed UAV fleet crossing 1 million customer missions, reinforcing the value of real-world operating learnings for product development. The company also strengthened its balance sheet by raising INR500 crores via a QIP and securing a Letter of Intent for up to INR151 crores of financial assistance for YETI under the Government of India\\u2019s RDI Scheme. Management pointed to a constructive demand backdrop, citing INR20,000 crores of drone procurements announced through Fast Track mode and broader delegation of procurement powers, which they see as supportive of increased activity from FY27 onward.\",\n          \"sid\": \"IDE\",\n          \"ticker\": \"IDEAFORGE\",\n          \"doc_type\": \"parent\",\n          \"quarter\": \"Q1\",\n          \"page\": \"3\",\n          \"broadcast_date_ts\": 1786991400\n        },\n        {\n          \"score\": 0.576,\n          \"index\": \"concall-themes\",\n          \"sid\": \"IDE\",\n          \"ticker\": \"IDEAFORGE\",\n          \"doc_type\": \"parent\",\n          \"quarter\": \"Q1\",\n          \"text\": \"The quarter began with solid execution, as the company converted more than 20% of its FY27 opening order book into revenue and reported INR68.6 crores of revenue from operations along with a positive EBITDA. Management also highlighted meaningful progress across several development programs, including combat drone capabilities, ZOLT, YETI, FLYGHT CLOUD, EW resilience, and DGCA certification for the Q6 V2 GEO UAV. Overall, the tone was constructive, with visible operational momentum and continued advancement in the product pipeline.\",\n          \"broadcast_date_ts\": 1786991400,\n          \"fy\": \"FY27\",\n          \"page\": \"2\",\n          \"broadcast_date\": \"2026-08-18\",\n          \"run_name\": \"IDEAFORGE_Q1FY27_6a8525958509acd766ab688d\",\n          \"doc_id\": \"6a8525958509acd766ab688d\",\n          \"child_count\": \"3\"\n        }\n      ]\n    }\n  },\n  \"presence_summary\": {\n    \"quarters_with_concall\": 2,\n    \"quarters_with_wtt\": 0,\n    \"quarters_with_ppt\": 0\n  }\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "query": "drone order backlog conversion supply thermal cameras Q3 delivery QIP funding",
+    "ticker": "IDEAFORGE",
+    "quarters_covered": [
+      "Q4FY26",
+      "Q1FY27"
+    ],
+    "timeline": {
+      "Q4FY26": {
+        "concall": [
+          {
+            "score": 0.5991,
+            "index": "concall-themes",
+            "child_count": "2",
+            "doc_id": "6a02a1140149fd943fc4e74f",
+            "text": "The investor highlighted that the company delivered roughly 40% of open orders in Q4 and management had guided a 40–45% conversion rate for the quarter, asking for clarity on the overall pipeline, win rate and upcoming tenders. The investor also probed supply‑chain vulnerabilities, naming GNSS chips, IMUs and specialized communications modules. Management responded that the global supply chain for thermal imagers remains a constrained challenge for all players due to multiple reasons, without providing numeric win‑rate or pipeline detail in this segment. Voice/connection issues interrupted parts of the exchange.",
+            "fy": "FY26",
+            "doc_type": "parent",
+            "ticker": "IDEAFORGE",
+            "broadcast_date_ts": 1778437800,
+            "page": "8",
+            "quarter": "Q4",
+            "run_name": "IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f",
+            "broadcast_date": "2026-05-11",
+            "sid": "IDE"
+          },
+          {
+            "score": 0.5946,
+            "index": "concall-themes",
+            "ticker": "IDEAFORGE",
+            "run_name": "IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f",
+            "doc_id": "6a02a1140149fd943fc4e74f",
+            "sid": "IDE",
+            "broadcast_date": "2026-05-11",
+            "child_count": "4",
+            "fy": "FY26",
+            "quarter": "Q4",
+            "broadcast_date_ts": 1778437800,
+            "page": "8",
+            "text": "Management flagged ongoing global supply-chain constraints for thermal imagers as a near-term challenge. The company’s open orderbook contains a mix across its three core platform families (ZOLT, SWITCH and NETRA/Q6) with defence customers comprising the substantially larger share versus civil customers. Management indicated a growing opportunity pipeline with continued traction, including indications of a very large buying cycle from the Indian Armed Forces and some approvals from the Defence Production Board. These developments suggest pipeline momentum while supply-side limitations may pressure near-term execution.",
+            "doc_type": "parent"
+          },
+          {
+            "score": 0.577,
+            "index": "concall-themes",
+            "doc_type": "parent",
+            "ticker": "IDEAFORGE",
+            "broadcast_date": "2026-05-11",
+            "doc_id": "6a02a1140149fd943fc4e74f",
+            "fy": "FY26",
+            "run_name": "IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f",
+            "sid": "IDE",
+            "broadcast_date_ts": 1778437800,
+            "quarter": "Q4",
+            "child_count": "3",
+            "page": "11",
+            "text": "Management reiterated a focused product roadmap centered on a set of UAV categories—backpackable quadcopters, hybrid VTOLs for the backpackable class, vehicle-portable hybrid VTOLs and very large logistics UAVs—while allowing airframes to evolve within those categories. The company is broadening its mission scope from pure ISR toward incorporating one-way attack/strike systems, building on its ISR capabilities. Management emphasized that their high-quality ISR position enables integration of strike capability, supporting this strategic pivot. The commentary signals continued R&D and product development efforts to capture both ISR and strike-related opportunities."
+          },
+          {
+            "score": 0.5698,
+            "index": "concall-themes",
+            "doc_type": "parent",
+            "ticker": "IDEAFORGE",
+            "text": "FY'26 was positioned as a year of rebuilding visibility, strengthening execution readiness, derisking supply chains and continuing investment in technologies for unmanned systems. In Q4 the company converted order-book momentum into execution, culminating in delivery and customer acceptance of an electronic-warfare resilience capability after real-world testing. ideaForge executed roughly 40% of its open Q3 orderbook, delivered its highest-ever quarterly revenue and profit after tax, and closed FY'26 with positive EBITDA as revenue converted into profitability.",
+            "run_name": "IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f",
+            "sid": "IDE",
+            "child_count": "4",
+            "broadcast_date_ts": 1778437800,
+            "doc_id": "6a02a1140149fd943fc4e74f",
+            "broadcast_date": "2026-05-11",
+            "quarter": "Q4",
+            "fy": "FY26",
+            "page": "2"
+          },
+          {
+            "score": 0.562,
+            "index": "concall-themes",
+            "doc_type": "parent",
+            "sid": "IDE",
+            "quarter": "Q4",
+            "doc_id": "6a02a1140149fd943fc4e74f",
+            "page": "4",
+            "child_count": "3",
+            "text": "Management said customers increasingly view ISR drone providers as the integration hub for combat drones and autonomous multi‑UAV operations, positioning ideaForge’s ISR heritage and new combat‑drone augmentation as a natural competitive advantage. The quarter advanced the company’s international footprint with a first U.S. order from the Lamar Police Department in Texas, framed as validation of product‑market fit, execution capability and referenceability. Management also highlighted a milestone of training NATO forces at a U.S. test institution, underscoring growing defense credibility with sophisticated global users.",
+            "ticker": "IDEAFORGE",
+            "fy": "FY26",
+            "run_name": "IDEAFORGE_Q4FY26_6a02a1140149fd943fc4e74f",
+            "broadcast_date": "2026-05-11",
+            "broadcast_date_ts": 1778437800
+          }
+        ]
+      },
+      "Q1FY27": {
+        "concall": [
+          {
+            "score": 0.6457,
+            "index": "concall-themes",
+            "broadcast_date_ts": 1786991400,
+            "doc_type": "parent",
+            "fy": "FY27",
+            "quarter": "Q1",
+            "page": "7",
+            "text": "Management indicated that several large defense drone opportunities are already in the RFP stage, with conversion from approval to final order placement following a longer, multi-stage process. They also said that revenue from the more routine run-rate business typically starts to materialize around Q3 and Q4 unless an EP-linked program is in place. Overall, the commentary suggests a pipeline that is active but still awaiting procurement and approval milestones before translating into orders.",
+            "ticker": "IDEAFORGE",
+            "broadcast_date": "2026-08-18",
+            "sid": "IDE",
+            "child_count": "2",
+            "doc_id": "6a8525958509acd766ab688d",
+            "run_name": "IDEAFORGE_Q1FY27_6a8525958509acd766ab688d"
+          },
+          {
+            "score": 0.6322,
+            "index": "concall-chunks",
+            "neutral": "0.3",
+            "page": "15",
+            "sentiment": "positive",
+            "broadcast_date_ts": 1786991400,
+            "doc_id": "6a8525958509acd766ab688d",
+            "quarter": "Q1",
+            "text": "Fast-track procurements and enhanced Army commander powers are creating a sizable opportunity for the company's drone products, with management expecting these to show up in the order book from Q1 of the next fiscal year and convert into deliveries over the subsequent 18 months.",
+            "run_name": "IDEAFORGE_Q1FY27_6a8525958509acd766ab688d",
+            "ticker": "IDEAFORGE",
+            "fy": "FY27",
+            "keywords": "procurement,order book,drone demand,Army commander powers,deliveries,18 months",
+            "tag": "P",
+            "doc_type": "child",
+            "sid": "IDE",
+            "parent_chunk": "The company indicated that its blended gross margin for the current year is expected to remain in the 50% to 55% range. Management said the larger procurement opportunity pool is expanding due to fast-track procurements and enhanced powers for Army commanders, which should support drone demand. These opportunities are expected to begin appearing in the order book from Q1 of the next fiscal year and convert into deliveries over the following 18 months. On capex, management said there is no major expansion plan beyond ongoing product development work, with no factory setup contemplated at present.",
+            "negative": "0.0",
+            "broadcast_date": "2026-08-18",
+            "positive": "0.7"
+          },
+          {
+            "score": 0.5993,
+            "index": "concall-themes",
+            "doc_type": "parent",
+            "run_name": "IDEAFORGE_Q1FY27_6a8525958509acd766ab688d",
+            "text": "Management highlighted a large and rapidly expanding U.S. defense drone opportunity, citing multiple programs in the pipeline and one live program of about USD 30 million, but noted that certification timing remains the gating factor for participation. The company also said that adoption in defense is accelerating and that it intends to pursue these programs once the required certifications are secured. In India, management explained that several large opportunities are already at the RFP or approval stage, while the timing of order conversion for run-rate business typically falls into Q3 and Q4 unless there is an EP-linked program. Overall, the commentary pointed to a sizeable demand environment, but with order flow constrained by approval and conversion cycles rather than lack of market interest.",
+            "child_count": "3",
+            "page": "7",
+            "quarter": "Q1",
+            "broadcast_date": "2026-08-18",
+            "sid": "IDE",
+            "broadcast_date_ts": 1786991400,
+            "fy": "FY27",
+            "ticker": "IDEAFORGE",
+            "doc_id": "6a8525958509acd766ab688d"
+          },
+          {
+            "score": 0.5992,
+            "index": "concall-themes",
+            "doc_id": "6a8525958509acd766ab688d",
+            "child_count": "3",
+            "fy": "FY27",
+            "broadcast_date": "2026-08-18",
+            "run_name": "IDEAFORGE_Q1FY27_6a8525958509acd766ab688d",
+            "text": "ideaForge highlighted continued momentum in FY27, with the deployed UAV fleet crossing 1 million customer missions, reinforcing the value of real-world operating learnings for product development. The company also strengthened its balance sheet by raising INR500 crores via a QIP and securing a Letter of Intent for up to INR151 crores of financial assistance for YETI under the Government of India’s RDI Scheme. Management pointed to a constructive demand backdrop, citing INR20,000 crores of drone procurements announced through Fast Track mode and broader delegation of procurement powers, which they see as supportive of increased activity from FY27 onward.",
+            "sid": "IDE",
+            "ticker": "IDEAFORGE",
+            "doc_type": "parent",
+            "quarter": "Q1",
+            "page": "3",
+            "broadcast_date_ts": 1786991400
+          },
+          {
+            "score": 0.576,
+            "index": "concall-themes",
+            "sid": "IDE",
+            "ticker": "IDEAFORGE",
+            "doc_type": "parent",
+            "quarter": "Q1",
+            "text": "The quarter began with solid execution, as the company converted more than 20% of its FY27 opening order book into revenue and reported INR68.6 crores of revenue from operations along with a positive EBITDA. Management also highlighted meaningful progress across several development programs, including combat drone capabilities, ZOLT, YETI, FLYGHT CLOUD, EW resilience, and DGCA certification for the Q6 V2 GEO UAV. Overall, the tone was constructive, with visible operational momentum and continued advancement in the product pipeline.",
+            "broadcast_date_ts": 1786991400,
+            "fy": "FY27",
+            "page": "2",
+            "broadcast_date": "2026-08-18",
+            "run_name": "IDEAFORGE_Q1FY27_6a8525958509acd766ab688d",
+            "doc_id": "6a8525958509acd766ab688d",
+            "child_count": "3"
+          }
+        ]
+      }
+    },
+    "presence_summary": {
+      "quarters_with_concall": 2,
+      "quarters_with_wtt": 0,
+      "quarters_with_ppt": 0
+    }
+  }
+}

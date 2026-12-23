@@ -1,0 +1,153 @@
+{
+  "checks": [
+    {
+      "id": "batch_get_factor_scores_execution",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_factor_scores.json"
+      }
+    },
+    {
+      "id": "batch_get_factor_scores_finite_json",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_factor_scores.json"
+      }
+    },
+    {
+      "id": "batch_get_fundamentals_execution",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_fundamentals.json"
+      }
+    },
+    {
+      "id": "batch_get_fundamentals_finite_json",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_fundamentals.json"
+      }
+    },
+    {
+      "id": "batch_get_liquidity_profile_execution",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_liquidity_profile.json"
+      }
+    },
+    {
+      "id": "batch_get_liquidity_profile_finite_json",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_liquidity_profile.json"
+      }
+    },
+    {
+      "id": "batch_get_shareholding_data_execution",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_shareholding_data.json"
+      }
+    },
+    {
+      "id": "batch_get_shareholding_data_finite_json",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_shareholding_data.json"
+      }
+    },
+    {
+      "id": "batch_get_stock_eligibility_execution",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_stock_eligibility.json"
+      }
+    },
+    {
+      "id": "batch_get_stock_eligibility_finite_json",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_stock_eligibility.json"
+      }
+    },
+    {
+      "id": "batch_get_stock_technicals_execution",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_stock_technicals.json"
+      }
+    },
+    {
+      "id": "batch_get_stock_technicals_finite_json",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_stock_technicals.json"
+      }
+    },
+    {
+      "id": "batch_get_surveillance_status_execution",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_surveillance_status.json"
+      }
+    },
+    {
+      "id": "batch_get_surveillance_status_finite_json",
+      "passed": true,
+      "evidence": {
+        "file": "batch_get_surveillance_status.json"
+      }
+    },
+    {
+      "id": "liquidity_conversion_12",
+      "passed": true,
+      "evidence": {
+        "tickers": 12
+      }
+    },
+    {
+      "id": "ownership_delta_arithmetic",
+      "passed": true,
+      "evidence": {
+        "tickers": 12
+      }
+    },
+    {
+      "id": "factor_bucket_bounds",
+      "passed": true,
+      "evidence": {
+        "observations": 60
+      }
+    },
+    {
+      "id": "fundamentals_declared_crore_units",
+      "passed": false,
+      "evidence": {
+        "ticker": "POLYCAB",
+        "database_revenue": 288837920000.0,
+        "database_snapshot": "2026-08-28",
+        "ppt_revenue_million": 288838.0,
+        "ppt_source": "coverage_POLYCAB_ppt_Q4.json, page 4, FY26 consolidated",
+        "correct_database_crore": 28883.792,
+        "correct_ppt_crore": 28883.8,
+        "tool_contract": "Revenue/profit values are in INR crores where applicable."
+      }
+    },
+    {
+      "id": "concurrent_change_scope",
+      "passed": true,
+      "evidence": {
+        "functions_changed_since_8cf6e93": [
+          "health_check"
+        ],
+        "explanation": "Another actor committed f0cd179 during review; only health_check and new pg_news schema probe changed."
+      }
+    }
+  ],
+  "passed": 18,
+  "failed": 1,
+  "final_commit": "f0cd17994c31367ce7022a8f9c3b0beb27b8fa5a",
+  "new_agent_answers": 0,
+  "initial_hashes_file": "source_hashes_before.json",
+  "final_hashes_file": "source_hashes_final.json"
+}

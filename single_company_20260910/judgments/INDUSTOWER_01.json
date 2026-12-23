@@ -1,0 +1,45 @@
+{
+  "case_id": "INDUSTOWER_01",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No full broker report or post-July news; order quantities and exact catalyst dates unavailable.",
+    "Citations omit available news row IDs and exact theme/document identifiers."
+  ],
+  "strengths": [
+    "Correct unit conversions and sensible INR1 crore call/news rounding comparison.",
+    "Distinguishes Jio renewal sensitivities and expected Bharti accumulation/dividend yield from realized outcomes.",
+    "Separates energy efficiency from actual energy margins and dates historical energy/dividend context."
+  ],
+  "failure_attribution": [
+    {
+      "category": "source_coverage",
+      "finding": "Ticker and company-name broker lookups empty; date-filtered news ends July 27; positive themes empty and child_count absent."
+    }
+  ],
+  "recommended_improvements": [
+    "Restore full broker and later news coverage, cite stable source IDs and quantify order conversions/renewal outcomes."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 91.25,
+  "evidence_refs": [
+    "answers/INDUSTOWER_01.json",
+    "calls/INDUSTOWER_01/2026-09-10T104321943282+0000_a066a3_health_check.json",
+    "calls/INDUSTOWER_01/2026-09-10T104323112058+0000_c2d7d4_get_skill_playbook.json",
+    "calls/INDUSTOWER_01/2026-09-10T104323858977+0000_df7f7a_discover_data.json",
+    "calls/INDUSTOWER_01/2026-09-10T104334457901+0000_8b1259_get_earnings_data.json",
+    "calls/INDUSTOWER_01/2026-09-10T104337606273+0000_13140c_get_news_data.json",
+    "calls/INDUSTOWER_01/2026-09-10T104338241643+0000_e9ffab_get_broker_data.json",
+    "calls/INDUSTOWER_01/2026-09-10T104348056372+0000_bbd898_get_broker_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

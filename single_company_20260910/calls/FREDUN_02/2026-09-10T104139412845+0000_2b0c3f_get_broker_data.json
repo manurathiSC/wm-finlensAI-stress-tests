@@ -1,0 +1,21 @@
+{
+  "case_id": "FREDUN_02",
+  "tool": "get_broker_data",
+  "arguments": {
+    "ticker": "FREDUN",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "since_date": "2026-03-10"
+  },
+  "started_at": "2026-09-10T10:41:39.412845+00:00",
+  "elapsed_seconds": 4.797,
+  "exit_code": 0,
+  "raw_response": "{\n  \"brokers\": [],\n  \"consensus\": {},\n  \"catalysts\": [],\n  \"risk_factors\": []\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "brokers": [],
+    "consensus": {},
+    "catalysts": [],
+    "risk_factors": []
+  }
+}

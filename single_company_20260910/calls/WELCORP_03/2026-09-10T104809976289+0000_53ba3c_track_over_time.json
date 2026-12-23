@@ -1,0 +1,21 @@
+{
+  "case_id": "WELCORP_03",
+  "tool": "track_over_time",
+  "arguments": {
+    "ticker": "WELCORP",
+    "query": "US Saudi capacity order book commissioning capital spending",
+    "quarters_back": 2,
+    "sources": [
+      "concall"
+    ],
+    "top_k": 6
+  },
+  "started_at": "2026-09-10T10:48:09.976289+00:00",
+  "elapsed_seconds": 60.75,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

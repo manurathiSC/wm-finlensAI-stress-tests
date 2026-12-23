@@ -1,0 +1,49 @@
+{
+  "case_id": "STYL_01",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 91.25,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No independent news or broker perspective; absolute financials and margin/working-capital bridge absent.",
+    "Year-end convention and eSIM commercialization outcome not confirmed."
+  ],
+  "strengths": [
+    "Five dated developments grounded in exact current and May comparative call evidence.",
+    "Separates SIM progress from eSIM completion, Q1 IoT mix from full-year delivery and capex from realized revenue.",
+    "Flags input-cost and chip-inventory cash-conversion risks with no false consensus."
+  ],
+  "failure_attribution": [
+    {
+      "category": "source_coverage",
+      "finding": "News and broker retrieval empty under STYL; discovery PPT empty."
+    },
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Positive-theme facet empty despite supportive summary and focused chunks."
+    }
+  ],
+  "evidence_refs": [
+    "answers/STYL_01.json",
+    "calls/STYL_01/2026-09-10T105330853943+0000_06b41b_health_check.json",
+    "calls/STYL_01/2026-09-10T105332498849+0000_699f9b_get_skill_playbook.json",
+    "calls/STYL_01/2026-09-10T105334327562+0000_8c3cb5_discover_data.json",
+    "calls/STYL_01/2026-09-10T105337243330+0000_267ce5_get_earnings_data.json",
+    "calls/STYL_01/2026-09-10T105341075903+0000_bd060d_get_news_data.json",
+    "calls/STYL_01/2026-09-10T105341885843+0000_26e43a_get_broker_data.json",
+    "calls/STYL_01/2026-09-10T105407567834+0000_372db3_get_earnings_data.json"
+  ],
+  "recommended_improvements": [
+    "Resolve issuer aliases and recover dated news/broker coverage; include exact document IDs and verify calendar/fiscal year-end milestone."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "INDUSTOWER_02",
+  "tool": "get_presentation_data",
+  "arguments": {
+    "ticker": "INDUSTOWER",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "query": "volumes utilization capacity operational KPIs",
+    "slide_type": "operating_metrics"
+  },
+  "started_at": "2026-09-10T10:45:27.851182+00:00",
+  "elapsed_seconds": 60.906,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

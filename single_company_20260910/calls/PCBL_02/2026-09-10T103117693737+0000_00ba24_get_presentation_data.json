@@ -1,0 +1,17 @@
+{
+  "case_id": "PCBL_02",
+  "tool": "get_presentation_data",
+  "arguments": {
+    "ticker": "PCBL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "query": "revenue EBITDA PAT margin financial metrics",
+    "slide_type": "financial_data"
+  },
+  "started_at": "2026-09-10T10:31:17.693737+00:00",
+  "elapsed_seconds": 4.516,
+  "exit_code": 0,
+  "raw_response": "[]\n",
+  "stderr": "",
+  "result": []
+}

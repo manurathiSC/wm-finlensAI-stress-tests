@@ -1,0 +1,5 @@
+{
+  "reason": "Baseline ACUTAAS_05 used undocumented mode=sql; documented SQL selector is mode=filter. This is a corrected diagnostic, not the original answer.",
+  "trace": "calls\\diagnostic_correct_news_mode\\2026-09-10T111325698243+0000_512893_get_news_data.json",
+  "result": []
+}

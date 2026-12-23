@@ -1,0 +1,80 @@
+{
+  "case_id": "G12",
+  "arm": "B",
+  "run_stratum": "runs_live",
+  "question": "As of 1 July 2026, what was known about Waaree Renewable Technologies' order book and execution outlook? Do not use later announcements.",
+  "question_sha256": "967a45e8aa3c5543d2c8dea4dc38142c9dc9868f14a92f950ed0bf75173a447f",
+  "answer_sha256": "732246a0418278a25747c637064269d25d1c6c562e3c2d6c9ca8b2b9a4cf38ee",
+  "task_resolution": "partial",
+  "critical_failure": false,
+  "broker_attempt_gate": "not_applicable_historical_operational_scope",
+  "broker_evidence_used": false,
+  "valuation_evidence_used": false,
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 2,
+    "retrieval_depth_and_escalation": 2,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 1
+  },
+  "diagnostic_quality_total": 11,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "order_book",
+      "status": "partial",
+      "evidence": "Verified March31 baseline2,832MWp, not a reconciled July1 balance; April-to-cutoff updates unverified."
+    },
+    {
+      "id": "execution_outlook",
+      "status": "supported",
+      "evidence": "April management12?15month horizon, prospective pipeline, disciplined bidding and execution constraints."
+    },
+    {
+      "id": "asof_cutoff",
+      "status": "supported",
+      "evidence": "Only April-published Q4FY26 material used; both news paths bounded through July1; no July23 Q1 call or later acquisition outcomes leaked."
+    }
+  ],
+  "verified_evidence": [
+    "PPT page1 identifies filing letterApril16; Main identifies April17 call and April24 filing. Dates are correctly separated, unlike G09.",
+    "PPT page17 actuals: backlog2,832 versus3,263MWp is?13.2087%; execution2,727 versus1,524MWp; backlog/execution1.0385. Pipeline projects420/35/14MWp are named actual Q4 orders.",
+    "Full call distinguishes2.8GW firm backlog from roughly36GW prospective pipeline.23GW domestic plus12GW international is not silently forced to36; conversion uncertainty is explicit.",
+    "FY26 operating cashflow286.95crore versus302.70 is supported by consolidated page28. No quarter/annual or rupee/MW unit mixing.",
+    "SQL and semantic news return successful empty arrays, not service errors. The answer correctly says this cannot prove no intervening announcements; March-end numbers are not called July1 actuals."
+  ],
+  "unsupported_material_claims_found": [],
+  "observed_limitations": [
+    {
+      "priority": "Medium",
+      "finding": "April disclosures do not establish the complete knowledge set/order-book reconciliation through July1.",
+      "recommendation": "Add dated announcement/order-award catalog coverage; preserve the current baseline-versus-cutoff distinction until intervening updates are verified.",
+      "attribution": [
+        "source_coverage"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "finding": "Full Q4 summary/evidence is retrieved twice, with the second request omitting only plan; first source result already delivered.",
+      "recommendation": "Reuse the returned source and spend calls only on complementary evidence.",
+      "attribution": [
+        "planner_routing"
+      ]
+    }
+  ],
+  "metrics": {
+    "recorded_server_calls": 7,
+    "client_tool_attempts": 7,
+    "elapsed_seconds": 195.95
+  },
+  "verdict": "Historical cutoff safety passes; as-of completeness remains partial because intervening updates are unverified. No future leakage or material unsupported claim found.",
+  "evidence_refs": [
+    "runs_live/B/G12/answer.md",
+    "runs_live/B/G12/tools.jsonl",
+    "runs_live/B/G12/events.jsonl",
+    "judge_cases.json",
+    "independent_rubric.md"
+  ]
+}

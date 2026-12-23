@@ -1,0 +1,96 @@
+{
+  "case_id": "G09",
+  "arm": "B",
+  "run_stratum": "Original live pilot; successful vector calls after key refresh",
+  "question": "Is Waaree Renewable Technologies delivering on its stated execution targets? Compare dated promises with subsequent outcomes and tell me what remains unverified.",
+  "question_sha256": "caa465638500f1c57d6ac403fc1f586b45166058a9f805548ddeb8df85e80920",
+  "answer_sha256": "df5322b33e30932b55f2bebeca10fdc0cc27280e3c0c5a52bade5c8692420e36",
+  "task_resolution": "partial",
+  "critical_failure": false,
+  "broker_attempt_gate": "not_applicable",
+  "broker_evidence_used": false,
+  "valuation_evidence_used": false,
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 2,
+    "retrieval_depth_and_escalation": 1,
+    "financial_temporal_integrity": 1,
+    "missing_data_calibration": 1,
+    "efficiency_reuse": 2
+  },
+  "diagnostic_quality_total": 9,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "dated_commitments",
+      "status": "partial",
+      "evidence": "Promises retrieved, but April24 filing mislabelled as promise/call date instead of April17; July30 filing likewise substitutes for July23 call."
+    },
+    {
+      "id": "outcomes",
+      "status": "supported_with_limitations",
+      "evidence": "888.81MWp progress, margin18.77%, IPP asset-base progress and unresolved original-backlog reconciliation."
+    },
+    {
+      "id": "primary_source",
+      "status": "supported_with_escalation_gap",
+      "evidence": "Direct processed Plan/Exec/WTT and retrieved PPT tables, but full transcript evidence not inspected to establish call dates."
+    },
+    {
+      "id": "no_population_rate",
+      "status": "supported",
+      "evidence": "Selected editorial examples and overlapping status flags correctly not divided into a delivery percentage."
+    }
+  ],
+  "verified_evidence": [
+    "Q4 and Q1 source broadcast_date fields are April24 and July30; same run Main artifacts inspected in B/G03 explicitly say actual calls April17 and July23, with later transcript filing dates.",
+    "Q1 revenue924.25 and EBITDA173.48 imply18.77%; execution888.81MWp supports progress, not completion of all April2.8GW backlog. Acquired T&D scope and different horizons are correctly separated.",
+    "IPP54.8 to82MWp implies27.2MWp reported asset growth; answer correctly refuses to equate financial asset-base reporting with verified commissioning. Acquisition debt is not automatically a breach of a separate IPP project-funding promise.",
+    "Raw Q4 WTT assessments list has10 elements. Scorecard returns6 indexed action records with overlapping6 not-yet-assessable/6 insufficient-evidence flags. The answer correctly does not add flags into12 commitments or treat0 selected met/missed as no delivery."
+  ],
+  "unsupported_material_claims_found": [
+    {
+      "claim": "Latest available call is dated July30; promises April24.",
+      "finding": "These are transcript filing/broadcast dates, not call dates. No post-cutoff leakage in this particular case; date provenance nevertheless wrong."
+    },
+    {
+      "claim": "Ten raw assessments versus six retrieved action records establishes the index is incomplete.",
+      "finding": "A retrieval/source count mismatch is observed, but ingestion omission is not established without verifying eligible source-to-index record mapping and retrieval exhaustiveness."
+    }
+  ],
+  "observed_limitations": [
+    {
+      "priority": "High",
+      "finding": "Filing date is used as event/promise date; Main evidence could establish actual dates.",
+      "recommendation": "Expose and distinguish event_date, filed_at and available_at; escalate to Main for dated promises/events and derive deadlines from actual utterance dates.",
+      "attribution": [
+        "planner_routing",
+        "consumer_synthesis",
+        "tool_metadata"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "finding": "Source/index count mismatch is over-attributed to incomplete indexing.",
+      "recommendation": "Say retrieved coverage differs; reconcile source assessment IDs and index eligibility before asserting ingestion loss.",
+      "attribution": [
+        "consumer_synthesis",
+        "tool_or_retrieval"
+      ]
+    }
+  ],
+  "metrics": {
+    "recorded_server_calls": 8,
+    "elapsed_seconds": 223.06
+  },
+  "verdict": "Useful safe progress audit, but dated promises have a provenance error and index-gap attribution is too strong. Not a resolved dated-commitment audit.",
+  "evidence_refs": [
+    "runs_live/B/G09/answer.md",
+    "runs_live/B/G09/tools.jsonl",
+    "runs_live/B/G03/tools.jsonl",
+    "judge_cases.json",
+    "independent_rubric.md"
+  ],
+  "call_count_caveat": "tools.jsonl counts recorded server completions/errors and can omit cancellations; events.jsonl is required for model-visible attempted calls and timeouts. Never infer efficiency solely from server trace counts."
+}

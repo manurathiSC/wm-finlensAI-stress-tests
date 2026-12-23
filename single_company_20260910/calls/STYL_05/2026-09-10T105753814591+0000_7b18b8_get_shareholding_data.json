@@ -1,0 +1,17 @@
+{
+  "case_id": "STYL_05",
+  "tool": "get_shareholding_data",
+  "arguments": {
+    "tickers": [
+      "STYL"
+    ]
+  },
+  "started_at": "2026-09-10T10:57:53.814591+00:00",
+  "elapsed_seconds": 0.891,
+  "exit_code": 0,
+  "raw_response": "{\"error\": \"(psycopg2.errors.UndefinedTable) relation \\\"rebal_data_dump_merged\\\" does not exist\\nLINE 1: SELECT MAX(date) FROM rebal_data_dump_merged\\n                              ^\\n\\n[SQL: SELECT MAX(date) FROM rebal_data_dump_merged]\\n(Background on this error at: https://sqlalche.me/e/20/f405)\"}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "error": "(psycopg2.errors.UndefinedTable) relation \"rebal_data_dump_merged\" does not exist\nLINE 1: SELECT MAX(date) FROM rebal_data_dump_merged\n                              ^\n\n[SQL: SELECT MAX(date) FROM rebal_data_dump_merged]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+  }
+}

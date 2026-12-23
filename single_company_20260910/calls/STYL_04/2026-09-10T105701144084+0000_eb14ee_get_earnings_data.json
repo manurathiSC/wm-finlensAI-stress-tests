@@ -1,0 +1,93 @@
+{
+  "case_id": "STYL_04",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "STYL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "themes_positive",
+      "themes_negative",
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:57:01.144084+00:00",
+  "elapsed_seconds": 3.109,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"STYL\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.5754,\n      \"index\": \"concall-summaries\",\n      \"ticker\": \"STYL\",\n      \"period\": \"Q1FY27\",\n      \"fy\": \"FY27\",\n      \"doc_type\": \"overall_summary\",\n      \"broadcast_date\": \"2026-07-31\",\n      \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\",\n      \"sid\": \"STYS\",\n      \"doc_id\": \"6a6d6a934e7abff3c6a52566\",\n      \"text\": \"Management said the quarter marked a strong start to FY27, with revenue up 21.1% year over year and profit expanding faster than sales as EBITDA margin rose to 25.1% and PAT increased to INR 60 crores. The message was one of disciplined execution and improving earnings leverage, even as gross margin came under pressure from higher material costs, currency moves, logistics and freight, with cost of materials at 58.34% of sales. Management emphasized that the business remains well positioned by its mix shift and growth engines, led by premium payment solutions and especially IoT, where revenue grew 145% and accounted for 18% of the quarter. It also noted that communication and fulfillment continued to provide stability, supported by recurring enterprise, BFSI and government demand. Alongside operating momentum, the company highlighted capacity expansion in Bengaluru and Nagpur, a strong cash position of INR 369 crores, and continued capex within the INR 140 crore to INR 160 crore range. For FY27, management reiterated revenue growth guidance of about 8% to 12%, while declining to set specific margin targets and saying H2 should be stronger than H1 as operating leverage improves.\",\n      \"quarter\": \"Q1\",\n      \"broadcast_date_ts\": 1785436200\n    }\n  ],\n  \"themes_positive\": [\n    {\n      \"score\": 0.6022,\n      \"index\": \"concall-themes\",\n      \"broadcast_date_ts\": 1785436200,\n      \"quarter\": \"Q1\",\n      \"sid\": \"STYS\",\n      \"doc_id\": \"6a6d6a934e7abff3c6a52566\",\n      \"fy\": \"FY27\",\n      \"sentiment_label\": \"positive\",\n      \"doc_type\": \"pos_theme\",\n      \"broadcast_date\": \"2026-07-31\",\n      \"theme_name\": \"Strong Revenue Growth and Broad-Based Demand\",\n      \"ticker\": \"STYL\",\n      \"text\": \"Strong Revenue Growth and Broad-Based Demand: The company delivered a strong start to FY27, with revenue rising 21.1% year over year in Q1 and management describing demand as healthy across key verticals. Growth was supported by deeper customer engagement, broader adoption of technology-led solutions, and a diversified business mix that helped offset a softer environment in parts of the market. The underlying tone suggests that demand remains resilient and well distributed across the core franchise.\",\n      \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\"\n    },\n    {\n      \"score\": 0.4959,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Strategic Premiumization and Adjacent Growth Channels\",\n      \"broadcast_date\": \"2026-07-31\",\n      \"text\": \"Strategic Premiumization and Adjacent Growth Channels: Management is positioning the business for higher-value growth through premiumization, sustainability-linked offerings, and adjacent products built on existing infrastructure. Premium cards, metal cards, and sustainable solutions are being targeted at Gen Z and the wealth segment, where higher ASPs can improve revenue quality and margins. The early-stage export opportunity and the use of India\\u2019s manufacturing advantage add another potential growth channel for the payment business.\",\n      \"fy\": \"FY27\",\n      \"sid\": \"STYS\",\n      \"doc_id\": \"6a6d6a934e7abff3c6a52566\",\n      \"broadcast_date_ts\": 1785436200,\n      \"quarter\": \"Q1\",\n      \"doc_type\": \"pos_theme\",\n      \"ticker\": \"STYL\",\n      \"sentiment_label\": \"positive\",\n      \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\"\n    }\n  ],\n  \"themes_negative\": [\n    {\n      \"score\": 0.4393,\n      \"index\": \"concall-themes\",\n      \"broadcast_date_ts\": 1785436200,\n      \"doc_id\": \"6a6d6a934e7abff3c6a52566\",\n      \"sid\": \"STYS\",\n      \"sentiment_label\": \"negative\",\n      \"doc_type\": \"neg_theme\",\n      \"text\": \"Weakness in the Communication Fulfilment Segment: The communication fulfilment business is expected to remain broadly flat, suggesting limited growth contribution and a potential drag on overall expansion. While other segments may grow, this business does not appear to provide incremental momentum and may continue to dilute the company\\u2019s overall growth profile until demand or execution improves.\",\n      \"quarter\": \"Q1\",\n      \"ticker\": \"STYL\",\n      \"theme_name\": \"Weakness in the Communication Fulfilment Segment\",\n      \"fy\": \"FY27\",\n      \"broadcast_date\": \"2026-07-31\",\n      \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\"\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "STYL",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.5754,
+        "index": "concall-summaries",
+        "ticker": "STYL",
+        "period": "Q1FY27",
+        "fy": "FY27",
+        "doc_type": "overall_summary",
+        "broadcast_date": "2026-07-31",
+        "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566",
+        "sid": "STYS",
+        "doc_id": "6a6d6a934e7abff3c6a52566",
+        "text": "Management said the quarter marked a strong start to FY27, with revenue up 21.1% year over year and profit expanding faster than sales as EBITDA margin rose to 25.1% and PAT increased to INR 60 crores. The message was one of disciplined execution and improving earnings leverage, even as gross margin came under pressure from higher material costs, currency moves, logistics and freight, with cost of materials at 58.34% of sales. Management emphasized that the business remains well positioned by its mix shift and growth engines, led by premium payment solutions and especially IoT, where revenue grew 145% and accounted for 18% of the quarter. It also noted that communication and fulfillment continued to provide stability, supported by recurring enterprise, BFSI and government demand. Alongside operating momentum, the company highlighted capacity expansion in Bengaluru and Nagpur, a strong cash position of INR 369 crores, and continued capex within the INR 140 crore to INR 160 crore range. For FY27, management reiterated revenue growth guidance of about 8% to 12%, while declining to set specific margin targets and saying H2 should be stronger than H1 as operating leverage improves.",
+        "quarter": "Q1",
+        "broadcast_date_ts": 1785436200
+      }
+    ],
+    "themes_positive": [
+      {
+        "score": 0.6022,
+        "index": "concall-themes",
+        "broadcast_date_ts": 1785436200,
+        "quarter": "Q1",
+        "sid": "STYS",
+        "doc_id": "6a6d6a934e7abff3c6a52566",
+        "fy": "FY27",
+        "sentiment_label": "positive",
+        "doc_type": "pos_theme",
+        "broadcast_date": "2026-07-31",
+        "theme_name": "Strong Revenue Growth and Broad-Based Demand",
+        "ticker": "STYL",
+        "text": "Strong Revenue Growth and Broad-Based Demand: The company delivered a strong start to FY27, with revenue rising 21.1% year over year in Q1 and management describing demand as healthy across key verticals. Growth was supported by deeper customer engagement, broader adoption of technology-led solutions, and a diversified business mix that helped offset a softer environment in parts of the market. The underlying tone suggests that demand remains resilient and well distributed across the core franchise.",
+        "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566"
+      },
+      {
+        "score": 0.4959,
+        "index": "concall-themes",
+        "theme_name": "Strategic Premiumization and Adjacent Growth Channels",
+        "broadcast_date": "2026-07-31",
+        "text": "Strategic Premiumization and Adjacent Growth Channels: Management is positioning the business for higher-value growth through premiumization, sustainability-linked offerings, and adjacent products built on existing infrastructure. Premium cards, metal cards, and sustainable solutions are being targeted at Gen Z and the wealth segment, where higher ASPs can improve revenue quality and margins. The early-stage export opportunity and the use of India’s manufacturing advantage add another potential growth channel for the payment business.",
+        "fy": "FY27",
+        "sid": "STYS",
+        "doc_id": "6a6d6a934e7abff3c6a52566",
+        "broadcast_date_ts": 1785436200,
+        "quarter": "Q1",
+        "doc_type": "pos_theme",
+        "ticker": "STYL",
+        "sentiment_label": "positive",
+        "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566"
+      }
+    ],
+    "themes_negative": [
+      {
+        "score": 0.4393,
+        "index": "concall-themes",
+        "broadcast_date_ts": 1785436200,
+        "doc_id": "6a6d6a934e7abff3c6a52566",
+        "sid": "STYS",
+        "sentiment_label": "negative",
+        "doc_type": "neg_theme",
+        "text": "Weakness in the Communication Fulfilment Segment: The communication fulfilment business is expected to remain broadly flat, suggesting limited growth contribution and a potential drag on overall expansion. While other segments may grow, this business does not appear to provide incremental momentum and may continue to dilute the company’s overall growth profile until demand or execution improves.",
+        "quarter": "Q1",
+        "ticker": "STYL",
+        "theme_name": "Weakness in the Communication Fulfilment Segment",
+        "fy": "FY27",
+        "broadcast_date": "2026-07-31",
+        "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566"
+      }
+    ]
+  }
+}

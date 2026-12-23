@@ -1,0 +1,71 @@
+{
+  "arm": "B",
+  "case": "G03",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 17,
+  "data_calls": 13,
+  "skills": [
+    "company-research",
+    "company-brief"
+  ],
+  "broker_attempted": true,
+  "broker_reports_retrieved": 0,
+  "source_calls": 6,
+  "tool_errors": [
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "source": "ppt",
+        "ticker": "WAAREERTL",
+        "quarter": "Q1",
+        "fy": "FY27"
+      },
+      "error": "No PPT found for WAAREERTL Q1FY27"
+    },
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "source": "broker",
+        "ticker": "WAAREERTL",
+        "quarter": "Q1",
+        "fy": "FY27",
+        "include_document": true
+      },
+      "error": "No BROKER found for WAAREERTL Q1FY27"
+    },
+    {
+      "tool": "get_broker_data",
+      "arguments": {
+        "company_name": "Waaree Renewable Technologies",
+        "as_of": "2026-09-11",
+        "top_k": 15
+      },
+      "error": "Broker retrieval failed for one or more facets."
+    },
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "source": "broker",
+        "ticker": "WAAREERTL",
+        "quarter": "Q4",
+        "fy": "FY26",
+        "include_document": true
+      },
+      "error": "No BROKER found for WAAREERTL Q4FY26"
+    }
+  ],
+  "elapsed_seconds": 157.69,
+  "usage": [
+    {
+      "input_tokens": 352569,
+      "cached_input_tokens": 287232,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 3467,
+      "reasoning_output_tokens": 131
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "c80d28402baebbcf98fda5d8c0c72faa4ce2fb08bd28b2063af199b7d90f15d6"
+}

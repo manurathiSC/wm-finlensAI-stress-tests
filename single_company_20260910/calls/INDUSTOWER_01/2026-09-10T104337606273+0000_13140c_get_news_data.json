@@ -1,0 +1,96 @@
+{
+  "case_id": "INDUSTOWER_01",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "INDUSTOWER",
+    "mode": "filter",
+    "date_from": "2026-03-10",
+    "date_to": "2026-09-10",
+    "top_k": 6
+  },
+  "started_at": "2026-09-10T10:43:37.606273+00:00",
+  "elapsed_seconds": 0.641,
+  "exit_code": 0,
+  "raw_response": "[\n  {\n    \"id\": 88848,\n    \"ticker\": \"INDUSTOWER\",\n    \"ric\": \"INUS.NS\",\n    \"company_name\": \"Indus Towers Ltd\",\n    \"date\": \"2026-07-27\",\n    \"theme_name\": \"June Quarter Financial Results\",\n    \"theme_details\": \"Indus Towers Ltd announced its consolidated financial performance for the June quarter. The company reported a consolidated revenue from operations of 84.31 billion rupees and a consolidated profit of 17.46 billion rupees for the period.\",\n    \"positive\": 0.0,\n    \"negative\": 0.0,\n    \"neutral\": 1.0,\n    \"created_at\": \"2026-07-28T23:58:25.417923\"\n  },\n  {\n    \"id\": 87116,\n    \"ticker\": \"INDUSTOWER\",\n    \"ric\": \"INUS.NS\",\n    \"company_name\": \"Indus Towers Ltd\",\n    \"date\": \"2026-07-10\",\n    \"theme_name\": \"CFO Appointment\",\n    \"theme_details\": \"Indus Towers Ltd. has announced the appointment of Abhishek Maheshwari as its Chief Financial Officer.\",\n    \"positive\": 0.1,\n    \"negative\": 0.1,\n    \"neutral\": 0.8,\n    \"created_at\": \"2026-07-11T23:42:47.120101\"\n  },\n  {\n    \"id\": 86931,\n    \"ticker\": \"INDUSTOWER\",\n    \"ric\": \"INUS.NS\",\n    \"company_name\": \"Indus Towers Ltd\",\n    \"date\": \"2026-07-10\",\n    \"theme_name\": \"CFO Appointment\",\n    \"theme_details\": \"Indus Towers Ltd. has announced the appointment of Abhishek Maheshwari as its Chief Financial Officer.\",\n    \"positive\": 0.1,\n    \"negative\": 0.1,\n    \"neutral\": 0.8,\n    \"created_at\": \"2026-07-10T23:50:35.767048\"\n  },\n  {\n    \"id\": 86927,\n    \"ticker\": \"INDUSTOWER\",\n    \"ric\": \"INUS.NS\",\n    \"company_name\": \"Indus Towers Ltd\",\n    \"date\": \"2026-07-09\",\n    \"theme_name\": \"Nomura's 'Buy' Rating and Valuation\",\n    \"theme_details\": \"Nomura reiterated a 'Buy' rating on Indus Towers, setting a target price of \\u20b9505, implying a 30% upside. The brokerage sees \\\"good value\\\" in the stock, trading at 6.1x FY28F EV/Ebitda, which is a 10% discount to its historical average and below their target valuation of 7.5x FY28F EV/Ebitda.\",\n    \"positive\": 0.95,\n    \"negative\": 0.0,\n    \"neutral\": 0.05,\n    \"created_at\": \"2026-07-10T23:50:28.708696\"\n  },\n  {\n    \"id\": 86928,\n    \"ticker\": \"INDUSTOWER\",\n    \"ric\": \"INUS.NS\",\n    \"company_name\": \"Indus Towers Ltd\",\n    \"date\": \"2026-07-09\",\n    \"theme_name\": \"Jio Tenancy Renewal Risk Assessment\",\n    \"theme_details\": \"Nomura believes market concerns regarding the upcoming renewal of large tenancies from Jio Platforms, which led to an 11% stock correction, are \\\"overdone\\\" and \\\"exaggerated.\\\" They project minimal impact even in worst-case scenarios: a 9.2% decline in FY28F Ebitda and ~\\u20b950 impact on target price if all Jio tenancies are lost, or a maximum 7.8% Ebitda impact and \\u20b945 target price impact if renewed with a 20% discount.\",\n    \"positive\": 0.8,\n    \"negative\": 0.1,\n    \"neutral\": 0.1,\n    \"created_at\": \"2026-07-10T23:50:28.708696\"\n  },\n  {\n    \"id\": 86929,\n    \"ticker\": \"INDUSTOWER\",\n    \"ric\": \"INUS.NS\",\n    \"company_name\": \"Indus Towers Ltd\",\n    \"date\": \"2026-07-09\",\n    \"theme_name\": \"Shareholder Confidence and Dividend Growth\",\n    \"theme_details\": \"Nomura anticipates Bharti Airtel, which holds a 51.26% stake, to increase its ownership in Indus Towers by another 4.8% after the insider trading blackout ends in July 2026, leveraging existing board approval. Additionally, Indus Towers is expected to progressively increase its dividend, with an estimated FY28F dividend yield of 6.3%.\",\n    \"positive\": 0.9,\n    \"negative\": 0.0,\n    \"neutral\": 0.1,\n    \"created_at\": \"2026-07-10T23:50:28.708696\"\n  }\n]\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": [
+    {
+      "id": 88848,
+      "ticker": "INDUSTOWER",
+      "ric": "INUS.NS",
+      "company_name": "Indus Towers Ltd",
+      "date": "2026-07-27",
+      "theme_name": "June Quarter Financial Results",
+      "theme_details": "Indus Towers Ltd announced its consolidated financial performance for the June quarter. The company reported a consolidated revenue from operations of 84.31 billion rupees and a consolidated profit of 17.46 billion rupees for the period.",
+      "positive": 0.0,
+      "negative": 0.0,
+      "neutral": 1.0,
+      "created_at": "2026-07-28T23:58:25.417923"
+    },
+    {
+      "id": 87116,
+      "ticker": "INDUSTOWER",
+      "ric": "INUS.NS",
+      "company_name": "Indus Towers Ltd",
+      "date": "2026-07-10",
+      "theme_name": "CFO Appointment",
+      "theme_details": "Indus Towers Ltd. has announced the appointment of Abhishek Maheshwari as its Chief Financial Officer.",
+      "positive": 0.1,
+      "negative": 0.1,
+      "neutral": 0.8,
+      "created_at": "2026-07-11T23:42:47.120101"
+    },
+    {
+      "id": 86931,
+      "ticker": "INDUSTOWER",
+      "ric": "INUS.NS",
+      "company_name": "Indus Towers Ltd",
+      "date": "2026-07-10",
+      "theme_name": "CFO Appointment",
+      "theme_details": "Indus Towers Ltd. has announced the appointment of Abhishek Maheshwari as its Chief Financial Officer.",
+      "positive": 0.1,
+      "negative": 0.1,
+      "neutral": 0.8,
+      "created_at": "2026-07-10T23:50:35.767048"
+    },
+    {
+      "id": 86927,
+      "ticker": "INDUSTOWER",
+      "ric": "INUS.NS",
+      "company_name": "Indus Towers Ltd",
+      "date": "2026-07-09",
+      "theme_name": "Nomura's 'Buy' Rating and Valuation",
+      "theme_details": "Nomura reiterated a 'Buy' rating on Indus Towers, setting a target price of ₹505, implying a 30% upside. The brokerage sees \"good value\" in the stock, trading at 6.1x FY28F EV/Ebitda, which is a 10% discount to its historical average and below their target valuation of 7.5x FY28F EV/Ebitda.",
+      "positive": 0.95,
+      "negative": 0.0,
+      "neutral": 0.05,
+      "created_at": "2026-07-10T23:50:28.708696"
+    },
+    {
+      "id": 86928,
+      "ticker": "INDUSTOWER",
+      "ric": "INUS.NS",
+      "company_name": "Indus Towers Ltd",
+      "date": "2026-07-09",
+      "theme_name": "Jio Tenancy Renewal Risk Assessment",
+      "theme_details": "Nomura believes market concerns regarding the upcoming renewal of large tenancies from Jio Platforms, which led to an 11% stock correction, are \"overdone\" and \"exaggerated.\" They project minimal impact even in worst-case scenarios: a 9.2% decline in FY28F Ebitda and ~₹50 impact on target price if all Jio tenancies are lost, or a maximum 7.8% Ebitda impact and ₹45 target price impact if renewed with a 20% discount.",
+      "positive": 0.8,
+      "negative": 0.1,
+      "neutral": 0.1,
+      "created_at": "2026-07-10T23:50:28.708696"
+    },
+    {
+      "id": 86929,
+      "ticker": "INDUSTOWER",
+      "ric": "INUS.NS",
+      "company_name": "Indus Towers Ltd",
+      "date": "2026-07-09",
+      "theme_name": "Shareholder Confidence and Dividend Growth",
+      "theme_details": "Nomura anticipates Bharti Airtel, which holds a 51.26% stake, to increase its ownership in Indus Towers by another 4.8% after the insider trading blackout ends in July 2026, leveraging existing board approval. Additionally, Indus Towers is expected to progressively increase its dividend, with an estimated FY28F dividend yield of 6.3%.",
+      "positive": 0.9,
+      "negative": 0.0,
+      "neutral": 0.1,
+      "created_at": "2026-07-10T23:50:28.708696"
+    }
+  ]
+}

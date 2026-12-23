@@ -1,0 +1,64 @@
+{
+  "passed": 11,
+  "failed": 0,
+  "mode": "unmerged local MCP functions; live read-only PostgreSQL",
+  "checks": [
+    {
+      "name": "schema_probes",
+      "passed": true
+    },
+    {
+      "name": "fundamentals_RELIANCE",
+      "passed": true
+    },
+    {
+      "name": "shareholding_RELIANCE",
+      "passed": true
+    },
+    {
+      "name": "eligibility_RELIANCE",
+      "passed": true
+    },
+    {
+      "name": "screen_eligible",
+      "passed": true
+    },
+    {
+      "name": "liquidity_RELIANCE",
+      "passed": true
+    },
+    {
+      "name": "fundamentals_12",
+      "passed": true
+    },
+    {
+      "name": "eligibility_12",
+      "passed": true
+    },
+    {
+      "name": "historical_valuation_boundary",
+      "passed": true
+    },
+    {
+      "name": "eligibility_missing_rank",
+      "passed": true
+    },
+    {
+      "name": "nav_short_history",
+      "passed": true
+    }
+  ],
+  "hashes": {
+    "backend\\app\\mcp_server\\analysis_helpers.py": "a9f252957ffdc9b2b8d6a0815f47d96d18ac4a5a7450a72d25c4d36bafc55004",
+    "backend\\app\\mcp_server\\auth.py": "e6490436eb567157ca2603704f4b5be47301303869e08b0f5b3e88e33f434b0c",
+    "backend\\app\\mcp_server\\config.py": "e79151e5e4e38d072887fc18750069d79ffff1e53a29370c13ba3a47ce8328dc",
+    "backend\\app\\mcp_server\\pg_client.py": "628726e2afaa9ccf7b7df7d7404d210cdd14d416c52a207db9f90b21b5bb818f",
+    "backend\\app\\mcp_server\\pg_market_client.py": "68f776b8ce140f0bf4165a40ce229cb55c8d606885e3c1822d425d3ecb871de8",
+    "backend\\app\\mcp_server\\pg_mf_client.py": "61a2b29db7f8b946effd86ebbc9644f32b8502f20e5e7fd717c287cbaf2a876f",
+    "backend\\app\\mcp_server\\pg_news_client.py": "5c634401047be8857e0f4662b155801aa464946e7b9f86cef6dbe301f61287da",
+    "backend\\app\\mcp_server\\pg_quant_client.py": "ad9d407fde645c20254632e6a75393fd26a2e19ad66e7ed6c047fe15f5570878",
+    "backend\\app\\mcp_server\\s3v_client.py": "1ee064e7a980ee95bfdcc272104c8ce163e2a4bdb7ed7e50e8d4f0babe349da3",
+    "backend\\app\\mcp_server\\server.py": "96ce596d44434cfba9cb9bb71c490ff4ce31900ac328f4011476c815526bcb28",
+    "backend\\app\\mcp_server\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

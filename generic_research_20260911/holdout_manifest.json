@@ -1,0 +1,22 @@
+{
+  "question_count": 48,
+  "companies": [
+    "WAAREERTL",
+    "POLYCAB",
+    "ADANIENT",
+    "STLTECH",
+    "BBOX",
+    "E2E",
+    "TATAPOWER",
+    "SAIL",
+    "DLF",
+    "INOXWIND",
+    "CENTURYPLY",
+    "AURIONPRO"
+  ],
+  "executed": 0,
+  "purpose": "Adds broad implicit investment scope, explicit exclusions and historical cutoff controls absent from original focused 120-question bank. Never label this artifact as executed evidence.",
+  "coverage": "Company presence verified previously; required-document/period availability must be refreshed per case.",
+  "responder_file": "holdout_questions_48.json",
+  "judge_only_file": "holdout_judge_cases_48.json"
+}

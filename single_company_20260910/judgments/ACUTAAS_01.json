@@ -1,0 +1,48 @@
+{
+  "case_id": "ACUTAAS_01",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No recent news and only a pre-Q1 May broker report; recent cross-source developments remain incomplete.",
+    "No child_count support ranking/caveat as requested by playbook."
+  ],
+  "strengths": [
+    "Five supported dated developments with specific commercialization and earnings implications.",
+    "Correct historical IDBI target upside and no current-consensus claim.",
+    "Differentiates plant validation/supply from mature revenue ramp and CDMO/Indichem targets from actual revenue."
+  ],
+  "failure_attribution": [
+    {
+      "category": "source_coverage",
+      "finding": "News lookup empty and one May broker report returned."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "No date-ordered fallback after empty semantic news lookup, despite spare domain-call capacity."
+    }
+  ],
+  "recommended_improvements": [
+    "Try date-ordered news retrieval and expose any post-Q1 broker coverage.",
+    "Report available evidence-strength metadata or its absence."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 93.75,
+  "evidence_refs": [
+    "answers/ACUTAAS_01.json",
+    "calls/ACUTAAS_01/2026-09-10T103040851386+0000_349b6d_health_check.json",
+    "calls/ACUTAAS_01/2026-09-10T103041863211+0000_93487d_get_skill_playbook.json",
+    "calls/ACUTAAS_01/2026-09-10T103459245280+0000_c461e2_get_earnings_data.json",
+    "calls/ACUTAAS_01/2026-09-10T103503151727+0000_65ac7f_get_news_data.json",
+    "calls/ACUTAAS_01/2026-09-10T103504494971+0000_81b174_get_broker_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "TATAPOWER",
+    "period": "Q4FY26",
+    "source": "concall",
+    "run_name": "TATAPOWER_Q4FY26_6a08b2fa8c01eb65951484cf",
+    "mode": "raw_files",
+    "broadcast_date": "2026-05-15T18:22:02.000Z",
+    "summary": "Management framed the call around strong FY26 profitability paired with execution phasing, reporting full\u2011year PAT exceeding INR 5,000 crore and EBITDA of about INR 16,090 crore while noting capex timing as the main near\u2011term focus. Leadership emphasized completing delayed projects, scaling in\u2011house manufacturing\u2014which stabilized and delivered INR 857 crore PAT\u2014to secure supply for growing rooftop and utility pipelines, and prioritizing hybrid renewable\u2011plus\u2011storage bids to mitigate evacuation risk. They acknowledged tension between robust segmental performance across generation, transmission, distribution and renewables and a material capex shortfall in FY26 (about INR 13,000 crore versus earlier phased targets) driven by ROW and ISTS dependencies, leading to more cautious solar additions and rescheduling rather than cancellations. Rooftop execution doubled to ~1.7 GW with aggressive share and growth targets, and Mundra contractual arrangements are largely settled with remaining SPPAs expected in weeks. For the near term management reiterated FY27 capex guidance of roughly INR 25,000 crore, expecting about 2.5 GW of additions this year, half of the in\u2011house 5 GW to be commissioned this fiscal year, and steadier phasing from Q1.",
+    "wtt": null
+  },
+  "elapsed_seconds": 3.234,
+  "checked_at": "2026-09-11T05:13:53.575834+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "TATAPOWER",
+    "quarter": "Q4",
+    "fy": "FY26",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

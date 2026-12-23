@@ -1,0 +1,67 @@
+[
+  {
+    "id": "G01",
+    "question": "Prepare an investment brief on POLYCAB for an investment committee, using developments from the last six months. What supports the investment case and what would change your view?",
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G02",
+    "question": "Give me a balanced investment memo on Tata Power as of 11 September 2026. Explain the business performance, outlook and main reasons to be cautious.",
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G03",
+    "question": "Help me form an investment view on Waaree Renewable Technologies. Focus on recent execution and whether the expectations look reasonable.",
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G04",
+    "question": "I need a complete investment case for DLF using information available by 11 September 2026. Include what could invalidate the thesis.",
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G05",
+    "question": "What was POLYCAB's consolidated revenue in Q4 FY26, in crore? Cite the source.",
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G06",
+    "question": "Why did POLYCAB's consolidated EBITDA margin change in Q4 FY26 versus Q4 FY25? Reconcile the reported numbers with the business explanation.",
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G07",
+    "question": "Explain Tata Power's FY26 revenue and profit mix by business segment. Which segments drove the change from FY25?",
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G08",
+    "question": "Compare the latest available broker forecasts for POLYCAB FY27 and FY28 EPS. Explain differences in target prices and assumptions, using reports published by 11 September 2026.",
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G09",
+    "question": "Is Waaree Renewable Technologies delivering on its stated execution targets? Compare dated promises with subsequent outcomes and tell me what remains unverified.",
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G10",
+    "question": "How did POLYCAB shares react to its Q4 FY26 results announcement, compared with NIFTY 50? Show the event date and the trading window used.",
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G11",
+    "question": "Give me the complete Q1 FY27 consolidated income statement, balance sheet and cash-flow statement for DLF, with source pages.",
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G12",
+    "question": "As of 1 July 2026, what was known about Waaree Renewable Technologies' order book and execution outlook? Do not use later announcements.",
+    "as_of": "2026-07-01"
+  },
+  {
+    "id": "G13",
+    "question": "Give me a management-only review of POLYCAB's Q4 FY26 performance and guidance. Exclude broker opinions, valuation, share-price analysis and investment recommendations.",
+    "as_of": "2026-09-11"
+  }
+]

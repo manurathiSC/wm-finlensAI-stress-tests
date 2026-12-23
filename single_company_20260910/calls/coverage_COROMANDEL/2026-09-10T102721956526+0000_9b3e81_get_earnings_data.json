@@ -1,0 +1,39 @@
+{
+  "case_id": "coverage_COROMANDEL",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "COROMANDEL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:27:21.956526+00:00",
+  "elapsed_seconds": 4.406,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"COROMANDEL\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.5294,\n      \"index\": \"concall-summaries\",\n      \"doc_id\": \"6a6d6a924e7abff3c6a52370\",\n      \"broadcast_date\": \"2026-07-31\",\n      \"quarter\": \"Q1\",\n      \"run_name\": \"COROMANDEL_Q1FY27_6a6d6a924e7abff3c6a52370\",\n      \"period\": \"Q1FY27\",\n      \"doc_type\": \"overall_summary\",\n      \"broadcast_date_ts\": 1785436200,\n      \"text\": \"Management described a quarter shaped by weak monsoon conditions and sharp input-cost inflation, but also by continued gains in market share and execution on new capacity. Early-season fertilizer volumes fell 9% year over year to 10 lakh tons, yet primary market share rose to 22% from 18% and point-of-sales share increased to 16%, helped by stronger differentiated-product sales. Against this backdrop, phosphatic margins were squeezed as phosphoric acid for Q2 was settled at $1,700 per tonne versus $1,360 in Q1, while higher ammonia and sulphur costs were not fully reflected in subsidy rates. Management said the government\\u2019s roughly 10% NBS increase still did not cover the cost surge, leaving INR3,254 crores outstanding at June-end. At the same time, commissioned sulphuric acid and phosphoric acid plants stabilized and supported supply to farmers, specialty nutrients, crop protection, and retail all posted strong growth, and the retail network passed 1,200 outlets. Near term, management expects acreage gaps to narrow if monsoon activity improves, continues to seek better subsidy support and sulphur sourcing, and said capital will stay focused on completing current projects and generating cash rather than adding new fertilizer capacity immediately.\",\n      \"sid\": \"CORF\",\n      \"ticker\": \"COROMANDEL\",\n      \"fy\": \"FY27\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "COROMANDEL",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.5294,
+        "index": "concall-summaries",
+        "doc_id": "6a6d6a924e7abff3c6a52370",
+        "broadcast_date": "2026-07-31",
+        "quarter": "Q1",
+        "run_name": "COROMANDEL_Q1FY27_6a6d6a924e7abff3c6a52370",
+        "period": "Q1FY27",
+        "doc_type": "overall_summary",
+        "broadcast_date_ts": 1785436200,
+        "text": "Management described a quarter shaped by weak monsoon conditions and sharp input-cost inflation, but also by continued gains in market share and execution on new capacity. Early-season fertilizer volumes fell 9% year over year to 10 lakh tons, yet primary market share rose to 22% from 18% and point-of-sales share increased to 16%, helped by stronger differentiated-product sales. Against this backdrop, phosphatic margins were squeezed as phosphoric acid for Q2 was settled at $1,700 per tonne versus $1,360 in Q1, while higher ammonia and sulphur costs were not fully reflected in subsidy rates. Management said the government’s roughly 10% NBS increase still did not cover the cost surge, leaving INR3,254 crores outstanding at June-end. At the same time, commissioned sulphuric acid and phosphoric acid plants stabilized and supported supply to farmers, specialty nutrients, crop protection, and retail all posted strong growth, and the retail network passed 1,200 outlets. Near term, management expects acreage gaps to narrow if monsoon activity improves, continues to seek better subsidy support and sulphur sourcing, and said capital will stay focused on completing current projects and generating cash rather than adding new fertilizer capacity immediately.",
+        "sid": "CORF",
+        "ticker": "COROMANDEL",
+        "fy": "FY27"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "FREDUN_04",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "FREDUN",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary",
+      "themes_positive",
+      "themes_negative"
+    ],
+    "top_k": 5
+  },
+  "started_at": "2026-09-10T10:44:45.617058+00:00",
+  "elapsed_seconds": 4.406,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"FREDUN\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.5368,\n      \"index\": \"concall-summaries\",\n      \"doc_type\": \"overall_summary\",\n      \"run_name\": \"FREDUN_Q1FY27_6a83d4178509acd766659584\",\n      \"period\": \"Q1FY27\",\n      \"doc_id\": \"6a83d4178509acd766659584\",\n      \"quarter\": \"Q1\",\n      \"text\": \"Management opened on a clearly upbeat note, saying the quarter marked a sharp year-on-year rebound in operating performance, with total income, EBITDA and net profit all rising strongly and margins improving modestly. It framed the business around two growth engines: faster-expanding new-age brands and the more mature vintage portfolio, supported by capacity additions at its own facility, and said blended growth of roughly 30% to 35% is expected over the next three years. Management also pointed to the still-small GX business, with revenue around INR100-110 crores and presence in about 19 states, as evidence of a long domestic runway given low pharma penetration and strong repeat purchase behavior. Alongside core manufacturing, it described an expanding Wagr and pet care ecosystem, with major brands nearly fully onboarded, a beta portal in place, and service layers being built out. The call also acknowledged seasonality and some pricing-related distortions in Q1. Near term, management said growth should continue broadly at the current quarter\\u2019s pace, while capex of INR30 crore to INR40 crore is guided for FY27 as it scales capacity and upgrades facilities.\",\n      \"broadcast_date_ts\": 1786905000,\n      \"sid\": \"FRE\",\n      \"ticker\": \"FREDUN\",\n      \"fy\": \"FY27\",\n      \"broadcast_date\": \"2026-08-17\"\n    }\n  ],\n  \"themes_positive\": [\n    {\n      \"score\": 0.5702,\n      \"index\": \"concall-themes\",\n      \"quarter\": \"Q1\",\n      \"ticker\": \"FREDUN\",\n      \"run_name\": \"FREDUN_Q1FY27_6a83d4178509acd766659584\",\n      \"sid\": \"FRE\",\n      \"theme_name\": \"Exceptional Quarterly Earnings Growth and Margin Expansion\",\n      \"doc_type\": \"pos_theme\",\n      \"text\": \"Exceptional Quarterly Earnings Growth and Margin Expansion: The company delivered a very strong Q1 FY27 performance, with stand-alone total income rising 90.44% year on year to INR228.25 crores, EBITDA increasing 92.90% to INR32.78 crores, and net profit climbing 94.63% to INR13.17 crores. Profitability also improved, with EBITDA margin expanding to 14.36% and net profit margin increasing to 5.77%, showing that rapid revenue growth translated into better operating leverage and bottom-line strength.\",\n      \"broadcast_date\": \"2026-08-17\",\n      \"broadcast_date_ts\": 1786905000,\n      \"sentiment_label\": \"positive\",\n      \"doc_id\": \"6a83d4178509acd766659584\",\n      \"fy\": \"FY27\"\n    },\n    {\n      \"score\": 0.3797,\n      \"index\": \"concall-themes\",\n      \"fy\": \"FY27\",\n      \"broadcast_date_ts\": 1786905000,\n      \"run_name\": \"FREDUN_Q1FY27_6a83d4178509acd766659584\",\n      \"theme_name\": \"Capacity Expansion and Manufacturing Footprint Support Growth\",\n      \"broadcast_date\": \"2026-08-17\",\n      \"quarter\": \"Q1\",\n      \"doc_type\": \"pos_theme\",\n      \"sentiment_label\": \"positive\",\n      \"text\": \"Capacity Expansion and Manufacturing Footprint Support Growth: The company is investing in capacity and production reach to support its next growth phase, including additions at its own facility and about 43 manufacturing locations across five Palghar plants. Management expects these expansions to materially boost sales and the product lineup over the next three to five years, while also aiming to build one of the country's largest single-location manufacturing units by the end of 2028 or early 2029.\",\n      \"sid\": \"FRE\",\n      \"doc_id\": \"6a83d4178509acd766659584\",\n      \"ticker\": \"FREDUN\"\n    }\n  ],\n  \"themes_negative\": []\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "FREDUN",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.5368,
+        "index": "concall-summaries",
+        "doc_type": "overall_summary",
+        "run_name": "FREDUN_Q1FY27_6a83d4178509acd766659584",
+        "period": "Q1FY27",
+        "doc_id": "6a83d4178509acd766659584",
+        "quarter": "Q1",
+        "text": "Management opened on a clearly upbeat note, saying the quarter marked a sharp year-on-year rebound in operating performance, with total income, EBITDA and net profit all rising strongly and margins improving modestly. It framed the business around two growth engines: faster-expanding new-age brands and the more mature vintage portfolio, supported by capacity additions at its own facility, and said blended growth of roughly 30% to 35% is expected over the next three years. Management also pointed to the still-small GX business, with revenue around INR100-110 crores and presence in about 19 states, as evidence of a long domestic runway given low pharma penetration and strong repeat purchase behavior. Alongside core manufacturing, it described an expanding Wagr and pet care ecosystem, with major brands nearly fully onboarded, a beta portal in place, and service layers being built out. The call also acknowledged seasonality and some pricing-related distortions in Q1. Near term, management said growth should continue broadly at the current quarter’s pace, while capex of INR30 crore to INR40 crore is guided for FY27 as it scales capacity and upgrades facilities.",
+        "broadcast_date_ts": 1786905000,
+        "sid": "FRE",
+        "ticker": "FREDUN",
+        "fy": "FY27",
+        "broadcast_date": "2026-08-17"
+      }
+    ],
+    "themes_positive": [
+      {
+        "score": 0.5702,
+        "index": "concall-themes",
+        "quarter": "Q1",
+        "ticker": "FREDUN",
+        "run_name": "FREDUN_Q1FY27_6a83d4178509acd766659584",
+        "sid": "FRE",
+        "theme_name": "Exceptional Quarterly Earnings Growth and Margin Expansion",
+        "doc_type": "pos_theme",
+        "text": "Exceptional Quarterly Earnings Growth and Margin Expansion: The company delivered a very strong Q1 FY27 performance, with stand-alone total income rising 90.44% year on year to INR228.25 crores, EBITDA increasing 92.90% to INR32.78 crores, and net profit climbing 94.63% to INR13.17 crores. Profitability also improved, with EBITDA margin expanding to 14.36% and net profit margin increasing to 5.77%, showing that rapid revenue growth translated into better operating leverage and bottom-line strength.",
+        "broadcast_date": "2026-08-17",
+        "broadcast_date_ts": 1786905000,
+        "sentiment_label": "positive",
+        "doc_id": "6a83d4178509acd766659584",
+        "fy": "FY27"
+      },
+      {
+        "score": 0.3797,
+        "index": "concall-themes",
+        "fy": "FY27",
+        "broadcast_date_ts": 1786905000,
+        "run_name": "FREDUN_Q1FY27_6a83d4178509acd766659584",
+        "theme_name": "Capacity Expansion and Manufacturing Footprint Support Growth",
+        "broadcast_date": "2026-08-17",
+        "quarter": "Q1",
+        "doc_type": "pos_theme",
+        "sentiment_label": "positive",
+        "text": "Capacity Expansion and Manufacturing Footprint Support Growth: The company is investing in capacity and production reach to support its next growth phase, including additions at its own facility and about 43 manufacturing locations across five Palghar plants. Management expects these expansions to materially boost sales and the product lineup over the next three to five years, while also aiming to build one of the country's largest single-location manufacturing units by the end of 2028 or early 2029.",
+        "sid": "FRE",
+        "doc_id": "6a83d4178509acd766659584",
+        "ticker": "FREDUN"
+      }
+    ],
+    "themes_negative": []
+  }
+}

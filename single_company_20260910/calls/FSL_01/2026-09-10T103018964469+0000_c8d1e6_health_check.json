@@ -1,0 +1,13 @@
+{
+  "case_id": "FSL_01",
+  "tool": "health_check",
+  "arguments": {},
+  "started_at": "2026-09-10T10:30:18.964469+00:00",
+  "elapsed_seconds": 60.812,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

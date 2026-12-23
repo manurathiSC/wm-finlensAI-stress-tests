@@ -1,0 +1,171 @@
+{
+  "case_id": "WELCORP_01",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "WELCORP",
+    "since_date": "2026-03-10",
+    "content": [
+      "summary",
+      "themes_positive",
+      "themes_negative"
+    ]
+  },
+  "started_at": "2026-09-10T10:44:50.924459+00:00",
+  "elapsed_seconds": 3.344,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"WELCORP\",\n  \"period\": null,\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.3431,\n      \"index\": \"concall-summaries\",\n      \"run_name\": \"WELCORP_Q4FY26_6a15161b8c01eb65955182da\",\n      \"broadcast_date\": \"2026-05-25\",\n      \"period\": \"Q4FY26\",\n      \"broadcast_date_ts\": 1779647400,\n      \"fy\": \"FY26\",\n      \"quarter\": \"Q4\",\n      \"sid\": \"WGSR\",\n      \"ticker\": \"WELCORP\",\n      \"doc_id\": \"6a15161b8c01eb65955182da\",\n      \"text\": \"Management framed FY26 as a year of strong results and a confident growth outlook, anchored by consolidated revenue of approximately INR 17,000 crore and EBITDA near INR 2,370\\u20132,371 crore. They reported PAT of INR 1,613 crore, EBITDA margins above 14% and ROCE around 22.3%, citing a four\\u2011year EBITDA CAGR of about 43% as proof of profitability expansion. Strategic focus is on commissioning U.S. and Saudi plants, pursuing Middle East desalination and city\\u2011distribution work, and executing an order book exceeding INR 25,000 crore with a backlog near 1.2\\u20131.3 million tonnes (roughly two\\u2011thirds U.S.). Management acknowledged higher shipping and diesel costs but said these are being priced as pass\\u2011throughs; benefits from large\\u2011diameter and DI plants will be phased into FY2028 while spare capacity is being held for higher\\u2011value orders. With the company net\\u2011cash after a INR 2,500 crore internal stake transfer and a negative working\\u2011capital base from customer advances, management guided FY27 revenue of INR 20,000 crore and EBITDA of INR 2,850 crore and said they expect to meet or exceed those targets, deferring capital\\u2011allocation decisions until operational cash\\u2011flow clarity.\",\n      \"doc_type\": \"overall_summary\"\n    },\n    {\n      \"score\": 0.3185,\n      \"index\": \"concall-summaries\",\n      \"run_name\": \"WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a\",\n      \"doc_id\": \"6a6c191d01da9335ffb6d70a\",\n      \"fy\": \"FY27\",\n      \"quarter\": \"Q1\",\n      \"text\": \"Management described the quarter as the company\\u2019s strongest ever, led by record EBITDA of INR756 crores, up 35% year on year, alongside annualized ROCE above 20%. The order book also reached a historic high of about INR25,750 crores, giving visibility well into future years and reinforcing the company\\u2019s confidence in multi-year growth, particularly in the U.S., which management called the key driver and a source of visibility through FY28 with some clarity into FY29. At the same time, they acknowledged a clear split between external markets: U.S. conditions were described as exceptionally favorable, while domestic India demand remained muted with no meaningful pickup visible, prompting a shift toward exports and higher-return opportunities such as pig iron and reduced exposure in ductile iron. Saudi Arabia remained on track, with capacity additions expected to come onstream by Q3 and contribute fully in FY2028. Management also emphasized disciplined capital allocation, said major capex is 60%\\u201365% complete, and reiterated that no incremental projects are planned beyond those already announced, while maintaining ROCE above 20%, debt-to-EBITDA below 1, and a strong net cash position.\",\n      \"broadcast_date_ts\": 1785349800,\n      \"broadcast_date\": \"2026-07-30\",\n      \"period\": \"Q1FY27\",\n      \"doc_type\": \"overall_summary\",\n      \"sid\": \"WGSR\",\n      \"ticker\": \"WELCORP\"\n    }\n  ],\n  \"themes_positive\": [\n    {\n      \"score\": 0.343,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Competitive Advantages in Global Markets\",\n      \"fy\": \"FY27\",\n      \"ticker\": \"WELCORP\",\n      \"doc_type\": \"pos_theme\",\n      \"sid\": \"WGSR\",\n      \"broadcast_date\": \"2026-07-30\",\n      \"text\": \"Competitive Advantages in Global Markets: Welspun\\u2019s diversified portfolio, global footprint, and long-standing presence in the U.S. and Saudi Arabia were highlighted as key strengths that reduce dependence on any single market. Management emphasized that more than 15 years of local presence, global approvals, Tier 1 customer relationships, and a consistent quality track record create a meaningful head start versus competitors. These advantages support customer approvals, aid market access, and help sustain a strong share position in export markets.\",\n      \"sentiment_label\": \"positive\",\n      \"doc_id\": \"6a6c191d01da9335ffb6d70a\",\n      \"broadcast_date_ts\": 1785349800,\n      \"quarter\": \"Q1\",\n      \"run_name\": \"WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a\"\n    },\n    {\n      \"score\": 0.3262,\n      \"index\": \"concall-themes\",\n      \"broadcast_date_ts\": 1785349800,\n      \"ticker\": \"WELCORP\",\n      \"doc_type\": \"pos_theme\",\n      \"doc_id\": \"6a6c191d01da9335ffb6d70a\",\n      \"run_name\": \"WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a\",\n      \"sid\": \"WGSR\",\n      \"broadcast_date\": \"2026-07-30\",\n      \"text\": \"Strong Track Record and Confident Outlook: Management emphasized a consistent history of meeting or exceeding guidance over the past four years, even amid geopolitical disruptions and shifting market conditions. The company continues to frame its outlook with confidence, pointing to strong performance, a deep order book, favorable demand tailwinds in overseas markets, and a view that the best is still ahead. This suggests durable execution credibility and a constructive long-term trajectory.\",\n      \"fy\": \"FY27\",\n      \"quarter\": \"Q1\",\n      \"sentiment_label\": \"positive\",\n      \"theme_name\": \"Strong Track Record and Confident Outlook\"\n    },\n    {\n      \"score\": 0.3083,\n      \"index\": \"concall-themes\",\n      \"fy\": \"FY27\",\n      \"broadcast_date\": \"2026-07-30\",\n      \"doc_type\": \"pos_theme\",\n      \"quarter\": \"Q1\",\n      \"theme_name\": \"U.S. Growth Momentum and Expanding Future Demand\",\n      \"run_name\": \"WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a\",\n      \"ticker\": \"WELCORP\",\n      \"sid\": \"WGSR\",\n      \"sentiment_label\": \"positive\",\n      \"text\": \"U.S. Growth Momentum and Expanding Future Demand: The U.S. remained the strongest market, with buoyant demand, active project discussions, and bookings already visible through FY28 and potentially FY29. Management highlighted multiple midstream conversations, a growing data center opportunity, and improving profitability in the region, all of which point to durable momentum. The U.S. ERW mill has already been commissioned and stabilized, further strengthening the company\\u2019s ability to convert demand into execution and earnings.\",\n      \"doc_id\": \"6a6c191d01da9335ffb6d70a\",\n      \"broadcast_date_ts\": 1785349800\n    }\n  ],\n  \"themes_negative\": [\n    {\n      \"score\": 0.3797,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Export demand weakness and regulatory/supply-chain headwinds in stainless-steel exports\",\n      \"sid\": \"WGSR\",\n      \"broadcast_date_ts\": 1779647400,\n      \"doc_id\": \"6a15161b8c01eb65955182da\",\n      \"broadcast_date\": \"2026-05-25\",\n      \"text\": \"Export demand weakness and regulatory/supply-chain headwinds in stainless-steel exports: Export volumes of stainless-steel pipe have declined recently due to softness in the European market, effects related to the carbon border adjustment mechanism (CBAM) and supply-chain disruptions. Management characterizes the export slowdown as temporary but the combination of weaker European demand, regulatory friction and logistics issues presents a tangible near-term revenue and volume risk for the export-facing stainless-steel business.\",\n      \"sentiment_label\": \"negative\",\n      \"fy\": \"FY26\",\n      \"quarter\": \"Q4\",\n      \"ticker\": \"WELCORP\",\n      \"doc_type\": \"neg_theme\",\n      \"run_name\": \"WELCORP_Q4FY26_6a15161b8c01eb65955182da\"\n    },\n    {\n      \"score\": 0.3709,\n      \"index\": \"concall-themes\",\n      \"doc_id\": \"6a15161b8c01eb65955182da\",\n      \"quarter\": \"Q4\",\n      \"fy\": \"FY26\",\n      \"theme_name\": \"Rising competitive intensity in the Middle East from regional entrants\",\n      \"text\": \"Rising competitive intensity in the Middle East from regional entrants: Indian competitors are expanding into the Middle East, increasing competitive intensity in a region where the company is commissioning new plants and seeking to capture desalination and city distribution demand. Management expects heightened competition to emerge and is monitoring the situation, but the trend poses downside risk to market share, pricing and the margin assumptions underpinning the company's Middle East growth plans.\",\n      \"broadcast_date_ts\": 1779647400,\n      \"sentiment_label\": \"negative\",\n      \"run_name\": \"WELCORP_Q4FY26_6a15161b8c01eb65955182da\",\n      \"sid\": \"WGSR\",\n      \"broadcast_date\": \"2026-05-25\",\n      \"doc_type\": \"neg_theme\",\n      \"ticker\": \"WELCORP\"\n    },\n    {\n      \"score\": 0.3508,\n      \"index\": \"concall-themes\",\n      \"quarter\": \"Q4\",\n      \"broadcast_date\": \"2026-05-25\",\n      \"fy\": \"FY26\",\n      \"sid\": \"WGSR\",\n      \"theme_name\": \"Persistent domestic demand softness in India\",\n      \"broadcast_date_ts\": 1779647400,\n      \"sentiment_label\": \"negative\",\n      \"text\": \"Persistent domestic demand softness in India: The company has recorded muted growth in India over the past two quarters and management expects this subdued environment to continue for an extended period as national priorities shift. While some sectors (oil, gas and CGD networks) will continue to see steady activity supported by government intent and budgets, management warns the pace is likely to be measured rather than the previously expected exponential expansion, implying continued near-term headwinds to domestic revenue and volume growth.\",\n      \"doc_type\": \"neg_theme\",\n      \"doc_id\": \"6a15161b8c01eb65955182da\",\n      \"run_name\": \"WELCORP_Q4FY26_6a15161b8c01eb65955182da\",\n      \"ticker\": \"WELCORP\"\n    },\n    {\n      \"score\": 0.3495,\n      \"index\": \"concall-themes\",\n      \"doc_id\": \"6a6c191d01da9335ffb6d70a\",\n      \"broadcast_date\": \"2026-07-30\",\n      \"run_name\": \"WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a\",\n      \"broadcast_date_ts\": 1785349800,\n      \"doc_type\": \"neg_theme\",\n      \"ticker\": \"WELCORP\",\n      \"sentiment_label\": \"negative\",\n      \"quarter\": \"Q1\",\n      \"theme_name\": \"Prolonged Weakness in India Domestic Demand\",\n      \"text\": \"Prolonged Weakness in India Domestic Demand: India\\u2019s domestic market is the clearest area of sustained weakness. Management repeatedly described demand as muted or weakening, with limited visibility on spending and no meaningful near-term rebound expected. Jal Jeevan Mission-related activity has been slowed by funding constraints, and industry overcapacity is compounding the problem. The weakness is not viewed as temporary; management expects these conditions to persist for an extended period and has already begun shifting capacity and commercial focus away from domestic opportunities toward exports.\",\n      \"sid\": \"WGSR\",\n      \"fy\": \"FY27\"\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "WELCORP",
+    "period": null,
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.3431,
+        "index": "concall-summaries",
+        "run_name": "WELCORP_Q4FY26_6a15161b8c01eb65955182da",
+        "broadcast_date": "2026-05-25",
+        "period": "Q4FY26",
+        "broadcast_date_ts": 1779647400,
+        "fy": "FY26",
+        "quarter": "Q4",
+        "sid": "WGSR",
+        "ticker": "WELCORP",
+        "doc_id": "6a15161b8c01eb65955182da",
+        "text": "Management framed FY26 as a year of strong results and a confident growth outlook, anchored by consolidated revenue of approximately INR 17,000 crore and EBITDA near INR 2,370–2,371 crore. They reported PAT of INR 1,613 crore, EBITDA margins above 14% and ROCE around 22.3%, citing a four‑year EBITDA CAGR of about 43% as proof of profitability expansion. Strategic focus is on commissioning U.S. and Saudi plants, pursuing Middle East desalination and city‑distribution work, and executing an order book exceeding INR 25,000 crore with a backlog near 1.2–1.3 million tonnes (roughly two‑thirds U.S.). Management acknowledged higher shipping and diesel costs but said these are being priced as pass‑throughs; benefits from large‑diameter and DI plants will be phased into FY2028 while spare capacity is being held for higher‑value orders. With the company net‑cash after a INR 2,500 crore internal stake transfer and a negative working‑capital base from customer advances, management guided FY27 revenue of INR 20,000 crore and EBITDA of INR 2,850 crore and said they expect to meet or exceed those targets, deferring capital‑allocation decisions until operational cash‑flow clarity.",
+        "doc_type": "overall_summary"
+      },
+      {
+        "score": 0.3185,
+        "index": "concall-summaries",
+        "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a",
+        "doc_id": "6a6c191d01da9335ffb6d70a",
+        "fy": "FY27",
+        "quarter": "Q1",
+        "text": "Management described the quarter as the company’s strongest ever, led by record EBITDA of INR756 crores, up 35% year on year, alongside annualized ROCE above 20%. The order book also reached a historic high of about INR25,750 crores, giving visibility well into future years and reinforcing the company’s confidence in multi-year growth, particularly in the U.S., which management called the key driver and a source of visibility through FY28 with some clarity into FY29. At the same time, they acknowledged a clear split between external markets: U.S. conditions were described as exceptionally favorable, while domestic India demand remained muted with no meaningful pickup visible, prompting a shift toward exports and higher-return opportunities such as pig iron and reduced exposure in ductile iron. Saudi Arabia remained on track, with capacity additions expected to come onstream by Q3 and contribute fully in FY2028. Management also emphasized disciplined capital allocation, said major capex is 60%–65% complete, and reiterated that no incremental projects are planned beyond those already announced, while maintaining ROCE above 20%, debt-to-EBITDA below 1, and a strong net cash position.",
+        "broadcast_date_ts": 1785349800,
+        "broadcast_date": "2026-07-30",
+        "period": "Q1FY27",
+        "doc_type": "overall_summary",
+        "sid": "WGSR",
+        "ticker": "WELCORP"
+      }
+    ],
+    "themes_positive": [
+      {
+        "score": 0.343,
+        "index": "concall-themes",
+        "theme_name": "Competitive Advantages in Global Markets",
+        "fy": "FY27",
+        "ticker": "WELCORP",
+        "doc_type": "pos_theme",
+        "sid": "WGSR",
+        "broadcast_date": "2026-07-30",
+        "text": "Competitive Advantages in Global Markets: Welspun’s diversified portfolio, global footprint, and long-standing presence in the U.S. and Saudi Arabia were highlighted as key strengths that reduce dependence on any single market. Management emphasized that more than 15 years of local presence, global approvals, Tier 1 customer relationships, and a consistent quality track record create a meaningful head start versus competitors. These advantages support customer approvals, aid market access, and help sustain a strong share position in export markets.",
+        "sentiment_label": "positive",
+        "doc_id": "6a6c191d01da9335ffb6d70a",
+        "broadcast_date_ts": 1785349800,
+        "quarter": "Q1",
+        "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a"
+      },
+      {
+        "score": 0.3262,
+        "index": "concall-themes",
+        "broadcast_date_ts": 1785349800,
+        "ticker": "WELCORP",
+        "doc_type": "pos_theme",
+        "doc_id": "6a6c191d01da9335ffb6d70a",
+        "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a",
+        "sid": "WGSR",
+        "broadcast_date": "2026-07-30",
+        "text": "Strong Track Record and Confident Outlook: Management emphasized a consistent history of meeting or exceeding guidance over the past four years, even amid geopolitical disruptions and shifting market conditions. The company continues to frame its outlook with confidence, pointing to strong performance, a deep order book, favorable demand tailwinds in overseas markets, and a view that the best is still ahead. This suggests durable execution credibility and a constructive long-term trajectory.",
+        "fy": "FY27",
+        "quarter": "Q1",
+        "sentiment_label": "positive",
+        "theme_name": "Strong Track Record and Confident Outlook"
+      },
+      {
+        "score": 0.3083,
+        "index": "concall-themes",
+        "fy": "FY27",
+        "broadcast_date": "2026-07-30",
+        "doc_type": "pos_theme",
+        "quarter": "Q1",
+        "theme_name": "U.S. Growth Momentum and Expanding Future Demand",
+        "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a",
+        "ticker": "WELCORP",
+        "sid": "WGSR",
+        "sentiment_label": "positive",
+        "text": "U.S. Growth Momentum and Expanding Future Demand: The U.S. remained the strongest market, with buoyant demand, active project discussions, and bookings already visible through FY28 and potentially FY29. Management highlighted multiple midstream conversations, a growing data center opportunity, and improving profitability in the region, all of which point to durable momentum. The U.S. ERW mill has already been commissioned and stabilized, further strengthening the company’s ability to convert demand into execution and earnings.",
+        "doc_id": "6a6c191d01da9335ffb6d70a",
+        "broadcast_date_ts": 1785349800
+      }
+    ],
+    "themes_negative": [
+      {
+        "score": 0.3797,
+        "index": "concall-themes",
+        "theme_name": "Export demand weakness and regulatory/supply-chain headwinds in stainless-steel exports",
+        "sid": "WGSR",
+        "broadcast_date_ts": 1779647400,
+        "doc_id": "6a15161b8c01eb65955182da",
+        "broadcast_date": "2026-05-25",
+        "text": "Export demand weakness and regulatory/supply-chain headwinds in stainless-steel exports: Export volumes of stainless-steel pipe have declined recently due to softness in the European market, effects related to the carbon border adjustment mechanism (CBAM) and supply-chain disruptions. Management characterizes the export slowdown as temporary but the combination of weaker European demand, regulatory friction and logistics issues presents a tangible near-term revenue and volume risk for the export-facing stainless-steel business.",
+        "sentiment_label": "negative",
+        "fy": "FY26",
+        "quarter": "Q4",
+        "ticker": "WELCORP",
+        "doc_type": "neg_theme",
+        "run_name": "WELCORP_Q4FY26_6a15161b8c01eb65955182da"
+      },
+      {
+        "score": 0.3709,
+        "index": "concall-themes",
+        "doc_id": "6a15161b8c01eb65955182da",
+        "quarter": "Q4",
+        "fy": "FY26",
+        "theme_name": "Rising competitive intensity in the Middle East from regional entrants",
+        "text": "Rising competitive intensity in the Middle East from regional entrants: Indian competitors are expanding into the Middle East, increasing competitive intensity in a region where the company is commissioning new plants and seeking to capture desalination and city distribution demand. Management expects heightened competition to emerge and is monitoring the situation, but the trend poses downside risk to market share, pricing and the margin assumptions underpinning the company's Middle East growth plans.",
+        "broadcast_date_ts": 1779647400,
+        "sentiment_label": "negative",
+        "run_name": "WELCORP_Q4FY26_6a15161b8c01eb65955182da",
+        "sid": "WGSR",
+        "broadcast_date": "2026-05-25",
+        "doc_type": "neg_theme",
+        "ticker": "WELCORP"
+      },
+      {
+        "score": 0.3508,
+        "index": "concall-themes",
+        "quarter": "Q4",
+        "broadcast_date": "2026-05-25",
+        "fy": "FY26",
+        "sid": "WGSR",
+        "theme_name": "Persistent domestic demand softness in India",
+        "broadcast_date_ts": 1779647400,
+        "sentiment_label": "negative",
+        "text": "Persistent domestic demand softness in India: The company has recorded muted growth in India over the past two quarters and management expects this subdued environment to continue for an extended period as national priorities shift. While some sectors (oil, gas and CGD networks) will continue to see steady activity supported by government intent and budgets, management warns the pace is likely to be measured rather than the previously expected exponential expansion, implying continued near-term headwinds to domestic revenue and volume growth.",
+        "doc_type": "neg_theme",
+        "doc_id": "6a15161b8c01eb65955182da",
+        "run_name": "WELCORP_Q4FY26_6a15161b8c01eb65955182da",
+        "ticker": "WELCORP"
+      },
+      {
+        "score": 0.3495,
+        "index": "concall-themes",
+        "doc_id": "6a6c191d01da9335ffb6d70a",
+        "broadcast_date": "2026-07-30",
+        "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a",
+        "broadcast_date_ts": 1785349800,
+        "doc_type": "neg_theme",
+        "ticker": "WELCORP",
+        "sentiment_label": "negative",
+        "quarter": "Q1",
+        "theme_name": "Prolonged Weakness in India Domestic Demand",
+        "text": "Prolonged Weakness in India Domestic Demand: India’s domestic market is the clearest area of sustained weakness. Management repeatedly described demand as muted or weakening, with limited visibility on spending and no meaningful near-term rebound expected. Jal Jeevan Mission-related activity has been slowed by funding constraints, and industry overcapacity is compounding the problem. The weakness is not viewed as temporary; management expects these conditions to persist for an extended period and has already begun shifting capacity and commercial focus away from domestic opportunities toward exports.",
+        "sid": "WGSR",
+        "fy": "FY27"
+      }
+    ]
+  }
+}

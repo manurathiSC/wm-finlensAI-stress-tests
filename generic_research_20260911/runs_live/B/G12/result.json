@@ -1,0 +1,11 @@
+{
+  "case_id": "G12",
+  "arm": "B",
+  "question": "As of 1 July 2026, what was known about Waaree Renewable Technologies' order book and execution outlook? Do not use later announcements.",
+  "requested_model": "gpt-6-astra",
+  "elapsed_seconds": 195.95,
+  "process_exit": 0,
+  "timed_out": false,
+  "answer_present": true,
+  "mode": "native Codex CLI; local MCP candidate; live read-only backends"
+}

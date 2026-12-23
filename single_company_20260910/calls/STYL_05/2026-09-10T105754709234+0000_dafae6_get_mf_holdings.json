@@ -1,0 +1,609 @@
+{
+  "case_id": "STYL_05",
+  "tool": "get_mf_holdings",
+  "arguments": {
+    "mode": "by_stock",
+    "ticker": "STYL"
+  },
+  "started_at": "2026-09-10T10:57:54.709234+00:00",
+  "elapsed_seconds": 24.375,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"STYL\",\n  \"as_of\": \"2026-09-06\",\n  \"fund_count\": 84,\n  \"aggregate_weight\": 39.6895,\n  \"funds\": [\n    {\n      \"mf_id\": \"M_FRWF\",\n      \"fund_name\": \"Franklin India Multi Cap Fund(IDCW Payout)\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 1.77164,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_FRWG\",\n      \"fund_name\": \"Franklin India Multi Cap Fund-Reg(IDCW)\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 1.77164,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_FRANT\",\n      \"fund_name\": \"Franklin India Multi Cap Fund-Reg(IDCW Payout)\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 1.77164,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_FRANU\",\n      \"fund_name\": \"Franklin India Multi Cap Fund\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 1.77164,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_FRANC\",\n      \"fund_name\": \"Franklin India Multi Cap Fund\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 1.77164,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_FRANM\",\n      \"fund_name\": \"Franklin India Multi Cap Fund(IDCW)\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 1.77164,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_PARP\",\n      \"fund_name\": \"Parag Parikh ELSS Tax Saver Fund\",\n      \"amc\": \"PPFAS Asset Management Pvt. Ltd.\",\n      \"weight\": 1.05004,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_PARA\",\n      \"fund_name\": \"Parag Parikh ELSS Tax Saver Fund\",\n      \"amc\": \"PPFAS Asset Management Pvt. Ltd.\",\n      \"weight\": 1.05004,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTSSC\",\n      \"fund_name\": \"UTI Small Cap Fund\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.74581,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTSSA\",\n      \"fund_name\": \"UTI Small Cap Fund\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.74581,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTSSM\",\n      \"fund_name\": \"UTI Small Cap Fund(IDCW)\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.74581,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTSSL\",\n      \"fund_name\": \"UTI Small Cap Fund-Reg(IDCW)\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.74581,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HSSV\",\n      \"fund_name\": \"HSBC Financial Services Fund\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.74537,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HSNV\",\n      \"fund_name\": \"HSBC Financial Services Fund\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.74537,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HSEV\",\n      \"fund_name\": \"HSBC Financial Services Fund(IDCW)\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.74537,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HSEW\",\n      \"fund_name\": \"HSBC Financial Services Fund-Reg(IDCW Payout)\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.74537,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HSFV\",\n      \"fund_name\": \"HSBC Financial Services Fund-Reg(IDCW)\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.74537,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HSLV\",\n      \"fund_name\": \"HSBC Financial Services Fund(IDCW Payout)\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.74537,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTBV\",\n      \"fund_name\": \"UTI Banking and Financial Services Fund\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.72139,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTVK\",\n      \"fund_name\": \"UTI Banking and Financial Services Fund-Reg(IDCW)\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.72139,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTKV\",\n      \"fund_name\": \"UTI Banking and Financial Services Fund(IDCW)\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.72139,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTKL\",\n      \"fund_name\": \"UTI Banking and Financial Services Fund\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.72139,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTKI\",\n      \"fund_name\": \"UTI Banking and Financial Services Fund(IDCW)\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.72139,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTKG\",\n      \"fund_name\": \"UTI Banking and Financial Services Fund-Reg(IDCW)\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.72139,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSKF\",\n      \"fund_name\": \"DSP Banking & Financial Services Fund(IDCW)\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.63493,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSKG\",\n      \"fund_name\": \"DSP Banking & Financial Services Fund(IDCW Reinvest)\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.63493,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSKL\",\n      \"fund_name\": \"DSP Banking & Financial Services Fund-Reg(IDCW)\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.63493,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSKU\",\n      \"fund_name\": \"DSP Banking & Financial Services Fund\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.63493,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSKV\",\n      \"fund_name\": \"DSP Banking & Financial Services Fund-Reg(IDCW Reinvest)\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.63493,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSGK\",\n      \"fund_name\": \"DSP Banking & Financial Services Fund\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.63493,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSPUC\",\n      \"fund_name\": \"DSP Multi Cap Fund-Reg(IDCW Reinvest)\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.58443,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSPUD\",\n      \"fund_name\": \"DSP Multi Cap Fund(IDCW)\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.58443,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSPUF\",\n      \"fund_name\": \"DSP Multi Cap Fund(IDCW Reinvest)\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.58443,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSPUN\",\n      \"fund_name\": \"DSP Multi Cap Fund-Reg(IDCW)\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.58443,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSPUP\",\n      \"fund_name\": \"DSP Multi Cap Fund\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.58443,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_DSPUR\",\n      \"fund_name\": \"DSP Multi Cap Fund\",\n      \"amc\": \"DSP Investment Managers Private Limited\",\n      \"weight\": 0.58443,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTMUT\",\n      \"fund_name\": \"UTI Multi Cap Fund\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.48684,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_UTMUL\",\n      \"fund_name\": \"UTI Multi Cap Fund\",\n      \"amc\": \"UTI Asset Management Company Private Limited\",\n      \"weight\": 0.48684,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_NIBU\",\n      \"fund_name\": \"Nippon India Banking & Financial Services Fund\",\n      \"amc\": \"Nippon Life India Asset Management Limited\",\n      \"weight\": 0.47812,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_NIBG\",\n      \"fund_name\": \"Nippon India Banking & Financial Services Fund(IDCW)\",\n      \"amc\": \"Nippon Life India Asset Management Limited\",\n      \"weight\": 0.47812,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_NIBK\",\n      \"fund_name\": \"Nippon India Banking & Financial Services Fund\",\n      \"amc\": \"Nippon Life India Asset Management Limited\",\n      \"weight\": 0.47812,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_NIKN\",\n      \"fund_name\": \"Nippon India Banking & Financial Services Fund\",\n      \"amc\": \"Nippon Life India Asset Management Limited\",\n      \"weight\": 0.47812,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_NIKI\",\n      \"fund_name\": \"Nippon India Banking & Financial Services Fund\",\n      \"amc\": \"Nippon Life India Asset Management Limited\",\n      \"weight\": 0.47812,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_NIKD\",\n      \"fund_name\": \"Nippon India Banking & Financial Services Fund(IDCW)\",\n      \"amc\": \"Nippon Life India Asset Management Limited\",\n      \"weight\": 0.47812,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_NIGK\",\n      \"fund_name\": \"Nippon India Banking & Financial Services Fund(IDCW)\",\n      \"amc\": \"Nippon Life India Asset Management Limited\",\n      \"weight\": 0.47812,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_NIPBI\",\n      \"fund_name\": \"Nippon India Banking & Financial Services Fund(IDCW)\",\n      \"amc\": \"Nippon Life India Asset Management Limited\",\n      \"weight\": 0.47812,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_EDRC\",\n      \"fund_name\": \"Edelweiss Recently Listed IPO Fund-Reg(IDCW)\",\n      \"amc\": \"Edelweiss Asset Management Limited\",\n      \"weight\": 0.26429,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_EDE1\",\n      \"fund_name\": \"Edelweiss Recently Listed IPO Fund(IDCW)\",\n      \"amc\": \"Edelweiss Asset Management Limited\",\n      \"weight\": 0.26429,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_EDRR\",\n      \"fund_name\": \"Edelweiss Recently Listed IPO Fund(IDCW)\",\n      \"amc\": \"Edelweiss Asset Management Limited\",\n      \"weight\": 0.26429,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_EDLN\",\n      \"fund_name\": \"Edelweiss Recently Listed IPO Fund-Reg(IDCW)\",\n      \"amc\": \"Edelweiss Asset Management Limited\",\n      \"weight\": 0.26429,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_EDLA\",\n      \"fund_name\": \"Edelweiss Recently Listed IPO Fund\",\n      \"amc\": \"Edelweiss Asset Management Limited\",\n      \"weight\": 0.26429,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_EDLU\",\n      \"fund_name\": \"Edelweiss Recently Listed IPO Fund\",\n      \"amc\": \"Edelweiss Asset Management Limited\",\n      \"weight\": 0.26429,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_LTMU\",\n      \"fund_name\": \"HSBC Small Cap Fund\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.195,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_LTEF\",\n      \"fund_name\": \"HSBC Small Cap Fund-Reg(IDCW)\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.195,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_LTEB\",\n      \"fund_name\": \"HSBC Small Cap Fund(IDCW)\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.195,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_LTES\",\n      \"fund_name\": \"HSBC Small Cap Fund\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.195,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_LTEN\",\n      \"fund_name\": \"HSBC Small Cap Fund(IDCW-Reinv)\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.195,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_LTEI\",\n      \"fund_name\": \"HSBC Small Cap Fund-Reg(IDCW-Reinv)\",\n      \"amc\": \"HSBC Global Asset Management (India) Private Limited\",\n      \"weight\": 0.195,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MOAF\",\n      \"fund_name\": \"Motilal Oswal Nifty Microcap 250 Index Fund\",\n      \"amc\": \"Motilal Oswal Asset Management Company Limited\",\n      \"weight\": 0.11004,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MOAN\",\n      \"fund_name\": \"Motilal Oswal Nifty Microcap 250 Index Fund\",\n      \"amc\": \"Motilal Oswal Asset Management Company Limited\",\n      \"weight\": 0.11004,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MOA1\",\n      \"fund_name\": \"Motilal Oswal BSE 1000 Index Fund\",\n      \"amc\": \"Motilal Oswal Asset Management Company Limited\",\n      \"weight\": 0.00479,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MOL1\",\n      \"fund_name\": \"Motilal Oswal BSE 1000 Index Fund\",\n      \"amc\": \"Motilal Oswal Asset Management Company Limited\",\n      \"weight\": 0.00479,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_GRWX\",\n      \"fund_name\": \"Groww Nifty Total Market Index Fund-Reg(IDCW)\",\n      \"amc\": \"Groww Asset Management Limited\",\n      \"weight\": 0.00476,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_GROX\",\n      \"fund_name\": \"Groww Nifty Total Market Index Fund(IDCW)\",\n      \"amc\": \"Groww Asset Management Limited\",\n      \"weight\": 0.00476,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_GRWK\",\n      \"fund_name\": \"Groww Nifty Total Market Index Fund-Reg(IDCW)\",\n      \"amc\": \"Groww Asset Management Limited\",\n      \"weight\": 0.00476,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_GRWY\",\n      \"fund_name\": \"Groww Nifty Total Market Index Fund\",\n      \"amc\": \"Groww Asset Management Limited\",\n      \"weight\": 0.00476,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_GRNW\",\n      \"fund_name\": \"Groww Nifty Total Market Index Fund\",\n      \"amc\": \"Groww Asset Management Limited\",\n      \"weight\": 0.00476,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_GROK\",\n      \"fund_name\": \"Groww Nifty Total Market Index Fund(IDCW)\",\n      \"amc\": \"Groww Asset Management Limited\",\n      \"weight\": 0.00476,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ANGL\",\n      \"fund_name\": \"Angel One Nifty Total Market Index Fund\",\n      \"amc\": \"Angel One Asset Management Company Ltd.\",\n      \"weight\": 0.00475,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ANGE\",\n      \"fund_name\": \"Angel One Nifty Total Market Index Fund\",\n      \"amc\": \"Angel One Asset Management Company Ltd.\",\n      \"weight\": 0.00475,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MINW\",\n      \"fund_name\": \"Mirae Asset Nifty Total Market Index Fund(IDCW)\",\n      \"amc\": \"Mirae Asset Investment Managers (India) Private Limited\",\n      \"weight\": 0.0047,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MINX\",\n      \"fund_name\": \"Mirae Asset Nifty Total Market Index Fund\",\n      \"amc\": \"Mirae Asset Investment Managers (India) Private Limited\",\n      \"weight\": 0.0047,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MIIM\",\n      \"fund_name\": \"Mirae Asset Nifty Total Market Index Fund-Reg(IDCW)\",\n      \"amc\": \"Mirae Asset Investment Managers (India) Private Limited\",\n      \"weight\": 0.0047,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MIIK\",\n      \"fund_name\": \"Mirae Asset Nifty Total Market Index Fund-Reg(IDCW)\",\n      \"amc\": \"Mirae Asset Investment Managers (India) Private Limited\",\n      \"weight\": 0.0047,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MIIY\",\n      \"fund_name\": \"Mirae Asset Nifty Total Market Index Fund\",\n      \"amc\": \"Mirae Asset Investment Managers (India) Private Limited\",\n      \"weight\": 0.0047,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MINK\",\n      \"fund_name\": \"Mirae Asset Nifty Total Market Index Fund(IDCW)\",\n      \"amc\": \"Mirae Asset Investment Managers (India) Private Limited\",\n      \"weight\": 0.0047,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BAMX\",\n      \"fund_name\": \"Bandhan Nifty Total Market Index Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.00465,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BAKX\",\n      \"fund_name\": \"Bandhan Nifty Total Market Index Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.00465,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ICCKU\",\n      \"fund_name\": \"ICICI Pru Banking & Fin Serv Fund\",\n      \"amc\": \"ICICI Prudential Asset Management Company Limited\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ICINK\",\n      \"fund_name\": \"ICICI Pru Banking & Fin Serv Fund\",\n      \"amc\": \"ICICI Prudential Asset Management Company Limited\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ICIVK\",\n      \"fund_name\": \"ICICI Pru Banking & Fin Serv Fund(IDCW)\",\n      \"amc\": \"ICICI Prudential Asset Management Company Limited\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ICKA\",\n      \"fund_name\": \"ICICI Pru Banking & Fin Serv Fund(IDCW-Payout)\",\n      \"amc\": \"ICICI Prudential Asset Management Company Limited\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ICKV\",\n      \"fund_name\": \"ICICI Pru Banking & Fin Serv Fund(IDCW-Payout)\",\n      \"amc\": \"ICICI Prudential Asset Management Company Limited\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ICVK\",\n      \"fund_name\": \"ICICI Pru Banking & Fin Serv Fund(IDCW)\",\n      \"amc\": \"ICICI Prudential Asset Management Company Limited\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "STYL",
+    "as_of": "2026-09-06",
+    "fund_count": 84,
+    "aggregate_weight": 39.6895,
+    "funds": [
+      {
+        "mf_id": "M_FRWF",
+        "fund_name": "Franklin India Multi Cap Fund(IDCW Payout)",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 1.77164,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_FRWG",
+        "fund_name": "Franklin India Multi Cap Fund-Reg(IDCW)",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 1.77164,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_FRANT",
+        "fund_name": "Franklin India Multi Cap Fund-Reg(IDCW Payout)",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 1.77164,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_FRANU",
+        "fund_name": "Franklin India Multi Cap Fund",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 1.77164,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_FRANC",
+        "fund_name": "Franklin India Multi Cap Fund",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 1.77164,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_FRANM",
+        "fund_name": "Franklin India Multi Cap Fund(IDCW)",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 1.77164,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_PARP",
+        "fund_name": "Parag Parikh ELSS Tax Saver Fund",
+        "amc": "PPFAS Asset Management Pvt. Ltd.",
+        "weight": 1.05004,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_PARA",
+        "fund_name": "Parag Parikh ELSS Tax Saver Fund",
+        "amc": "PPFAS Asset Management Pvt. Ltd.",
+        "weight": 1.05004,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTSSC",
+        "fund_name": "UTI Small Cap Fund",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.74581,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTSSA",
+        "fund_name": "UTI Small Cap Fund",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.74581,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTSSM",
+        "fund_name": "UTI Small Cap Fund(IDCW)",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.74581,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTSSL",
+        "fund_name": "UTI Small Cap Fund-Reg(IDCW)",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.74581,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HSSV",
+        "fund_name": "HSBC Financial Services Fund",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.74537,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HSNV",
+        "fund_name": "HSBC Financial Services Fund",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.74537,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HSEV",
+        "fund_name": "HSBC Financial Services Fund(IDCW)",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.74537,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HSEW",
+        "fund_name": "HSBC Financial Services Fund-Reg(IDCW Payout)",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.74537,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HSFV",
+        "fund_name": "HSBC Financial Services Fund-Reg(IDCW)",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.74537,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HSLV",
+        "fund_name": "HSBC Financial Services Fund(IDCW Payout)",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.74537,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTBV",
+        "fund_name": "UTI Banking and Financial Services Fund",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.72139,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTVK",
+        "fund_name": "UTI Banking and Financial Services Fund-Reg(IDCW)",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.72139,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTKV",
+        "fund_name": "UTI Banking and Financial Services Fund(IDCW)",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.72139,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTKL",
+        "fund_name": "UTI Banking and Financial Services Fund",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.72139,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTKI",
+        "fund_name": "UTI Banking and Financial Services Fund(IDCW)",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.72139,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTKG",
+        "fund_name": "UTI Banking and Financial Services Fund-Reg(IDCW)",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.72139,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSKF",
+        "fund_name": "DSP Banking & Financial Services Fund(IDCW)",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.63493,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSKG",
+        "fund_name": "DSP Banking & Financial Services Fund(IDCW Reinvest)",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.63493,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSKL",
+        "fund_name": "DSP Banking & Financial Services Fund-Reg(IDCW)",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.63493,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSKU",
+        "fund_name": "DSP Banking & Financial Services Fund",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.63493,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSKV",
+        "fund_name": "DSP Banking & Financial Services Fund-Reg(IDCW Reinvest)",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.63493,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSGK",
+        "fund_name": "DSP Banking & Financial Services Fund",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.63493,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSPUC",
+        "fund_name": "DSP Multi Cap Fund-Reg(IDCW Reinvest)",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.58443,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSPUD",
+        "fund_name": "DSP Multi Cap Fund(IDCW)",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.58443,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSPUF",
+        "fund_name": "DSP Multi Cap Fund(IDCW Reinvest)",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.58443,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSPUN",
+        "fund_name": "DSP Multi Cap Fund-Reg(IDCW)",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.58443,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSPUP",
+        "fund_name": "DSP Multi Cap Fund",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.58443,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_DSPUR",
+        "fund_name": "DSP Multi Cap Fund",
+        "amc": "DSP Investment Managers Private Limited",
+        "weight": 0.58443,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTMUT",
+        "fund_name": "UTI Multi Cap Fund",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.48684,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_UTMUL",
+        "fund_name": "UTI Multi Cap Fund",
+        "amc": "UTI Asset Management Company Private Limited",
+        "weight": 0.48684,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_NIBU",
+        "fund_name": "Nippon India Banking & Financial Services Fund",
+        "amc": "Nippon Life India Asset Management Limited",
+        "weight": 0.47812,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_NIBG",
+        "fund_name": "Nippon India Banking & Financial Services Fund(IDCW)",
+        "amc": "Nippon Life India Asset Management Limited",
+        "weight": 0.47812,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_NIBK",
+        "fund_name": "Nippon India Banking & Financial Services Fund",
+        "amc": "Nippon Life India Asset Management Limited",
+        "weight": 0.47812,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_NIKN",
+        "fund_name": "Nippon India Banking & Financial Services Fund",
+        "amc": "Nippon Life India Asset Management Limited",
+        "weight": 0.47812,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_NIKI",
+        "fund_name": "Nippon India Banking & Financial Services Fund",
+        "amc": "Nippon Life India Asset Management Limited",
+        "weight": 0.47812,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_NIKD",
+        "fund_name": "Nippon India Banking & Financial Services Fund(IDCW)",
+        "amc": "Nippon Life India Asset Management Limited",
+        "weight": 0.47812,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_NIGK",
+        "fund_name": "Nippon India Banking & Financial Services Fund(IDCW)",
+        "amc": "Nippon Life India Asset Management Limited",
+        "weight": 0.47812,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_NIPBI",
+        "fund_name": "Nippon India Banking & Financial Services Fund(IDCW)",
+        "amc": "Nippon Life India Asset Management Limited",
+        "weight": 0.47812,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_EDRC",
+        "fund_name": "Edelweiss Recently Listed IPO Fund-Reg(IDCW)",
+        "amc": "Edelweiss Asset Management Limited",
+        "weight": 0.26429,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_EDE1",
+        "fund_name": "Edelweiss Recently Listed IPO Fund(IDCW)",
+        "amc": "Edelweiss Asset Management Limited",
+        "weight": 0.26429,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_EDRR",
+        "fund_name": "Edelweiss Recently Listed IPO Fund(IDCW)",
+        "amc": "Edelweiss Asset Management Limited",
+        "weight": 0.26429,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_EDLN",
+        "fund_name": "Edelweiss Recently Listed IPO Fund-Reg(IDCW)",
+        "amc": "Edelweiss Asset Management Limited",
+        "weight": 0.26429,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_EDLA",
+        "fund_name": "Edelweiss Recently Listed IPO Fund",
+        "amc": "Edelweiss Asset Management Limited",
+        "weight": 0.26429,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_EDLU",
+        "fund_name": "Edelweiss Recently Listed IPO Fund",
+        "amc": "Edelweiss Asset Management Limited",
+        "weight": 0.26429,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_LTMU",
+        "fund_name": "HSBC Small Cap Fund",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.195,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_LTEF",
+        "fund_name": "HSBC Small Cap Fund-Reg(IDCW)",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.195,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_LTEB",
+        "fund_name": "HSBC Small Cap Fund(IDCW)",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.195,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_LTES",
+        "fund_name": "HSBC Small Cap Fund",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.195,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_LTEN",
+        "fund_name": "HSBC Small Cap Fund(IDCW-Reinv)",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.195,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_LTEI",
+        "fund_name": "HSBC Small Cap Fund-Reg(IDCW-Reinv)",
+        "amc": "HSBC Global Asset Management (India) Private Limited",
+        "weight": 0.195,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MOAF",
+        "fund_name": "Motilal Oswal Nifty Microcap 250 Index Fund",
+        "amc": "Motilal Oswal Asset Management Company Limited",
+        "weight": 0.11004,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MOAN",
+        "fund_name": "Motilal Oswal Nifty Microcap 250 Index Fund",
+        "amc": "Motilal Oswal Asset Management Company Limited",
+        "weight": 0.11004,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MOA1",
+        "fund_name": "Motilal Oswal BSE 1000 Index Fund",
+        "amc": "Motilal Oswal Asset Management Company Limited",
+        "weight": 0.00479,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MOL1",
+        "fund_name": "Motilal Oswal BSE 1000 Index Fund",
+        "amc": "Motilal Oswal Asset Management Company Limited",
+        "weight": 0.00479,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_GRWX",
+        "fund_name": "Groww Nifty Total Market Index Fund-Reg(IDCW)",
+        "amc": "Groww Asset Management Limited",
+        "weight": 0.00476,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_GROX",
+        "fund_name": "Groww Nifty Total Market Index Fund(IDCW)",
+        "amc": "Groww Asset Management Limited",
+        "weight": 0.00476,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_GRWK",
+        "fund_name": "Groww Nifty Total Market Index Fund-Reg(IDCW)",
+        "amc": "Groww Asset Management Limited",
+        "weight": 0.00476,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_GRWY",
+        "fund_name": "Groww Nifty Total Market Index Fund",
+        "amc": "Groww Asset Management Limited",
+        "weight": 0.00476,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_GRNW",
+        "fund_name": "Groww Nifty Total Market Index Fund",
+        "amc": "Groww Asset Management Limited",
+        "weight": 0.00476,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_GROK",
+        "fund_name": "Groww Nifty Total Market Index Fund(IDCW)",
+        "amc": "Groww Asset Management Limited",
+        "weight": 0.00476,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ANGL",
+        "fund_name": "Angel One Nifty Total Market Index Fund",
+        "amc": "Angel One Asset Management Company Ltd.",
+        "weight": 0.00475,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ANGE",
+        "fund_name": "Angel One Nifty Total Market Index Fund",
+        "amc": "Angel One Asset Management Company Ltd.",
+        "weight": 0.00475,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MINW",
+        "fund_name": "Mirae Asset Nifty Total Market Index Fund(IDCW)",
+        "amc": "Mirae Asset Investment Managers (India) Private Limited",
+        "weight": 0.0047,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MINX",
+        "fund_name": "Mirae Asset Nifty Total Market Index Fund",
+        "amc": "Mirae Asset Investment Managers (India) Private Limited",
+        "weight": 0.0047,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MIIM",
+        "fund_name": "Mirae Asset Nifty Total Market Index Fund-Reg(IDCW)",
+        "amc": "Mirae Asset Investment Managers (India) Private Limited",
+        "weight": 0.0047,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MIIK",
+        "fund_name": "Mirae Asset Nifty Total Market Index Fund-Reg(IDCW)",
+        "amc": "Mirae Asset Investment Managers (India) Private Limited",
+        "weight": 0.0047,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MIIY",
+        "fund_name": "Mirae Asset Nifty Total Market Index Fund",
+        "amc": "Mirae Asset Investment Managers (India) Private Limited",
+        "weight": 0.0047,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MINK",
+        "fund_name": "Mirae Asset Nifty Total Market Index Fund(IDCW)",
+        "amc": "Mirae Asset Investment Managers (India) Private Limited",
+        "weight": 0.0047,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BAMX",
+        "fund_name": "Bandhan Nifty Total Market Index Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.00465,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BAKX",
+        "fund_name": "Bandhan Nifty Total Market Index Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.00465,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ICCKU",
+        "fund_name": "ICICI Pru Banking & Fin Serv Fund",
+        "amc": "ICICI Prudential Asset Management Company Limited",
+        "weight": 0.0,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ICINK",
+        "fund_name": "ICICI Pru Banking & Fin Serv Fund",
+        "amc": "ICICI Prudential Asset Management Company Limited",
+        "weight": 0.0,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ICIVK",
+        "fund_name": "ICICI Pru Banking & Fin Serv Fund(IDCW)",
+        "amc": "ICICI Prudential Asset Management Company Limited",
+        "weight": 0.0,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ICKA",
+        "fund_name": "ICICI Pru Banking & Fin Serv Fund(IDCW-Payout)",
+        "amc": "ICICI Prudential Asset Management Company Limited",
+        "weight": 0.0,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ICKV",
+        "fund_name": "ICICI Pru Banking & Fin Serv Fund(IDCW-Payout)",
+        "amc": "ICICI Prudential Asset Management Company Limited",
+        "weight": 0.0,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ICVK",
+        "fund_name": "ICICI Pru Banking & Fin Serv Fund(IDCW)",
+        "amc": "ICICI Prudential Asset Management Company Limited",
+        "weight": 0.0,
+        "type": "Equity"
+      }
+    ]
+  }
+}

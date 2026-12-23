@@ -1,0 +1,52 @@
+{
+  "case_id": "SHILPAMED_04",
+  "task_resolution": "resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Exact next earnings date unavailable; commitment inventory is incomplete and disclosed as such.",
+    "Source identifiers are less precise than available news IDs/document IDs."
+  ],
+  "strengths": [
+    "Five specific management questions anchored to current revenue/margins, 41 crore segment mismatch, product conversion, capex, regulatory milestones and recall quantities.",
+    "Correctly separates observed launch/recall facts from unresolved financial effects and prospective commitments.",
+    "Zero WTT denominator not converted into a delivery rating; repeated recall not called a trend."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Initial playbook and earnings timeouts recovered; compute_trend with filter mode returned raw rows rather than a trend summary."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "WTT empty and presentation unavailable in discovery; answer appropriately scopes questions rather than claims completeness of commitments."
+    }
+  ],
+  "recommended_improvements": [
+    "Cite stable IDs and exact source locations.",
+    "Retrieve fuller commitment evidence and optional broker expectations when available to refine question priority."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 4,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 96.25,
+  "evidence_refs": [
+    "answers/SHILPAMED_04.json",
+    "calls/SHILPAMED_04/2026-09-10T103513632855+0000_b284ba_health_check.json",
+    "calls/SHILPAMED_04/2026-09-10T103541114422+0000_e05206_get_skill_playbook.json",
+    "calls/SHILPAMED_04/2026-09-10T103642229094+0000_ddf4e4_discover_data.json",
+    "calls/SHILPAMED_04/2026-09-10T103805470084+0000_dc7e1e_get_skill_playbook.json",
+    "calls/SHILPAMED_04/2026-09-10T103813978014+0000_8a1bf6_get_earnings_data.json",
+    "calls/SHILPAMED_04/2026-09-10T103914548770+0000_b06d8b_get_credibility_data.json",
+    "calls/SHILPAMED_04/2026-09-10T103917490905+0000_a60f14_search_across_sources.json",
+    "calls/SHILPAMED_04/2026-09-10T103924403580+0000_f3d425_get_news_data.json",
+    "calls/SHILPAMED_04/2026-09-10T103959577225+0000_a4fb26_get_earnings_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

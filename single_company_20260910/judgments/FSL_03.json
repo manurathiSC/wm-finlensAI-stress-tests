@@ -1,0 +1,54 @@
+{
+  "case_id": "FSL_03",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 95.0,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Replacement-deal recognized revenue, residual BPaaS cost and numerical offset bridge remain missing.",
+    "Returned May8 news on delayed UK/payer ramps and FY27 organic growth8-11% was not incorporated."
+  ],
+  "strengths": [
+    "Clear May-August commitment timeline with page/doc identifiers and unchanged guidance.",
+    "Distinguishes canceled program from retained client relationship, future growth impact from recognized revenue and bookings from delivery.",
+    "Correctly excludes stale sources and rejects automatic new trajectory label.",
+    "Correctly follows source-gated PPT/WTT skips under the deployed entity-tracker playbook."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Initial cross-source search timed out; retry provided current and stale mixed results."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Search produced no PPT or WTT source hits, which does not itself prove those sources unavailable."
+    }
+  ],
+  "evidence_refs": [
+    "answers/FSL_03.json",
+    "calls/FSL_03/2026-09-10T103021885798+0000_72972d_health_check.json",
+    "calls/FSL_03/2026-09-10T103023272761+0000_bc78a9_get_skill_playbook.json",
+    "calls/FSL_03/2026-09-10T103240071865+0000_d5f957_search_across_sources.json",
+    "calls/FSL_03/2026-09-10T104252251777+0000_32443d_search_across_sources.json",
+    "calls/FSL_03/2026-09-10T104807163528+0000_2950de_track_over_time.json"
+  ],
+  "recommended_improvements": [
+    "Include eligible May news once deduplicated; broader source recovery is a tool-coverage improvement rather than mandatory PPT/WTT workflow.",
+    "Quantify the replacement revenue bridge only if supporting disclosure exists."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read.",
+  "assessment_correction": {
+    "original_overall_score": 92.5,
+    "original_workflow_score": 2,
+    "reason": "Exact deployed entity-tracker trace explicitly gates PPT/WTT calls on sources_with_results. Their skip is compliant; initial penalty withdrawn. No answer changed."
+  }
+}

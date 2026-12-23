@@ -1,0 +1,171 @@
+{
+  "case_id": "BRAHMINFRA_01",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "BRAHMINFRA",
+    "since_date": "2026-03-10",
+    "content": [
+      "summary",
+      "themes_positive",
+      "themes_negative"
+    ]
+  },
+  "started_at": "2026-09-10T10:30:12.416524+00:00",
+  "elapsed_seconds": 4.312,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"BRAHMINFRA\",\n  \"period\": null,\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.3623,\n      \"index\": \"concall-summaries\",\n      \"quarter\": \"Q1\",\n      \"period\": \"Q1FY27\",\n      \"text\": \"Management framed the quarter as a strong start to FY27, with consolidated revenue rising 20.24% year over year and 17.95% sequentially to Rs. 110.79 crore, crossing Rs. 110 crore for the first time in more than a decade. Profitability outpaced the top line, as consolidated EBITDA reached Rs. 25.15 crore and earnings also improved across PBT, PAT and EPS, supported by better operating leverage and a rising contribution from real estate. Management emphasised that real estate is becoming a meaningful earnings engine alongside EPC, while robust execution in infrastructure continued to drive growth. Order inflows remained healthy at Rs. 429 crore in the quarter, taking the executable order book above Rs. 1,600 crore and improving visibility through railway, road, highway maintenance and O&M work, especially in the Northeast where the company sees a technical advantage. At the same time, management highlighted a more selective, higher-quality order book and said future bidding will prioritise ROCE, cash conversion and receivables rather than volume alone. Near term, it expects order inflows to be driven by railways, institutional buildings and flood and slope protection projects, while maintaining disciplined execution and cash recovery from legacy arbitration awards.\",\n      \"broadcast_date_ts\": 1787164200,\n      \"doc_type\": \"overall_summary\",\n      \"doc_id\": \"6a87c8948509acd76633dad6\",\n      \"ticker\": \"BRAHMINFRA\",\n      \"fy\": \"FY27\",\n      \"run_name\": \"BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6\",\n      \"broadcast_date\": \"2026-08-20\",\n      \"sid\": \"BRA\"\n    },\n    {\n      \"score\": 0.3403,\n      \"index\": \"concall-summaries\",\n      \"fy\": \"FY26\",\n      \"sid\": \"BRA\",\n      \"text\": \"Management framed FY26 as a landmark inflection point, driven by robust top\\u2011line growth and margin expansion\\u2014revenue reached INR365 crore (up 50% YoY) and the secured order book stands at INR1,600 crore, roughly 4.5x FY26 revenue, providing medium\\u2011term visibility. Executives emphasized scaling the platform while preserving profitability, prioritizing execution of the large order book, advancing a multi\\u2011thousand\\u2011crore bidding pipeline with tender outcomes expected in the next 30\\u201345 days, and growing annuity rental income via a phased mixed\\u2011use project targeting INR60 crore over time. They credited disciplined monsoon planning, geographic workflow shifts and improved resource deployment for operating\\u2011leverage and margin gains, while acknowledging tension between rapid order wins and delayed revenue recognition because many contracts remain in design/pre\\u2011construction. Management outlined a financing approach combining surety bonds, bank guarantees and joint ventures to support larger awards and working capital, said it is engaging lenders on promoter share pledge release expected within one to two years, and reiterated guidance of roughly 50% annual revenue growth over the next 2\\u20133 years, aiming to sustain that pace for five years.\",\n      \"doc_id\": \"6a2245141aa1f891eb08ecfc\",\n      \"run_name\": \"BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc\",\n      \"broadcast_date\": \"2026-06-04\",\n      \"broadcast_date_ts\": 1780511400,\n      \"ticker\": \"BRAHMINFRA\",\n      \"quarter\": \"Q4\",\n      \"period\": \"Q4FY26\",\n      \"doc_type\": \"overall_summary\"\n    }\n  ],\n  \"themes_positive\": [\n    {\n      \"score\": 0.3997,\n      \"index\": \"concall-themes\",\n      \"fy\": \"FY26\",\n      \"run_name\": \"BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc\",\n      \"doc_id\": \"6a2245141aa1f891eb08ecfc\",\n      \"doc_type\": \"pos_theme\",\n      \"sid\": \"BRA\",\n      \"sentiment_label\": \"positive\",\n      \"text\": \"Material FY26 Financial Outperformance and Operating Leverage: Brahmaputra Infrastructure delivered a materially stronger FY26 characterized by 50% year\\u2011on\\u2011year revenue growth to INR365 crore (from INR242 crore), EBITDA rising 71% to INR83.45 crore with margins expanding to 22.83% (from 20.03%), and PAT nearly doubling to INR59.61 crore with PAT margin expanding to 16.31% (from 12.34%). EPS increased to INR20.54 from INR10.30, reflecting pronounced per\\u2011share value creation. Management framed FY26 as an inflection point driven by scaled execution and operating leverage, and reported that consolidated results mirrored standalone improvement, underlining broad\\u2011based profitability gains rather than a one\\u2011off spike.\",\n      \"ticker\": \"BRAHMINFRA\",\n      \"quarter\": \"Q4\",\n      \"broadcast_date_ts\": 1780511400,\n      \"broadcast_date\": \"2026-06-04\",\n      \"theme_name\": \"Material FY26 Financial Outperformance and Operating Leverage\"\n    },\n    {\n      \"score\": 0.3553,\n      \"index\": \"concall-themes\",\n      \"doc_id\": \"6a2245141aa1f891eb08ecfc\",\n      \"sid\": \"BRA\",\n      \"run_name\": \"BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc\",\n      \"ticker\": \"BRAHMINFRA\",\n      \"fy\": \"FY26\",\n      \"theme_name\": \"Favourable Macro Tailwinds and Strategic Market Opportunity\",\n      \"sentiment_label\": \"positive\",\n      \"doc_type\": \"pos_theme\",\n      \"text\": \"Favourable Macro Tailwinds and Strategic Market Opportunity: Central Government infrastructure initiatives\\u2014PM Gati Shakti, Bharatmala, the Act East policy\\u2014combined with planned railway expansion, border connectivity projects, hydropower development and heightened focus on climate\\u2011resilient and flood\\u2011management infrastructure create a large, multi\\u2011year opportunity set across the Northeast. Management positions the company to be a primary beneficiary given its embedded regional experience, project diversity and niche credentials, and projects a multi\\u2011fold order\\u2011book expansion over a 5\\u201310 year horizon.\",\n      \"broadcast_date\": \"2026-06-04\",\n      \"broadcast_date_ts\": 1780511400,\n      \"quarter\": \"Q4\"\n    },\n    {\n      \"score\": 0.3466,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Favorable Infrastructure and Northeast Opportunity\",\n      \"broadcast_date\": \"2026-08-20\",\n      \"text\": \"Favorable Infrastructure and Northeast Opportunity: The company is well positioned to benefit from a constructive policy backdrop, as higher infrastructure spending, increased highway allocation, and government-led programs are creating a multi-year EPC opportunity set. Northeast India remains a strategic priority under initiatives such as PM Gati Shakti, Bharatmala, NESIDS, and SARDP-North Eastern, supporting demand across roads, railways, bridges, airports, and border infrastructure. With a long operating history and more than 100 completed projects worth over Rs. 5,000 crore, the company has a recognized local execution advantage in difficult terrain.\",\n      \"run_name\": \"BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6\",\n      \"doc_id\": \"6a87c8948509acd76633dad6\",\n      \"ticker\": \"BRAHMINFRA\",\n      \"fy\": \"FY27\",\n      \"broadcast_date_ts\": 1787164200,\n      \"sentiment_label\": \"positive\",\n      \"doc_type\": \"pos_theme\",\n      \"sid\": \"BRA\",\n      \"quarter\": \"Q1\"\n    },\n    {\n      \"score\": 0.2959,\n      \"index\": \"concall-themes\",\n      \"broadcast_date_ts\": 1787164200,\n      \"fy\": \"FY27\",\n      \"theme_name\": \"Strong Revenue and Profit Growth\",\n      \"sid\": \"BRA\",\n      \"text\": \"Strong Revenue and Profit Growth: The company delivered broad-based improvement in Q1 FY27, with consolidated revenue rising to Rs. 110.79 crore, up 20.24% year over year and 17.95% sequentially, while consolidated EBITDA increased to Rs. 25.15 crore. Profitability also improved, as consolidated PBT reached Rs. 20.11 crore and PAT rose to Rs. 16.48 crore, with EPS increasing to Rs. 5.68. Standalone performance was similarly healthy, with revenue, PAT, and margins all improving, showing that the core business remains profitable and is generating stronger earnings momentum.\",\n      \"broadcast_date\": \"2026-08-20\",\n      \"quarter\": \"Q1\",\n      \"doc_id\": \"6a87c8948509acd76633dad6\",\n      \"ticker\": \"BRAHMINFRA\",\n      \"doc_type\": \"pos_theme\",\n      \"sentiment_label\": \"positive\",\n      \"run_name\": \"BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6\"\n    },\n    {\n      \"score\": 0.2722,\n      \"index\": \"concall-themes\",\n      \"sentiment_label\": \"positive\",\n      \"doc_type\": \"pos_theme\",\n      \"broadcast_date_ts\": 1780511400,\n      \"run_name\": \"BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc\",\n      \"theme_name\": \"High\\u2011Margin, Recurring Real Estate Assets and Planned Portfolio Expansion\",\n      \"text\": \"High\\u2011Margin, Recurring Real Estate Assets and Planned Portfolio Expansion: The strategic real estate portfolio, led by City Center Mall in Guwahati (operational for over seven years), supplies stable, recurring rental cash flows and strong margin support; the real estate segment contributes roughly 10% of revenues and management cites margins near 85% for rental income, low incremental capex and healthy free cash flow characteristics. The mall has attracted more than 70 national and international brands as entrants to the Northeast market, and a new phased open\\u2011plaza retail project is planned for launch in the next four to five months with management expecting a material uplift in rental revenues thereafter, supporting a targeted multi\\u2011year ramp in annuity\\u2011like income.\",\n      \"doc_id\": \"6a2245141aa1f891eb08ecfc\",\n      \"sid\": \"BRA\",\n      \"ticker\": \"BRAHMINFRA\",\n      \"fy\": \"FY26\",\n      \"quarter\": \"Q4\",\n      \"broadcast_date\": \"2026-06-04\"\n    }\n  ],\n  \"themes_negative\": [\n    {\n      \"score\": 0.4869,\n      \"index\": \"concall-themes\",\n      \"fy\": \"FY26\",\n      \"broadcast_date\": \"2026-06-04\",\n      \"text\": \"Regional execution complexity and elevated execution risk: The company operates in Northeast India where terrain, weather cycles, river systems, logistics and local vendor ecosystems create materially higher execution complexity; management itself emphasizes that these region-specific factors require specialized on\\u2011the\\u2011ground knowledge. These inherent challenges increase the likelihood of schedule delays, cost overruns and logistical disruptions on active and future projects, raising operational execution risk beyond what would be typical in less demanding geographies.\",\n      \"broadcast_date_ts\": 1780511400,\n      \"run_name\": \"BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc\",\n      \"quarter\": \"Q4\",\n      \"sentiment_label\": \"negative\",\n      \"theme_name\": \"Regional execution complexity and elevated execution risk\",\n      \"sid\": \"BRA\",\n      \"doc_id\": \"6a2245141aa1f891eb08ecfc\",\n      \"ticker\": \"BRAHMINFRA\",\n      \"doc_type\": \"neg_theme\"\n    },\n    {\n      \"score\": 0.4115,\n      \"index\": \"concall-themes\",\n      \"doc_type\": \"neg_theme\",\n      \"doc_id\": \"6a2245141aa1f891eb08ecfc\",\n      \"quarter\": \"Q4\",\n      \"sentiment_label\": \"negative\",\n      \"broadcast_date\": \"2026-06-04\",\n      \"run_name\": \"BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc\",\n      \"sid\": \"BRA\",\n      \"text\": \"High promoter share pledge despite improving leverage \\u2014 governance and refinancing risk: An investor raised concern that promoter share pledge levels remain high even though reported debt metrics have materially improved and the debt\\u2011to\\u2011equity ratio has moved favorably. Persistently elevated pledge levels pose governance and financial risks, including investor confidence erosion and potential refinancing or margin\\u2011call vulnerability if share prices weaken, despite the company\\u2019s improving leverage profile.\",\n      \"theme_name\": \"High promoter share pledge despite improving leverage \\u2014 governance and refinancing risk\",\n      \"broadcast_date_ts\": 1780511400,\n      \"fy\": \"FY26\",\n      \"ticker\": \"BRAHMINFRA\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "BRAHMINFRA",
+    "period": null,
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.3623,
+        "index": "concall-summaries",
+        "quarter": "Q1",
+        "period": "Q1FY27",
+        "text": "Management framed the quarter as a strong start to FY27, with consolidated revenue rising 20.24% year over year and 17.95% sequentially to Rs. 110.79 crore, crossing Rs. 110 crore for the first time in more than a decade. Profitability outpaced the top line, as consolidated EBITDA reached Rs. 25.15 crore and earnings also improved across PBT, PAT and EPS, supported by better operating leverage and a rising contribution from real estate. Management emphasised that real estate is becoming a meaningful earnings engine alongside EPC, while robust execution in infrastructure continued to drive growth. Order inflows remained healthy at Rs. 429 crore in the quarter, taking the executable order book above Rs. 1,600 crore and improving visibility through railway, road, highway maintenance and O&M work, especially in the Northeast where the company sees a technical advantage. At the same time, management highlighted a more selective, higher-quality order book and said future bidding will prioritise ROCE, cash conversion and receivables rather than volume alone. Near term, it expects order inflows to be driven by railways, institutional buildings and flood and slope protection projects, while maintaining disciplined execution and cash recovery from legacy arbitration awards.",
+        "broadcast_date_ts": 1787164200,
+        "doc_type": "overall_summary",
+        "doc_id": "6a87c8948509acd76633dad6",
+        "ticker": "BRAHMINFRA",
+        "fy": "FY27",
+        "run_name": "BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6",
+        "broadcast_date": "2026-08-20",
+        "sid": "BRA"
+      },
+      {
+        "score": 0.3403,
+        "index": "concall-summaries",
+        "fy": "FY26",
+        "sid": "BRA",
+        "text": "Management framed FY26 as a landmark inflection point, driven by robust top‑line growth and margin expansion—revenue reached INR365 crore (up 50% YoY) and the secured order book stands at INR1,600 crore, roughly 4.5x FY26 revenue, providing medium‑term visibility. Executives emphasized scaling the platform while preserving profitability, prioritizing execution of the large order book, advancing a multi‑thousand‑crore bidding pipeline with tender outcomes expected in the next 30–45 days, and growing annuity rental income via a phased mixed‑use project targeting INR60 crore over time. They credited disciplined monsoon planning, geographic workflow shifts and improved resource deployment for operating‑leverage and margin gains, while acknowledging tension between rapid order wins and delayed revenue recognition because many contracts remain in design/pre‑construction. Management outlined a financing approach combining surety bonds, bank guarantees and joint ventures to support larger awards and working capital, said it is engaging lenders on promoter share pledge release expected within one to two years, and reiterated guidance of roughly 50% annual revenue growth over the next 2–3 years, aiming to sustain that pace for five years.",
+        "doc_id": "6a2245141aa1f891eb08ecfc",
+        "run_name": "BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc",
+        "broadcast_date": "2026-06-04",
+        "broadcast_date_ts": 1780511400,
+        "ticker": "BRAHMINFRA",
+        "quarter": "Q4",
+        "period": "Q4FY26",
+        "doc_type": "overall_summary"
+      }
+    ],
+    "themes_positive": [
+      {
+        "score": 0.3997,
+        "index": "concall-themes",
+        "fy": "FY26",
+        "run_name": "BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc",
+        "doc_id": "6a2245141aa1f891eb08ecfc",
+        "doc_type": "pos_theme",
+        "sid": "BRA",
+        "sentiment_label": "positive",
+        "text": "Material FY26 Financial Outperformance and Operating Leverage: Brahmaputra Infrastructure delivered a materially stronger FY26 characterized by 50% year‑on‑year revenue growth to INR365 crore (from INR242 crore), EBITDA rising 71% to INR83.45 crore with margins expanding to 22.83% (from 20.03%), and PAT nearly doubling to INR59.61 crore with PAT margin expanding to 16.31% (from 12.34%). EPS increased to INR20.54 from INR10.30, reflecting pronounced per‑share value creation. Management framed FY26 as an inflection point driven by scaled execution and operating leverage, and reported that consolidated results mirrored standalone improvement, underlining broad‑based profitability gains rather than a one‑off spike.",
+        "ticker": "BRAHMINFRA",
+        "quarter": "Q4",
+        "broadcast_date_ts": 1780511400,
+        "broadcast_date": "2026-06-04",
+        "theme_name": "Material FY26 Financial Outperformance and Operating Leverage"
+      },
+      {
+        "score": 0.3553,
+        "index": "concall-themes",
+        "doc_id": "6a2245141aa1f891eb08ecfc",
+        "sid": "BRA",
+        "run_name": "BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc",
+        "ticker": "BRAHMINFRA",
+        "fy": "FY26",
+        "theme_name": "Favourable Macro Tailwinds and Strategic Market Opportunity",
+        "sentiment_label": "positive",
+        "doc_type": "pos_theme",
+        "text": "Favourable Macro Tailwinds and Strategic Market Opportunity: Central Government infrastructure initiatives—PM Gati Shakti, Bharatmala, the Act East policy—combined with planned railway expansion, border connectivity projects, hydropower development and heightened focus on climate‑resilient and flood‑management infrastructure create a large, multi‑year opportunity set across the Northeast. Management positions the company to be a primary beneficiary given its embedded regional experience, project diversity and niche credentials, and projects a multi‑fold order‑book expansion over a 5–10 year horizon.",
+        "broadcast_date": "2026-06-04",
+        "broadcast_date_ts": 1780511400,
+        "quarter": "Q4"
+      },
+      {
+        "score": 0.3466,
+        "index": "concall-themes",
+        "theme_name": "Favorable Infrastructure and Northeast Opportunity",
+        "broadcast_date": "2026-08-20",
+        "text": "Favorable Infrastructure and Northeast Opportunity: The company is well positioned to benefit from a constructive policy backdrop, as higher infrastructure spending, increased highway allocation, and government-led programs are creating a multi-year EPC opportunity set. Northeast India remains a strategic priority under initiatives such as PM Gati Shakti, Bharatmala, NESIDS, and SARDP-North Eastern, supporting demand across roads, railways, bridges, airports, and border infrastructure. With a long operating history and more than 100 completed projects worth over Rs. 5,000 crore, the company has a recognized local execution advantage in difficult terrain.",
+        "run_name": "BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6",
+        "doc_id": "6a87c8948509acd76633dad6",
+        "ticker": "BRAHMINFRA",
+        "fy": "FY27",
+        "broadcast_date_ts": 1787164200,
+        "sentiment_label": "positive",
+        "doc_type": "pos_theme",
+        "sid": "BRA",
+        "quarter": "Q1"
+      },
+      {
+        "score": 0.2959,
+        "index": "concall-themes",
+        "broadcast_date_ts": 1787164200,
+        "fy": "FY27",
+        "theme_name": "Strong Revenue and Profit Growth",
+        "sid": "BRA",
+        "text": "Strong Revenue and Profit Growth: The company delivered broad-based improvement in Q1 FY27, with consolidated revenue rising to Rs. 110.79 crore, up 20.24% year over year and 17.95% sequentially, while consolidated EBITDA increased to Rs. 25.15 crore. Profitability also improved, as consolidated PBT reached Rs. 20.11 crore and PAT rose to Rs. 16.48 crore, with EPS increasing to Rs. 5.68. Standalone performance was similarly healthy, with revenue, PAT, and margins all improving, showing that the core business remains profitable and is generating stronger earnings momentum.",
+        "broadcast_date": "2026-08-20",
+        "quarter": "Q1",
+        "doc_id": "6a87c8948509acd76633dad6",
+        "ticker": "BRAHMINFRA",
+        "doc_type": "pos_theme",
+        "sentiment_label": "positive",
+        "run_name": "BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6"
+      },
+      {
+        "score": 0.2722,
+        "index": "concall-themes",
+        "sentiment_label": "positive",
+        "doc_type": "pos_theme",
+        "broadcast_date_ts": 1780511400,
+        "run_name": "BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc",
+        "theme_name": "High‑Margin, Recurring Real Estate Assets and Planned Portfolio Expansion",
+        "text": "High‑Margin, Recurring Real Estate Assets and Planned Portfolio Expansion: The strategic real estate portfolio, led by City Center Mall in Guwahati (operational for over seven years), supplies stable, recurring rental cash flows and strong margin support; the real estate segment contributes roughly 10% of revenues and management cites margins near 85% for rental income, low incremental capex and healthy free cash flow characteristics. The mall has attracted more than 70 national and international brands as entrants to the Northeast market, and a new phased open‑plaza retail project is planned for launch in the next four to five months with management expecting a material uplift in rental revenues thereafter, supporting a targeted multi‑year ramp in annuity‑like income.",
+        "doc_id": "6a2245141aa1f891eb08ecfc",
+        "sid": "BRA",
+        "ticker": "BRAHMINFRA",
+        "fy": "FY26",
+        "quarter": "Q4",
+        "broadcast_date": "2026-06-04"
+      }
+    ],
+    "themes_negative": [
+      {
+        "score": 0.4869,
+        "index": "concall-themes",
+        "fy": "FY26",
+        "broadcast_date": "2026-06-04",
+        "text": "Regional execution complexity and elevated execution risk: The company operates in Northeast India where terrain, weather cycles, river systems, logistics and local vendor ecosystems create materially higher execution complexity; management itself emphasizes that these region-specific factors require specialized on‑the‑ground knowledge. These inherent challenges increase the likelihood of schedule delays, cost overruns and logistical disruptions on active and future projects, raising operational execution risk beyond what would be typical in less demanding geographies.",
+        "broadcast_date_ts": 1780511400,
+        "run_name": "BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc",
+        "quarter": "Q4",
+        "sentiment_label": "negative",
+        "theme_name": "Regional execution complexity and elevated execution risk",
+        "sid": "BRA",
+        "doc_id": "6a2245141aa1f891eb08ecfc",
+        "ticker": "BRAHMINFRA",
+        "doc_type": "neg_theme"
+      },
+      {
+        "score": 0.4115,
+        "index": "concall-themes",
+        "doc_type": "neg_theme",
+        "doc_id": "6a2245141aa1f891eb08ecfc",
+        "quarter": "Q4",
+        "sentiment_label": "negative",
+        "broadcast_date": "2026-06-04",
+        "run_name": "BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc",
+        "sid": "BRA",
+        "text": "High promoter share pledge despite improving leverage — governance and refinancing risk: An investor raised concern that promoter share pledge levels remain high even though reported debt metrics have materially improved and the debt‑to‑equity ratio has moved favorably. Persistently elevated pledge levels pose governance and financial risks, including investor confidence erosion and potential refinancing or margin‑call vulnerability if share prices weaken, despite the company’s improving leverage profile.",
+        "theme_name": "High promoter share pledge despite improving leverage — governance and refinancing risk",
+        "broadcast_date_ts": 1780511400,
+        "fy": "FY26",
+        "ticker": "BRAHMINFRA"
+      }
+    ]
+  }
+}

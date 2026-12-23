@@ -1,0 +1,17 @@
+{
+  "case_id": "COROMANDEL_04",
+  "tool": "analyze_divergence",
+  "arguments": {
+    "ticker": "COROMANDEL",
+    "quarter": "Q1",
+    "fy": "FY27"
+  },
+  "started_at": "2026-09-10T11:04:33.779546+00:00",
+  "elapsed_seconds": 61.89,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

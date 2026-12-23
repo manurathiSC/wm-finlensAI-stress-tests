@@ -1,0 +1,9 @@
+{
+  "status": "awaiting_external_destination_approval",
+  "questions": 6,
+  "model_calls_started": 0,
+  "destination": "signed-in Claude Code / Claude.ai",
+  "sources": "company presentations, transcripts, broker reports and financial tool results",
+  "source_functions": "unmodified local candidate MCP; live S3/vector and read-only PostgreSQL",
+  "max_budget_usd_per_case": 3
+}

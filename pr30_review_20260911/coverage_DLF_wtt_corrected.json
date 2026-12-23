@@ -1,0 +1,54 @@
+{
+  "execution": "OK",
+  "result": {
+    "source": "concall",
+    "total": 2,
+    "results": [
+      {
+        "index": "concall-wtt",
+        "future_calls_used": "DLF_Q3FY26_697c28159b520bb09fa96032",
+        "content_tag": "Rental Income",
+        "doc_type": "wtt_action",
+        "doc_id": "690ac715a1b84dbeacd02b21",
+        "planned_action": "For Atrium Place, management will begin providing a one\u2011page operating performance report from the quarter ending March to give visibility on rental collections and leasing metrics, and expects rental income from the currently leased portion to begin in December with the three leased assets contributing by about April next year.",
+        "num_future_calls": "1",
+        "tags": "Quantified Forecasting, Timeline Softening, Partial Operational Disclosure",
+        "fy": "FY26",
+        "broadcast_date_ts": 1762194600,
+        "ticker": "DLF",
+        "deviation_assessment": "Quantitative evidence: parent chunks present numeric forecasts (annuity rising from ~Rs.6,400 crore to Rs.7,400\u20137,500 crore, with ~Rs.1,150 crore attributed to Atrium Place first three towers) and note that initial rent commencements began last quarter and that Tower 4 completion is delayed by ~45\u201360 days to July\u2013August/early September. Qualitative narrative: management language focuses on strong leasing momentum, tenant fit-outs progressing, sequencing and construction risk, and expectations that broader rent starts will pick up. Missing disclosure: none of the parent chunks mention the promised one\u2011page operating performance report or explicitly confirm rental income beginning in December or the three leased assets contributing by April; thus the updates provide forecasts and timing commentary but do not deliver verifiable proof of the original reporting commitment.",
+        "run_name": "DLF_Q2FY26_690ac715a1b84dbeacd02b21",
+        "broadcast_date": "2025-11-04",
+        "quarter": "Q2"
+      },
+      {
+        "index": "concall-wtt",
+        "broadcast_date": "2025-08-07",
+        "planned_action": "Free cash will be prioritized for growth investments or shareholder returns, with any excess parked to earn financial income while management seeks more efficient yield\u2011enhancement options; there is no strict cash threshold to trigger acquisitions, though opportunistic transactions will be considered only if aligned with a conservative risk appetite.",
+        "future_calls_used": "DLF_Q2FY26_690ac715a1b84dbeacd02b21, DLF_Q3FY26_697c28159b520bb09fa96032",
+        "num_future_calls": "2",
+        "doc_id": "68963d7a297ef6d8fba43875",
+        "quarter": "Q1",
+        "fy": "FY26",
+        "deviation_assessment": "Quantitative evidence is minimal \u2014 the updates note one parcel in Noida is under litigation and reference cash being released from RERA, but provide no dollar amounts, acquisition thresholds, dates, or measurable deployment milestones. Qualitative narrative reiterates a prioritization of shareholder returns and selective land replenishment (Noida, Mumbai, Delhi), an opportunistic stance on transactions, and engagement with authorities on infrastructure timing. Missing disclosure includes explicit cash amounts, defined triggers or thresholds for acquisitions, concrete yield\u2011enhancement options, specific timelines for cash deployment or transactions, and any completed transactions; as a result the updates do not provide verifiable progress toward the original commitment.",
+        "content_tag": "Capital Allocation",
+        "broadcast_date_ts": 1754505000,
+        "doc_type": "wtt_action",
+        "tags": "Selective Geographic Focus, Metric Free Update, Execution Constraints Noted",
+        "run_name": "DLF_Q1FY26_68963d7a297ef6d8fba43875",
+        "ticker": "DLF"
+      }
+    ]
+  },
+  "elapsed_seconds": 1.813,
+  "checked_at": "2026-09-11T05:13:56.496341+00:00",
+  "tool": "filter_vectors",
+  "arguments": {
+    "source": "concall",
+    "ticker": "DLF",
+    "fy": "FY26",
+    "doc_type": "wtt_action",
+    "top_k": 2
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

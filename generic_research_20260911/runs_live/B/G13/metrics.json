@@ -1,0 +1,28 @@
+{
+  "arm": "B",
+  "case": "G13",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 6,
+  "data_calls": 4,
+  "skills": [
+    "company-research"
+  ],
+  "broker_attempted": false,
+  "broker_reports_retrieved": 0,
+  "source_calls": 4,
+  "tool_errors": [],
+  "elapsed_seconds": 230.06,
+  "usage": [
+    {
+      "input_tokens": 542549,
+      "cached_input_tokens": 482944,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2868,
+      "reasoning_output_tokens": 76
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "64daebcbfe2a77d84628645da34784a695962c89ba3f093ca65f896edcacd0ab"
+}

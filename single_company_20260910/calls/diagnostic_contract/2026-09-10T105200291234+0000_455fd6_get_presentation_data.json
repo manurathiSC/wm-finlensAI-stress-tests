@@ -1,0 +1,16 @@
+{
+  "case_id": "diagnostic_contract",
+  "tool": "get_presentation_data",
+  "arguments": {
+    "ticker": "COROMANDEL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "top_k": 2
+  },
+  "started_at": "2026-09-10T10:52:00.291234+00:00",
+  "elapsed_seconds": 0.656,
+  "exit_code": 0,
+  "raw_response": "Error executing tool get_presentation_data: 1 validation error for get_presentation_dataArguments\nquery\n  Field required [type=missing, input_value={'ticker': 'COROMANDEL', ...fy': 'FY27', 'top_k': 2}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": "Error executing tool get_presentation_data: 1 validation error for get_presentation_dataArguments\nquery\n  Field required [type=missing, input_value={'ticker': 'COROMANDEL', ...fy': 'FY27', 'top_k': 2}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\n"
+}

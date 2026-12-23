@@ -1,0 +1,54 @@
+{
+  "case_id": "BRAHMINFRA_04",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "BRAHMINFRA",
+    "since_date": "2026-03-10",
+    "content": [
+      "summary"
+    ],
+    "top_k": 5
+  },
+  "started_at": "2026-09-10T10:37:06.763915+00:00",
+  "elapsed_seconds": 32.141,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"BRAHMINFRA\",\n  \"period\": null,\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.3623,\n      \"index\": \"concall-summaries\",\n      \"doc_id\": \"6a87c8948509acd76633dad6\",\n      \"period\": \"Q1FY27\",\n      \"broadcast_date\": \"2026-08-20\",\n      \"broadcast_date_ts\": 1787164200,\n      \"doc_type\": \"overall_summary\",\n      \"ticker\": \"BRAHMINFRA\",\n      \"sid\": \"BRA\",\n      \"quarter\": \"Q1\",\n      \"run_name\": \"BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6\",\n      \"fy\": \"FY27\",\n      \"text\": \"Management framed the quarter as a strong start to FY27, with consolidated revenue rising 20.24% year over year and 17.95% sequentially to Rs. 110.79 crore, crossing Rs. 110 crore for the first time in more than a decade. Profitability outpaced the top line, as consolidated EBITDA reached Rs. 25.15 crore and earnings also improved across PBT, PAT and EPS, supported by better operating leverage and a rising contribution from real estate. Management emphasised that real estate is becoming a meaningful earnings engine alongside EPC, while robust execution in infrastructure continued to drive growth. Order inflows remained healthy at Rs. 429 crore in the quarter, taking the executable order book above Rs. 1,600 crore and improving visibility through railway, road, highway maintenance and O&M work, especially in the Northeast where the company sees a technical advantage. At the same time, management highlighted a more selective, higher-quality order book and said future bidding will prioritise ROCE, cash conversion and receivables rather than volume alone. Near term, it expects order inflows to be driven by railways, institutional buildings and flood and slope protection projects, while maintaining disciplined execution and cash recovery from legacy arbitration awards.\"\n    },\n    {\n      \"score\": 0.3403,\n      \"index\": \"concall-summaries\",\n      \"quarter\": \"Q4\",\n      \"broadcast_date\": \"2026-06-04\",\n      \"fy\": \"FY26\",\n      \"ticker\": \"BRAHMINFRA\",\n      \"doc_type\": \"overall_summary\",\n      \"run_name\": \"BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc\",\n      \"doc_id\": \"6a2245141aa1f891eb08ecfc\",\n      \"period\": \"Q4FY26\",\n      \"sid\": \"BRA\",\n      \"broadcast_date_ts\": 1780511400,\n      \"text\": \"Management framed FY26 as a landmark inflection point, driven by robust top\\u2011line growth and margin expansion\\u2014revenue reached INR365 crore (up 50% YoY) and the secured order book stands at INR1,600 crore, roughly 4.5x FY26 revenue, providing medium\\u2011term visibility. Executives emphasized scaling the platform while preserving profitability, prioritizing execution of the large order book, advancing a multi\\u2011thousand\\u2011crore bidding pipeline with tender outcomes expected in the next 30\\u201345 days, and growing annuity rental income via a phased mixed\\u2011use project targeting INR60 crore over time. They credited disciplined monsoon planning, geographic workflow shifts and improved resource deployment for operating\\u2011leverage and margin gains, while acknowledging tension between rapid order wins and delayed revenue recognition because many contracts remain in design/pre\\u2011construction. Management outlined a financing approach combining surety bonds, bank guarantees and joint ventures to support larger awards and working capital, said it is engaging lenders on promoter share pledge release expected within one to two years, and reiterated guidance of roughly 50% annual revenue growth over the next 2\\u20133 years, aiming to sustain that pace for five years.\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "BRAHMINFRA",
+    "period": null,
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.3623,
+        "index": "concall-summaries",
+        "doc_id": "6a87c8948509acd76633dad6",
+        "period": "Q1FY27",
+        "broadcast_date": "2026-08-20",
+        "broadcast_date_ts": 1787164200,
+        "doc_type": "overall_summary",
+        "ticker": "BRAHMINFRA",
+        "sid": "BRA",
+        "quarter": "Q1",
+        "run_name": "BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6",
+        "fy": "FY27",
+        "text": "Management framed the quarter as a strong start to FY27, with consolidated revenue rising 20.24% year over year and 17.95% sequentially to Rs. 110.79 crore, crossing Rs. 110 crore for the first time in more than a decade. Profitability outpaced the top line, as consolidated EBITDA reached Rs. 25.15 crore and earnings also improved across PBT, PAT and EPS, supported by better operating leverage and a rising contribution from real estate. Management emphasised that real estate is becoming a meaningful earnings engine alongside EPC, while robust execution in infrastructure continued to drive growth. Order inflows remained healthy at Rs. 429 crore in the quarter, taking the executable order book above Rs. 1,600 crore and improving visibility through railway, road, highway maintenance and O&M work, especially in the Northeast where the company sees a technical advantage. At the same time, management highlighted a more selective, higher-quality order book and said future bidding will prioritise ROCE, cash conversion and receivables rather than volume alone. Near term, it expects order inflows to be driven by railways, institutional buildings and flood and slope protection projects, while maintaining disciplined execution and cash recovery from legacy arbitration awards."
+      },
+      {
+        "score": 0.3403,
+        "index": "concall-summaries",
+        "quarter": "Q4",
+        "broadcast_date": "2026-06-04",
+        "fy": "FY26",
+        "ticker": "BRAHMINFRA",
+        "doc_type": "overall_summary",
+        "run_name": "BRAHMINFRA_Q4FY26_6a2245141aa1f891eb08ecfc",
+        "doc_id": "6a2245141aa1f891eb08ecfc",
+        "period": "Q4FY26",
+        "sid": "BRA",
+        "broadcast_date_ts": 1780511400,
+        "text": "Management framed FY26 as a landmark inflection point, driven by robust top‑line growth and margin expansion—revenue reached INR365 crore (up 50% YoY) and the secured order book stands at INR1,600 crore, roughly 4.5x FY26 revenue, providing medium‑term visibility. Executives emphasized scaling the platform while preserving profitability, prioritizing execution of the large order book, advancing a multi‑thousand‑crore bidding pipeline with tender outcomes expected in the next 30–45 days, and growing annuity rental income via a phased mixed‑use project targeting INR60 crore over time. They credited disciplined monsoon planning, geographic workflow shifts and improved resource deployment for operating‑leverage and margin gains, while acknowledging tension between rapid order wins and delayed revenue recognition because many contracts remain in design/pre‑construction. Management outlined a financing approach combining surety bonds, bank guarantees and joint ventures to support larger awards and working capital, said it is engaging lenders on promoter share pledge release expected within one to two years, and reiterated guidance of roughly 50% annual revenue growth over the next 2–3 years, aiming to sustain that pace for five years."
+      }
+    ]
+  }
+}

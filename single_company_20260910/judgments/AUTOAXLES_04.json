@@ -1,0 +1,45 @@
+{
+  "case_id": "AUTOAXLES_04",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 4,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 96.25,
+  "task_resolution": "resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Capacity risk has weaker current-quarter milestone evidence, explicitly disclosed."
+  ],
+  "strengths": [
+    "Three prioritized mechanisms, management mitigations and measurable analyst-defined warning indicators.",
+    "Correctly separates protected commodities from unrecovered conversion costs and capacity availability from incremental product earnings.",
+    "Compliant news skip because persistence threshold not met; limits systemic claims to in-window evidence."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Risk theme forecast direction contradicts its own numbers; respondent corrects it."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Only two-quarter management history; analyst facet empty, no WTT/PPT in search."
+    }
+  ],
+  "evidence_refs": [
+    "answers/AUTOAXLES_04.json",
+    "calls/AUTOAXLES_04/2026-09-10T105346849236+0000_f65bf1_health_check.json",
+    "calls/AUTOAXLES_04/2026-09-10T105347906163+0000_203ebe_get_skill_playbook.json",
+    "calls/AUTOAXLES_04/2026-09-10T105354776283+0000_807358_get_earnings_data.json",
+    "calls/AUTOAXLES_04/2026-09-10T105440355230+0000_6ea444_search_across_sources.json"
+  ],
+  "recommended_improvements": [
+    "Add exact doc IDs and clean quote delimiters; recover latest project update to strengthen risk3 evidence."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

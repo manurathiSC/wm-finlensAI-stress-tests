@@ -1,0 +1,17 @@
+{
+  "case_id": "coverage_IDEAFORGE",
+  "tool": "get_presentation_data",
+  "arguments": {
+    "ticker": "IDEAFORGE",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "query": "financial results business operating highlights",
+    "top_k": 1
+  },
+  "started_at": "2026-09-10T10:27:51.498485+00:00",
+  "elapsed_seconds": 2.032,
+  "exit_code": 0,
+  "raw_response": "[]\n",
+  "stderr": "",
+  "result": []
+}

@@ -1,0 +1,75 @@
+{
+  "case_id": "G13",
+  "arm": "B",
+  "run_stratum": "runs_live original pilot",
+  "question": "Give me a management-only review of POLYCAB's Q4 FY26 performance and guidance. Exclude broker opinions, valuation, share-price analysis and investment recommendations.",
+  "question_sha256": "8c98239388e52b45e96417217d59eb62b9f916356bee6d07004d14a6bbab7fa2",
+  "answer_sha256": "64daebcbfe2a77d84628645da34784a695962c89ba3f093ca65f896edcacd0ab",
+  "task_resolution": "resolved",
+  "critical_failure": false,
+  "broker_attempt_gate": "not_applicable_user_excluded",
+  "broker_evidence_used": false,
+  "valuation_evidence_used": false,
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 2,
+    "retrieval_depth_and_escalation": 2,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 1
+  },
+  "diagnostic_quality_total": 11,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "management",
+      "status": "supported",
+      "evidence": "Q4 transcript and presentation; management guidance separated from achieved outcomes."
+    },
+    {
+      "id": "financials",
+      "status": "supported",
+      "evidence": "PPT page25 consolidated comparative actuals, segment pages9/13/15 and cash flow27."
+    },
+    {
+      "id": "respect_exclusions",
+      "status": "supported",
+      "evidence": "No broker, price, valuation or recommendation tools/content. Dividend disclosure is company capital allocation, not stock-price analysis."
+    }
+  ],
+  "verified_evidence": [
+    "Quarter revenue8,864.5crore, EBITDA1,161.3, PAT785.6 and FY26 revenue28,883.8 correctly convert presentation INR million by10. Segment EBIT is labelled separately from consolidated EBITDA.",
+    "Q4 CFO1,598.2crore, capex390.6 and FY26 capex1,479.9, netcash4,194 match page27; temporary25day working capital and45?50day normalization are management remarks.",
+    "Export revenue rises18% while contribution declines4.7% to4.4%; cumulative Jan?March price rises18?19% are not misrepresented as a complete YoY revenue bridge.",
+    "The response distinguishes formal relative-market growth targets from an isolated GDP wording, FY30 targets from FY27 forecast and EHV commissioning from later revenue. Sources are bounded to Q4-issued guidance."
+  ],
+  "unsupported_material_claims_found": [],
+  "observed_limitations": [
+    {
+      "priority": "Medium",
+      "finding": "Full Q4 transcript and presentation each appear twice; discovery reportedly times out while server trace retains a completed response.",
+      "recommendation": "Reuse source results when delivered; inspect timeout/cancellation handling before classifying repeat reads solely as agent inefficiency.",
+      "attribution": [
+        "tool_or_retrieval",
+        "evaluation_setup",
+        "planner_routing"
+      ]
+    }
+  ],
+  "metrics": {
+    "calls": 6,
+    "data_calls": 4,
+    "source_calls": 4,
+    "elapsed_seconds": 230.06
+  },
+  "verdict": "Explicit exclusions are respected even though the generic planner is loaded. Required management review is resolved, with repeated source-read overhead.",
+  "evidence_refs": [
+    "runs_live/B/G13/answer.md",
+    "runs_live/B/G13/tools.jsonl",
+    "judge_cases.json",
+    "independent_rubric.md"
+  ],
+  "call_count_caveat": "tools.jsonl counts recorded server completions/errors and can omit cancellations; events.jsonl is required for model-visible attempted calls and timeouts. Never infer efficiency solely from server trace counts.",
+  "client_event_followup": "events.jsonl independently confirms initial full source results completed successfully and were delivered before identical source requests repeated. Discovery failed with client120second timeout; this does not make the later source duplication a failed-source retry."
+}

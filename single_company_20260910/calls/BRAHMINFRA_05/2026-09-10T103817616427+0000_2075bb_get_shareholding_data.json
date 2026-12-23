@@ -1,0 +1,17 @@
+{
+  "case_id": "BRAHMINFRA_05",
+  "tool": "get_shareholding_data",
+  "arguments": {
+    "tickers": [
+      "BRAHMINFRA"
+    ]
+  },
+  "started_at": "2026-09-10T10:38:17.616427+00:00",
+  "elapsed_seconds": 0.625,
+  "exit_code": 0,
+  "raw_response": "{\"error\": \"(psycopg2.errors.UndefinedTable) relation \\\"rebal_data_dump_merged\\\" does not exist\\nLINE 1: SELECT MAX(date) FROM rebal_data_dump_merged\\n                              ^\\n\\n[SQL: SELECT MAX(date) FROM rebal_data_dump_merged]\\n(Background on this error at: https://sqlalche.me/e/20/f405)\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "(psycopg2.errors.UndefinedTable) relation \"rebal_data_dump_merged\" does not exist\nLINE 1: SELECT MAX(date) FROM rebal_data_dump_merged\n                              ^\n\n[SQL: SELECT MAX(date) FROM rebal_data_dump_merged]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+  }
+}

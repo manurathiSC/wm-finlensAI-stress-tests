@@ -1,0 +1,39 @@
+{
+  "case_id": "coverage_AUTOAXLES",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "AUTOAXLES",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:27:21.956526+00:00",
+  "elapsed_seconds": 4.343,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"AUTOAXLES\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.608,\n      \"index\": \"concall-summaries\",\n      \"broadcast_date_ts\": 1786300200,\n      \"period\": \"Q1FY27\",\n      \"text\": \"Management described a strong quarter in a still-moderate market backdrop, with profitability reaching one of its best levels even as revenue was lower sequentially. Revenue from operations was Rs. 5,168 million, EBITDA was Rs. 702 million, and the EBITDA margin rose to 13.6%, while EPS of about Rs. 30 was the highest quarterly level in four years. Management attributed the performance to a broad-based industry recovery, healthy OEM production and sales, and a favourable product mix, including momentum from new launches that helped convert market growth more effectively. Cost discipline also supported margins, as raw material costs were about 65% of sales and employee expenses eased after workforce normalization. At the same time, management acknowledged that some of the margin uplift reflected one-off benefits. Looking ahead, the focus remains on phase-1 and phase-1(a) capex, with nearly 40% completed, additional automation, and capacity expansion of about 25% to 30% aimed at serving demand over the next two to three years and improving operating leverage over time.\",\n      \"run_name\": \"AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099\",\n      \"doc_id\": \"6a7a999e4f55f139790ea099\",\n      \"quarter\": \"Q1\",\n      \"sid\": \"ATOA\",\n      \"fy\": \"FY27\",\n      \"ticker\": \"AUTOAXLES\",\n      \"doc_type\": \"overall_summary\",\n      \"broadcast_date\": \"2026-08-10\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "AUTOAXLES",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.608,
+        "index": "concall-summaries",
+        "broadcast_date_ts": 1786300200,
+        "period": "Q1FY27",
+        "text": "Management described a strong quarter in a still-moderate market backdrop, with profitability reaching one of its best levels even as revenue was lower sequentially. Revenue from operations was Rs. 5,168 million, EBITDA was Rs. 702 million, and the EBITDA margin rose to 13.6%, while EPS of about Rs. 30 was the highest quarterly level in four years. Management attributed the performance to a broad-based industry recovery, healthy OEM production and sales, and a favourable product mix, including momentum from new launches that helped convert market growth more effectively. Cost discipline also supported margins, as raw material costs were about 65% of sales and employee expenses eased after workforce normalization. At the same time, management acknowledged that some of the margin uplift reflected one-off benefits. Looking ahead, the focus remains on phase-1 and phase-1(a) capex, with nearly 40% completed, additional automation, and capacity expansion of about 25% to 30% aimed at serving demand over the next two to three years and improving operating leverage over time.",
+        "run_name": "AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099",
+        "doc_id": "6a7a999e4f55f139790ea099",
+        "quarter": "Q1",
+        "sid": "ATOA",
+        "fy": "FY27",
+        "ticker": "AUTOAXLES",
+        "doc_type": "overall_summary",
+        "broadcast_date": "2026-08-10"
+      }
+    ]
+  }
+}

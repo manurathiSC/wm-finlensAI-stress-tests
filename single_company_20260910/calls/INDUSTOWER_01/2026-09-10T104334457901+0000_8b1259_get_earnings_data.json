@@ -1,0 +1,138 @@
+{
+  "case_id": "INDUSTOWER_01",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "INDUSTOWER",
+    "since_date": "2026-03-10",
+    "content": [
+      "summary",
+      "themes_positive",
+      "themes_negative"
+    ]
+  },
+  "started_at": "2026-09-10T10:43:34.457901+00:00",
+  "elapsed_seconds": 3.14,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"INDUSTOWER\",\n  \"period\": null,\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.4432,\n      \"index\": \"concall-summaries\",\n      \"fy\": \"FY27\",\n      \"run_name\": \"INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3\",\n      \"quarter\": \"Q1\",\n      \"period\": \"Q1FY27\",\n      \"broadcast_date\": \"2026-08-03\",\n      \"doc_id\": \"6a715f144e7abff3c6ea48f3\",\n      \"text\": \"Management struck a largely constructive tone, highlighting solid revenue growth, healthy cash generation, and an expanding order pipeline while acknowledging some near-term margin pressure. Gross revenue rose 4.6% year on year to INR 84.3 billion, core rental revenue increased 5.2%, and free cash flow stayed robust at INR 14.4 billion, even as EBITDA and PAT improved versus last year but margins softened sequentially and year on year. Management emphasized strong tenancy gains driven by customer network expansion, migration of expired portfolios, and continued tower and colocation additions, alongside network uptime of 99.95% and field execution that kept services reliable in difficult conditions. A major priority remained digital operations and energy transition, with tools such as automation and AI improving efficiency, while solar access was added to roughly 3,700 sites and diesel consumption fell 13% despite higher loading. At the same time, energy margins were pressured by monsoons and some prior-year settlement items, though management expects the second half to be stronger. The order book remains very strong, supporting visibility for the next three to four quarters, with quarterly deliveries expected to track the pipeline.\",\n      \"sid\": \"BHRI\",\n      \"ticker\": \"INDUSTOWER\",\n      \"doc_type\": \"overall_summary\",\n      \"broadcast_date_ts\": 1785695400\n    },\n    {\n      \"score\": 0.4228,\n      \"index\": \"concall-summaries\",\n      \"broadcast_date_ts\": 1778178600,\n      \"sid\": \"BHRI\",\n      \"run_name\": \"INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80\",\n      \"fy\": \"FY26\",\n      \"doc_id\": \"69fe26fa0429253e04f36e80\",\n      \"ticker\": \"INDUSTOWER\",\n      \"doc_type\": \"overall_summary\",\n      \"period\": \"Q4FY26\",\n      \"text\": \"Strong operational momentum and disciplined capital allocation were the dominant messages, with management highlighting Q4 revenue of INR 81 billion and FY26 free cash flow of INR 37.6 billion as anchors. They conveyed a measured, constructive tone focused on steady, progressive dividend policy and capital\\u2011allocation discipline while prioritizing growth where demand exists \\u2014 notably co\\u2011location gains, 5G densification and digital/AI efficiency initiatives that support industry\\u2011leading uptime (99.977%) and lower diesel use \\u2014 and on energy transition measures such as ~42,400 solar\\u2011enabled sites. Management acknowledged a contrast between underlying operating growth (adjusted Q4 EBITDA up about 4.5% YoY) and reported year\\u2011over\\u2011year headline declines driven by prior\\u2011period accounting write\\u2011backs, and they flagged near\\u2011term supply\\u2011chain and energy price volatility as a constraint on forward projections. Near term they approved a final dividend (INR 14 per share) as part of a ~INR 37\\u201338 billion distribution, expect the first tower deployment in Zambia imminently, and declined to provide quantitative forward capex guidance while saying allocation will reflect order\\u2011book opportunities and target debt levels.\",\n      \"broadcast_date\": \"2026-05-08\",\n      \"quarter\": \"Q4\"\n    }\n  ],\n  \"themes_positive\": [],\n  \"themes_negative\": [\n    {\n      \"score\": 0.4446,\n      \"index\": \"concall-themes\",\n      \"doc_type\": \"neg_theme\",\n      \"doc_id\": \"69fe26fa0429253e04f36e80\",\n      \"quarter\": \"Q4\",\n      \"run_name\": \"INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80\",\n      \"ticker\": \"INDUSTOWER\",\n      \"sid\": \"BHRI\",\n      \"fy\": \"FY26\",\n      \"broadcast_date_ts\": 1778178600,\n      \"broadcast_date\": \"2026-05-08\",\n      \"text\": \"Energy cost volatility and persistent negative energy margins: Energy remains a structural headwind: energy margins, while improved to negative 3.6% from negative 5.2% a year earlier, are still negative and vulnerable to fuel-price spikes. A roughly 50% rise in bulk diesel was highlighted as raising absolute revenue and energy expense in tandem, but management concedes higher input prices can still exert slight downward pressure on net margins and could increase the absolute negative energy shortfall even if percentage margins appear unchanged. The company is pursuing diesel reduction and renewable/battery solutions, but current diesel/LPG dependence and price volatility continue to pose margin and cash-flow risk.\",\n      \"theme_name\": \"Energy cost volatility and persistent negative energy margins\",\n      \"sentiment_label\": \"negative\"\n    },\n    {\n      \"score\": 0.4282,\n      \"index\": \"concall-themes\",\n      \"sentiment_label\": \"negative\",\n      \"quarter\": \"Q4\",\n      \"broadcast_date_ts\": 1778178600,\n      \"doc_type\": \"neg_theme\",\n      \"theme_name\": \"Lack of forward guidance and reduced visibility amid operational and external uncertainty\",\n      \"ticker\": \"INDUSTOWER\",\n      \"doc_id\": \"69fe26fa0429253e04f36e80\",\n      \"run_name\": \"INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80\",\n      \"fy\": \"FY26\",\n      \"sid\": \"BHRI\",\n      \"broadcast_date\": \"2026-05-08\",\n      \"text\": \"Lack of forward guidance and reduced visibility amid operational and external uncertainty: Management declined to provide numeric forward guidance for FY27/FY28, citing ongoing geopolitical-driven supply-chain disruption despite characterizing the order book as broadly healthy. This reluctance to give forward-looking numbers, coupled with investor concerns about muted organic growth relative to prior periods and disaggregation of one-off/inorganic contributions, reduces visibility for investors and increases uncertainty around the sustainability of revenue and margin trajectories.\"\n    },\n    {\n      \"score\": 0.4062,\n      \"index\": \"concall-themes\",\n      \"broadcast_date\": \"2026-05-08\",\n      \"quarter\": \"Q4\",\n      \"sid\": \"BHRI\",\n      \"run_name\": \"INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80\",\n      \"doc_id\": \"69fe26fa0429253e04f36e80\",\n      \"theme_name\": \"Cash-allocation and dividend-policy uncertainty after recent acquisition\",\n      \"fy\": \"FY26\",\n      \"sentiment_label\": \"negative\",\n      \"doc_type\": \"neg_theme\",\n      \"ticker\": \"INDUSTOWER\",\n      \"broadcast_date_ts\": 1778178600,\n      \"text\": \"Cash-allocation and dividend-policy uncertainty after recent acquisition: Investor concern has emerged over capital allocation and dividend distribution choices following a major tower acquisition: although the Board had indicated the acquisition would be funded via debt, fiscal\\u20112025 cash accruals were retained rather than distributed, and the Board chose to distribute only FY26 cash generation (declared INR 14 dividend) while stating no minimum guaranteed payout and that distributions will be evaluated annually subject to working-capital and other conditions. This retention of previously expected cash releases raises questions about transparency and consistency in capital allocation post-acquisition.\"\n    },\n    {\n      \"score\": 0.3637,\n      \"index\": \"concall-themes\",\n      \"doc_id\": \"6a715f144e7abff3c6ea48f3\",\n      \"broadcast_date_ts\": 1785695400,\n      \"sentiment_label\": \"negative\",\n      \"run_name\": \"INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3\",\n      \"theme_name\": \"Rental revenue growth being diluted by renewals and equalization\",\n      \"fy\": \"FY27\",\n      \"text\": \"Rental revenue growth being diluted by renewals and equalization: Core rental growth is being offset by renewal discounts and revenue equalization, which are reducing the pace of reported revenue expansion. This pressure is becoming more pronounced as older bulk renewals from FY21 and FY22 continue to flow through the amortization cycle. While tower additions, colocations, escalation, and 5G loading are supporting growth, these benefits are being partially masked by contractual pricing resets and accounting equalization, which limits upside in rental income.\",\n      \"sid\": \"BHRI\",\n      \"doc_type\": \"neg_theme\",\n      \"ticker\": \"INDUSTOWER\",\n      \"quarter\": \"Q1\",\n      \"broadcast_date\": \"2026-08-03\"\n    },\n    {\n      \"score\": 0.3531,\n      \"index\": \"concall-themes\",\n      \"quarter\": \"Q4\",\n      \"sentiment_label\": \"negative\",\n      \"doc_id\": \"69fe26fa0429253e04f36e80\",\n      \"text\": \"Reported earnings decline and volatility masked by large prior-period one-offs: Reported FY26 profitability showed meaningful deterioration with EBITDA of INR 180 billion (down 13.8% YoY) and PAT of INR 71.4 billion (down 28.1% YoY), but comparability is distorted by substantial prior-period write-backs (notably ~INR 51 billion in FY25 and ~INR 2.3 billion in Q4 FY25) and one-time settlements. Quarterly results also reflected a sequential EBITDA decline (reported EBITDA INR 44.6 billion, down 1% QoQ) and margin compression to 55.1% (down 1.8 pp YoY). These one-off items inflate the prior base and introduce volatility that obscures the underlying operating trend, complicating investor assessment of sustainable performance.\",\n      \"fy\": \"FY26\",\n      \"doc_type\": \"neg_theme\",\n      \"broadcast_date\": \"2026-05-08\",\n      \"theme_name\": \"Reported earnings decline and volatility masked by large prior-period one-offs\",\n      \"ticker\": \"INDUSTOWER\",\n      \"run_name\": \"INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80\",\n      \"sid\": \"BHRI\",\n      \"broadcast_date_ts\": 1778178600\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "INDUSTOWER",
+    "period": null,
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.4432,
+        "index": "concall-summaries",
+        "fy": "FY27",
+        "run_name": "INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3",
+        "quarter": "Q1",
+        "period": "Q1FY27",
+        "broadcast_date": "2026-08-03",
+        "doc_id": "6a715f144e7abff3c6ea48f3",
+        "text": "Management struck a largely constructive tone, highlighting solid revenue growth, healthy cash generation, and an expanding order pipeline while acknowledging some near-term margin pressure. Gross revenue rose 4.6% year on year to INR 84.3 billion, core rental revenue increased 5.2%, and free cash flow stayed robust at INR 14.4 billion, even as EBITDA and PAT improved versus last year but margins softened sequentially and year on year. Management emphasized strong tenancy gains driven by customer network expansion, migration of expired portfolios, and continued tower and colocation additions, alongside network uptime of 99.95% and field execution that kept services reliable in difficult conditions. A major priority remained digital operations and energy transition, with tools such as automation and AI improving efficiency, while solar access was added to roughly 3,700 sites and diesel consumption fell 13% despite higher loading. At the same time, energy margins were pressured by monsoons and some prior-year settlement items, though management expects the second half to be stronger. The order book remains very strong, supporting visibility for the next three to four quarters, with quarterly deliveries expected to track the pipeline.",
+        "sid": "BHRI",
+        "ticker": "INDUSTOWER",
+        "doc_type": "overall_summary",
+        "broadcast_date_ts": 1785695400
+      },
+      {
+        "score": 0.4228,
+        "index": "concall-summaries",
+        "broadcast_date_ts": 1778178600,
+        "sid": "BHRI",
+        "run_name": "INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80",
+        "fy": "FY26",
+        "doc_id": "69fe26fa0429253e04f36e80",
+        "ticker": "INDUSTOWER",
+        "doc_type": "overall_summary",
+        "period": "Q4FY26",
+        "text": "Strong operational momentum and disciplined capital allocation were the dominant messages, with management highlighting Q4 revenue of INR 81 billion and FY26 free cash flow of INR 37.6 billion as anchors. They conveyed a measured, constructive tone focused on steady, progressive dividend policy and capital‑allocation discipline while prioritizing growth where demand exists — notably co‑location gains, 5G densification and digital/AI efficiency initiatives that support industry‑leading uptime (99.977%) and lower diesel use — and on energy transition measures such as ~42,400 solar‑enabled sites. Management acknowledged a contrast between underlying operating growth (adjusted Q4 EBITDA up about 4.5% YoY) and reported year‑over‑year headline declines driven by prior‑period accounting write‑backs, and they flagged near‑term supply‑chain and energy price volatility as a constraint on forward projections. Near term they approved a final dividend (INR 14 per share) as part of a ~INR 37–38 billion distribution, expect the first tower deployment in Zambia imminently, and declined to provide quantitative forward capex guidance while saying allocation will reflect order‑book opportunities and target debt levels.",
+        "broadcast_date": "2026-05-08",
+        "quarter": "Q4"
+      }
+    ],
+    "themes_positive": [],
+    "themes_negative": [
+      {
+        "score": 0.4446,
+        "index": "concall-themes",
+        "doc_type": "neg_theme",
+        "doc_id": "69fe26fa0429253e04f36e80",
+        "quarter": "Q4",
+        "run_name": "INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80",
+        "ticker": "INDUSTOWER",
+        "sid": "BHRI",
+        "fy": "FY26",
+        "broadcast_date_ts": 1778178600,
+        "broadcast_date": "2026-05-08",
+        "text": "Energy cost volatility and persistent negative energy margins: Energy remains a structural headwind: energy margins, while improved to negative 3.6% from negative 5.2% a year earlier, are still negative and vulnerable to fuel-price spikes. A roughly 50% rise in bulk diesel was highlighted as raising absolute revenue and energy expense in tandem, but management concedes higher input prices can still exert slight downward pressure on net margins and could increase the absolute negative energy shortfall even if percentage margins appear unchanged. The company is pursuing diesel reduction and renewable/battery solutions, but current diesel/LPG dependence and price volatility continue to pose margin and cash-flow risk.",
+        "theme_name": "Energy cost volatility and persistent negative energy margins",
+        "sentiment_label": "negative"
+      },
+      {
+        "score": 0.4282,
+        "index": "concall-themes",
+        "sentiment_label": "negative",
+        "quarter": "Q4",
+        "broadcast_date_ts": 1778178600,
+        "doc_type": "neg_theme",
+        "theme_name": "Lack of forward guidance and reduced visibility amid operational and external uncertainty",
+        "ticker": "INDUSTOWER",
+        "doc_id": "69fe26fa0429253e04f36e80",
+        "run_name": "INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80",
+        "fy": "FY26",
+        "sid": "BHRI",
+        "broadcast_date": "2026-05-08",
+        "text": "Lack of forward guidance and reduced visibility amid operational and external uncertainty: Management declined to provide numeric forward guidance for FY27/FY28, citing ongoing geopolitical-driven supply-chain disruption despite characterizing the order book as broadly healthy. This reluctance to give forward-looking numbers, coupled with investor concerns about muted organic growth relative to prior periods and disaggregation of one-off/inorganic contributions, reduces visibility for investors and increases uncertainty around the sustainability of revenue and margin trajectories."
+      },
+      {
+        "score": 0.4062,
+        "index": "concall-themes",
+        "broadcast_date": "2026-05-08",
+        "quarter": "Q4",
+        "sid": "BHRI",
+        "run_name": "INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80",
+        "doc_id": "69fe26fa0429253e04f36e80",
+        "theme_name": "Cash-allocation and dividend-policy uncertainty after recent acquisition",
+        "fy": "FY26",
+        "sentiment_label": "negative",
+        "doc_type": "neg_theme",
+        "ticker": "INDUSTOWER",
+        "broadcast_date_ts": 1778178600,
+        "text": "Cash-allocation and dividend-policy uncertainty after recent acquisition: Investor concern has emerged over capital allocation and dividend distribution choices following a major tower acquisition: although the Board had indicated the acquisition would be funded via debt, fiscal‑2025 cash accruals were retained rather than distributed, and the Board chose to distribute only FY26 cash generation (declared INR 14 dividend) while stating no minimum guaranteed payout and that distributions will be evaluated annually subject to working-capital and other conditions. This retention of previously expected cash releases raises questions about transparency and consistency in capital allocation post-acquisition."
+      },
+      {
+        "score": 0.3637,
+        "index": "concall-themes",
+        "doc_id": "6a715f144e7abff3c6ea48f3",
+        "broadcast_date_ts": 1785695400,
+        "sentiment_label": "negative",
+        "run_name": "INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3",
+        "theme_name": "Rental revenue growth being diluted by renewals and equalization",
+        "fy": "FY27",
+        "text": "Rental revenue growth being diluted by renewals and equalization: Core rental growth is being offset by renewal discounts and revenue equalization, which are reducing the pace of reported revenue expansion. This pressure is becoming more pronounced as older bulk renewals from FY21 and FY22 continue to flow through the amortization cycle. While tower additions, colocations, escalation, and 5G loading are supporting growth, these benefits are being partially masked by contractual pricing resets and accounting equalization, which limits upside in rental income.",
+        "sid": "BHRI",
+        "doc_type": "neg_theme",
+        "ticker": "INDUSTOWER",
+        "quarter": "Q1",
+        "broadcast_date": "2026-08-03"
+      },
+      {
+        "score": 0.3531,
+        "index": "concall-themes",
+        "quarter": "Q4",
+        "sentiment_label": "negative",
+        "doc_id": "69fe26fa0429253e04f36e80",
+        "text": "Reported earnings decline and volatility masked by large prior-period one-offs: Reported FY26 profitability showed meaningful deterioration with EBITDA of INR 180 billion (down 13.8% YoY) and PAT of INR 71.4 billion (down 28.1% YoY), but comparability is distorted by substantial prior-period write-backs (notably ~INR 51 billion in FY25 and ~INR 2.3 billion in Q4 FY25) and one-time settlements. Quarterly results also reflected a sequential EBITDA decline (reported EBITDA INR 44.6 billion, down 1% QoQ) and margin compression to 55.1% (down 1.8 pp YoY). These one-off items inflate the prior base and introduce volatility that obscures the underlying operating trend, complicating investor assessment of sustainable performance.",
+        "fy": "FY26",
+        "doc_type": "neg_theme",
+        "broadcast_date": "2026-05-08",
+        "theme_name": "Reported earnings decline and volatility masked by large prior-period one-offs",
+        "ticker": "INDUSTOWER",
+        "run_name": "INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80",
+        "sid": "BHRI",
+        "broadcast_date_ts": 1778178600
+      }
+    ]
+  }
+}

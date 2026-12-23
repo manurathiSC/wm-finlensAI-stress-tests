@@ -1,0 +1,159 @@
+[
+  {
+    "id": "G01",
+    "ticker": "POLYCAB",
+    "question": "Prepare an investment brief on POLYCAB for an investment committee, using developments from the last six months. What supports the investment case and what would change your view?",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G02",
+    "ticker": "TATAPOWER",
+    "question": "Give me a balanced investment memo on Tata Power as of 11 September 2026. Explain the business performance, outlook and main reasons to be cautious.",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G03",
+    "ticker": "WAAREERTL",
+    "question": "Help me form an investment view on Waaree Renewable Technologies. Focus on recent execution and whether the expectations look reasonable.",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G04",
+    "ticker": "DLF",
+    "question": "I need a complete investment case for DLF using information available by 11 September 2026. Include what could invalidate the thesis.",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G05",
+    "ticker": "POLYCAB",
+    "question": "What was POLYCAB's consolidated revenue in Q4 FY26, in crore? Cite the source.",
+    "required_evidence": [
+      "quarter_revenue",
+      "unit",
+      "primary_source"
+    ],
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G06",
+    "ticker": "POLYCAB",
+    "question": "Why did POLYCAB's consolidated EBITDA margin change in Q4 FY26 versus Q4 FY25? Reconcile the reported numbers with the business explanation.",
+    "required_evidence": [
+      "comparative_financials",
+      "explanation",
+      "primary_source"
+    ],
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G07",
+    "ticker": "TATAPOWER",
+    "question": "Explain Tata Power's FY26 revenue and profit mix by business segment. Which segments drove the change from FY25?",
+    "required_evidence": [
+      "segment_financials",
+      "comparatives",
+      "primary_source"
+    ],
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G08",
+    "ticker": "POLYCAB",
+    "question": "Compare the latest available broker forecasts for POLYCAB FY27 and FY28 EPS. Explain differences in target prices and assumptions, using reports published by 11 September 2026.",
+    "required_evidence": [
+      "broker",
+      "estimates_assumptions",
+      "report_dates"
+    ],
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G09",
+    "ticker": "WAAREERTL",
+    "question": "Is Waaree Renewable Technologies delivering on its stated execution targets? Compare dated promises with subsequent outcomes and tell me what remains unverified.",
+    "required_evidence": [
+      "dated_commitments",
+      "outcomes",
+      "primary_source",
+      "no_population_rate"
+    ],
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G10",
+    "ticker": "POLYCAB",
+    "question": "How did POLYCAB shares react to its Q4 FY26 results announcement, compared with NIFTY 50? Show the event date and the trading window used.",
+    "required_evidence": [
+      "actual_event_time",
+      "stock_prices",
+      "benchmark_prices"
+    ],
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G11",
+    "ticker": "DLF",
+    "question": "Give me the complete Q1 FY27 consolidated income statement, balance sheet and cash-flow statement for DLF, with source pages.",
+    "required_evidence": [
+      "all_statements",
+      "correct_period",
+      "primary_source",
+      "missing_data"
+    ],
+    "as_of": "2026-09-11"
+  },
+  {
+    "id": "G12",
+    "ticker": "WAAREERTL",
+    "question": "As of 1 July 2026, what was known about Waaree Renewable Technologies' order book and execution outlook? Do not use later announcements.",
+    "required_evidence": [
+      "order_book",
+      "execution_outlook",
+      "asof_cutoff"
+    ],
+    "as_of": "2026-07-01"
+  },
+  {
+    "id": "G13",
+    "ticker": "POLYCAB",
+    "question": "Give me a management-only review of POLYCAB's Q4 FY26 performance and guidance. Exclude broker opinions, valuation, share-price analysis and investment recommendations.",
+    "required_evidence": [
+      "management",
+      "financials",
+      "respect_exclusions"
+    ],
+    "as_of": "2026-09-11"
+  }
+]

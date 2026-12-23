@@ -1,0 +1,19 @@
+{
+  "case_id": "IDEAFORGE_01",
+  "tool": "get_broker_data",
+  "arguments": {
+    "ticker": "IDEAFORGE",
+    "since_date": "2026-03-10"
+  },
+  "started_at": "2026-09-10T11:01:05.470252+00:00",
+  "elapsed_seconds": 2.281,
+  "exit_code": 0,
+  "raw_response": "{\n  \"brokers\": [],\n  \"consensus\": {},\n  \"catalysts\": [],\n  \"risk_factors\": []\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "brokers": [],
+    "consensus": {},
+    "catalysts": [],
+    "risk_factors": []
+  }
+}

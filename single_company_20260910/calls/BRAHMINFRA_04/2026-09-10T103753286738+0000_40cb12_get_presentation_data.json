@@ -1,0 +1,18 @@
+{
+  "case_id": "BRAHMINFRA_04",
+  "tool": "get_presentation_data",
+  "arguments": {
+    "ticker": "BRAHMINFRA",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "query": "revenue order book rental income pledge receivables",
+    "slide_type": "financial_data",
+    "top_k": 5
+  },
+  "started_at": "2026-09-10T10:37:53.286738+00:00",
+  "elapsed_seconds": 2.328,
+  "exit_code": 0,
+  "raw_response": "[]\n",
+  "stderr": "",
+  "result": []
+}

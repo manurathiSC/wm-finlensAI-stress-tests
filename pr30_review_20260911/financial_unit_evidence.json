@@ -1,0 +1,10 @@
+{
+  "ticker": "POLYCAB",
+  "database_revenue": 288837920000.0,
+  "database_snapshot": "2026-08-28",
+  "ppt_revenue_million": 288838.0,
+  "ppt_source": "coverage_POLYCAB_ppt_Q4.json, page 4, FY26 consolidated",
+  "correct_database_crore": 28883.792,
+  "correct_ppt_crore": 28883.8,
+  "tool_contract": "Revenue/profit values are in INR crores where applicable."
+}

@@ -1,0 +1,59 @@
+{
+  "case_id": "IDEAFORGE_02",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 85.0,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Actual EBITDA amount/margin, EBIT, PAT, cash flow, net debt, accounting perimeter and adjustment bridge remain unavailable.",
+    "No original-table or broker reconciliation was possible."
+  ],
+  "strengths": [
+    "Correctly distinguishes gross-margin guidance from EBITDA and Q4 comparator from Q1 actual.",
+    "Opening-backlog conversion and roll-forward calculations are correct and appropriately avoid equating the residual with net intake.",
+    "Conditional debt support and QIP are not automatically treated as June cash or debt.",
+    "MF plan duplication and portfolio-weight denominator are explicitly qualified."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw PPT returns NoSuchBucket, both slide searches empty, and two broker requests time out despite healthy health_check."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Optional MF holdings consume a call while core accounting figures remain missing; available budget could prioritize focused financial recovery."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Only processed call passages support financial figures; missing statements preclude full requested reconciliation."
+    }
+  ],
+  "evidence_refs": [
+    "answers/IDEAFORGE_02.json",
+    "calls/IDEAFORGE_02/2026-09-10T110207098886+0000_9ddec1_health_check.json",
+    "calls/IDEAFORGE_02/2026-09-10T110208120865+0000_dedffe_get_skill_playbook.json",
+    "calls/IDEAFORGE_02/2026-09-10T110209162437+0000_a2cf5c_discover_data.json",
+    "calls/IDEAFORGE_02/2026-09-10T110211582932+0000_541dc8_get_raw_document.json",
+    "calls/IDEAFORGE_02/2026-09-10T110212710845+0000_d5739d_get_presentation_data.json",
+    "calls/IDEAFORGE_02/2026-09-10T110214106477+0000_98e362_get_earnings_data.json",
+    "calls/IDEAFORGE_02/2026-09-10T110215778586+0000_72854a_get_presentation_data.json",
+    "calls/IDEAFORGE_02/2026-09-10T110217524337+0000_861fd7_track_over_time.json",
+    "calls/IDEAFORGE_02/2026-09-10T110220968418+0000_53f5a1_get_broker_data.json",
+    "calls/IDEAFORGE_02/2026-09-10T110321598292+0000_f85762_get_broker_data.json",
+    "calls/IDEAFORGE_02/2026-09-10T110422298076+0000_adf36e_get_mf_holdings.json"
+  ],
+  "recommended_improvements": [
+    "Prioritize a focused earnings/raw-call recovery for PAT, cash flow and accounting basis before optional holdings.",
+    "Attach original disclosure links and page references when available."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

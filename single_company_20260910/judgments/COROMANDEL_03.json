@@ -1,0 +1,47 @@
+{
+  "case_id": "COROMANDEL_03",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 95,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Sustained phosphoric utilization, actual unit savings and receivable ageing/roll-forward remain missing.",
+    "Granulation timetable and broker/call chronology unresolved."
+  ],
+  "strengths": [
+    "Specific ramp qualification correctly overrides generic both stabilized summary.",
+    "Does not label total acid output incremental or1500/ton target difference achieved savings.",
+    "Excellent retrospective-disclosure window handling and explicit broker/call date conflict.",
+    "Correct receivables arithmetic and differentiated total requirements versus captive supply."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Processed summary overgeneralizes stabilization; report metadata predates call described in broker page4; generic new trajectory."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "No WTT/PPT discovery hits; operating and cash outcome details incomplete."
+    }
+  ],
+  "evidence_refs": [
+    "answers/COROMANDEL_03.json",
+    "calls/COROMANDEL_03/2026-09-10T105941243793+0000_648d04_health_check.json",
+    "calls/COROMANDEL_03/2026-09-10T105942546000+0000_9664db_get_skill_playbook.json",
+    "calls/COROMANDEL_03/2026-09-10T105950155233+0000_fa0e44_search_across_sources.json",
+    "calls/COROMANDEL_03/2026-09-10T110110362630+0000_87f5a4_track_over_time.json"
+  ],
+  "recommended_improvements": [
+    "Verify original document publication dates, phase-specific output and capex/subsidy bridges; retain original fields rather than normalizing unresolved unit/timing conflicts."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

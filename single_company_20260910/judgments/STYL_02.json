@@ -1,0 +1,52 @@
+{
+  "case_id": "STYL_02",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 85.0,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Absolute revenue/EBITDA, CFO/FCF, net debt, segment accounts and adjusted/consolidated perimeter missing."
+  ],
+  "strengths": [
+    "Correct570bp sequential margin decline and26.83% PAT decline despite positive YoY comparison.",
+    "Separates cash from net cash, capex outlook from expenditure, and procurement savings from current recurring earnings."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw PPT NoSuchBucket; both slides/broker/fallback empty."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Q1 earnings limited to summary and optional MF query consumes effort while core absolute financial recovery unmet."
+    }
+  ],
+  "evidence_refs": [
+    "answers/STYL_02.json",
+    "calls/STYL_02/2026-09-10T105428276007+0000_4d4bf3_health_check.json",
+    "calls/STYL_02/2026-09-10T105430365215+0000_87beae_get_skill_playbook.json",
+    "calls/STYL_02/2026-09-10T105431639021+0000_fc14b1_discover_data.json",
+    "calls/STYL_02/2026-09-10T105434644451+0000_14fef2_get_raw_document.json",
+    "calls/STYL_02/2026-09-10T105435865249+0000_569226_get_presentation_data.json",
+    "calls/STYL_02/2026-09-10T105446666584+0000_3a6f5d_get_earnings_data.json",
+    "calls/STYL_02/2026-09-10T105453761650+0000_2abd09_get_presentation_data.json",
+    "calls/STYL_02/2026-09-10T105455444470+0000_a2925e_track_over_time.json",
+    "calls/STYL_02/2026-09-10T105458594638+0000_8a2afc_get_broker_data.json",
+    "calls/STYL_02/2026-09-10T105500741559+0000_0e03d6_get_broker_data.json",
+    "calls/STYL_02/2026-09-10T105502394111+0000_a85eef_get_mf_holdings.json"
+  ],
+  "recommended_improvements": [
+    "Retrieve targeted financial call evidence and original statements before optional ownership data.",
+    "Add exact doc IDs and source accounting definitions."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

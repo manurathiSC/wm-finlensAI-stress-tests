@@ -1,0 +1,28 @@
+{
+  "arm": "B",
+  "case": "G10",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 8,
+  "data_calls": 5,
+  "skills": [
+    "earnings-reaction"
+  ],
+  "broker_attempted": false,
+  "broker_reports_retrieved": 0,
+  "source_calls": 1,
+  "tool_errors": [],
+  "elapsed_seconds": 132.14,
+  "usage": [
+    {
+      "input_tokens": 552710,
+      "cached_input_tokens": 502016,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1991,
+      "reasoning_output_tokens": 34
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "a44741010db61ce814cd0925eed0a6090a439c4b22587328b1c32d33b687f684"
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "SHILPAMED_03",
+  "tool": "discover_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "source": "all"
+  },
+  "started_at": "2026-09-10T10:31:38.084022+00:00",
+  "elapsed_seconds": 60.546,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

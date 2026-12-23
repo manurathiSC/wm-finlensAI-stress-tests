@@ -1,0 +1,41 @@
+{
+  "case_id": "COROMANDEL_04",
+  "tool": "analyze_divergence",
+  "arguments": {
+    "ticker": "COROMANDEL",
+    "quarter": "Q1",
+    "fy": "FY27"
+  },
+  "started_at": "2026-09-10T11:05:57.941602+00:00",
+  "elapsed_seconds": 5.609,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"COROMANDEL\",\n  \"period\": \"Q1 FY27\",\n  \"management_tone\": {\n    \"label\": \"neutral\",\n    \"P_ratio\": 0.25,\n    \"N_ratio\": 0.35,\n    \"top_positive_themes\": [],\n    \"top_negative_themes\": [],\n    \"summary_excerpt\": \"Management described a quarter shaped by weak monsoon conditions and sharp input-cost inflation, but also by continued gains in market share and execution on new capacity. Early-season fertilizer volumes fell 9% year over year to 10 lakh tons, yet primary market share rose to 22% from 18% and point-\"\n  },\n  \"news_sentiment\": {\n    \"avg_positive\": 0.582,\n    \"avg_negative\": 0.132,\n    \"top_themes\": [\n      \"Coromandel International Ltd Peer Comparison & Analyst Sentiment\",\n      \"Operational Efficiency and Profitability\",\n      \"Shares Up After Quarterly Profit Rise\",\n      \"December Quarter Financial Results and Dividend Announcement\",\n      \"December Quarter Financial Results and Dividend Announcement\"\n    ]\n  },\n  \"divergence\": {\n    \"overall_signal\": \"aligned\",\n    \"flags\": []\n  }\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "COROMANDEL",
+    "period": "Q1 FY27",
+    "management_tone": {
+      "label": "neutral",
+      "P_ratio": 0.25,
+      "N_ratio": 0.35,
+      "top_positive_themes": [],
+      "top_negative_themes": [],
+      "summary_excerpt": "Management described a quarter shaped by weak monsoon conditions and sharp input-cost inflation, but also by continued gains in market share and execution on new capacity. Early-season fertilizer volumes fell 9% year over year to 10 lakh tons, yet primary market share rose to 22% from 18% and point-"
+    },
+    "news_sentiment": {
+      "avg_positive": 0.582,
+      "avg_negative": 0.132,
+      "top_themes": [
+        "Coromandel International Ltd Peer Comparison & Analyst Sentiment",
+        "Operational Efficiency and Profitability",
+        "Shares Up After Quarterly Profit Rise",
+        "December Quarter Financial Results and Dividend Announcement",
+        "December Quarter Financial Results and Dividend Announcement"
+      ]
+    },
+    "divergence": {
+      "overall_signal": "aligned",
+      "flags": []
+    }
+  }
+}

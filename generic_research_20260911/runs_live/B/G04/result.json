@@ -1,0 +1,11 @@
+{
+  "case_id": "G04",
+  "arm": "B",
+  "question": "I need a complete investment case for DLF using information available by 11 September 2026. Include what could invalidate the thesis.",
+  "requested_model": "gpt-6-astra",
+  "elapsed_seconds": 346.22,
+  "process_exit": 0,
+  "timed_out": false,
+  "answer_present": true,
+  "mode": "native Codex CLI; local MCP candidate; live read-only backends"
+}

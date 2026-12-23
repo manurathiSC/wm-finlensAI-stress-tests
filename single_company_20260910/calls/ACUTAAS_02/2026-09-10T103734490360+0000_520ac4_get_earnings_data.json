@@ -1,0 +1,39 @@
+{
+  "case_id": "ACUTAAS_02",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "ACUTAAS",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:37:34.490360+00:00",
+  "elapsed_seconds": 1.594,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"ACUTAAS\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.5553,\n      \"index\": \"concall-summaries\",\n      \"ticker\": \"ACUTAAS\",\n      \"broadcast_date_ts\": 1785177000,\n      \"broadcast_date\": \"2026-07-28\",\n      \"run_name\": \"ACUTAAS_Q1FY27_6a69761401da9335ffc5e7f6\",\n      \"sid\": \"AMIO\",\n      \"text\": \"Management framed the quarter as one of strong top-line and profit expansion, alongside an ongoing portfolio shift toward higher-value businesses. Revenue from operations rose 59.1% year over year to INR329.7 crores, while gross profit, EBITDA and PAT all expanded sharply, supported by a better product mix and operating efficiencies. At the same time, specialty chemicals revenue fell 10.6% as the planned reduction in commodity chemicals outweighed only a partial recovery in BFC, underscoring the transition gap as older products are phased out and newer ones ramp up. Management highlighted exceptionally strong demand in battery chemicals, where the plant has completed validation and has begun supply, and said semiconductor chemicals also have a constructive outlook as AI-related demand strengthens and the Indichem project advances ahead of schedule. The CDMO pipeline was described as healthy, with confidence in the INR1,000 crores revenue target and possible upside. Looking ahead, management reiterated about 25% full-year revenue growth, said FY27 EBITDA margins should remain broadly in line with FY26, and noted that current-quarter margin levels may not persist.\",\n      \"doc_type\": \"overall_summary\",\n      \"period\": \"Q1FY27\",\n      \"doc_id\": \"6a69761401da9335ffc5e7f6\",\n      \"quarter\": \"Q1\",\n      \"fy\": \"FY27\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "ACUTAAS",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.5553,
+        "index": "concall-summaries",
+        "ticker": "ACUTAAS",
+        "broadcast_date_ts": 1785177000,
+        "broadcast_date": "2026-07-28",
+        "run_name": "ACUTAAS_Q1FY27_6a69761401da9335ffc5e7f6",
+        "sid": "AMIO",
+        "text": "Management framed the quarter as one of strong top-line and profit expansion, alongside an ongoing portfolio shift toward higher-value businesses. Revenue from operations rose 59.1% year over year to INR329.7 crores, while gross profit, EBITDA and PAT all expanded sharply, supported by a better product mix and operating efficiencies. At the same time, specialty chemicals revenue fell 10.6% as the planned reduction in commodity chemicals outweighed only a partial recovery in BFC, underscoring the transition gap as older products are phased out and newer ones ramp up. Management highlighted exceptionally strong demand in battery chemicals, where the plant has completed validation and has begun supply, and said semiconductor chemicals also have a constructive outlook as AI-related demand strengthens and the Indichem project advances ahead of schedule. The CDMO pipeline was described as healthy, with confidence in the INR1,000 crores revenue target and possible upside. Looking ahead, management reiterated about 25% full-year revenue growth, said FY27 EBITDA margins should remain broadly in line with FY26, and noted that current-quarter margin levels may not persist.",
+        "doc_type": "overall_summary",
+        "period": "Q1FY27",
+        "doc_id": "6a69761401da9335ffc5e7f6",
+        "quarter": "Q1",
+        "fy": "FY27"
+      }
+    ]
+  }
+}

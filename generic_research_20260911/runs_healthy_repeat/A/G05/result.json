@@ -1,0 +1,14 @@
+{
+  "case_id": "G05",
+  "arm": "A",
+  "question": "What was POLYCAB's consolidated revenue in Q4 FY26, in crore? Cite the source.",
+  "requested_model": "gpt-6-astra",
+  "elapsed_seconds": 240.53,
+  "process_exit": 0,
+  "timed_out": false,
+  "answer_present": true,
+  "mode": "native Codex CLI; local MCP candidate; live read-only backends",
+  "started_at": "2026-09-11T08:17:31.891571+00:00",
+  "finished_at": "2026-09-11T08:21:32.436243+00:00",
+  "run_group": "runs_healthy_repeat"
+}

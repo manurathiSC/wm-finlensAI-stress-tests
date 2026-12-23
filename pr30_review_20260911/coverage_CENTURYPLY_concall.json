@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "CENTURYPLY",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "CENTURYPLY_Q1FY27_6a7553974e7abff3c6777b54",
+    "mode": "raw_files",
+    "broadcast_date": "2026-08-06T15:29:00.000Z",
+    "summary": "Management opened the call by emphasizing a strong start to the year, with record quarterly revenue of INR 1,561 crores, up 32.4% year over year, and PAT rising 57%, alongside an improved EBITDA margin excluding forest losses. The tone was constructive, but management also acknowledged the need to balance growth with cost inflation and working-capital demands. Plywood remained a key engine, with volume growth of about 29% and a 7% price increase taken in Q1 to offset raw material pressure and support dealer stocking, while the broader market was growing more slowly. In laminates, the business benefited from a better mix and operating efficiencies, and new branding initiatives were described as reinforcing premium positioning. MDF revenue still grew nearly 29% despite a planned shutdown, and particle board saw sharply higher revenue as utilization improved, though margins are still early in the ramp. Management also pointed to improving returns, with ROCE at 14.4%, and said the balance sheet should strengthen further as cash flows support deleveraging. Near term, capex is expected to remain limited, with major plywood expansions tracked for FY27 and the Uttar Pradesh unit now expected in April 2028 if land is secured.",
+    "wtt": null
+  },
+  "elapsed_seconds": 2.953,
+  "checked_at": "2026-09-11T05:12:55.497662+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "CENTURYPLY",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

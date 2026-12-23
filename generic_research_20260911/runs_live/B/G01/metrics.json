@@ -1,0 +1,74 @@
+{
+  "arm": "B",
+  "case": "G01",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 16,
+  "data_calls": 12,
+  "skills": [
+    "company-research",
+    "company-brief"
+  ],
+  "broker_attempted": true,
+  "broker_reports_retrieved": 4,
+  "source_calls": 6,
+  "tool_errors": [
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "ticker": "POLYCAB",
+        "source": "ppt",
+        "quarter": "Q1",
+        "fy": "FY27"
+      },
+      "error": "No PPT found for POLYCAB Q1FY27"
+    },
+    {
+      "tool": "get_news_data",
+      "arguments": {
+        "ticker": "POLYCAB",
+        "date_from": "2026-03-11",
+        "date_to": "2026-09-11",
+        "top_k": 100
+      },
+      "error": "Error executing tool get_news_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+    },
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "ticker": "POLYCAB",
+        "source": "broker",
+        "quarter": "Q2",
+        "fy": "FY27",
+        "include_document": true
+      },
+      "error": "No BROKER found for POLYCAB Q2FY27"
+    },
+    {
+      "tool": "get_credibility_data",
+      "arguments": {
+        "ticker": "POLYCAB",
+        "fy": "FY27",
+        "content": [
+          "scorecard",
+          "patterns"
+        ],
+        "top_k": 20
+      },
+      "error": "Error executing tool get_credibility_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+    }
+  ],
+  "elapsed_seconds": 159.11,
+  "usage": [
+    {
+      "input_tokens": 429986,
+      "cached_input_tokens": 364544,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 3624,
+      "reasoning_output_tokens": 136
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "62ea809ce8617387efa72715ec2dd3262b9c0f60b05f5a8cd5afd03744db7857"
+}

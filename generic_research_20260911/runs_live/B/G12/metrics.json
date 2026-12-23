@@ -1,0 +1,20 @@
+{
+  "arm": "B",
+  "case": "G12",
+  "finished": false,
+  "exit_code": null,
+  "answer_present": false,
+  "calls": 1,
+  "data_calls": 0,
+  "skills": [
+    "company-research"
+  ],
+  "broker_attempted": false,
+  "broker_reports_retrieved": 0,
+  "source_calls": 0,
+  "tool_errors": [],
+  "elapsed_seconds": null,
+  "usage": [],
+  "non_mcp_actions": [],
+  "answer_sha256": null
+}

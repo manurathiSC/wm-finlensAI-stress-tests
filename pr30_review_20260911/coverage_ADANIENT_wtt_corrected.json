@@ -1,0 +1,19 @@
+{
+  "execution": "OK",
+  "result": {
+    "source": "concall",
+    "total": 0,
+    "results": []
+  },
+  "elapsed_seconds": 2.125,
+  "checked_at": "2026-09-11T05:13:46.158883+00:00",
+  "tool": "filter_vectors",
+  "arguments": {
+    "source": "concall",
+    "ticker": "ADANIENT",
+    "fy": "FY26",
+    "doc_type": "wtt_action",
+    "top_k": 2
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

@@ -1,0 +1,13 @@
+﻿ticker,Q4FY26_run,Q1FY27_run,Q1_publication_date,ppt_probe,news_probe,broker_probe
+BRAHMINFRA,True,True,2026-08-20,0 sampled rows,0 sampled rows,0 sampled recommendations
+FREDUN,True,True,2026-08-17,0 sampled rows,0 sampled rows,error: The read operation timed out
+AUTOAXLES,True,True,2026-08-10,0 sampled rows,2 sampled rows,error: The read operation timed out
+COROMANDEL,True,True,2026-07-31,0 sampled rows,2 sampled rows,1 sampled recommendations
+SHILPAMED,True,True,2026-08-10,0 sampled rows,2 sampled rows,1 sampled recommendations
+INDUSTOWER,True,True,2026-08-03,0 sampled rows,2 sampled rows,0 sampled recommendations
+STYL,True,True,2026-07-31,0 sampled rows,0 sampled rows,0 sampled recommendations
+IDEAFORGE,True,True,2026-08-18,0 sampled rows,2 sampled rows,0 sampled recommendations
+PCBL,True,True,2026-08-05,0 sampled rows,2 sampled rows,1 sampled recommendations
+FSL,True,True,2026-08-11,0 sampled rows,2 sampled rows,error: The read operation timed out
+WELCORP,True,True,2026-07-30,0 sampled rows,2 sampled rows,error: The read operation timed out
+ACUTAAS,True,True,2026-07-28,0 sampled rows,0 sampled rows,1 sampled recommendations

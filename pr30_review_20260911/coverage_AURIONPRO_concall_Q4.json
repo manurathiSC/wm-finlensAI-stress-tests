@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "AURIONPRO",
+    "period": "Q4FY26",
+    "source": "concall",
+    "run_name": "AURIONPRO_Q4FY26_6a08b2fd8c01eb659514914f",
+    "mode": "raw_files",
+    "broadcast_date": "2026-05-15T16:30:02.000Z",
+    "summary": "Cautious recovery with strategic investment focus despite a FY26 shortfall: management reported FY26 revenue of INR 1,411 crore (up 20.2% year\u2011on\u2011year) and enters FY27 with an order book exceeding INR 1,800 crore, about 68\u201372% of which they view as executable over the next 12 months. Leadership was candid that the annual plan held through H1 but Q4 timing disruptions\u2014notably Middle East geopolitical fallout, delayed site deployments, a one\u2011time labour code impact and a mistimed upfront investment tied to a large hyperscaler win\u2014drove the shortfall. Management emphasized accelerating AI\u2011native productization (rebuilding the banking stack and roll\u2011out of agentic applications), capital\u2011light, design\u2011led data\u2011center work, stepped\u2011up R&D and tighter controls, while noting contribution margins have improved from greater vertical integration even as near\u2011term margin and balance\u2011sheet pressure is absorbed. They declined to give numeric FY27 revenue guidance amid geopolitical uncertainty, reiterated medium\u2011 and long\u2011term trajectories remain intact, and said they will reassess and provide more clarity in a quarter or two.",
+    "wtt": null
+  },
+  "elapsed_seconds": 2.844,
+  "checked_at": "2026-09-11T05:14:02.697292+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "AURIONPRO",
+    "quarter": "Q4",
+    "fy": "FY26",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

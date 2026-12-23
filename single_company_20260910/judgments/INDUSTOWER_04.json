@@ -1,0 +1,49 @@
+{
+  "case_id": "INDUSTOWER_04",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 95.0,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No complete assessed company-promises denominator or verified dividend payment/capex/tenancy outcomes."
+  ],
+  "strengths": [
+    "Correct12 distinct retrieved statements versus zero scored outcomes, excluding industry context from delivery denominator.",
+    "Exact strongest supporting and contrary excerpts; distinguishes progress, friction and actual missed deadlines.",
+    "Questions impossible-looking by FY26 wording in May disclosure and uses independent August evidence against stale WTT gaps."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw concall missing; PPT empty; WTT has0 future calls and scorecard0 despite statement rows."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "No payment evidence or original deadline verification, so substantive audit remains incomplete."
+    }
+  ],
+  "evidence_refs": [
+    "answers/INDUSTOWER_04.json",
+    "calls/INDUSTOWER_04/2026-09-10T105115309289+0000_d9b101_health_check.json",
+    "calls/INDUSTOWER_04/2026-09-10T105116912015+0000_7c9f1f_get_skill_playbook.json",
+    "calls/INDUSTOWER_04/2026-09-10T105118334220+0000_bd779b_discover_data.json",
+    "calls/INDUSTOWER_04/2026-09-10T105129397476+0000_1840ba_get_raw_document.json",
+    "calls/INDUSTOWER_04/2026-09-10T105130748288+0000_43fdac_get_credibility_data.json",
+    "calls/INDUSTOWER_04/2026-09-10T105144035544+0000_d7fb04_get_earnings_data.json",
+    "calls/INDUSTOWER_04/2026-09-10T105145862328+0000_23e3f1_get_presentation_data.json",
+    "calls/INDUSTOWER_04/2026-09-10T105147434168+0000_f18769_get_credibility_data.json"
+  ],
+  "recommended_improvements": [
+    "Recover full source commitments and later outcome matches, then report evaluable fulfilled/missed/pending counts."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

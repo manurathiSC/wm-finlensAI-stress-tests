@@ -1,0 +1,138 @@
+{
+  "case_id": "STYL_01",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "STYL",
+    "since_date": "2026-03-10",
+    "content": [
+      "summary",
+      "themes_positive",
+      "themes_negative"
+    ]
+  },
+  "started_at": "2026-09-10T10:53:37.243330+00:00",
+  "elapsed_seconds": 3.828,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"STYL\",\n  \"period\": null,\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.2966,\n      \"index\": \"concall-summaries\",\n      \"period\": \"Q4FY26\",\n      \"sid\": \"STYS\",\n      \"broadcast_date_ts\": 1779733800,\n      \"doc_id\": \"6a1667948c01eb6595e0f973\",\n      \"ticker\": \"STYL\",\n      \"doc_type\": \"overall_summary\",\n      \"fy\": \"FY26\",\n      \"quarter\": \"Q4\",\n      \"run_name\": \"STYL_Q4FY26_6a1667948c01eb6595e0f973\",\n      \"broadcast_date\": \"2026-05-26\",\n      \"text\": \"Strong profitability and cash accumulation offset near\\u2011term payment\\u2011issuance headwinds. Q4 revenue was INR 404\\u2013405 crore with Q4 EBITDA near INR 125 crore and a 30.8% margin, reflecting operating leverage and mix shifts even as Payment Solutions experienced a multi\\u2011period moderation in issuance volumes. Management struck a constructive, execution\\u2011focused tone, emphasising growth of Communication & Fulfilment (roughly 39% of revenue, ~29% YoY growth) and rapid IoT momentum (cited ~45% YoY FY'26 growth), alongside priorities to commercialise eSIM, scale metal cards and localise RFID inlay production. They noted tensions between margin gains\\u2014supported by procurement consolidation, lower finance costs and inventory timing\\u2014and elevated working capital from deliberate inventory build and post\\u2011IPO cash balances; Payment Solutions headwinds were tempered by no customer losses and 21 new bank/fintech logos. Planned capex of ~INR 160\\u2013200 crore will be partly funded from year\\u2011end cash of ~INR 398 crore (including ~INR 195 crore unutilised IPO proceeds). Management declined formal FY'27 guidance, saying forecasts will be revisited after Q1 while remaining cautiously optimistic about H2 commercial ramps and recommending a INR 2.5 per\\u2011share dividend.\"\n    },\n    {\n      \"score\": 0.2913,\n      \"index\": \"concall-summaries\",\n      \"doc_id\": \"6a6d6a934e7abff3c6a52566\",\n      \"fy\": \"FY27\",\n      \"period\": \"Q1FY27\",\n      \"broadcast_date_ts\": 1785436200,\n      \"ticker\": \"STYL\",\n      \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\",\n      \"doc_type\": \"overall_summary\",\n      \"quarter\": \"Q1\",\n      \"broadcast_date\": \"2026-07-31\",\n      \"sid\": \"STYS\",\n      \"text\": \"Management said the quarter marked a strong start to FY27, with revenue up 21.1% year over year and profit expanding faster than sales as EBITDA margin rose to 25.1% and PAT increased to INR 60 crores. The message was one of disciplined execution and improving earnings leverage, even as gross margin came under pressure from higher material costs, currency moves, logistics and freight, with cost of materials at 58.34% of sales. Management emphasized that the business remains well positioned by its mix shift and growth engines, led by premium payment solutions and especially IoT, where revenue grew 145% and accounted for 18% of the quarter. It also noted that communication and fulfillment continued to provide stability, supported by recurring enterprise, BFSI and government demand. Alongside operating momentum, the company highlighted capacity expansion in Bengaluru and Nagpur, a strong cash position of INR 369 crores, and continued capex within the INR 140 crore to INR 160 crore range. For FY27, management reiterated revenue growth guidance of about 8% to 12%, while declining to set specific margin targets and saying H2 should be stronger than H1 as operating leverage improves.\"\n    }\n  ],\n  \"themes_positive\": [],\n  \"themes_negative\": [\n    {\n      \"score\": 0.444,\n      \"index\": \"concall-themes\",\n      \"run_name\": \"STYL_Q4FY26_6a1667948c01eb6595e0f973\",\n      \"text\": \"High customer concentration and limited control over demand producing visibility and valuation risk: Revenue is highly concentrated and dependent on existing relationships\\u2014approximately 62.8% of revenue comes from the top 10 clients and more than 96.6% from existing customers\\u2014while the company's back\\u2011to\\u2011back, product\\u2011led/services\\u2011like model means order flow and scaling are driven by end\\u2011customer strategies, regulatory decisions and market forces rather than internal actions. Faced with geopolitical and macro uncertainty, management withheld formal FY'27 guidance until after Q1 and an investor signalled that the post\\u2011IPO valuation may be premature relative to near\\u2011term operating results, underscoring limited visibility and the risk that market expectations exceed short\\u2011term operational realities.\",\n      \"ticker\": \"STYL\",\n      \"broadcast_date_ts\": 1779733800,\n      \"doc_id\": \"6a1667948c01eb6595e0f973\",\n      \"broadcast_date\": \"2026-05-26\",\n      \"quarter\": \"Q4\",\n      \"fy\": \"FY26\",\n      \"sid\": \"STYS\",\n      \"sentiment_label\": \"negative\",\n      \"doc_type\": \"neg_theme\",\n      \"theme_name\": \"High customer concentration and limited control over demand producing visibility and valuation risk\"\n    },\n    {\n      \"score\": 0.4171,\n      \"index\": \"concall-themes\",\n      \"broadcast_date_ts\": 1785436200,\n      \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\",\n      \"sentiment_label\": \"negative\",\n      \"doc_id\": \"6a6d6a934e7abff3c6a52566\",\n      \"theme_name\": \"Cautious Visibility on Margin Forecasting\",\n      \"fy\": \"FY27\",\n      \"sid\": \"STYS\",\n      \"doc_type\": \"neg_theme\",\n      \"text\": \"Cautious Visibility on Margin Forecasting: Management has become less specific about profitability outlook, choosing not to provide precise EBITDA or PAT margin guidance. Instead, it highlighted order book conversion, execution timing, capacity utilization, geopolitical conditions, and input cost escalation as the main variables affecting margins. This indicates that earnings visibility is constrained and that near-term profitability could remain volatile if these moving parts do not improve.\",\n      \"ticker\": \"STYL\",\n      \"broadcast_date\": \"2026-07-31\",\n      \"quarter\": \"Q1\"\n    },\n    {\n      \"score\": 0.3444,\n      \"index\": \"concall-themes\",\n      \"sentiment_label\": \"negative\",\n      \"fy\": \"FY26\",\n      \"run_name\": \"STYL_Q4FY26_6a1667948c01eb6595e0f973\",\n      \"quarter\": \"Q4\",\n      \"doc_type\": \"neg_theme\",\n      \"sid\": \"STYS\",\n      \"text\": \"Persistent weakness in Payment Solutions and card issuance volumes: The Payment Solutions business has shown a multiyear deterioration that materially weighed on FY'26 revenue, which declined to INR 1,441.1 crore (down 1.5% YoY). Management and analysts pointed to a sustained moderation in payment card issuance and renewal volumes\\u2014rooted in a post\\u2011COVID disruption to renewal cycles since March 2020 and banks' rationalization of issuance\\u2014which has produced a prolonged correction in volumes from FY24 through FY26 and created a clear revenue headwind alongside softer BFSI demand.\",\n      \"doc_id\": \"6a1667948c01eb6595e0f973\",\n      \"theme_name\": \"Persistent weakness in Payment Solutions and card issuance volumes\",\n      \"ticker\": \"STYL\",\n      \"broadcast_date\": \"2026-05-26\",\n      \"broadcast_date_ts\": 1779733800\n    },\n    {\n      \"score\": 0.3365,\n      \"index\": \"concall-themes\",\n      \"ticker\": \"STYL\",\n      \"sentiment_label\": \"negative\",\n      \"doc_type\": \"neg_theme\",\n      \"text\": \"Weakness in the Communication Fulfilment Segment: The communication fulfilment business is expected to remain broadly flat, suggesting limited growth contribution and a potential drag on overall expansion. While other segments may grow, this business does not appear to provide incremental momentum and may continue to dilute the company\\u2019s overall growth profile until demand or execution improves.\",\n      \"quarter\": \"Q1\",\n      \"theme_name\": \"Weakness in the Communication Fulfilment Segment\",\n      \"sid\": \"STYS\",\n      \"broadcast_date\": \"2026-07-31\",\n      \"broadcast_date_ts\": 1785436200,\n      \"fy\": \"FY27\",\n      \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\",\n      \"doc_id\": \"6a6d6a934e7abff3c6a52566\"\n    },\n    {\n      \"score\": 0.311,\n      \"index\": \"concall-themes\",\n      \"doc_type\": \"neg_theme\",\n      \"fy\": \"FY26\",\n      \"text\": \"Underutilized manufacturing capacity and delayed commercialization of SIM/eSIM investments: Installed capacity for SIM production remains substantially underused, with operations running at about 30% utilization against roughly 7 million SIMs per month capacity, and eSIM commercial production has not yet commenced pending a final compliance step expected by July\\u2013August; management only anticipates eSIM\\u2011related revenues from the second half of the coming year. Plans for backward integration and expected margin benefits from scaling inlay manufacturing were reiterated but not quantified, and leadership declined to provide numeric margin guidance tied to these initiatives for FY'27\\u2013FY'28, signaling execution and monetization risk for recent capacity investments and technology transitions.\",\n      \"sid\": \"STYS\",\n      \"quarter\": \"Q4\",\n      \"run_name\": \"STYL_Q4FY26_6a1667948c01eb6595e0f973\",\n      \"broadcast_date\": \"2026-05-26\",\n      \"sentiment_label\": \"negative\",\n      \"doc_id\": \"6a1667948c01eb6595e0f973\",\n      \"broadcast_date_ts\": 1779733800,\n      \"theme_name\": \"Underutilized manufacturing capacity and delayed commercialization of SIM/eSIM investments\",\n      \"ticker\": \"STYL\"\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "STYL",
+    "period": null,
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.2966,
+        "index": "concall-summaries",
+        "period": "Q4FY26",
+        "sid": "STYS",
+        "broadcast_date_ts": 1779733800,
+        "doc_id": "6a1667948c01eb6595e0f973",
+        "ticker": "STYL",
+        "doc_type": "overall_summary",
+        "fy": "FY26",
+        "quarter": "Q4",
+        "run_name": "STYL_Q4FY26_6a1667948c01eb6595e0f973",
+        "broadcast_date": "2026-05-26",
+        "text": "Strong profitability and cash accumulation offset near‑term payment‑issuance headwinds. Q4 revenue was INR 404–405 crore with Q4 EBITDA near INR 125 crore and a 30.8% margin, reflecting operating leverage and mix shifts even as Payment Solutions experienced a multi‑period moderation in issuance volumes. Management struck a constructive, execution‑focused tone, emphasising growth of Communication & Fulfilment (roughly 39% of revenue, ~29% YoY growth) and rapid IoT momentum (cited ~45% YoY FY'26 growth), alongside priorities to commercialise eSIM, scale metal cards and localise RFID inlay production. They noted tensions between margin gains—supported by procurement consolidation, lower finance costs and inventory timing—and elevated working capital from deliberate inventory build and post‑IPO cash balances; Payment Solutions headwinds were tempered by no customer losses and 21 new bank/fintech logos. Planned capex of ~INR 160–200 crore will be partly funded from year‑end cash of ~INR 398 crore (including ~INR 195 crore unutilised IPO proceeds). Management declined formal FY'27 guidance, saying forecasts will be revisited after Q1 while remaining cautiously optimistic about H2 commercial ramps and recommending a INR 2.5 per‑share dividend."
+      },
+      {
+        "score": 0.2913,
+        "index": "concall-summaries",
+        "doc_id": "6a6d6a934e7abff3c6a52566",
+        "fy": "FY27",
+        "period": "Q1FY27",
+        "broadcast_date_ts": 1785436200,
+        "ticker": "STYL",
+        "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566",
+        "doc_type": "overall_summary",
+        "quarter": "Q1",
+        "broadcast_date": "2026-07-31",
+        "sid": "STYS",
+        "text": "Management said the quarter marked a strong start to FY27, with revenue up 21.1% year over year and profit expanding faster than sales as EBITDA margin rose to 25.1% and PAT increased to INR 60 crores. The message was one of disciplined execution and improving earnings leverage, even as gross margin came under pressure from higher material costs, currency moves, logistics and freight, with cost of materials at 58.34% of sales. Management emphasized that the business remains well positioned by its mix shift and growth engines, led by premium payment solutions and especially IoT, where revenue grew 145% and accounted for 18% of the quarter. It also noted that communication and fulfillment continued to provide stability, supported by recurring enterprise, BFSI and government demand. Alongside operating momentum, the company highlighted capacity expansion in Bengaluru and Nagpur, a strong cash position of INR 369 crores, and continued capex within the INR 140 crore to INR 160 crore range. For FY27, management reiterated revenue growth guidance of about 8% to 12%, while declining to set specific margin targets and saying H2 should be stronger than H1 as operating leverage improves."
+      }
+    ],
+    "themes_positive": [],
+    "themes_negative": [
+      {
+        "score": 0.444,
+        "index": "concall-themes",
+        "run_name": "STYL_Q4FY26_6a1667948c01eb6595e0f973",
+        "text": "High customer concentration and limited control over demand producing visibility and valuation risk: Revenue is highly concentrated and dependent on existing relationships—approximately 62.8% of revenue comes from the top 10 clients and more than 96.6% from existing customers—while the company's back‑to‑back, product‑led/services‑like model means order flow and scaling are driven by end‑customer strategies, regulatory decisions and market forces rather than internal actions. Faced with geopolitical and macro uncertainty, management withheld formal FY'27 guidance until after Q1 and an investor signalled that the post‑IPO valuation may be premature relative to near‑term operating results, underscoring limited visibility and the risk that market expectations exceed short‑term operational realities.",
+        "ticker": "STYL",
+        "broadcast_date_ts": 1779733800,
+        "doc_id": "6a1667948c01eb6595e0f973",
+        "broadcast_date": "2026-05-26",
+        "quarter": "Q4",
+        "fy": "FY26",
+        "sid": "STYS",
+        "sentiment_label": "negative",
+        "doc_type": "neg_theme",
+        "theme_name": "High customer concentration and limited control over demand producing visibility and valuation risk"
+      },
+      {
+        "score": 0.4171,
+        "index": "concall-themes",
+        "broadcast_date_ts": 1785436200,
+        "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566",
+        "sentiment_label": "negative",
+        "doc_id": "6a6d6a934e7abff3c6a52566",
+        "theme_name": "Cautious Visibility on Margin Forecasting",
+        "fy": "FY27",
+        "sid": "STYS",
+        "doc_type": "neg_theme",
+        "text": "Cautious Visibility on Margin Forecasting: Management has become less specific about profitability outlook, choosing not to provide precise EBITDA or PAT margin guidance. Instead, it highlighted order book conversion, execution timing, capacity utilization, geopolitical conditions, and input cost escalation as the main variables affecting margins. This indicates that earnings visibility is constrained and that near-term profitability could remain volatile if these moving parts do not improve.",
+        "ticker": "STYL",
+        "broadcast_date": "2026-07-31",
+        "quarter": "Q1"
+      },
+      {
+        "score": 0.3444,
+        "index": "concall-themes",
+        "sentiment_label": "negative",
+        "fy": "FY26",
+        "run_name": "STYL_Q4FY26_6a1667948c01eb6595e0f973",
+        "quarter": "Q4",
+        "doc_type": "neg_theme",
+        "sid": "STYS",
+        "text": "Persistent weakness in Payment Solutions and card issuance volumes: The Payment Solutions business has shown a multiyear deterioration that materially weighed on FY'26 revenue, which declined to INR 1,441.1 crore (down 1.5% YoY). Management and analysts pointed to a sustained moderation in payment card issuance and renewal volumes—rooted in a post‑COVID disruption to renewal cycles since March 2020 and banks' rationalization of issuance—which has produced a prolonged correction in volumes from FY24 through FY26 and created a clear revenue headwind alongside softer BFSI demand.",
+        "doc_id": "6a1667948c01eb6595e0f973",
+        "theme_name": "Persistent weakness in Payment Solutions and card issuance volumes",
+        "ticker": "STYL",
+        "broadcast_date": "2026-05-26",
+        "broadcast_date_ts": 1779733800
+      },
+      {
+        "score": 0.3365,
+        "index": "concall-themes",
+        "ticker": "STYL",
+        "sentiment_label": "negative",
+        "doc_type": "neg_theme",
+        "text": "Weakness in the Communication Fulfilment Segment: The communication fulfilment business is expected to remain broadly flat, suggesting limited growth contribution and a potential drag on overall expansion. While other segments may grow, this business does not appear to provide incremental momentum and may continue to dilute the company’s overall growth profile until demand or execution improves.",
+        "quarter": "Q1",
+        "theme_name": "Weakness in the Communication Fulfilment Segment",
+        "sid": "STYS",
+        "broadcast_date": "2026-07-31",
+        "broadcast_date_ts": 1785436200,
+        "fy": "FY27",
+        "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566",
+        "doc_id": "6a6d6a934e7abff3c6a52566"
+      },
+      {
+        "score": 0.311,
+        "index": "concall-themes",
+        "doc_type": "neg_theme",
+        "fy": "FY26",
+        "text": "Underutilized manufacturing capacity and delayed commercialization of SIM/eSIM investments: Installed capacity for SIM production remains substantially underused, with operations running at about 30% utilization against roughly 7 million SIMs per month capacity, and eSIM commercial production has not yet commenced pending a final compliance step expected by July–August; management only anticipates eSIM‑related revenues from the second half of the coming year. Plans for backward integration and expected margin benefits from scaling inlay manufacturing were reiterated but not quantified, and leadership declined to provide numeric margin guidance tied to these initiatives for FY'27–FY'28, signaling execution and monetization risk for recent capacity investments and technology transitions.",
+        "sid": "STYS",
+        "quarter": "Q4",
+        "run_name": "STYL_Q4FY26_6a1667948c01eb6595e0f973",
+        "broadcast_date": "2026-05-26",
+        "sentiment_label": "negative",
+        "doc_id": "6a1667948c01eb6595e0f973",
+        "broadcast_date_ts": 1779733800,
+        "theme_name": "Underutilized manufacturing capacity and delayed commercialization of SIM/eSIM investments",
+        "ticker": "STYL"
+      }
+    ]
+  }
+}

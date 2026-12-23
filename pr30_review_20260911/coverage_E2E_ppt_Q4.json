@@ -1,0 +1,1566 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "E2E",
+    "period": "Q4FY26",
+    "source": "ppt",
+    "presentation": {
+      "pdf_name": "E2E_Apr_2026.pdf",
+      "ticker": "E2E",
+      "period": "Q4FY26",
+      "total_pages": 24,
+      "page 1": {
+        "slide_type": "cover_admin",
+        "slide_summary": "E2E Networks Limited submitted a letter dated April 20, 2026 to the National Stock Exchange of India informing that the Company\u2019s Investor Presentation is enclosed and is accessible on the Company\u2019s website."
+      },
+      "page 2": {
+        "slide_type": "cover_admin",
+        "slide_summary": "E2E Networks investor presentation cover for Q4FY26 highlighting the company as NSE Listed and an AI-First Cloud GPU Platform."
+      },
+      "page 3": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Disclaimer slide for E2E Networks Limited stating the presentation is for information purposes only, is not an offer or recommendation, and contains forward\u2011looking statements with no guarantee of future performance or liability for omissions."
+      },
+      "page 4": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "EXECUTIVE\nSUMMARY",
+            "level": "h1"
+          }
+        ],
+        "pdf_text": [
+          "E2E Cloud",
+          "Our Company offers complete end-to-end cloud infrastructure and support, including high-performance cloud infrastructure, storage and support solutions in over multiple countries through data centers in, Tamil Nadu and Delhi NCR. We cater a diverse range of customers, including, inter alia, AI startups, small and large enterprises, government and educational institutions across industries",
+          "Our Company focuses on delivering cost-efficient, scalable and performant cloud services, built on open-source technologies, tailored for startups, enterprises, and research workloads of all sizes and scale.",
+          "NSE Listed",
+          "Partnered with L&T",
+          "Preferred Partner of NVIDIA",
+          "Awarded contract under India AI mission",
+          "New Delhi, India",
+          "e2enetworks.com"
+        ],
+        "slide_summary": "E2E Cloud (E2E Networks) positions itself as an end-to-end cloud infrastructure provider with data centers in Tamil Nadu and Delhi NCR enabling multi-country service coverage, which supports its ability to serve geographically distributed customers. The company targets AI startups, enterprises of all sizes, government and educational institutions, signalling a focus on both commercial and research workloads and demand from the AI ecosystem. Its stated emphasis on cost-efficient, scalable, open-source-based cloud services implies a competitive, flexible offering for startups and research use cases, and the visible partnerships and recognitions (NSE listing, L&T partnership, NVIDIA preferred partner status, and an India AI mission contract) materially bolster its credibility and go-to-market reach."
+      },
+      "page 5": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "OUR",
+            "level": "h1"
+          },
+          {
+            "text": "JOURNEY",
+            "level": "h1"
+          },
+          {
+            "text": "2009 - Inception",
+            "level": "h2"
+          },
+          {
+            "text": "2011- 2014 - Seed Funding",
+            "level": "h2"
+          },
+          {
+            "text": "2018 - NSE Emerge",
+            "level": "h2"
+          },
+          {
+            "text": "2019 - Advanced Cloud GPUs in India",
+            "level": "h2"
+          },
+          {
+            "text": "2022 - NSE Main Board",
+            "level": "h2"
+          },
+          {
+            "text": "2023 - Cloud GPUs and AI / ML Platform",
+            "level": "h2"
+          },
+          {
+            "text": "2024 - Strategic Partnership",
+            "level": "h2"
+          },
+          {
+            "text": "2025 - Capacity Expansion",
+            "level": "h2"
+          },
+          {
+            "text": "2026 - Blackwell Capacity Expansion",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Company Journey Timeline",
+            "headers": [
+              "Year - Event",
+              "Description"
+            ],
+            "rows": [
+              [
+                "2009 - Inception",
+                "Inception of the company - E2E Networks Private Limited"
+              ],
+              [
+                "2011- 2014 - Seed Funding",
+                "Raised Seed from Blume Ventures."
+              ],
+              [
+                "2018 - NSE Emerge",
+                "IPO Listing on NSE Emerge"
+              ],
+              [
+                "2019 - Advanced Cloud GPUs in India",
+                "Launched advanced cloud GPUs in the Indian market."
+              ],
+              [
+                "2022 - NSE Main Board",
+                "Listed on main board of NSE."
+              ],
+              [
+                "2023 - Cloud GPUs and AI / ML Platform",
+                "Launched TIR \u2013 Advanced AI/ML platform"
+              ],
+              [
+                "2024 - Strategic Partnership",
+                "Strategic partnership with L&T"
+              ],
+              [
+                "2025 - Capacity Expansion",
+                "GPU's Capacity reaching to ~ 3900 GPU"
+              ],
+              [
+                "2026 - Blackwell Capacity Expansion",
+                "1,024 Blackwell (B200), 128 RTX 6000 Pro\n1024 Blackwell (B200) in process"
+              ]
+            ]
+          }
+        ],
+        "slide_summary": "E2E Networks Private Limited has evolved from a seed-funded start-up to a publicly listed company while strategically shifting its focus toward advanced cloud GPU services and AI/ML platforms. The company has progressed through staged public listings and executed strategic partnerships to support growth, and it is clearly prioritizing significant capacity build-out\u2014including a dedicated Blackwell hardware expansion\u2014to scale its GPU infrastructure and support its AI/ML offerings."
+      },
+      "page 6": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Our Strengths",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Strengths",
+            "headers": [
+              "Strength"
+            ],
+            "rows": [
+              [
+                "Purpose-Built for Artificial Intelligence and Machine Learning Workloads"
+              ],
+              [
+                "Sovereign-by-Design Platform with In-House Built Software and Infrastructure"
+              ],
+              [
+                "Demonstrated Track Record of Financial Growth"
+              ],
+              [
+                "Wide range of Cloud Computing services including GPUs"
+              ],
+              [
+                "Cost-Efficient and Flexible Computing Model"
+              ]
+            ]
+          }
+        ],
+        "slide_summary": "E2E Cloud is positioned as a specialized cloud provider focused on AI/ML workloads, with purpose-built infrastructure, GPU support and a cost-efficient, flexible consumption model aimed at attracting machine learning customers. Its sovereign-by-design platform and in-house built software and infrastructure indicate a data-sovereignty and operational-control differentiation versus hyperscalers, and the stated demonstrated track record of financial growth suggests the company has commercial traction and scaling capability."
+      },
+      "page 7": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "E2E: Powering AI Capabilities",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "E2E: Powering AI Capabilities - Key metrics",
+            "headers": [
+              "Value",
+              "Description"
+            ],
+            "rows": [
+              [
+                "16+",
+                "Years of Operational Excellence"
+              ],
+              [
+                "~100+",
+                "Engineers"
+              ],
+              [
+                "Multi-region",
+                "Presence"
+              ],
+              [
+                "~5050",
+                "Cloud GPUs"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "~ means nearly"
+        ],
+        "slide_summary": "E2E (E2E Cloud) demonstrates a mature operational capability with long-standing experience, a sizable engineering resource pool, multi-region deployment and a large cloud GPU footprint. Together these elements indicate the business is resourced to develop, deploy and scale AI workloads with geographic redundancy and significant compute capacity. The presence of approximate counts suggests figures are indicative rather than exact, but the overall implication is readiness to support enterprise-grade AI initiatives at scale."
+      },
+      "page 8": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Unmatched potential for E2E",
+            "level": "h1"
+          },
+          {
+            "text": "GPU as a Service [GaaS]",
+            "level": "h2"
+          },
+          {
+            "text": "Dedicated AI/ML platform - TIR",
+            "level": "h2"
+          },
+          {
+            "text": "Access to advanced GPUs",
+            "level": "h2"
+          }
+        ],
+        "pdf_text": [
+          "We provide on-demand access to GPUs, which helps startups and enterprises build applications without the capital expenditure that comes with buying hardware",
+          "Designed with a user-friendly interface and supports the complete machine learning lifecycle, including model development, training, deployment, and inference",
+          "Our Company provides instant access to advanced GPU, including NVIDIA H200 GPUs and NVIDIA H100 GPUs, on a predictable pricing model",
+          "E2E Cloud",
+          "13"
+        ],
+        "slide_summary": "E2E (E2E Cloud) positions itself as a full-stack AI infrastructure provider by offering GPU-as-a-Service, a dedicated AI/ML platform (TIR) and access to advanced NVIDIA GPUs. This offering removes upfront capital barriers for startups and enterprises, enables end-to-end model development and deployment through a user-friendly platform, and signals capability to support compute-intensive workloads (H200/H100) under predictable pricing, which should broaden customer adoption and simplify procurement for large-scale AI projects."
+      },
+      "page 9": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Sovereign Cloud Platform: AI First Cloud",
+            "level": "h1"
+          },
+          {
+            "text": "For organizations that want to create private or public cloud",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Platform features and target customers",
+            "headers": [
+              "Items"
+            ],
+            "rows": [
+              [
+                "National Data Centers"
+              ],
+              [
+                "IaaS Cloud GPUs"
+              ],
+              [
+                "Minimal foreign software compliance requirements"
+              ],
+              [
+                "Data Center Operators"
+              ],
+              [
+                "AI Startups"
+              ],
+              [
+                "Small and Large Enterprises"
+              ],
+              [
+                "Government"
+              ],
+              [
+                "Educational Institutions"
+              ]
+            ]
+          }
+        ],
+        "slide_summary": "Sovereign Cloud Platform is positioned as an AI-first cloud for organizations wanting to create private or public clouds, emphasizing data sovereignty and compliance through national data centers and minimal reliance on foreign software. The offering also highlights IaaS GPU capability and targets a wide set of customers \u2014 data center operators, AI startups, enterprises of all sizes, government and educational institutions \u2014 signaling a broad commercial and public-sector go-to-market for AI workloads. Operationally this implies a focus on partnerships with local data center operators and delivering GPU-backed infrastructure with compliance assurances to capture domestic AI demand."
+      },
+      "page 10": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "TIR \u2013 End-to-End AI infrastructure solution.",
+            "level": "h1"
+          },
+          {
+            "text": "Key Features",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Key Features",
+            "headers": [
+              "No.",
+              "Feature"
+            ],
+            "rows": [
+              [
+                "01",
+                "Pre-configured environments that enable faster experimentation and model deployment"
+              ],
+              [
+                "02",
+                "Dedicated AI/ML Platform"
+              ],
+              [
+                "03",
+                "Plug-and-play AI stack for various opensource models"
+              ],
+              [
+                "04",
+                "Unifies containerized compute GPU acceleration, and integrated ML tooling within a single environment"
+              ]
+            ]
+          }
+        ],
+        "slide_summary": "TIR \u2014 End-to-End AI infrastructure solution focuses on reducing time-to-production by providing pre-configured environments and a dedicated AI/ML platform to speed experimentation and model deployment. The plug-and-play stack for open-source models combined with unified containerized compute, GPU acceleration and integrated ML tooling signals a strategy to consolidate tooling and lower integration friction, which should streamline MLOps, improve developer productivity, and simplify operational deployment of diverse model frameworks."
+      },
+      "page 11": {
+        "slide_type": "other",
+        "headings": [
+          {
+            "text": "Efficient Deployments TIR Platform",
+            "level": "h1"
+          },
+          {
+            "text": "Choose Image",
+            "level": "h2"
+          },
+          {
+            "text": "PRODUCTS",
+            "level": "h3"
+          },
+          {
+            "text": "PLATFORM SERVICES",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Available Container Images",
+            "headers": [
+              "Image",
+              "Description",
+              "Tags"
+            ],
+            "rows": [
+              [
+                "Transformers",
+                "Transformers v4.51.3 with Python 3.10 and NVIDIA Cuda 12.4 pre-installed on Ubuntu 22.04",
+                "Pre-built, v4.51.3"
+              ],
+              [
+                "PyTorch",
+                "NVIDIA optimised PyTorch v2.8 with Python 3.12 and NVIDIA Cuda 12.9.1 pre-installed on Ubuntu...",
+                "Pre-built, v2.8"
+              ],
+              [
+                "TensorFlow",
+                "NVIDIA optimised TensorFlow 2 (v2.15.0) with Python 3.10 and NVIDIA Cuda 12.4 pre-installed o...",
+                "Pre-built, v2.15.0"
+              ],
+              [
+                "Diffusers",
+                "Diffusers v0.27.2 with Python 3.10 and NVIDIA Cuda 12.4 pre-installed on Ubuntu 22.04",
+                "Pre-built, v0.27.2"
+              ],
+              [
+                "NVIDIA Nemo",
+                "Nemo v2.6.0 with Python 3.12 and NVIDIA Cuda 13.0 installed on Ubuntu 24.04",
+                "Pre-built, 25.11"
+              ],
+              [
+                "NVIDIA RAPIDS",
+                "NVIDIA RAPIDS 23.06 with Python 3.10 and NVIDIA Cuda 12.1 pre-installed on Ubuntu 20.04",
+                "Pre-built, v23.06"
+              ],
+              [
+                "Fast.AI",
+                "Fast.AI v2.7.14 with Python 3.10 and NVIDIA Cuda 12.1 pre-installed on Ubuntu 22.04",
+                "Pre-built, v2.7.14"
+              ],
+              [
+                "SciPy",
+                "SciPy v1.7.0 with Python 3.8 and NVIDIA Cuda 12.1 pre-installed on Ubuntu 20.04",
+                "Pre-built, v1.7.0"
+              ],
+              [
+                "Jupyter",
+                "Jupyter base image with Python 3.10 and NVIDIA Cuda 12.1 pre-installed on Ubuntu 22.04",
+                "Pre-built, py3.10-cuda12.1"
+              ],
+              [
+                "Python 3.10",
+                "A Python 3.10 base image with NVIDIA CUDA 13.1 pre-installed on Ubuntu 22.04",
+                "Base OS, CUDA - 13.1"
+              ],
+              [
+                "Ubuntu",
+                "Ubuntu 22.04 base image with Python 3.10",
+                "Base OS, 22.04"
+              ],
+              [
+                "TensorRT-LLM Engine B...",
+                "Image for building engine for Triton TensorRT-LLM v0.12.0 that lets you serve TensorRT-LLM models...",
+                "Pre-built, v0.12.0"
+              ]
+            ]
+          }
+        ],
+        "slide_summary": "TIR Platform presents a ready-to-use catalog of container images covering major ML frameworks and tooling (Transformers, PyTorch, TensorFlow, Diffusers, NVIDIA Nemo/RAPIDS, Fast.AI, SciPy, Jupyter, base Python and Ubuntu images, and a TensorRT-LLM engine), each annotated with specific Python, CUDA and OS versions to ensure reproducible, GPU\u2011enabled deployments. The UI provides filters for Pre-built/Base OS/Custom Images, and the presence of project/region context (default project, Delhi) along with zero recorded usage indicates this is a project-scoped environment prepared for experiments or production rollout with minimal environment setup overhead."
+      },
+      "page 12": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Executive Directors",
+            "level": "h1"
+          },
+          {
+            "text": "Mr. Tarun Dua",
+            "level": "h2"
+          },
+          {
+            "text": "Managing Director",
+            "level": "h3"
+          },
+          {
+            "text": "Ms. Srishti Baweja",
+            "level": "h2"
+          },
+          {
+            "text": "Whole-Time Director",
+            "level": "h3"
+          },
+          {
+            "text": "Ms. Megha Raheja",
+            "level": "h2"
+          },
+          {
+            "text": "Whole Time Director",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Executive Directors",
+            "headers": [
+              "Name",
+              "Title",
+              "Bio (visible text)"
+            ],
+            "rows": [
+              [
+                "Mr. Tarun Dua",
+                "Managing Director",
+                "He holds a degree of Bachelor of Technology (Computer Engineering) from REC Kurukshetra. He has experience of more than 23 years in the field of Open source, Linux, virtualization, WebScale, Networks Operations and Cloud Computing Domain. He has been the director of the Company since Incorporation. Responsible for the culture and direction of the company."
+              ],
+              [
+                "Ms. Srishti Baweja",
+                "Whole-Time Director",
+                "She holds degree in B. Com (H) from prestigious S.R.C.C, Delhi University, and completed Chartered Accountancy in November 2004. She has 20 years of experience in the field of finance, compliance, and accounting. She has helped to establish the finance function as a CFO through the early stage of the growth phase of the company. She is responsible for overall operations and management of the company along with Tarun Dua."
+              ],
+              [
+                "Ms. Megha Raheja",
+                "Whole Time Director",
+                "She is a Chartered Accountant with over 22 years of experience in IT/ITES and telecom industry. She has diverse experience in Financial Accounting & Reporting, Taxation, Treasury & Banking, Budgeting, Mergers & Acquisitions."
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "20"
+        ],
+        "slide_summary": "E2E Cloud's executive leadership comprises a Managing Director and two Whole\u2011Time Directors, indicating a leadership structure that centralizes strategic, operational and financial responsibilities among senior executives. The team combines deep technology and cloud operations expertise with strong financial and compliance backgrounds, suggesting the company prioritizes both scaling technical/cloud operations and maintaining robust financial controls. This mix of skills supports operational growth while emphasizing governance, finance and M&A capability at the top of the organisation."
+      },
+      "page 13": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Independent Directors",
+            "level": "h1"
+          },
+          {
+            "text": "Sonu Gosain Soni",
+            "level": "h2"
+          },
+          {
+            "text": "Independent Woman Director",
+            "level": "h3"
+          },
+          {
+            "text": "Gaurav Munjal",
+            "level": "h2"
+          },
+          {
+            "text": "Independent Director & Chairman",
+            "level": "h3"
+          },
+          {
+            "text": "Karthik Reddy",
+            "level": "h2"
+          },
+          {
+            "text": "Independent Director",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Independent Directors",
+            "headers": [
+              "Name",
+              "Position",
+              "Bio"
+            ],
+            "rows": [
+              [
+                "Sonu Gosain Soni",
+                "Independent Woman Director",
+                "She is a seasoned professional with experience in strategizing business plans, enhancing revenue, client relationship management, sales, key account management, business development, and process incubation.\n\nShe is an alumna of IIM, Bangalore ( PGDM) and PEC (E&EC), Chandigarh."
+              ],
+              [
+                "Gaurav Munjal",
+                "Independent Director & Chairman",
+                "Graduated from IIT Bombay and has professional experience of almost 15 years. He is the Managing Director of Infolion Research ( recently listed on NSE-Emerge )which is the one of the largest and most comprehensive network of subject matter experts in the world. He has been working at the junction of technology and HR in the on-demand employment space for almost a decade."
+              ],
+              [
+                "Karthik Reddy",
+                "Independent Director",
+                "He is Co-founder and Managing Partner at Blume Ventures, an early-stage VC firm with ~$650M AUM. He has led investments and serves on the boards of companies such as Unacademy, Exotel, Servify, and smallcase.\n\nHe authors \u201cThe Omega Files,\u201d hosts the Blume Podcast, and has held roles with Indian Venture and Alternative Capital Association, Securities and Exchange Board of India committees, and the National Startup Advisory Council. He is an alumnus of the Indian Institutes of Technology."
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "E2E Cloud",
+          "21"
+        ],
+        "slide_summary": "E2E Cloud's board includes three independent directors whose combined backgrounds strengthen governance, sector networks and go-to-market capabilities. Sonu Gosain Soni brings seasoned commercial and business-development expertise with senior management experience and top-tier Indian management education, which should improve client relationship management and revenue growth execution. Gaurav Munjal contributes a technology and HR/on-demand employment specialist perspective and research-network leadership, useful for product-market alignment and talent strategy, while Karthik Reddy provides deep early-stage VC experience and extensive startup board relationships (including stewardship of a sizable ~$650M AUM fund), which enhances the company\u2019s access to capital, strategic partnerships and scaling advice."
+      },
+      "page 14": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Non-Independent Directors",
+            "level": "h1"
+          },
+          {
+            "text": "Ms. Shrimati Ambastha",
+            "level": "h2"
+          },
+          {
+            "text": "Non Executive, Non Independent Director",
+            "level": "h3"
+          },
+          {
+            "text": "Mr. Prashant Chiranjive Jain",
+            "level": "h2"
+          },
+          {
+            "text": "Non Executive, Non Independent Director",
+            "level": "h3"
+          }
+        ],
+        "pdf_text": [
+          "22"
+        ],
+        "slide_summary": "Non-Independent Directors: The company has added two senior non-executive, non-independent directors whose backgrounds materially strengthen its data center, cloud and commercial capabilities. The first appointee brings deep domain expertise in IT, data center management and cloud and a track record of leading a data center business, which should enhance technical leadership, partnerships with hyperscalers and enterprise customer relationships. The second appointee brings engineering and executive education plus broad sector experience across energy, oil & gas and IT consulting with strengths in sales, business development, corporate strategy and P&L management, which should bolster go-to-market execution and commercial oversight. Collectively these additions signal a strategic emphasis on operational execution, sales-led growth and scaled partnerships to support expansion of the company\u2019s data center and cloud business."
+      },
+      "page 15": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Leadership Team",
+            "level": "h1"
+          },
+          {
+            "text": "Mr. Nitin Jain",
+            "level": "h2"
+          },
+          {
+            "text": "Chief Financial Officer",
+            "level": "h3"
+          },
+          {
+            "text": "Mr. Mohammed Imran",
+            "level": "h2"
+          },
+          {
+            "text": "Chief Technology Officer",
+            "level": "h3"
+          },
+          {
+            "text": "Mr. Kesava Reddy",
+            "level": "h2"
+          },
+          {
+            "text": "Chief Revenue Officer",
+            "level": "h3"
+          },
+          {
+            "text": "Mr. Bakshish Dutta",
+            "level": "h2"
+          },
+          {
+            "text": "Chief Business Officer",
+            "level": "h3"
+          },
+          {
+            "text": "Mr. Ronit Gaba",
+            "level": "h2"
+          },
+          {
+            "text": "Company Secretary",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Leadership Team",
+            "headers": [
+              "Name",
+              "Title",
+              "Bio"
+            ],
+            "rows": [
+              [
+                "Mr. Nitin Jain",
+                "Chief Financial Officer",
+                "Strategic finance executive with over two decades of global experience driving profitability and transformation across multinational and Indian enterprises. Proven track record of leading service initiatives at Bata Malaysia, enhancing performance efficiency, and optimizing operational costs. Extensive experience in delivering large-scale business transformation projects"
+              ],
+              [
+                "Mr. Mohammed Imran",
+                "Chief Technology Officer",
+                "Extensive experience in cloud computing and networking, with a strong focus on open-source technologies. Avid supporter of FOSS (Free and Open-Source Software). Leads technology teams to build innovative, scalable, and reliable products using open-source solutions."
+              ],
+              [
+                "Mr. Kesava Reddy",
+                "Chief Revenue Officer",
+                "21+ years of experience in B2B sales, currently heading sales at Tejas Networks. Proven track record of successfully building and scaling startups, driving enterprise and mid-market growth, and leading high-performing sales teams. Strong expertise in presales and process optimization."
+              ],
+              [
+                "Mr. Bakshish Dutta",
+                "Chief Business Officer",
+                "He has successfully led business expansions, delivering strong compound annual growth rates (CAGR) while maintaining operational efficiency. With a strategic approach to sales leadership and market development, he has consistently identified and capitalized on growth opportunities, driving sustained business success."
+              ],
+              [
+                "Mr. Ronit Gaba",
+                "Company Secretary",
+                "With over 7 years of experience, Ronit is a proficient Company Secretary with expertise in corporate governance and compliance. His background includes strategic advisory and regulatory compliance in the sugar industry. He holds educational credentials from the University of Delhi and the Institute of Company Secretaries of India."
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "23"
+        ],
+        "slide_summary": "E2E Cloud's leadership team is organized around core functions\u2014finance, technology, revenue/sales, business development and corporate governance\u2014indicating a balanced executive focus on commercial growth, product/technology leadership and regulatory/compliance oversight. The biographies emphasize deep domain experience in cloud and open-source technologies, strong B2B sales and scaling capabilities, and financial and compliance expertise, suggesting the company is positioned to drive growth while maintaining operational and regulatory discipline. Overall, the team composition implies a strategic priority on scaling sales and product delivery in cloud markets supported by experienced financial and governance leadership."
+      },
+      "page 16": {
+        "slide_type": "cover_admin",
+        "slide_summary": "E2E Cloud \u2014 Q4FY26 Financial Updates cover slide."
+      },
+      "page 17": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Fiscal Highlights",
+            "level": "h1"
+          },
+          {
+            "text": "Q4FY26 Financial Highlights",
+            "level": "h2"
+          },
+          {
+            "text": "Capex (INR Mn)",
+            "level": "h2"
+          },
+          {
+            "text": "Raised Funds through Preferential issue of Equity shares",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Q4FY26 Financial Highlights",
+            "headers": [
+              "Revenue",
+              "EBITDA",
+              "EBITDA Margin"
+            ],
+            "rows": [
+              [
+                "INR 956 Mn\n36.6% QoQ",
+                "INR 581 MN\n46.6% QoQ",
+                "60.7%\n413 bps QoQ"
+              ]
+            ]
+          },
+          {
+            "title": "Q4FY26 Financial Highlights - PAT metrics",
+            "headers": [
+              "PAT",
+              "PAT Margin",
+              "Diluted EPS"
+            ],
+            "rows": [
+              [
+                "INR 64 Mn\n212% QoQ",
+                "6.7%\n1486 bps QoQ",
+                "INR 3.1\n211% QoQ"
+              ]
+            ]
+          },
+          {
+            "title": "Raised Funds through Preferential issue of Equity shares",
+            "headers": [
+              "Period",
+              "Fund raised",
+              "Utilized in FY25",
+              "Utilized in FY26",
+              "Balance funds"
+            ],
+            "rows": [
+              [
+                "Q2'25",
+                "4,056.56",
+                "1,000.12",
+                "2,554.93",
+                "501.51"
+              ],
+              [
+                "Q3'25",
+                "10,792.78",
+                "1,168.08",
+                "8,853.90",
+                "770.80"
+              ],
+              [
+                "Q4'26",
+                "1070.00",
+                "0.00",
+                "27.61",
+                "1,042.39"
+              ],
+              [
+                "Total",
+                "14,849.34",
+                "2,168.20",
+                "11,436.44",
+                "2,314.70"
+              ]
+            ],
+            "unit_context": "INR Mn"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Capex (INR Mn)",
+            "type": "bar",
+            "x_axis": [
+              "FY22",
+              "FY23",
+              "FY24",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Capex (INR Mn)",
+            "values": [
+              {
+                "label": "FY22",
+                "value": "249"
+              },
+              {
+                "label": "FY23",
+                "value": "350"
+              },
+              {
+                "label": "FY24",
+                "value": "1853"
+              },
+              {
+                "label": "FY25",
+                "value": "8700"
+              },
+              {
+                "label": "FY26",
+                "value": "6962"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "# FY25 includes CWIP of INR 6362 Mn for GPU's - which has been deployed in May and August 2025.",
+          "## FY26 includes CWIP of INR 5334 Mn for GPU's - which are under deployment.",
+          "(In INR Mn)"
+        ],
+        "slide_summary": "E2E Cloud delivered strong quarterly operational performance with sequential revenue and EBITDA growth and a notable expansion in reported EBITDA margin, indicating improved operating profitability. Net profit and EPS rose sharply quarter-on-quarter alongside a materially higher PAT margin, suggesting operating leverage translated into bottom-line improvement. The company materially ramped capital expenditure with a pronounced spike in FY25 and sustained elevated investment in FY26 driven by GPU-related CWIP, where a portion was deployed in FY25 while additional GPU assets remain under deployment in FY26. Preferential equity proceeds were largely utilized, with a remaining balance, indicating the company has funded much of its recent capex from raised equity while retaining some liquidity."
+      },
+      "page 18": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Key Financial Metrics",
+            "level": "h1"
+          },
+          {
+            "text": "(In INR Mn) # 5 Year Journey",
+            "level": "h2"
+          },
+          {
+            "text": "EBITDA and Margin %",
+            "level": "h2"
+          },
+          {
+            "text": "PAT and Margin %",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "EBITDA and Margin %",
+            "type": "combo",
+            "x_axis": [
+              "FY22",
+              "FY23",
+              "FY24",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Amount (INR Mn) and Margin (%)",
+            "legend": [
+              "EBITDA",
+              "EBITDA Margin"
+            ],
+            "values": [
+              {
+                "label": "FY22",
+                "value": "229",
+                "series": "EBITDA"
+              },
+              {
+                "label": "FY23",
+                "value": "331",
+                "series": "EBITDA"
+              },
+              {
+                "label": "FY24",
+                "value": "479",
+                "series": "EBITDA"
+              },
+              {
+                "label": "FY25",
+                "value": "967",
+                "series": "EBITDA"
+              },
+              {
+                "label": "FY26",
+                "value": "1263",
+                "series": "EBITDA"
+              },
+              {
+                "label": "FY22",
+                "value": "44%",
+                "series": "EBITDA Margin"
+              },
+              {
+                "label": "FY23",
+                "value": "49%",
+                "series": "EBITDA Margin"
+              },
+              {
+                "label": "FY24",
+                "value": "50%",
+                "series": "EBITDA Margin"
+              },
+              {
+                "label": "FY25",
+                "value": "59%",
+                "series": "EBITDA Margin"
+              },
+              {
+                "label": "FY26",
+                "value": "51%",
+                "series": "EBITDA Margin"
+              }
+            ]
+          },
+          {
+            "title": "PAT and Margin %",
+            "type": "combo",
+            "x_axis": [
+              "FY22",
+              "FY23",
+              "FY24",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Amount (INR Mn) and Margin (%)",
+            "legend": [
+              "PAT",
+              "PAT Margin"
+            ],
+            "values": [
+              {
+                "label": "FY22",
+                "value": "65",
+                "series": "PAT"
+              },
+              {
+                "label": "FY23",
+                "value": "99",
+                "series": "PAT"
+              },
+              {
+                "label": "FY24",
+                "value": "219",
+                "series": "PAT"
+              },
+              {
+                "label": "FY25",
+                "value": "475",
+                "series": "PAT"
+              },
+              {
+                "label": "FY26",
+                "value": "-156",
+                "series": "PAT"
+              },
+              {
+                "label": "FY22",
+                "value": "12%",
+                "series": "PAT Margin"
+              },
+              {
+                "label": "FY23",
+                "value": "15%",
+                "series": "PAT Margin"
+              },
+              {
+                "label": "FY24",
+                "value": "23%",
+                "series": "PAT Margin"
+              },
+              {
+                "label": "FY25",
+                "value": "29%",
+                "series": "PAT Margin"
+              },
+              {
+                "label": "FY26",
+                "value": "-6%",
+                "series": "PAT Margin"
+              }
+            ]
+          }
+        ],
+        "slide_summary": "E2E Cloud's operating profitability expanded steadily over the five-year period with EBITDA rising each year and EBITDA margin peaking before easing slightly in the final year, indicating robust underlying operating performance. However, net profitability diverged sharply in the latest year: PAT climbed through FY25 but collapsed into a material loss in FY26 with PAT margin turning negative, signalling that non-operating items, higher costs, or one-off charges have overwhelmed operating gains. This pattern implies strong core business performance but increasing downward pressure on the bottom line that management will need to address to convert operating strength into sustained net profit."
+      },
+      "page 19": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Monthly Revenue Runrate",
+            "level": "h1"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Monthly Revenue Runrate",
+            "type": "bar",
+            "x_axis": [
+              "Jun-22",
+              "Sep-22",
+              "Dec-22",
+              "Mar-23",
+              "Jun-23",
+              "Sep-23",
+              "Dec-23",
+              "Mar-24",
+              "Jun-24",
+              "Sep-24",
+              "Dec-24",
+              "Mar-25",
+              "Jun-25",
+              "Sep-25",
+              "Dec-25",
+              "Mar-26"
+            ],
+            "y_axis": "(In INR Mn)",
+            "values": [
+              {
+                "label": "Jun-22",
+                "value": "51"
+              },
+              {
+                "label": "Sep-22",
+                "value": "56"
+              },
+              {
+                "label": "Dec-22",
+                "value": "58"
+              },
+              {
+                "label": "Mar-23",
+                "value": "61"
+              },
+              {
+                "label": "Jun-23",
+                "value": "68"
+              },
+              {
+                "label": "Sep-23",
+                "value": "72"
+              },
+              {
+                "label": "Dec-23",
+                "value": "85"
+              },
+              {
+                "label": "Mar-24",
+                "value": "109"
+              },
+              {
+                "label": "Jun-24",
+                "value": "145"
+              },
+              {
+                "label": "Sep-24",
+                "value": "165"
+              },
+              {
+                "label": "Dec-24",
+                "value": "113"
+              },
+              {
+                "label": "Mar-25",
+                "value": "112"
+              },
+              {
+                "label": "Jun-25",
+                "value": "145"
+              },
+              {
+                "label": "Sep-25",
+                "value": "160"
+              },
+              {
+                "label": "Dec-25",
+                "value": "280"
+              },
+              {
+                "label": "Mar-26",
+                "value": "374"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "(In INR Mn)",
+          "30"
+        ],
+        "slide_summary": "E2E Cloud's monthly revenue run-rate shows a clear long-term upward trajectory from mid-2022 through early 2026, indicating sustained expansion of its revenue base. Growth appears steady through 2024 with a modest mid-period downturn around late-2024/early-2025 before recovering, and then accelerates markedly in late-2025 into early-2026, signalling a step-change in revenue momentum or a successful scaling event. The pattern implies improving commercial traction and unit economics over time, with the late-2025 to early-2026 spike representing a material inflection that will likely drive future top-line significance for the business."
+      },
+      "page 20": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Debt and Lease Facilities",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Debt and Lease Facilities",
+            "headers": [
+              "Facility Type",
+              "Facility Amount (INR Mn)",
+              "Outstanding Amount as on 31.03.2026 (INR Mn)"
+            ],
+            "rows": [
+              [
+                "7.75% Term Loan#",
+                "3,500",
+                "1,000"
+              ],
+              [
+                "8.00% Term Loan*",
+                "1,000",
+                "-"
+              ],
+              [
+                "7.9% - 8.6% Term Loan",
+                "746",
+                "52"
+              ],
+              [
+                "Lease Facilities",
+                "863",
+                "431"
+              ],
+              [
+                "Total",
+                "6,109",
+                "1,483"
+              ]
+            ],
+            "unit_context": "INR Mn"
+          }
+        ],
+        "pdf_text": [
+          "# Only a portion has been drawn as on March 31, 2026",
+          "*The loan amounts have been drawn in April 2026."
+        ],
+        "slide_summary": "E2E Cloud's debt and lease schedule shows more committed facility capacity than drawn debt as of March 31, 2026, indicating material undrawn liquidity available across term loans and leases. The company had a tranche (8.00% term loan) that was drawn after the reporting date, and one term loan noted as only partially drawn at period end, which implies near-term borrowing activity rather than peak leverage. Overall outstanding balances are a small subset of total facilities, suggesting financing headroom for operations or investment while lease obligations represent a meaningful portion of on\u2011balance obligations."
+      },
+      "page 21": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Q4FY26 Financial Performance",
+            "level": "h1"
+          },
+          {
+            "text": "Particulars (INR Mn)",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Particulars (INR Mn)",
+            "headers": [
+              "Particulars (INR Mn)",
+              "Q4FY26",
+              "Q4FY25",
+              "Y-o-Y%",
+              "Q3FY26",
+              "Q-o-Q%"
+            ],
+            "rows": [
+              [
+                "Operational Revenue",
+                "956",
+                "335",
+                "185.4%",
+                "700",
+                "36.6%"
+              ],
+              [
+                "Total expenses",
+                "375",
+                "201",
+                "86.6%",
+                "304",
+                "23.4%"
+              ],
+              [
+                "EBITDA",
+                "581",
+                "134",
+                "335.6%",
+                "396",
+                "46.7%"
+              ],
+              [
+                "EBITDA Margin %",
+                "60.7%",
+                "40.0%",
+                "2089.5 bps",
+                "56.6%",
+                "410 bps"
+              ],
+              [
+                "Other Income",
+                "55",
+                "254",
+                "(78.4)%",
+                "52",
+                "5.77%"
+              ],
+              [
+                "Depreciation",
+                "513",
+                "190",
+                "170.0%",
+                "476",
+                "7.8%"
+              ],
+              [
+                "Finance Cost",
+                "37",
+                "22",
+                "68.2%",
+                "47",
+                "(21.3)%"
+              ],
+              [
+                "PBT",
+                "86",
+                "176",
+                "(51.2)%",
+                "(75)",
+                "(214.7)%"
+              ],
+              [
+                "Tax",
+                "21",
+                "40",
+                "(47.5)%",
+                "(18)",
+                "(216.7)%"
+              ],
+              [
+                "PAT",
+                "65",
+                "136",
+                "(52.2)%",
+                "(57)",
+                "(214.0)%"
+              ],
+              [
+                "PAT Margin %",
+                "6.7%",
+                "40.6%",
+                "3390 bps",
+                "(8.1)%",
+                "1480 bps"
+              ],
+              [
+                "Basic EPS",
+                "3.2",
+                "8.1",
+                "(60.5)%",
+                "(2.85)",
+                "(212.3)%"
+              ],
+              [
+                "Diluted EPS",
+                "3.1",
+                "7.8",
+                "(60.3)%",
+                "(2.80)",
+                "(210.7)%"
+              ]
+            ],
+            "unit_context": "INR Mn"
+          }
+        ],
+        "slide_summary": "E2E Cloud's Q4FY26 performance shows strong top-line growth on both a year-over-year and quarter-over-quarter basis, driving a disproportionately larger increase in EBITDA and a marked expansion in EBITDA margin, which indicates improved core operating profitability. However, the sharp decline in other income and a material rise in depreciation (and related non-cash/charge items) significantly eroded pre-tax and net profits, so that PBT and PAT did not follow the operating-level strength and are weaker relative to prior periods. The combination of improved operating leverage but higher non-operating and non-cash charges resulted in substantially lower EPS, reflecting that underlying cash-operating performance improved while bottom-line earnings were compressed by financing, depreciation and lower ancillary income."
+      },
+      "page 22": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Yearly Trends | Income Statement",
+            "level": "h1"
+          },
+          {
+            "text": "Particulars (INR Million)",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Income Statement (INR Million)",
+            "headers": [
+              "Particulars (INR Million)",
+              "FY26",
+              "FY25",
+              "FY24",
+              "FY23"
+            ],
+            "rows": [
+              [
+                "Operational Revenue",
+                "2,456",
+                "1640",
+                "945",
+                "662"
+              ],
+              [
+                "Total Expenses",
+                "1,193",
+                "673",
+                "264",
+                "159"
+              ],
+              [
+                "EBITDA",
+                "1,263",
+                "967",
+                "479",
+                "331"
+              ],
+              [
+                "EBITDA Margin %",
+                "51.4%",
+                "59.0%",
+                "50.6%",
+                "50.0%"
+              ],
+              [
+                "Other Income",
+                "340",
+                "394",
+                "16",
+                "8"
+              ],
+              [
+                "Depreciation & Amortization Expense",
+                "1,693",
+                "601",
+                "157",
+                "201"
+              ],
+              [
+                "Finance Cost",
+                "122",
+                "132",
+                "36",
+                "5"
+              ],
+              [
+                "PBT",
+                "(212)",
+                "628",
+                "302",
+                "132"
+              ],
+              [
+                "Tax Expenses",
+                "(56)",
+                "153",
+                "84",
+                "33"
+              ],
+              [
+                "PAT",
+                "(156)",
+                "475",
+                "219",
+                "99"
+              ],
+              [
+                "PAT Margin %",
+                "(6.3)%",
+                "29.0%",
+                "23.2%",
+                "14.9%"
+              ]
+            ],
+            "unit_context": "INR Million"
+          }
+        ],
+        "slide_summary": "E2E Cloud\u2019s income statement shows strong top-line and EBITDA growth over the period, with margins improving into FY25 before moderating in FY26; however a pronounced increase in depreciation and amortization in FY26 turns operating profitability into a pre-tax loss and drives PAT into negative territory. Other income is volatile but comparatively small and finance costs remain modest, indicating the FY26 swing to PBT and PAT loss is principally driven by non-cash depreciation/amortization rather than operating performance or interest expense. Overall the business exhibits improving operational scale and high underlying EBITDA margins until FY25, but the FY26 D&A jump is a significant outlier that materially weakens reported net profitability and margins."
+      },
+      "page 23": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Balance Sheet",
+            "level": "h1"
+          },
+          {
+            "text": "EQUITY AND LIABILITIES",
+            "level": "h2"
+          },
+          {
+            "text": "ASSETS",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Balance Sheet (Particulars (In INR Million))",
+            "headers": [
+              "Particulars (In INR Million)",
+              "Mar-26",
+              "Mar-25",
+              "Mar-24"
+            ],
+            "rows": [
+              [
+                "Equity share capital",
+                "206",
+                "200",
+                "145"
+              ],
+              [
+                "Other equity",
+                "16,645",
+                "15,728",
+                "564"
+              ],
+              [
+                "Borrowings",
+                "1,032",
+                "114",
+                "1,031"
+              ],
+              [
+                "Lease liability",
+                "559",
+                "616",
+                "410"
+              ],
+              [
+                "Other Non-Current liabilities",
+                "197",
+                "245",
+                "93"
+              ],
+              [
+                "Other Current liabilities",
+                "4,643",
+                "8,904",
+                "309"
+              ],
+              [
+                "TOTAL EQUITY AND LIABILITIES",
+                "23,282",
+                "25,807",
+                "2,552"
+              ],
+              [
+                "Property, plant and equipment",
+                "14,966",
+                "9,471",
+                "1,558"
+              ],
+              [
+                "Intangible Assets",
+                "167",
+                "149",
+                "122"
+              ],
+              [
+                "Right of Use Asset",
+                "557",
+                "635",
+                "424"
+              ],
+              [
+                "Non-Current Financial Assets and tax assets",
+                "1,506",
+                "66",
+                "63"
+              ],
+              [
+                "Current Financial assets",
+                "3,982",
+                "13,702",
+                "153"
+              ],
+              [
+                "Other current assets",
+                "2,104",
+                "1,784",
+                "232"
+              ],
+              [
+                "TOTAL ASSETS",
+                "23,282",
+                "25,807",
+                "2,552"
+              ]
+            ],
+            "unit_context": "INR Million"
+          }
+        ],
+        "slide_summary": "E2E Cloud's balance sheet expanded sharply between Mar-24 and Mar-25 and then contracted modestly by Mar-26, indicating the company underwent a rapid change in scale and then a partial consolidation. The Mar-25 peak was driven by a transient build-up of current financial assets and matching current liabilities, whereas by Mar-26 those liquid positions were reduced and property, plant and equipment and other equity increased, suggesting a shift from short-term liquid assets to longer-term fixed assets and stronger retained capital. Borrowings fell sharply in Mar-25 then rebounded by Mar-26, reflecting increased leverage after the reallocation of asset composition and implying the company funded part of its asset growth with debt in the latest year."
+      },
+      "page 24": {
+        "slide_type": "other",
+        "headings": [
+          {
+            "text": "Contact Us",
+            "level": "h1"
+          },
+          {
+            "text": "Company Contact",
+            "level": "h2"
+          },
+          {
+            "text": "Investor Relations Contact",
+            "level": "h2"
+          },
+          {
+            "text": "Company Secretary & Compliance Officer",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Company Contact",
+            "headers": [
+              "Role",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Company Secretary & Compliance Officer",
+                "investors@e2enetworks.com\nContact: +91-11-4113 3905"
+              ]
+            ]
+          },
+          {
+            "title": "Investor Relations Contact",
+            "headers": [
+              "Name",
+              "Firm",
+              "Email",
+              "Mobile"
+            ],
+            "rows": [
+              [
+                "Soumya Chhajed",
+                "Go India Advisors",
+                "soumya@GoIndiaAdvisors.com",
+                "M:+91 8619707750"
+              ],
+              [
+                "Sheetal Khanduja",
+                "Go India Advisors",
+                "sheetal@GoIndiaAdvisors.com",
+                "M:+91 97693 64166"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "35"
+        ],
+        "slide_summary": "E2E Networks (branded here as E2E Cloud) provides direct corporate and investor-relations contact channels, with a listed company secretary/compliance officer email and phone plus external investor-relations support from Go India Advisors. The slide signals active investor outreach and a formal compliance contact point, implying the company maintains both in-house regulatory contact and outsourced IR engagement to support investor communications. The prominent branding and dedicated IR details suggest emphasis on accessibility for investors and analysts."
+      },
+      "doc_id": "df378e463d2928f49b8430b0"
+    }
+  },
+  "elapsed_seconds": 2.265,
+  "checked_at": "2026-09-11T05:13:50.725940+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "ppt",
+    "ticker": "E2E",
+    "quarter": "Q4",
+    "fy": "FY26"
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

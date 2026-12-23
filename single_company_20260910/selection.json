@@ -1,0 +1,77 @@
+{
+  "seed": 20260910,
+  "rule": "Uniform seeded sample from tickers with both Q4FY26 and Q1FY27 source runs; publication date and per-source availability verified next. Not market-representative.",
+  "universe_tickers": 1282,
+  "eligible_tickers": 866,
+  "tickers": [
+    "BRAHMINFRA",
+    "FREDUN",
+    "AUTOAXLES",
+    "COROMANDEL",
+    "SHILPAMED",
+    "INDUSTOWER",
+    "STYL",
+    "IDEAFORGE",
+    "PCBL",
+    "FSL",
+    "WELCORP",
+    "ACUTAAS"
+  ],
+  "periods": {
+    "BRAHMINFRA": [
+      "Q1FY27",
+      "Q4FY26"
+    ],
+    "FREDUN": [
+      "Q1FY27",
+      "Q4FY26"
+    ],
+    "AUTOAXLES": [
+      "Q1FY27",
+      "Q4FY26"
+    ],
+    "COROMANDEL": [
+      "Q1FY25",
+      "Q1FY26",
+      "Q1FY27",
+      "Q2FY25",
+      "Q2FY26",
+      "Q3FY25",
+      "Q3FY26",
+      "Q4FY25",
+      "Q4FY26"
+    ],
+    "SHILPAMED": [
+      "Q1FY27",
+      "Q4FY26"
+    ],
+    "INDUSTOWER": [
+      "Q1FY27",
+      "Q4FY26"
+    ],
+    "STYL": [
+      "Q1FY27",
+      "Q4FY26"
+    ],
+    "IDEAFORGE": [
+      "Q1FY27",
+      "Q4FY26"
+    ],
+    "PCBL": [
+      "Q1FY27",
+      "Q4FY26"
+    ],
+    "FSL": [
+      "Q1FY27",
+      "Q4FY26"
+    ],
+    "WELCORP": [
+      "Q1FY27",
+      "Q4FY26"
+    ],
+    "ACUTAAS": [
+      "Q1FY27",
+      "Q4FY26"
+    ]
+  }
+}

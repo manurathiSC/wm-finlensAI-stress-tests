@@ -1,0 +1,6 @@
+{
+  "case": "R01",
+  "status": "interrupted_not_scored",
+  "reason": "Live credentials became available; external-destination approval was then requested before continuing model tests.",
+  "completed_answer_tests": 0
+}

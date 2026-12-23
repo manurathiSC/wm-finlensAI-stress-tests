@@ -1,0 +1,15 @@
+{
+  "execution": "OK",
+  "result": {
+    "scores_quality_clean_scores": null,
+    "scores_momentum_clean_scores": null,
+    "scores_momentum_rs_one_yr": null,
+    "scores_value_clean_scores": null,
+    "scores_short_term_growth_clean_scores": null,
+    "rebal_data_bank": null,
+    "shareholding_tt_factors": null,
+    "negative_list_raw_data": null
+  },
+  "elapsed_seconds": 1.328,
+  "checked_at": "2026-09-11T05:07:41.372573+00:00"
+}

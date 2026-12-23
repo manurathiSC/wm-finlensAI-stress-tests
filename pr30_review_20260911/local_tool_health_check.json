@@ -1,0 +1,40 @@
+{
+  "execution": "OK",
+  "result": {
+    "status": "degraded",
+    "message": "AWS check failed: You must specify a region..",
+    "checks": {
+      "openai_configured": true,
+      "aws_ok": false,
+      "pg_configured": true,
+      "pg_ok": true,
+      "pg_quant_ok": true,
+      "pg_market_ok": true,
+      "pg_mf_ok": true,
+      "schema_ok": true,
+      "tables": {
+        "historical_stock_indicators": "ok",
+        "index_constituents_monthly": "ok",
+        "index_price_data": "ok",
+        "liquidity_check": "ok",
+        "merged_historical_data_with_rics": "ok",
+        "mf_constituents": "ok",
+        "mf_nav": "ok",
+        "mf_universe": "ok",
+        "negative_list_raw_data": "ok",
+        "nse_asm_list": "ok",
+        "nse_gsm_list": "ok",
+        "rebal_data_bank": "ok",
+        "scores_momentum_clean_scores": "ok",
+        "scores_momentum_rs_one_yr": "ok",
+        "scores_quality_clean_scores": "ok",
+        "scores_short_term_growth_clean_scores": "ok",
+        "scores_value_clean_scores": "ok",
+        "shareholding_tt_factors": "ok"
+      },
+      "aws_error": "You must specify a region."
+    }
+  },
+  "elapsed_seconds": 4.0,
+  "checked_at": "2026-09-11T05:08:40.150969+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "SAIL",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "SAIL_Q1FY27_6a6f87fc4e7abff3c60b067b",
+    "mode": "raw_files",
+    "summary": null,
+    "wtt": null
+  },
+  "elapsed_seconds": 2.828,
+  "checked_at": "2026-09-11T05:12:49.570033+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "SAIL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

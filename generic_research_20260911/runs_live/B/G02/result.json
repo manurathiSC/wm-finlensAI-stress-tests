@@ -1,0 +1,11 @@
+{
+  "case_id": "G02",
+  "arm": "B",
+  "question": "Give me a balanced investment memo on Tata Power as of 11 September 2026. Explain the business performance, outlook and main reasons to be cautious.",
+  "requested_model": "gpt-6-astra",
+  "elapsed_seconds": 200.62,
+  "process_exit": 0,
+  "timed_out": false,
+  "answer_present": true,
+  "mode": "native Codex CLI; local MCP candidate; live read-only backends"
+}

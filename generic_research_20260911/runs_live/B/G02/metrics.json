@@ -1,0 +1,50 @@
+{
+  "arm": "B",
+  "case": "G02",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 13,
+  "data_calls": 10,
+  "skills": [
+    "company-research",
+    "company-brief"
+  ],
+  "broker_attempted": true,
+  "broker_reports_retrieved": 3,
+  "source_calls": 5,
+  "tool_errors": [
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "ticker": "TATAPOWER",
+        "source": "ppt",
+        "quarter": "Q1",
+        "fy": "FY27"
+      },
+      "error": "No PPT found for TATAPOWER Q1FY27"
+    },
+    {
+      "tool": "get_news_data",
+      "arguments": {
+        "ticker": "TATAPOWER",
+        "date_from": "2026-07-01",
+        "date_to": "2026-09-11",
+        "top_k": 40
+      },
+      "error": "Error executing tool get_news_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+    }
+  ],
+  "elapsed_seconds": 200.62,
+  "usage": [
+    {
+      "input_tokens": 616807,
+      "cached_input_tokens": 543744,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4030,
+      "reasoning_output_tokens": 34
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "b2c0d04b18860a07a86d49ce1bb84a8ee66b358dccfc9c95eb089235bca5d957"
+}

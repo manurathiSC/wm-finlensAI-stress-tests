@@ -1,0 +1,209 @@
+{
+  "case_id": "STYL_03",
+  "tool": "search_across_sources",
+  "arguments": {
+    "ticker": "STYL",
+    "query": "IoT Bengaluru Nagpur capacity expansion capex revenue mix guidance",
+    "quarters_back": 2,
+    "top_k": 5
+  },
+  "started_at": "2026-09-10T10:55:27.966206+00:00",
+  "elapsed_seconds": 7.078,
+  "exit_code": 0,
+  "raw_response": "{\n  \"query\": \"IoT Bengaluru Nagpur capacity expansion capex revenue mix guidance\",\n  \"ticker\": \"STYL\",\n  \"quarters_covered\": [\n    \"Q4FY26\",\n    \"Q1FY27\"\n  ],\n  \"timeline\": {\n    \"Q4FY26\": {\n      \"concall\": [\n        {\n          \"score\": 0.6847,\n          \"index\": \"concall-themes\",\n          \"doc_id\": \"6a1667948c01eb6595e0f973\",\n          \"sid\": \"STYS\",\n          \"quarter\": \"Q4\",\n          \"page\": \"16\",\n          \"run_name\": \"STYL_Q4FY26_6a1667948c01eb6595e0f973\",\n          \"child_count\": \"3\",\n          \"broadcast_date\": \"2026-05-26\",\n          \"doc_type\": \"parent\",\n          \"text\": \"Management plans capital expenditures of approximately INR 160\\u2013200 crore over the year targeting Payment Solutions, IoT verticals and broader modernization, with some funding expected from IPO proceeds. They indicated they will revisit FY'27 guidance at the end of Q1. An investor asked whether the IoT business \\u2014 with scaling SIM and eSIM offerings \\u2014 could grow to roughly 20% of revenue and materially improve margins going forward.\",\n          \"fy\": \"FY26\",\n          \"broadcast_date_ts\": 1779733800,\n          \"ticker\": \"STYL\"\n        },\n        {\n          \"score\": 0.6663,\n          \"index\": \"concall-themes\",\n          \"page\": \"16\",\n          \"ticker\": \"STYL\",\n          \"broadcast_date_ts\": 1779733800,\n          \"doc_type\": \"parent\",\n          \"quarter\": \"Q4\",\n          \"sid\": \"STYS\",\n          \"doc_id\": \"6a1667948c01eb6595e0f973\",\n          \"broadcast_date\": \"2026-05-26\",\n          \"run_name\": \"STYL_Q4FY26_6a1667948c01eb6595e0f973\",\n          \"child_count\": \"2\",\n          \"fy\": \"FY26\",\n          \"text\": \"Management declined to provide formal FY'27 guidance due to macroeconomic uncertainty and said it will revisit guidance at the end of Q1. Management announced a planned capital expenditure program of approximately INR 160\\u2013200 crore to be deployed through the year across Payment Solutions and IoT. The company did not provide year\\u2011over\\u2011year segmental growth forecasts in response to the analyst's question.\"\n        },\n        {\n          \"score\": 0.6267,\n          \"index\": \"concall-chunks\",\n          \"text\": \"Planned capex of INR 160\\u2013200 crore for the year allocated across Payment Solutions, IoT business verticals and overall modernization, with a portion of funding to come from IPO proceeds.\",\n          \"run_name\": \"STYL_Q4FY26_6a1667948c01eb6595e0f973\",\n          \"tag\": \"P\",\n          \"doc_id\": \"6a1667948c01eb6595e0f973\",\n          \"doc_type\": \"child\",\n          \"fy\": \"FY26\",\n          \"ticker\": \"STYL\",\n          \"neutral\": \"0.3\",\n          \"sid\": \"STYS\",\n          \"page\": \"16\",\n          \"sentiment\": \"positive\",\n          \"negative\": \"0.1\",\n          \"positive\": \"0.6\",\n          \"quarter\": \"Q4\",\n          \"broadcast_date_ts\": 1779733800,\n          \"broadcast_date\": \"2026-05-26\",\n          \"keywords\": \"capex,INR 160-200 crore,Payment Solutions,IoT,modernization,IPO funds,investment\",\n          \"parent_chunk\": \"Management plans capital expenditures of approximately INR 160\\u2013200 crore over the year targeting Payment Solutions, IoT verticals and broader modernization, with some funding expected from IPO proceeds. They indicated they will revisit FY'27 guidance at the end of Q1. An investor asked whether the IoT business \\u2014 with scaling SIM and eSIM offerings \\u2014 could grow to roughly 20% of revenue and materially improve margins going forward.\"\n        },\n        {\n          \"score\": 0.6164,\n          \"index\": \"concall-chunks\",\n          \"tag\": \"P\",\n          \"page\": \"16\",\n          \"positive\": \"0.7\",\n          \"ticker\": \"STYL\",\n          \"neutral\": \"0.3\",\n          \"negative\": \"0.0\",\n          \"broadcast_date\": \"2026-05-26\",\n          \"keywords\": \"capex,INR 160-200 crore,investment,Payment Solutions,IoT,growth capex\",\n          \"fy\": \"FY26\",\n          \"broadcast_date_ts\": 1779733800,\n          \"sid\": \"STYS\",\n          \"quarter\": \"Q4\",\n          \"text\": \"Planned capital expenditure of approximately INR 160 crore to INR 200 crore through the year, to be invested across the Payment Solutions and IoT business areas.\",\n          \"run_name\": \"STYL_Q4FY26_6a1667948c01eb6595e0f973\",\n          \"sentiment\": \"positive\",\n          \"parent_chunk\": \"Management declined to provide formal FY'27 guidance due to macroeconomic uncertainty and said it will revisit guidance at the end of Q1. Management announced a planned capital expenditure program of approximately INR 160\\u2013200 crore to be deployed through the year across Payment Solutions and IoT. The company did not provide year\\u2011over\\u2011year segmental growth forecasts in response to the analyst's question.\",\n          \"doc_type\": \"child\",\n          \"doc_id\": \"6a1667948c01eb6595e0f973\"\n        },\n        {\n          \"score\": 0.5944,\n          \"index\": \"concall-themes\",\n          \"ticker\": \"STYL\",\n          \"quarter\": \"Q4\",\n          \"fy\": \"FY26\",\n          \"broadcast_date_ts\": 1779733800,\n          \"text\": \"Management reiterated that the IoT business\\u2019s nature should contribute meaningfully to overall margins and noted solid FY26 performance. When asked for quantification of margin expansion over the next 12\\u201318 months, the CFO declined to provide near-term guidance, citing uncertainty from foreign exchange movements and rising input/material costs. Management remains optimistic about margin upside from a shift toward IoT and eSIM product mix but will monitor macro and input-cost trends before updating guidance.\",\n          \"page\": \"16\",\n          \"child_count\": \"3\",\n          \"broadcast_date\": \"2026-05-26\",\n          \"sid\": \"STYS\",\n          \"doc_type\": \"parent\",\n          \"doc_id\": \"6a1667948c01eb6595e0f973\",\n          \"run_name\": \"STYL_Q4FY26_6a1667948c01eb6595e0f973\"\n        }\n      ]\n    },\n    \"Q1FY27\": {\n      \"concall\": [\n        {\n          \"score\": 0.662,\n          \"index\": \"concall-themes\",\n          \"page\": \"12\",\n          \"doc_type\": \"parent\",\n          \"doc_id\": \"6a6d6a934e7abff3c6a52566\",\n          \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\",\n          \"broadcast_date_ts\": 1785436200,\n          \"broadcast_date\": \"2026-07-31\",\n          \"child_count\": \"3\",\n          \"quarter\": \"Q1\",\n          \"ticker\": \"STYL\",\n          \"text\": \"Management said the IoT business remains on track, with growth still intact and expected to keep contributing about 15% to 18% of revenue by year-end, despite the appearance of a slower pace versus unusually strong prior-year quarters. The Bengaluru facility is expected to become commercial by the end of the year, with meaningful revenue contribution likely starting from FY28, though management said it is too early to quantify targets. The discussion also indicated chip prices in the payment solutions business have been broadly flattish in dollar terms, with marginal underlying improvement offset by foreign exchange impact. Management added that the company has increased chip inventory holdings over the last couple of quarters, which is also reflected in working capital days.\",\n          \"sid\": \"STYS\",\n          \"fy\": \"FY27\"\n        },\n        {\n          \"score\": 0.6332,\n          \"index\": \"concall-themes\",\n          \"fy\": \"FY27\",\n          \"quarter\": \"Q1\",\n          \"broadcast_date_ts\": 1785436200,\n          \"child_count\": \"2\",\n          \"ticker\": \"STYL\",\n          \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\",\n          \"broadcast_date\": \"2026-07-31\",\n          \"page\": \"6\",\n          \"text\": \"Management reiterated its full-year revenue growth expectation of about 8% to 12% year on year, while declining to provide specific EBITDA or PAT guidance. The company emphasized that margin outcomes will be influenced by order book, execution timelines, capacity utilization, geopolitical conditions, and input cost escalation, and said it will update investors on these drivers quarter by quarter rather than offer what it views as false precision. In response to an operational question, management also noted it has been working with a large telecom operator for the past four to five months. The tone was transparent and cautious on margins, but constructive on revenue visibility and execution drivers.\",\n          \"doc_type\": \"parent\",\n          \"sid\": \"STYS\",\n          \"doc_id\": \"6a6d6a934e7abff3c6a52566\"\n        },\n        {\n          \"score\": 0.6306,\n          \"index\": \"concall-summaries\",\n          \"fy\": \"FY27\",\n          \"sid\": \"STYS\",\n          \"period\": \"Q1FY27\",\n          \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\",\n          \"text\": \"Management said the quarter marked a strong start to FY27, with revenue up 21.1% year over year and profit expanding faster than sales as EBITDA margin rose to 25.1% and PAT increased to INR 60 crores. The message was one of disciplined execution and improving earnings leverage, even as gross margin came under pressure from higher material costs, currency moves, logistics and freight, with cost of materials at 58.34% of sales. Management emphasized that the business remains well positioned by its mix shift and growth engines, led by premium payment solutions and especially IoT, where revenue grew 145% and accounted for 18% of the quarter. It also noted that communication and fulfillment continued to provide stability, supported by recurring enterprise, BFSI and government demand. Alongside operating momentum, the company highlighted capacity expansion in Bengaluru and Nagpur, a strong cash position of INR 369 crores, and continued capex within the INR 140 crore to INR 160 crore range. For FY27, management reiterated revenue growth guidance of about 8% to 12%, while declining to set specific margin targets and saying H2 should be stronger than H1 as operating leverage improves.\",\n          \"broadcast_date\": \"2026-07-31\",\n          \"broadcast_date_ts\": 1785436200,\n          \"ticker\": \"STYL\",\n          \"doc_type\": \"overall_summary\",\n          \"doc_id\": \"6a6d6a934e7abff3c6a52566\",\n          \"quarter\": \"Q1\"\n        },\n        {\n          \"score\": 0.629,\n          \"index\": \"concall-themes\",\n          \"broadcast_date_ts\": 1785436200,\n          \"doc_id\": \"6a6d6a934e7abff3c6a52566\",\n          \"text\": \"Management reiterated a strong growth outlook for the IoT business, expecting roughly 45% growth in the current year and 35% to 40% growth in the following year as the base becomes higher. In contrast, the communication fulfilment business is expected to remain broadly flat, while the payment solutions business is projected to deliver about 10% to 12% CAGR. Overall, the company said its internal plan still points to about 12% CAGR, consistent with earlier guidance. On margins, management indicated a blended EBITDA margin of about 25% this quarter, with payment solutions and IoT tracking broadly in line and communication fulfilment slightly lower.\",\n          \"fy\": \"FY27\",\n          \"sid\": \"STYS\",\n          \"ticker\": \"STYL\",\n          \"broadcast_date\": \"2026-07-31\",\n          \"quarter\": \"Q1\",\n          \"child_count\": \"5\",\n          \"page\": \"10\",\n          \"doc_type\": \"parent\",\n          \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\"\n        },\n        {\n          \"score\": 0.6275,\n          \"index\": \"concall-themes\",\n          \"fy\": \"FY27\",\n          \"quarter\": \"Q1\",\n          \"sid\": \"STYS\",\n          \"theme_name\": \"Constructive Medium-Term Growth Outlook\",\n          \"sentiment_label\": \"positive\",\n          \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\",\n          \"broadcast_date\": \"2026-07-31\",\n          \"doc_type\": \"pos_theme\",\n          \"doc_id\": \"6a6d6a934e7abff3c6a52566\",\n          \"text\": \"Constructive Medium-Term Growth Outlook: Management reiterated confidence in the outlook, with full-year revenue expected to grow about 8% to 12% year over year and an internal plan that still points to roughly 12% CAGR over time. H2 FY27 is expected to be stronger than H1, supported by seasonal BFSI demand, steady communication and fulfillment activity, stronger IoT growth, and a better product mix. The company\\u2019s emphasis on future-ready technologies, disciplined execution, and continued investment supports a positive medium-term growth trajectory.\",\n          \"broadcast_date_ts\": 1785436200,\n          \"ticker\": \"STYL\"\n        }\n      ]\n    }\n  },\n  \"presence_summary\": {\n    \"quarters_with_concall\": 2,\n    \"quarters_with_wtt\": 0,\n    \"quarters_with_ppt\": 0\n  }\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "query": "IoT Bengaluru Nagpur capacity expansion capex revenue mix guidance",
+    "ticker": "STYL",
+    "quarters_covered": [
+      "Q4FY26",
+      "Q1FY27"
+    ],
+    "timeline": {
+      "Q4FY26": {
+        "concall": [
+          {
+            "score": 0.6847,
+            "index": "concall-themes",
+            "doc_id": "6a1667948c01eb6595e0f973",
+            "sid": "STYS",
+            "quarter": "Q4",
+            "page": "16",
+            "run_name": "STYL_Q4FY26_6a1667948c01eb6595e0f973",
+            "child_count": "3",
+            "broadcast_date": "2026-05-26",
+            "doc_type": "parent",
+            "text": "Management plans capital expenditures of approximately INR 160–200 crore over the year targeting Payment Solutions, IoT verticals and broader modernization, with some funding expected from IPO proceeds. They indicated they will revisit FY'27 guidance at the end of Q1. An investor asked whether the IoT business — with scaling SIM and eSIM offerings — could grow to roughly 20% of revenue and materially improve margins going forward.",
+            "fy": "FY26",
+            "broadcast_date_ts": 1779733800,
+            "ticker": "STYL"
+          },
+          {
+            "score": 0.6663,
+            "index": "concall-themes",
+            "page": "16",
+            "ticker": "STYL",
+            "broadcast_date_ts": 1779733800,
+            "doc_type": "parent",
+            "quarter": "Q4",
+            "sid": "STYS",
+            "doc_id": "6a1667948c01eb6595e0f973",
+            "broadcast_date": "2026-05-26",
+            "run_name": "STYL_Q4FY26_6a1667948c01eb6595e0f973",
+            "child_count": "2",
+            "fy": "FY26",
+            "text": "Management declined to provide formal FY'27 guidance due to macroeconomic uncertainty and said it will revisit guidance at the end of Q1. Management announced a planned capital expenditure program of approximately INR 160–200 crore to be deployed through the year across Payment Solutions and IoT. The company did not provide year‑over‑year segmental growth forecasts in response to the analyst's question."
+          },
+          {
+            "score": 0.6267,
+            "index": "concall-chunks",
+            "text": "Planned capex of INR 160–200 crore for the year allocated across Payment Solutions, IoT business verticals and overall modernization, with a portion of funding to come from IPO proceeds.",
+            "run_name": "STYL_Q4FY26_6a1667948c01eb6595e0f973",
+            "tag": "P",
+            "doc_id": "6a1667948c01eb6595e0f973",
+            "doc_type": "child",
+            "fy": "FY26",
+            "ticker": "STYL",
+            "neutral": "0.3",
+            "sid": "STYS",
+            "page": "16",
+            "sentiment": "positive",
+            "negative": "0.1",
+            "positive": "0.6",
+            "quarter": "Q4",
+            "broadcast_date_ts": 1779733800,
+            "broadcast_date": "2026-05-26",
+            "keywords": "capex,INR 160-200 crore,Payment Solutions,IoT,modernization,IPO funds,investment",
+            "parent_chunk": "Management plans capital expenditures of approximately INR 160–200 crore over the year targeting Payment Solutions, IoT verticals and broader modernization, with some funding expected from IPO proceeds. They indicated they will revisit FY'27 guidance at the end of Q1. An investor asked whether the IoT business — with scaling SIM and eSIM offerings — could grow to roughly 20% of revenue and materially improve margins going forward."
+          },
+          {
+            "score": 0.6164,
+            "index": "concall-chunks",
+            "tag": "P",
+            "page": "16",
+            "positive": "0.7",
+            "ticker": "STYL",
+            "neutral": "0.3",
+            "negative": "0.0",
+            "broadcast_date": "2026-05-26",
+            "keywords": "capex,INR 160-200 crore,investment,Payment Solutions,IoT,growth capex",
+            "fy": "FY26",
+            "broadcast_date_ts": 1779733800,
+            "sid": "STYS",
+            "quarter": "Q4",
+            "text": "Planned capital expenditure of approximately INR 160 crore to INR 200 crore through the year, to be invested across the Payment Solutions and IoT business areas.",
+            "run_name": "STYL_Q4FY26_6a1667948c01eb6595e0f973",
+            "sentiment": "positive",
+            "parent_chunk": "Management declined to provide formal FY'27 guidance due to macroeconomic uncertainty and said it will revisit guidance at the end of Q1. Management announced a planned capital expenditure program of approximately INR 160–200 crore to be deployed through the year across Payment Solutions and IoT. The company did not provide year‑over‑year segmental growth forecasts in response to the analyst's question.",
+            "doc_type": "child",
+            "doc_id": "6a1667948c01eb6595e0f973"
+          },
+          {
+            "score": 0.5944,
+            "index": "concall-themes",
+            "ticker": "STYL",
+            "quarter": "Q4",
+            "fy": "FY26",
+            "broadcast_date_ts": 1779733800,
+            "text": "Management reiterated that the IoT business’s nature should contribute meaningfully to overall margins and noted solid FY26 performance. When asked for quantification of margin expansion over the next 12–18 months, the CFO declined to provide near-term guidance, citing uncertainty from foreign exchange movements and rising input/material costs. Management remains optimistic about margin upside from a shift toward IoT and eSIM product mix but will monitor macro and input-cost trends before updating guidance.",
+            "page": "16",
+            "child_count": "3",
+            "broadcast_date": "2026-05-26",
+            "sid": "STYS",
+            "doc_type": "parent",
+            "doc_id": "6a1667948c01eb6595e0f973",
+            "run_name": "STYL_Q4FY26_6a1667948c01eb6595e0f973"
+          }
+        ]
+      },
+      "Q1FY27": {
+        "concall": [
+          {
+            "score": 0.662,
+            "index": "concall-themes",
+            "page": "12",
+            "doc_type": "parent",
+            "doc_id": "6a6d6a934e7abff3c6a52566",
+            "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566",
+            "broadcast_date_ts": 1785436200,
+            "broadcast_date": "2026-07-31",
+            "child_count": "3",
+            "quarter": "Q1",
+            "ticker": "STYL",
+            "text": "Management said the IoT business remains on track, with growth still intact and expected to keep contributing about 15% to 18% of revenue by year-end, despite the appearance of a slower pace versus unusually strong prior-year quarters. The Bengaluru facility is expected to become commercial by the end of the year, with meaningful revenue contribution likely starting from FY28, though management said it is too early to quantify targets. The discussion also indicated chip prices in the payment solutions business have been broadly flattish in dollar terms, with marginal underlying improvement offset by foreign exchange impact. Management added that the company has increased chip inventory holdings over the last couple of quarters, which is also reflected in working capital days.",
+            "sid": "STYS",
+            "fy": "FY27"
+          },
+          {
+            "score": 0.6332,
+            "index": "concall-themes",
+            "fy": "FY27",
+            "quarter": "Q1",
+            "broadcast_date_ts": 1785436200,
+            "child_count": "2",
+            "ticker": "STYL",
+            "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566",
+            "broadcast_date": "2026-07-31",
+            "page": "6",
+            "text": "Management reiterated its full-year revenue growth expectation of about 8% to 12% year on year, while declining to provide specific EBITDA or PAT guidance. The company emphasized that margin outcomes will be influenced by order book, execution timelines, capacity utilization, geopolitical conditions, and input cost escalation, and said it will update investors on these drivers quarter by quarter rather than offer what it views as false precision. In response to an operational question, management also noted it has been working with a large telecom operator for the past four to five months. The tone was transparent and cautious on margins, but constructive on revenue visibility and execution drivers.",
+            "doc_type": "parent",
+            "sid": "STYS",
+            "doc_id": "6a6d6a934e7abff3c6a52566"
+          },
+          {
+            "score": 0.6306,
+            "index": "concall-summaries",
+            "fy": "FY27",
+            "sid": "STYS",
+            "period": "Q1FY27",
+            "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566",
+            "text": "Management said the quarter marked a strong start to FY27, with revenue up 21.1% year over year and profit expanding faster than sales as EBITDA margin rose to 25.1% and PAT increased to INR 60 crores. The message was one of disciplined execution and improving earnings leverage, even as gross margin came under pressure from higher material costs, currency moves, logistics and freight, with cost of materials at 58.34% of sales. Management emphasized that the business remains well positioned by its mix shift and growth engines, led by premium payment solutions and especially IoT, where revenue grew 145% and accounted for 18% of the quarter. It also noted that communication and fulfillment continued to provide stability, supported by recurring enterprise, BFSI and government demand. Alongside operating momentum, the company highlighted capacity expansion in Bengaluru and Nagpur, a strong cash position of INR 369 crores, and continued capex within the INR 140 crore to INR 160 crore range. For FY27, management reiterated revenue growth guidance of about 8% to 12%, while declining to set specific margin targets and saying H2 should be stronger than H1 as operating leverage improves.",
+            "broadcast_date": "2026-07-31",
+            "broadcast_date_ts": 1785436200,
+            "ticker": "STYL",
+            "doc_type": "overall_summary",
+            "doc_id": "6a6d6a934e7abff3c6a52566",
+            "quarter": "Q1"
+          },
+          {
+            "score": 0.629,
+            "index": "concall-themes",
+            "broadcast_date_ts": 1785436200,
+            "doc_id": "6a6d6a934e7abff3c6a52566",
+            "text": "Management reiterated a strong growth outlook for the IoT business, expecting roughly 45% growth in the current year and 35% to 40% growth in the following year as the base becomes higher. In contrast, the communication fulfilment business is expected to remain broadly flat, while the payment solutions business is projected to deliver about 10% to 12% CAGR. Overall, the company said its internal plan still points to about 12% CAGR, consistent with earlier guidance. On margins, management indicated a blended EBITDA margin of about 25% this quarter, with payment solutions and IoT tracking broadly in line and communication fulfilment slightly lower.",
+            "fy": "FY27",
+            "sid": "STYS",
+            "ticker": "STYL",
+            "broadcast_date": "2026-07-31",
+            "quarter": "Q1",
+            "child_count": "5",
+            "page": "10",
+            "doc_type": "parent",
+            "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566"
+          },
+          {
+            "score": 0.6275,
+            "index": "concall-themes",
+            "fy": "FY27",
+            "quarter": "Q1",
+            "sid": "STYS",
+            "theme_name": "Constructive Medium-Term Growth Outlook",
+            "sentiment_label": "positive",
+            "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566",
+            "broadcast_date": "2026-07-31",
+            "doc_type": "pos_theme",
+            "doc_id": "6a6d6a934e7abff3c6a52566",
+            "text": "Constructive Medium-Term Growth Outlook: Management reiterated confidence in the outlook, with full-year revenue expected to grow about 8% to 12% year over year and an internal plan that still points to roughly 12% CAGR over time. H2 FY27 is expected to be stronger than H1, supported by seasonal BFSI demand, steady communication and fulfillment activity, stronger IoT growth, and a better product mix. The company’s emphasis on future-ready technologies, disciplined execution, and continued investment supports a positive medium-term growth trajectory.",
+            "broadcast_date_ts": 1785436200,
+            "ticker": "STYL"
+          }
+        ]
+      }
+    },
+    "presence_summary": {
+      "quarters_with_concall": 2,
+      "quarters_with_wtt": 0,
+      "quarters_with_ppt": 0
+    }
+  }
+}

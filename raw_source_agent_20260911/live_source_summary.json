@@ -1,0 +1,54 @@
+[
+  {
+    "name": "ppt_polycab",
+    "status": "ok",
+    "source_complete": true,
+    "source_keys": [
+      "aiPPT_output/POLYCAB/Q4FY26/PPT_POLYCAB_Q4FY26_998a542b99f944d29d6b3c97.json"
+    ]
+  },
+  {
+    "name": "ppt_tatapower",
+    "status": "ok",
+    "source_complete": true,
+    "source_keys": [
+      "aiPPT_output/TATAPOWER/Q4FY26/PPT_TATAPOWER_Q4FY26_87e8cfdfa1b0109cf3699c7d.json"
+    ]
+  },
+  {
+    "name": "ppt_waareertl",
+    "status": "ok",
+    "source_complete": true,
+    "source_keys": [
+      "aiPPT_output/WAAREERTL/Q4FY26/PPT_WAAREERTL_Q4FY26_e9336d93993a7e601359445c.json"
+    ]
+  },
+  {
+    "name": "concall_polycab",
+    "status": "partial",
+    "source_complete": false,
+    "source_keys": [
+      "aiConcall_output/POLYCAB/Q1FY27/TTMetaData_POLYCAB_Q1FY27_6a5fb5f9da5345b8d90bb8e5.json",
+      "aiConcall_output/POLYCAB/Q1FY27/OverallSummary_POLYCAB_Q1FY27_6a5fb5f9da5345b8d90bb8e5.txt",
+      "aiConcall_output/POLYCAB/Q1FY27/Main_POLYCAB_Q1FY27_6a5fb5f9da5345b8d90bb8e5.json",
+      "aiConcall_output/POLYCAB/Q1FY27/WTT_POLYCAB_Q1FY27_6a5fb5f9da5345b8d90bb8e5.json"
+    ]
+  },
+  {
+    "name": "broker_polycab",
+    "status": "ok",
+    "source_complete": true,
+    "source_keys": [
+      "aiBrokerReport_output/POLYCAB/Q4FY26/Main_POLYCAB_Q4FY26_03406be4d53383b151a882bc.json",
+      "aiBrokerReport_output/POLYCAB/Q4FY26/Main_POLYCAB_Q4FY26_2d4d08261f3be2b34d3187c8.json",
+      "aiBrokerReport_output/POLYCAB/Q4FY26/Main_POLYCAB_Q4FY26_3fe6a66db9246859b914b6db.json",
+      "aiBrokerReport_output/POLYCAB/Q4FY26/Main_POLYCAB_Q4FY26_4eecfc328479590dc555642c.json"
+    ]
+  },
+  {
+    "name": "missing_dlf_ppt",
+    "status": "not_available",
+    "source_complete": null,
+    "source_keys": []
+  }
+]

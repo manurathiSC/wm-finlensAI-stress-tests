@@ -1,0 +1,21 @@
+{
+  "case_id": "BRAHMINFRA_05",
+  "tool": "get_mf_holdings",
+  "arguments": {
+    "mode": "by_stock",
+    "ticker": "BRAHMINFRA",
+    "as_of": "2026-07-31"
+  },
+  "started_at": "2026-09-10T10:39:23.304954+00:00",
+  "elapsed_seconds": 11.813,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"BRAHMINFRA\",\n  \"as_of\": \"2026-07-31\",\n  \"fund_count\": 0,\n  \"aggregate_weight\": 0,\n  \"funds\": []\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "BRAHMINFRA",
+    "as_of": "2026-07-31",
+    "fund_count": 0,
+    "aggregate_weight": 0,
+    "funds": []
+  }
+}

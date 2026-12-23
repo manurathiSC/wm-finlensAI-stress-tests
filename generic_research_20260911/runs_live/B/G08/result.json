@@ -1,0 +1,11 @@
+{
+  "case_id": "G08",
+  "arm": "B",
+  "question": "Compare the latest available broker forecasts for POLYCAB FY27 and FY28 EPS. Explain differences in target prices and assumptions, using reports published by 11 September 2026.",
+  "requested_model": "gpt-6-astra",
+  "elapsed_seconds": 104.19,
+  "process_exit": 0,
+  "timed_out": false,
+  "answer_present": true,
+  "mode": "native Codex CLI; local MCP candidate; live read-only backends"
+}

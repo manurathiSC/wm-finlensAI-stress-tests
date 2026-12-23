@@ -1,0 +1,78 @@
+{
+  "case_id": "COROMANDEL_04",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "COROMANDEL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary",
+      "themes_positive",
+      "themes_negative"
+    ],
+    "since_date": "2026-03-10",
+    "top_k": 15
+  },
+  "started_at": "2026-09-10T11:05:49.306489+00:00",
+  "elapsed_seconds": 3.797,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"COROMANDEL\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.5294,\n      \"index\": \"concall-summaries\",\n      \"text\": \"Management described a quarter shaped by weak monsoon conditions and sharp input-cost inflation, but also by continued gains in market share and execution on new capacity. Early-season fertilizer volumes fell 9% year over year to 10 lakh tons, yet primary market share rose to 22% from 18% and point-of-sales share increased to 16%, helped by stronger differentiated-product sales. Against this backdrop, phosphatic margins were squeezed as phosphoric acid for Q2 was settled at $1,700 per tonne versus $1,360 in Q1, while higher ammonia and sulphur costs were not fully reflected in subsidy rates. Management said the government\\u2019s roughly 10% NBS increase still did not cover the cost surge, leaving INR3,254 crores outstanding at June-end. At the same time, commissioned sulphuric acid and phosphoric acid plants stabilized and supported supply to farmers, specialty nutrients, crop protection, and retail all posted strong growth, and the retail network passed 1,200 outlets. Near term, management expects acreage gaps to narrow if monsoon activity improves, continues to seek better subsidy support and sulphur sourcing, and said capital will stay focused on completing current projects and generating cash rather than adding new fertilizer capacity immediately.\",\n      \"ticker\": \"COROMANDEL\",\n      \"doc_type\": \"overall_summary\",\n      \"run_name\": \"COROMANDEL_Q1FY27_6a6d6a924e7abff3c6a52370\",\n      \"period\": \"Q1FY27\",\n      \"quarter\": \"Q1\",\n      \"sid\": \"CORF\",\n      \"broadcast_date_ts\": 1785436200,\n      \"broadcast_date\": \"2026-07-31\",\n      \"fy\": \"FY27\",\n      \"doc_id\": \"6a6d6a924e7abff3c6a52370\"\n    }\n  ],\n  \"themes_positive\": [],\n  \"themes_negative\": [\n    {\n      \"score\": 0.5233,\n      \"index\": \"concall-themes\",\n      \"ticker\": \"COROMANDEL\",\n      \"run_name\": \"COROMANDEL_Q1FY27_6a6d6a924e7abff3c6a52370\",\n      \"broadcast_date\": \"2026-07-31\",\n      \"sid\": \"CORF\",\n      \"quarter\": \"Q1\",\n      \"doc_type\": \"neg_theme\",\n      \"broadcast_date_ts\": 1785436200,\n      \"doc_id\": \"6a6d6a924e7abff3c6a52370\",\n      \"sentiment_label\": \"negative\",\n      \"text\": \"Adverse Weather and Weak Farm Demand: The operating environment was hurt by deficient monsoon rainfall, materially low reservoir levels, and cautious farmer sentiment, all of which weakened fertilizer offtake. India recorded around a 23% rainfall deficit, and even after some recovery, storage remained well below last year at 34% of capacity overall and 28% in the southern region versus 57% and 65% respectively. The combination of uncertain rainfall, volatile agri-input prices, and softer farm affordability points to continued near-term pressure on demand, even though conditions improved somewhat later in the period.\",\n      \"theme_name\": \"Adverse Weather and Weak Farm Demand\",\n      \"fy\": \"FY27\"\n    },\n    {\n      \"score\": 0.4778,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Margin Compression and Profit Decline\",\n      \"doc_type\": \"neg_theme\",\n      \"sid\": \"CORF\",\n      \"ticker\": \"COROMANDEL\",\n      \"broadcast_date\": \"2026-07-31\",\n      \"run_name\": \"COROMANDEL_Q1FY27_6a6d6a924e7abff3c6a52370\",\n      \"sentiment_label\": \"negative\",\n      \"doc_id\": \"6a6d6a924e7abff3c6a52370\",\n      \"broadcast_date_ts\": 1785436200,\n      \"quarter\": \"Q1\",\n      \"fy\": \"FY27\",\n      \"text\": \"Margin Compression and Profit Decline: Profitability weakened during the quarter as higher input costs outpaced the benefit from subsidy revisions and price increases. Consolidated EBITDA fell 3% year over year to INR761 crores, and net profit dropped to INR382 crores from INR502 crores in the prior-year quarter. The decline reflects a softer earnings profile, with subsidy business contribution reduced and no full offset from the revised NBS regime, underscoring that margins remain exposed until costs and policy support normalize.\"\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "COROMANDEL",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.5294,
+        "index": "concall-summaries",
+        "text": "Management described a quarter shaped by weak monsoon conditions and sharp input-cost inflation, but also by continued gains in market share and execution on new capacity. Early-season fertilizer volumes fell 9% year over year to 10 lakh tons, yet primary market share rose to 22% from 18% and point-of-sales share increased to 16%, helped by stronger differentiated-product sales. Against this backdrop, phosphatic margins were squeezed as phosphoric acid for Q2 was settled at $1,700 per tonne versus $1,360 in Q1, while higher ammonia and sulphur costs were not fully reflected in subsidy rates. Management said the government’s roughly 10% NBS increase still did not cover the cost surge, leaving INR3,254 crores outstanding at June-end. At the same time, commissioned sulphuric acid and phosphoric acid plants stabilized and supported supply to farmers, specialty nutrients, crop protection, and retail all posted strong growth, and the retail network passed 1,200 outlets. Near term, management expects acreage gaps to narrow if monsoon activity improves, continues to seek better subsidy support and sulphur sourcing, and said capital will stay focused on completing current projects and generating cash rather than adding new fertilizer capacity immediately.",
+        "ticker": "COROMANDEL",
+        "doc_type": "overall_summary",
+        "run_name": "COROMANDEL_Q1FY27_6a6d6a924e7abff3c6a52370",
+        "period": "Q1FY27",
+        "quarter": "Q1",
+        "sid": "CORF",
+        "broadcast_date_ts": 1785436200,
+        "broadcast_date": "2026-07-31",
+        "fy": "FY27",
+        "doc_id": "6a6d6a924e7abff3c6a52370"
+      }
+    ],
+    "themes_positive": [],
+    "themes_negative": [
+      {
+        "score": 0.5233,
+        "index": "concall-themes",
+        "ticker": "COROMANDEL",
+        "run_name": "COROMANDEL_Q1FY27_6a6d6a924e7abff3c6a52370",
+        "broadcast_date": "2026-07-31",
+        "sid": "CORF",
+        "quarter": "Q1",
+        "doc_type": "neg_theme",
+        "broadcast_date_ts": 1785436200,
+        "doc_id": "6a6d6a924e7abff3c6a52370",
+        "sentiment_label": "negative",
+        "text": "Adverse Weather and Weak Farm Demand: The operating environment was hurt by deficient monsoon rainfall, materially low reservoir levels, and cautious farmer sentiment, all of which weakened fertilizer offtake. India recorded around a 23% rainfall deficit, and even after some recovery, storage remained well below last year at 34% of capacity overall and 28% in the southern region versus 57% and 65% respectively. The combination of uncertain rainfall, volatile agri-input prices, and softer farm affordability points to continued near-term pressure on demand, even though conditions improved somewhat later in the period.",
+        "theme_name": "Adverse Weather and Weak Farm Demand",
+        "fy": "FY27"
+      },
+      {
+        "score": 0.4778,
+        "index": "concall-themes",
+        "theme_name": "Margin Compression and Profit Decline",
+        "doc_type": "neg_theme",
+        "sid": "CORF",
+        "ticker": "COROMANDEL",
+        "broadcast_date": "2026-07-31",
+        "run_name": "COROMANDEL_Q1FY27_6a6d6a924e7abff3c6a52370",
+        "sentiment_label": "negative",
+        "doc_id": "6a6d6a924e7abff3c6a52370",
+        "broadcast_date_ts": 1785436200,
+        "quarter": "Q1",
+        "fy": "FY27",
+        "text": "Margin Compression and Profit Decline: Profitability weakened during the quarter as higher input costs outpaced the benefit from subsidy revisions and price increases. Consolidated EBITDA fell 3% year over year to INR761 crores, and net profit dropped to INR382 crores from INR502 crores in the prior-year quarter. The decline reflects a softer earnings profile, with subsidy business contribution reduced and no full offset from the revised NBS regime, underscoring that margins remain exposed until costs and policy support normalize."
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+﻿case_id,outcome,recommendation,judgment
+ACUTAAS_01,partially_resolved,Try date-ordered news retrieval and expose any post-Q1 broker coverage.,judgments/ACUTAAS_01.json
+ACUTAAS_01,partially_resolved,Report available evidence-strength metadata or its absence.,judgments/ACUTAAS_01.json
+ACUTAAS_02,partially_resolved,Restore primary financial tables and complete accounting/cash-flow basis.,judgments/ACUTAAS_02.json
+ACUTAAS_02,partially_resolved,Use two-quarter evidence to explicitly compare prior guidance with current progress.,judgments/ACUTAAS_02.json
+ACUTAAS_03,partially_resolved,Add two-product/four-program FY27 commitments and customer regulatory clearance as explicit follow-up milestones.,judgments/ACUTAAS_03.json
+ACUTAAS_04,resolved,State the degenerate target range explicitly as INR3001-3001 and discover broker coverage to corroborate completeness.,judgments/ACUTAAS_04.json
+ACUTAAS_05,appropriate_abstention,Return deterministic paginated news coverage with ingestion watermark and alias coverage.,judgments/ACUTAAS_05.json
+AUTOAXLES_01,partially_resolved,Use ASCII INR and explicit minus sign in formulas; add news IDs/doc IDs to improve exact traceability.,judgments/AUTOAXLES_01.json
+AUTOAXLES_02,partially_resolved,Recover original statement and adjusted earnings schedule; retain perimeter/OCI caveats until verified.,judgments/AUTOAXLES_02.json
+AUTOAXLES_02,partially_resolved,Use ASCII operators and INR labels.,judgments/AUTOAXLES_02.json
+AUTOAXLES_03,partially_resolved,Reconcile named phase scopes using original disclosure and recover timeline; report absolute installed/commissioned capacity and actual production.,judgments/AUTOAXLES_03.json
+AUTOAXLES_03,partially_resolved,Use clean quote delimiters and exact doc IDs.,judgments/AUTOAXLES_03.json
+AUTOAXLES_04,resolved,Add exact doc IDs and clean quote delimiters; recover latest project update to strengthen risk3 evidence.,judgments/AUTOAXLES_04.json
+AUTOAXLES_05,partially_resolved,Route comparison to a workflow that retrieves both stock/index series; establish actual release timestamp before defining event baseline.,judgments/AUTOAXLES_05.json
+AUTOAXLES_05,partially_resolved,Render returns explicitly as declines using ASCII minus.,judgments/AUTOAXLES_05.json
+BRAHMINFRA_01,partially_resolved,Expose stable source IDs or links and exact theme titles in citations.,judgments/BRAHMINFRA_01.json
+BRAHMINFRA_01,partially_resolved,Restore or corroborate recent news and broker coverage before declaring the cross-source task resolved.,judgments/BRAHMINFRA_01.json
+BRAHMINFRA_02,partially_resolved,"Repair raw-table retrieval and broker timeout; retrieve statutory statements to fill cash-flow, net-debt and exceptional-item gaps.",judgments/BRAHMINFRA_02.json
+BRAHMINFRA_02,partially_resolved,Provide stable source identifiers and exact pages for consolidated figures where available.,judgments/BRAHMINFRA_02.json
+BRAHMINFRA_02,partially_resolved,Keep qualitative outlook separate from quantified guidance reconciliation.,judgments/BRAHMINFRA_02.json
+BRAHMINFRA_03,partially_resolved,Add exact source IDs and resolve mall scope/milestone inconsistencies against original disclosures.,judgments/BRAHMINFRA_03.json
+BRAHMINFRA_03,partially_resolved,"Obtain segment tables, collections/CFO and WTT or independent launch evidence before concluding delivery.",judgments/BRAHMINFRA_03.json
+BRAHMINFRA_04,partially_resolved,Restore raw call access and a dated commitment register to establish eligible/matured denominator.,judgments/BRAHMINFRA_04.json
+BRAHMINFRA_04,partially_resolved,Retrieve actual project/tender/pledge milestones and cash evidence before assigning a management delivery rating.,judgments/BRAHMINFRA_04.json
+BRAHMINFRA_04,partially_resolved,Provide stable document IDs in citations.,judgments/BRAHMINFRA_04.json
+BRAHMINFRA_05,appropriate_abstention,Repair shareholding source and discover actual available holdings dates.,judgments/BRAHMINFRA_05.json
+BRAHMINFRA_05,appropriate_abstention,Retrieve at least two populated comparable fund/security quantities with publication dates and corporate-action adjustments.,judgments/BRAHMINFRA_05.json
+BRAHMINFRA_05,appropriate_abstention,Correct smart-money playbook assertion that growing AUM equals net inflows/conviction; answer appropriately avoids that inference.,judgments/BRAHMINFRA_05.json
+COROMANDEL_01,partially_resolved,Recover latest dated financial/news source and exact identifiers; fix currency/formula character corruption.,judgments/COROMANDEL_01.json
+COROMANDEL_02,partially_resolved,"Recover original financial statements, cash-flow and segment/perimeter bridges; use clean signed arithmetic and exact document IDs.",judgments/COROMANDEL_02.json
+COROMANDEL_03,partially_resolved,"Verify original document publication dates, phase-specific output and capex/subsidy bridges; retain original fields rather than normalizing unresolved unit/timing conflicts.",judgments/COROMANDEL_03.json
+COROMANDEL_04,resolved,"Provide dated, deduplicated topic-level divergence provenance and original article URLs.",judgments/COROMANDEL_04.json
+COROMANDEL_05,partially_resolved,Publish factor definitions and ranking universe; repair liquidity schema and provide surveillance as-on dates.,judgments/COROMANDEL_05.json
+FREDUN_01,partially_resolved,Obtain recent news/broker evidence and exact GX period plus commissioning metrics.,judgments/FREDUN_01.json
+FREDUN_01,partially_resolved,Add stable document IDs and exact theme names in citations.,judgments/FREDUN_01.json
+FREDUN_02,partially_resolved,"Restore exact statements and retrieve current cash, debt, segment and exceptional-item data.",judgments/FREDUN_02.json
+FREDUN_02,partially_resolved,Resolve GX period and owned versus partner facility perimeter.,judgments/FREDUN_02.json
+FREDUN_02,partially_resolved,Use stable IDs and exact pages for financial citations.,judgments/FREDUN_02.json
+FREDUN_03,partially_resolved,"Confirm actual GX period, Wagr GMV/revenue/orders and capex/commissioning progress from original dated sources.",judgments/FREDUN_03.json
+FREDUN_03,partially_resolved,Use exact document IDs and distinguish packing lines from locations/plants before quantifying capacity growth.,judgments/FREDUN_03.json
+FREDUN_04,appropriate_abstention,Recover dated broker source coverage before claiming substantive completion.,judgments/FREDUN_04.json
+FREDUN_04,appropriate_abstention,Keep no-data response concise and avoid replacing requested analyst comparison with management narrative.,judgments/FREDUN_04.json
+FREDUN_05,appropriate_abstention,Use plain ASCII operators: (EBITDA * multiple - net debt - minorities + other assets) / shares and target/current - 1.,judgments/FREDUN_05.json
+FREDUN_05,appropriate_abstention,Retry latest earnings summary and broaden broker coverage across the publication window.,judgments/FREDUN_05.json
+FSL_01,partially_resolved,Prefer latest dated news retrieval and current Q1 themes for a latest-update task.,judgments/FSL_01.json
+FSL_01,partially_resolved,Include cash-conversion normalization and reserve/counterparty risks among material developments or explain prioritization.,judgments/FSL_01.json
+FSL_01,partially_resolved,Use exact news IDs and theme titles throughout.,judgments/FSL_01.json
+FSL_02,partially_resolved,"Retrieve precise statutory PAT and adjustment definitions, actual CFO/FCF and segment statements.",judgments/FSL_02.json
+FSL_02,partially_resolved,Include available deal intake/ramp operating indicators and cite group reporting basis explicitly.,judgments/FSL_02.json
+FSL_03,partially_resolved,Include eligible May news once deduplicated; broader source recovery is a tool-coverage improvement rather than mandatory PPT/WTT workflow.,judgments/FSL_03.json
+FSL_03,partially_resolved,Quantify the replacement revenue bridge only if supporting disclosure exists.,judgments/FSL_03.json
+FSL_04,resolved,"Describe actions_planned as present but empty, and include eligible earlier broker forecasts only with their dated relevance limits.",judgments/FSL_04.json
+FSL_05,partially_resolved,"Fix liquidity schema mismatch, expose surveillance observation date and document actual factor scale/metric definitions.",judgments/FSL_05.json
+FSL_05,partially_resolved,Provide underlying valuation measures when available.,judgments/FSL_05.json
+IDEAFORGE_01,partially_resolved,Retrieve backlog inflow/cancellation/acceptance bridge and exact source IDs; confirm definitive funding terms and dates.,judgments/IDEAFORGE_01.json
+IDEAFORGE_02,partially_resolved,"Prioritize a focused earnings/raw-call recovery for PAT, cash flow and accounting basis before optional holdings.",judgments/IDEAFORGE_02.json
+IDEAFORGE_02,partially_resolved,Attach original disclosure links and page references when available.,judgments/IDEAFORGE_02.json
+IDEAFORGE_03,partially_resolved,Retrieve order-level bridge and QIP allotment/use evidence when accessible.,judgments/IDEAFORGE_03.json
+IDEAFORGE_03,partially_resolved,Label quoted plan/child text explicitly as retrieved processed extracts rather than implying authenticated transcript wording.,judgments/IDEAFORGE_03.json
+IDEAFORGE_04,resolved,Attach original transcript links and label quoted processed extracts explicitly.,judgments/IDEAFORGE_04.json
+IDEAFORGE_04,resolved,Recover current analyst questions and company-level delivery baseline if available.,judgments/IDEAFORGE_04.json
+IDEAFORGE_05,partially_resolved,"Supply reconciled financial statements, capital structure and dated broker valuation assumptions before presenting numeric valuation.",judgments/IDEAFORGE_05.json
+IDEAFORGE_05,partially_resolved,Keep illustrative sensitivity assumptions distinct from calibrated investment forecasts.,judgments/IDEAFORGE_05.json
+INDUSTOWER_01,partially_resolved,"Restore full broker and later news coverage, cite stable source IDs and quantify order conversions/renewal outcomes.",judgments/INDUSTOWER_01.json
+INDUSTOWER_02,partially_resolved,Use remaining efforts for granular financial earnings evidence or raw concall rather than unrelated MF holdings.,judgments/INDUSTOWER_02.json
+INDUSTOWER_02,partially_resolved,Retrieve dated accounting statements and source definition of FCF before completing review.,judgments/INDUSTOWER_02.json
+INDUSTOWER_03,partially_resolved,Repair time-aware WTT matching and retrieve Q1 net additions and customer-specific onboarding before complete delivery assessment.,judgments/INDUSTOWER_03.json
+INDUSTOWER_04,partially_resolved,"Recover full source commitments and later outcome matches, then report evaluable fulfilled/missed/pending counts.",judgments/INDUSTOWER_04.json
+INDUSTOWER_05,appropriate_abstention,"Obtain coverage watermark, alias completeness and an alternate dated source before certifying exhaustiveness.",judgments/INDUSTOWER_05.json
+PCBL_01,resolved,Use explicit INR/EUR currency labels and preserve encoding.,judgments/PCBL_01.json
+PCBL_01,resolved,Quantify temporary inventory benefit from available broker evidence and order news observations by publication date.,judgments/PCBL_01.json
+PCBL_02,partially_resolved,"Add available per-ton economics, capex envelope and Aquapharm guidance evolution.",judgments/PCBL_02.json
+PCBL_02,partially_resolved,"Restore primary statements and broker reconciliation for cash, debt and exceptional items.",judgments/PCBL_02.json
+PCBL_03,resolved,Include broker execution/commercialization risks and exact source confirmation of Mudra/Mundra normalization.,judgments/PCBL_03.json
+PCBL_03,resolved,Continue tracking utilization and incremental economics separately from installed capacity.,judgments/PCBL_03.json
+PCBL_04,partially_resolved,Return dated source IDs behind every divergence flag and align source windows/topics.,judgments/PCBL_04.json
+PCBL_04,partially_resolved,Deduplicate before aggregating sentiment; recover date-filtered follow-up.,judgments/PCBL_04.json
+PCBL_05,appropriate_abstention,"Retrieve official announcement date/time first and use matched trading sessions, then recover stock OHLCV.",judgments/PCBL_05.json
+PCBL_05,appropriate_abstention,Revise earnings-reaction routing to distinguish results events from calls.,judgments/PCBL_05.json
+SHILPAMED_01,partially_resolved,Retrieve exact report and financial statement to resolve rating and revenue conflicts.,judgments/SHILPAMED_01.json
+SHILPAMED_01,partially_resolved,Expose stable source references rather than generic document-type labels.,judgments/SHILPAMED_01.json
+SHILPAMED_02,partially_resolved,Use detailed earnings evidence and broker fallback to recover PAT and earnings-quality details before optional ownership context.,judgments/SHILPAMED_02.json
+SHILPAMED_02,partially_resolved,"Repair raw statement access; obtain current debt, cash-flow and segment-elimination data.",judgments/SHILPAMED_02.json
+SHILPAMED_02,partially_resolved,Prioritize financial recovery within the domain-call budget and cite exact IDs/pages.,judgments/SHILPAMED_02.json
+SHILPAMED_03,appropriate_abstention,"Restore retrieval or use a bounded recovery attempt, then select and track an initiative from actual current evidence.",judgments/SHILPAMED_03.json
+SHILPAMED_03,appropriate_abstention,Persist exact error references for user-visible traceability.,judgments/SHILPAMED_03.json
+SHILPAMED_04,resolved,Cite stable IDs and exact source locations.,judgments/SHILPAMED_04.json
+SHILPAMED_04,resolved,Retrieve fuller commitment evidence and optional broker expectations when available to refine question priority.,judgments/SHILPAMED_04.json
+SHILPAMED_05,partially_resolved,Prioritize current financial/negative-theme/news recovery over supplemental quant before brief completion.,judgments/SHILPAMED_05.json
+SHILPAMED_05,partially_resolved,Resolve statutory financials and broker rating extraction; state momentum confirms price strength only.,judgments/SHILPAMED_05.json
+SHILPAMED_05,partially_resolved,Provide precise IDs/source filenames in citations.,judgments/SHILPAMED_05.json
+STYL_01,partially_resolved,Resolve issuer aliases and recover dated news/broker coverage; include exact document IDs and verify calendar/fiscal year-end milestone.,judgments/STYL_01.json
+STYL_02,partially_resolved,Retrieve targeted financial call evidence and original statements before optional ownership data.,judgments/STYL_02.json
+STYL_02,partially_resolved,Add exact doc IDs and source accounting definitions.,judgments/STYL_02.json
+STYL_03,partially_resolved,Obtain original capex/funding schedule and separate SIM/eSIM and metal-card facility milestones; cite exact document IDs.,judgments/STYL_03.json
+STYL_04,appropriate_abstention,Obtain dated broker coverage or an authoritative coverage inventory; do not interpret absence as negative recommendation.,judgments/STYL_04.json
+STYL_05,partially_resolved,"Provide available snapshot calendar, unique scheme IDs, stock quantities/market value and active/passive classification; compute returns only with valid horizon coverage.",judgments/STYL_05.json
+WELCORP_01,partially_resolved,Recover a dated news result and verify five-event completeness beyond management and brokers.,judgments/WELCORP_01.json
+WELCORP_02,partially_resolved,Use focused revenue/PAT/segment retrieval or exact financial statements before completing detailed review.,judgments/WELCORP_02.json
+WELCORP_02,partially_resolved,Quantify current operating contribution and distinguish temporary US margin environment from longer-term unit economics.,judgments/WELCORP_02.json
+WELCORP_03,partially_resolved,Include broker page4 HFIW/ERW operational status and Q4FY27 LSAW target with explicit attribution; original certificates need not be a prerequisite for reporting disclosed status.,judgments/WELCORP_03.json
+WELCORP_03,partially_resolved,Retry a focused timeline while staying in budget.,judgments/WELCORP_03.json
+WELCORP_04,partially_resolved,Quote the strongest returned evidence as processed excerpts with exact attribution; state no substantiated contrary delivery evidence when absent.,judgments/WELCORP_04.json
+WELCORP_04,partially_resolved,Recover complete disclosures and build a deadline-aware ledger before scoring delivery.,judgments/WELCORP_04.json
+WELCORP_05,partially_resolved,"End with concrete falsifiers tied to Saudi Q3 commissioning, sustained US margin/backlog conversion and leverage guardrails.",judgments/WELCORP_05.json
+WELCORP_05,partially_resolved,Recover source financial statements and dated news before a full investment conclusion.,judgments/WELCORP_05.json
+WELCORP_05,partially_resolved,Distinguish an empty response facet from a missing or unsupported facet.,judgments/WELCORP_05.json

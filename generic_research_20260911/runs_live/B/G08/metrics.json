@@ -1,0 +1,50 @@
+{
+  "arm": "B",
+  "case": "G08",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 5,
+  "data_calls": 3,
+  "skills": [
+    "broker-view"
+  ],
+  "broker_attempted": true,
+  "broker_reports_retrieved": 4,
+  "source_calls": 2,
+  "tool_errors": [
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "source": "broker",
+        "ticker": "POLYCAB",
+        "quarter": "Q2",
+        "fy": "FY27",
+        "include_document": true
+      },
+      "error": "No BROKER found for POLYCAB Q2FY27"
+    },
+    {
+      "tool": "get_broker_data",
+      "arguments": {
+        "ticker": "POLYCAB",
+        "since_date": "2026-06-11",
+        "as_of": "2026-09-11",
+        "top_k": 100
+      },
+      "error": "Broker retrieval failed for one or more facets."
+    }
+  ],
+  "elapsed_seconds": 104.19,
+  "usage": [
+    {
+      "input_tokens": 285497,
+      "cached_input_tokens": 231936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2278,
+      "reasoning_output_tokens": 75
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "03f83f63c9cde00babafb81152e6fbdff743b36672fa1b8e08514e08b8377822"
+}

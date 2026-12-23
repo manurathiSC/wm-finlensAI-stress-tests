@@ -1,0 +1,23 @@
+{
+  "case_id": "COROMANDEL_04",
+  "tool": "health_check",
+  "arguments": {},
+  "started_at": "2026-09-10T11:04:14.619097+00:00",
+  "elapsed_seconds": 1.047,
+  "exit_code": 0,
+  "raw_response": "{\n  \"status\": \"ok\",\n  \"message\": \"All data sources healthy.\",\n  \"checks\": {\n    \"openai_configured\": true,\n    \"aws_ok\": true,\n    \"pg_configured\": true,\n    \"pg_ok\": true,\n    \"pg_quant_ok\": true,\n    \"pg_market_ok\": true,\n    \"pg_mf_ok\": true\n  }\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "status": "ok",
+    "message": "All data sources healthy.",
+    "checks": {
+      "openai_configured": true,
+      "aws_ok": true,
+      "pg_configured": true,
+      "pg_ok": true,
+      "pg_quant_ok": true,
+      "pg_market_ok": true,
+      "pg_mf_ok": true
+    }
+  }
+}

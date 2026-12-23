@@ -1,0 +1,39 @@
+{
+  "case_id": "coverage_STYL",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "STYL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:27:26.511258+00:00",
+  "elapsed_seconds": 1.579,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"STYL\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.5754,\n      \"index\": \"concall-summaries\",\n      \"period\": \"Q1FY27\",\n      \"text\": \"Management said the quarter marked a strong start to FY27, with revenue up 21.1% year over year and profit expanding faster than sales as EBITDA margin rose to 25.1% and PAT increased to INR 60 crores. The message was one of disciplined execution and improving earnings leverage, even as gross margin came under pressure from higher material costs, currency moves, logistics and freight, with cost of materials at 58.34% of sales. Management emphasized that the business remains well positioned by its mix shift and growth engines, led by premium payment solutions and especially IoT, where revenue grew 145% and accounted for 18% of the quarter. It also noted that communication and fulfillment continued to provide stability, supported by recurring enterprise, BFSI and government demand. Alongside operating momentum, the company highlighted capacity expansion in Bengaluru and Nagpur, a strong cash position of INR 369 crores, and continued capex within the INR 140 crore to INR 160 crore range. For FY27, management reiterated revenue growth guidance of about 8% to 12%, while declining to set specific margin targets and saying H2 should be stronger than H1 as operating leverage improves.\",\n      \"quarter\": \"Q1\",\n      \"ticker\": \"STYL\",\n      \"sid\": \"STYS\",\n      \"broadcast_date_ts\": 1785436200,\n      \"doc_id\": \"6a6d6a934e7abff3c6a52566\",\n      \"fy\": \"FY27\",\n      \"broadcast_date\": \"2026-07-31\",\n      \"doc_type\": \"overall_summary\",\n      \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "STYL",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.5754,
+        "index": "concall-summaries",
+        "period": "Q1FY27",
+        "text": "Management said the quarter marked a strong start to FY27, with revenue up 21.1% year over year and profit expanding faster than sales as EBITDA margin rose to 25.1% and PAT increased to INR 60 crores. The message was one of disciplined execution and improving earnings leverage, even as gross margin came under pressure from higher material costs, currency moves, logistics and freight, with cost of materials at 58.34% of sales. Management emphasized that the business remains well positioned by its mix shift and growth engines, led by premium payment solutions and especially IoT, where revenue grew 145% and accounted for 18% of the quarter. It also noted that communication and fulfillment continued to provide stability, supported by recurring enterprise, BFSI and government demand. Alongside operating momentum, the company highlighted capacity expansion in Bengaluru and Nagpur, a strong cash position of INR 369 crores, and continued capex within the INR 140 crore to INR 160 crore range. For FY27, management reiterated revenue growth guidance of about 8% to 12%, while declining to set specific margin targets and saying H2 should be stronger than H1 as operating leverage improves.",
+        "quarter": "Q1",
+        "ticker": "STYL",
+        "sid": "STYS",
+        "broadcast_date_ts": 1785436200,
+        "doc_id": "6a6d6a934e7abff3c6a52566",
+        "fy": "FY27",
+        "broadcast_date": "2026-07-31",
+        "doc_type": "overall_summary",
+        "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566"
+      }
+    ]
+  }
+}

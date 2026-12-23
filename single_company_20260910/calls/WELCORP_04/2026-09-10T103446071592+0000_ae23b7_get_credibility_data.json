@@ -1,0 +1,34 @@
+{
+  "case_id": "WELCORP_04",
+  "tool": "get_credibility_data",
+  "arguments": {
+    "ticker": "WELCORP",
+    "content": [
+      "scorecard",
+      "patterns",
+      "narrative",
+      "commitments"
+    ],
+    "top_k": 50
+  },
+  "started_at": "2026-09-10T10:34:46.071592+00:00",
+  "elapsed_seconds": 5.016,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"WELCORP\",\n  \"mode\": \"full_report\",\n  \"scorecard\": {\n    \"total_tracked\": 0,\n    \"met_count\": 0,\n    \"missed_count\": 0,\n    \"delivery_rate\": null\n  },\n  \"commitments_met\": [],\n  \"commitments_missed\": [],\n  \"behavioral_patterns\": [],\n  \"credibility_narrative\": [],\n  \"wtt_commitments\": []\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "WELCORP",
+    "mode": "full_report",
+    "scorecard": {
+      "total_tracked": 0,
+      "met_count": 0,
+      "missed_count": 0,
+      "delivery_rate": null
+    },
+    "commitments_met": [],
+    "commitments_missed": [],
+    "behavioral_patterns": [],
+    "credibility_narrative": [],
+    "wtt_commitments": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "FSL_05",
+  "tool": "get_surveillance_status",
+  "arguments": {
+    "ticker": "FSL",
+    "check": "both"
+  },
+  "started_at": "2026-09-10T10:32:53.163129+00:00",
+  "elapsed_seconds": 0.687,
+  "exit_code": 0,
+  "raw_response": "{\n  \"count\": 1,\n  \"check\": \"both\",\n  \"results\": {\n    \"FSL\": {\n      \"ticker\": \"FSL\",\n      \"currently_on_asm\": false,\n      \"asm_stage\": null,\n      \"asm_time\": null,\n      \"asm_as_on_date\": null,\n      \"currently_on_gsm\": false,\n      \"gsm_stage\": null,\n      \"gsm_time\": null,\n      \"gsm_desc\": null,\n      \"gsm_as_on_date\": null,\n      \"surveillance_flag\": \"clean\"\n    }\n  }\n}\n",
+  "stderr": "",
+  "result": {
+    "count": 1,
+    "check": "both",
+    "results": {
+      "FSL": {
+        "ticker": "FSL",
+        "currently_on_asm": false,
+        "asm_stage": null,
+        "asm_time": null,
+        "asm_as_on_date": null,
+        "currently_on_gsm": false,
+        "gsm_stage": null,
+        "gsm_time": null,
+        "gsm_desc": null,
+        "gsm_as_on_date": null,
+        "surveillance_flag": "clean"
+      }
+    }
+  }
+}

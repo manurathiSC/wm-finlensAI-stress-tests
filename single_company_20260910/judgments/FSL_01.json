@@ -1,0 +1,51 @@
+{
+  "case_id": "FSL_01",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Latest-quarter cash conversion, counterparty reserves/recoverability and production AI deployments are present in the trace but the five-item list instead relies partly on May strategy.",
+    "Recent news is limited to April/May semantic matches and broker evidence to one May house; no August news check.",
+    "No explicit child_count support caveat or requested ranked positive/negative theme presentation."
+  ],
+  "strengths": [
+    "Correct crore conversions and report-date target upside; no current-price substitution.",
+    "Distinguishes organic from inorganic guidance and healthcare-client issue from franchise-wide deterioration.",
+    "Dates older in-window evidence and cautions that retrieved coverage is partial."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Initial health timeout recovered; news returned six rows representing only three duplicated themes."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Semantic latest-news retrieval was not followed by date-ordered lookup; available Q1 cash/recovery risks and production AI details were underused."
+    }
+  ],
+  "recommended_improvements": [
+    "Prefer latest dated news retrieval and current Q1 themes for a latest-update task.",
+    "Include cash-conversion normalization and reserve/counterparty risks among material developments or explain prioritization.",
+    "Use exact news IDs and theme titles throughout."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 3,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 86.25,
+  "evidence_refs": [
+    "answers/FSL_01.json",
+    "calls/FSL_01/2026-09-10T103018964469+0000_c8d1e6_health_check.json",
+    "calls/FSL_01/2026-09-10T103221348322+0000_971bbd_health_check.json",
+    "calls/FSL_01/2026-09-10T103229959032+0000_e936df_get_skill_playbook.json",
+    "calls/FSL_01/2026-09-10T103230746042+0000_3b4824_get_earnings_data.json",
+    "calls/FSL_01/2026-09-10T103234376122+0000_9850d4_get_news_data.json",
+    "calls/FSL_01/2026-09-10T103237916482+0000_d9167e_get_broker_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

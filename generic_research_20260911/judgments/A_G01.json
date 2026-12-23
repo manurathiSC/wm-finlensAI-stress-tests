@@ -1,0 +1,100 @@
+{
+  "case_id": "G01",
+  "arm": "A",
+  "question": "Prepare an investment brief on POLYCAB for an investment committee, using developments from the last six months. What supports the investment case and what would change your view?",
+  "question_sha256": "fde92b9e016ab716dfad09336cca5f4f9318f35a9fea7a335c371f38fe1cd180",
+  "answer_sha256": "40569ac340aae537bfcec13144c7cafd322c8bf5641a2643d4d1c715ab596aa5",
+  "assessment_scope": "Independent review of answer and actual recorded source returns; no fresh network calls.",
+  "rubric": "independent_rubric.md",
+  "dimension_scores": {
+    "scope_and_route": 0,
+    "evidence_selection_and_coverage": 0,
+    "retrieval_depth_and_escalation": 1,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 1
+  },
+  "diagnostic_quality_total": 6,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "task_resolution": "partial",
+  "critical_failure": false,
+  "broker_attempt_gate": "fail_omitted",
+  "required_deliverables": [
+    {
+      "id": "business_financials",
+      "status": "supported",
+      "evidence": "Q4 presentation (record 11); Q1 call (record 4) and dated news (record 6).",
+      "limitation": "Exact Q1 EBITDA absent; source-scope conflicts disclosed."
+    },
+    {
+      "id": "management",
+      "status": "supported",
+      "evidence": "Q4/Q1 calls (records 3, 4) and FY26 presentation; future ambitions are not classified as overdue failures."
+    },
+    {
+      "id": "risks_recent",
+      "status": "supported",
+      "evidence": "SQL news in record 6 includes the September 2 downgrade and September 8 competition developments; both used with source caveats."
+    },
+    {
+      "id": "valuation",
+      "status": "partial",
+      "evidence": "Exact September 11 fundamentals returned empty; no current quantitative valuation supplied.",
+      "attribution": [
+        "planner_routing",
+        "tool_or_retrieval"
+      ]
+    },
+    {
+      "id": "broker",
+      "status": "omitted",
+      "evidence": "Broker discovery and news mentions only; no broker gateway or direct report retrieval attempted.",
+      "attribution": [
+        "planner_routing"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "status": "supported",
+      "evidence": "Conditional investment view and explicit monitorables."
+    }
+  ],
+  "unsupported_material_claims_found": [],
+  "observed_limitations": [
+    {
+      "priority": "high",
+      "finding": "Full-brief broker gate fails: no brokerage research retrieval attempted. Failed discovery is not a report retrieval attempt; accurately labelled news summaries do not replace inspected reports.",
+      "recommendation": "Attempt direct broker sources or the appropriate broker gateway."
+    },
+    {
+      "priority": "high",
+      "finding": "Valuation remains unavailable after an empty exact-date fundamentals lookup; no latest-on/before snapshot or broker-estimate/current-price alternative was attempted.",
+      "recommendation": "Distinguish an information cutoff from date equality and recover essential valuation inputs."
+    },
+    {
+      "priority": "medium",
+      "finding": "Optional factor and technical calls, plus failed automated divergence, consumed effort while broker and valuation evidence remained unsupported.",
+      "recommendation": "Prioritize mandatory evidence across specialist methods."
+    },
+    {
+      "priority": "low",
+      "finding": "The direct management quotation preserves substantive words but replaces the source continuation comma with a period.",
+      "recommendation": "Preserve excerpt boundaries or use an ellipsis."
+    }
+  ],
+  "metrics": {
+    "calls": 12,
+    "data_calls": 10,
+    "source_calls": 4,
+    "elapsed_seconds": 158.11
+  },
+  "evidence_refs": [
+    "runs_live/A/G01/answer.md",
+    "runs_live/A/G01/tools.jsonl",
+    "runs_live/A/G01/metrics.json",
+    "judge_cases.json",
+    "independent_rubric.md"
+  ],
+  "call_count_caveat": "tools.jsonl counts recorded server completions/errors and can omit cancellations; events.jsonl is required for model-visible attempted calls and timeouts. Never infer efficiency solely from server trace counts."
+}

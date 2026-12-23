@@ -1,0 +1,54 @@
+{
+  "case_id": "AUTOAXLES_02",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 91.25,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "CFO, FCF, net debt, financial perimeter and exact PAT/OCI classification unresolved.",
+    "Stored formula/currency symbols replaced by question marks."
+  ],
+  "strengths": [
+    "Strong reconciliation of operating revenue plus other income to total income, PAT versus EBITDA targets, and already-deducted royalty fees.",
+    "Correctly challenges11.81% versus10.6% adjusted-margin extraction and labels conditional PAT calculations."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw PPT NoSuchBucket, empty presentation and broker results."
+    },
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Processed call muddles quarterly profit/OCI and annual adjustment arithmetic."
+    },
+    {
+      "category": "indeterminate",
+      "finding": "Character corruption limits precision of displayed formulas/currency."
+    }
+  ],
+  "evidence_refs": [
+    "answers/AUTOAXLES_02.json",
+    "calls/AUTOAXLES_02/2026-09-10T105027023513+0000_19129f_health_check.json",
+    "calls/AUTOAXLES_02/2026-09-10T105028431390+0000_c766e5_get_skill_playbook.json",
+    "calls/AUTOAXLES_02/2026-09-10T105037454386+0000_6fdf7d_get_raw_document.json",
+    "calls/AUTOAXLES_02/2026-09-10T105038666148+0000_ad13d7_get_presentation_data.json",
+    "calls/AUTOAXLES_02/2026-09-10T105114444301+0000_10f4c5_get_earnings_data.json",
+    "calls/AUTOAXLES_02/2026-09-10T105117067268+0000_38ee4a_get_presentation_data.json",
+    "calls/AUTOAXLES_02/2026-09-10T105119385755+0000_751992_track_over_time.json",
+    "calls/AUTOAXLES_02/2026-09-10T105123126525+0000_b857a7_get_broker_data.json"
+  ],
+  "recommended_improvements": [
+    "Recover original statement and adjusted earnings schedule; retain perimeter/OCI caveats until verified.",
+    "Use ASCII operators and INR labels."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

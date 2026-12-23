@@ -1,0 +1,58 @@
+{
+  "case_id": "SHILPAMED_02",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No PAT, adjusted earnings, current net debt, cash flows, consolidation bridge or cross-source reconciliation.",
+    "Only a call summary was retrieved for current financials; source discovery showed broker coverage, but timeout remained unresolved."
+  ],
+  "strengths": [
+    "Labels 140.7 crore implied EBITDA as arithmetic rather than reported fact.",
+    "Flags segment total 510 versus headline 469 and refuses unsupported eliminations.",
+    "Distinguishes aspirational 35% margin from binding guidance and empty exact-date MF data from zero ownership."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "NoSuchBucket raw PPT error and broker timeout, despite healthy service check."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Both slide searches and exact-date holdings request returned no rows."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Optional ownership context consumed a call while core financial inputs remained absent. Seven domain calls plus three system calls; no unambiguous domain-budget violation."
+    }
+  ],
+  "recommended_improvements": [
+    "Use detailed earnings evidence and broker fallback to recover PAT and earnings-quality details before optional ownership context.",
+    "Repair raw statement access; obtain current debt, cash-flow and segment-elimination data.",
+    "Prioritize financial recovery within the domain-call budget and cite exact IDs/pages."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 1,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 80.0,
+  "evidence_refs": [
+    "answers/SHILPAMED_02.json",
+    "calls/SHILPAMED_02/2026-09-10T103006189320+0000_ae304f_health_check.json",
+    "calls/SHILPAMED_02/2026-09-10T103007407052+0000_0df141_get_skill_playbook.json",
+    "calls/SHILPAMED_02/2026-09-10T103008158905+0000_854261_discover_data.json",
+    "calls/SHILPAMED_02/2026-09-10T103109614048+0000_513cbe_get_raw_document.json",
+    "calls/SHILPAMED_02/2026-09-10T103110727132+0000_2dbfd4_get_presentation_data.json",
+    "calls/SHILPAMED_02/2026-09-10T103113237518+0000_9df278_get_earnings_data.json",
+    "calls/SHILPAMED_02/2026-09-10T103115137036+0000_410efe_get_presentation_data.json",
+    "calls/SHILPAMED_02/2026-09-10T103116464968+0000_74dd0c_track_over_time.json",
+    "calls/SHILPAMED_02/2026-09-10T103120415847+0000_3f9873_get_broker_data.json",
+    "calls/SHILPAMED_02/2026-09-10T103221085138+0000_cdf0ea_get_mf_holdings.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

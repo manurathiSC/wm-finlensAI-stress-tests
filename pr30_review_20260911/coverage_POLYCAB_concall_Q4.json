@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "POLYCAB",
+    "period": "Q4FY26",
+    "source": "concall",
+    "run_name": "POLYCAB_Q4FY26_69feac940149fd943f7d901d",
+    "mode": "raw_files",
+    "broadcast_date": "2026-05-08T18:58:42.000Z",
+    "summary": "Strong results: management reported consolidated FY26 revenue surpassed INR 285 billion (up 29% YoY) with FY26 PAT above INR 27 billion (up 32% YoY), underscoring record financial performance and a net cash position of INR 41.9 billion. They emphasised a disciplined, growth\u2011oriented posture \u2014 accelerating capacity and brand/distribution under Project Spring while funding the plan largely from internal accruals \u2014 and reiterated a five\u2011year capex envelope of INR 60\u201380 billion with annual spend of INR 1,200\u20131,600 crore. Management highlighted that Q4 revenue growth was largely driven by price realisation (~18\u201319% Jan\u2013Mar) while volumes rose only in the low single digits, and that PVC spikes and a shift toward institutional sales weighed on margins despite healthy segment profitability and FMEG\u2019s strong 47% Q4 growth (solar doubled and premiumisation gaining share). They noted working capital normalisation to a planned steady\u2011state of 45\u201350 days, expect plant utilisation to sit mid\u201170s to low\u201180s after additions, aim to commission EHV by year\u2011end with revenues from FY28 subject to tenders, and target exports and FMEG margin improvements toward FY2030 targets.",
+    "wtt": null
+  },
+  "elapsed_seconds": 3.437,
+  "checked_at": "2026-09-11T05:13:44.093953+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "POLYCAB",
+    "quarter": "Q4",
+    "fy": "FY26",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

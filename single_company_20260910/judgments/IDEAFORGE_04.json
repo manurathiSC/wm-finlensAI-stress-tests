@@ -1,0 +1,50 @@
+{
+  "case_id": "IDEAFORGE_04",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 4,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 96.25,
+  "task_resolution": "resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Full current analyst-facet cross-check and independent original-source confirmation remain unavailable."
+  ],
+  "strengths": [
+    "Provides three distinct earnings mechanisms, recent evidence, mitigation and measurable monitoring tests.",
+    "Separates existing-order delivery risk from prospective procurement conversion and product-mix profitability.",
+    "Includes specific counterevidence that material cover exists and final customer commitments are not currently expected to slip.",
+    "Treats 50-55% as annual gross-margin guidance, not a quarterly threshold or EBITDA target.",
+    "Correctly declines three-quarter persistence and source-gated news confirmation using the two eligible quarters."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Initial multifacet earnings request times out; focused query successfully recovers core risk passages."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Processed passages and two-quarter history support risk mechanisms, but do not quantify contract impact or complete analyst-facet coverage."
+    }
+  ],
+  "evidence_refs": [
+    "answers/IDEAFORGE_04.json",
+    "calls/IDEAFORGE_04/2026-09-10T110636951548+0000_306cae_health_check.json",
+    "calls/IDEAFORGE_04/2026-09-10T110638053695+0000_35e62f_get_skill_playbook.json",
+    "calls/IDEAFORGE_04/2026-09-10T110638834681+0000_62cc5a_discover_data.json",
+    "calls/IDEAFORGE_04/2026-09-10T110650151182+0000_37a984_get_earnings_data.json",
+    "calls/IDEAFORGE_04/2026-09-10T110833412020+0000_7a89d3_get_earnings_data.json",
+    "calls/IDEAFORGE_04/2026-09-10T110844816851+0000_41eb32_search_across_sources.json"
+  ],
+  "recommended_improvements": [
+    "Attach original transcript links and label quoted processed extracts explicitly.",
+    "Recover current analyst questions and company-level delivery baseline if available."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

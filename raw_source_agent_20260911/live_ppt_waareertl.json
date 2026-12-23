@@ -1,0 +1,2696 @@
+{
+  "name": "ppt_waareertl",
+  "arguments": {
+    "source": "ppt",
+    "ticker": "WAAREERTL",
+    "quarter": "Q4",
+    "fy": "FY26"
+  },
+  "result": {
+    "ticker": "WAAREERTL",
+    "period": "Q4FY26",
+    "source": "ppt",
+    "mode": "raw_files",
+    "document_format": "processed_json_or_text",
+    "source_bucket": "wm-sagemaker-data",
+    "source_keys": [
+      "aiPPT_output/WAAREERTL/Q4FY26/PPT_WAAREERTL_Q4FY26_e9336d93993a7e601359445c.json"
+    ],
+    "availability": {
+      "aiPPT_output/WAAREERTL/Q4FY26/PPT_WAAREERTL_Q4FY26_e9336d93993a7e601359445c.json": {
+        "status": "available"
+      }
+    },
+    "presentation": {
+      "pdf_name": "WAAREERTL_Apr_2026.pdf",
+      "ticker": "WAAREERTL",
+      "period": "Q4FY26",
+      "total_pages": 29,
+      "page 1": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Waaree Renewable Technologies Limited letter dated April 16, 2026 to BSE Limited and National Stock Exchange of India Limited notifying submission of the Investors/Earnings Presentation for the quarter and financial year ended March 31, 2026 under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015."
+      },
+      "page 2": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Waaree RTL investor presentation cover page for Q4 & FY26 titled \"Accelerating Global Energy Transition\"."
+      },
+      "page 3": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Waaree Renewable Technologies Limited Safe Harbor: the presentation is provided solely for information and does not constitute an offer, contains forward-looking statements subject to risks and uncertainties, disclaims any warranty or liability and any obligation to update such information, and states that maps/data are provided \"as is\"."
+      },
+      "page 4": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Cover slide titled \"Group Overview\" for Waaree RTL (logo top-right) featuring a large photovoltaic solar field background."
+      },
+      "page 5": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Waaree Group \u2013 Vertically Integrated Operations",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Waaree Group - Key operational highlights",
+            "headers": [
+              "Statement"
+            ],
+            "rows": [
+              [
+                "35 Years of Industry Experience"
+              ],
+              [
+                "~26 GWp Module Capacity, & 5.4 GWp Cell Capacity"
+              ],
+              [
+                "3.05 GWp Inverter capacity"
+              ],
+              [
+                "TIER 1 Solar Module Manufacturer*"
+              ],
+              [
+                "#1 Indian Module Manufacturer"
+              ],
+              [
+                "CARE AA-, Stable Credit Rating1"
+              ],
+              [
+                "Rs.~60k Cr Order Book1"
+              ],
+              [
+                "Gold Medal EcoVadis Sustainability Rating"
+              ],
+              [
+                "Products Exported In 25 Countries"
+              ],
+              [
+                "Serving more than 80% of pin codes via ASP in India1"
+              ],
+              [
+                "4,000+ | 583 ASP | Franchises across India1"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "1: For Waaree Energies Ltd. as of Q3FY26; * For 39 quarters"
+        ],
+        "slide_summary": "Waaree Group presents itself as a vertically integrated, market-leading solar platform with long-standing industry experience and clear leadership in the Indian module market. Its integrated manufacturing footprint across modules, cells and inverters, combined with a sizeable order book and a strong credit rating, indicates operational resilience and capacity to meet demand. A broad ASP and franchise distribution network plus export reach and a recognized sustainability rating further underpin its commercial scale, credibility and go-to-market strength."
+      },
+      "page 6": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Integrated Group Offerings",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Group Offerings",
+            "headers": [
+              "Offerings"
+            ],
+            "rows": [
+              [
+                "PV Module"
+              ],
+              [
+                "EPC Services"
+              ],
+              [
+                "O&M Services"
+              ],
+              [
+                "Rooftop Solutions"
+              ],
+              [
+                "Floating Solar"
+              ],
+              [
+                "BESS"
+              ],
+              [
+                "Green Hydrogen- Electrolyser Manufacturing"
+              ],
+              [
+                "Inverter"
+              ],
+              [
+                "Transformer"
+              ],
+              [
+                "Smart Meter"
+              ],
+              [
+                "Solar Products Water Pump, Street Lights"
+              ],
+              [
+                "Solar Kits"
+              ]
+            ]
+          }
+        ],
+        "slide_summary": "WAAREE RTL presents a broad, integrated product and service portfolio spanning module manufacturing, project delivery, operations & maintenance, rooftop and floating installations, energy storage and emerging green-hydrogen electrolysers alongside balance-of-system components and consumer solar products. This positioning indicates vertical integration across the value chain and coverage of both utility-scale and distributed/consumer segments, implying supply\u2011chain control, cross\u2011sell opportunities and multiple revenue streams from manufacturing to service contracts and downstream products."
+      },
+      "page 7": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Marquee Clientele & Stakeholder Relationships",
+            "level": "h1"
+          },
+          {
+            "text": "Customers / Developers",
+            "level": "h2"
+          },
+          {
+            "text": "Lenders to Developers",
+            "level": "h3"
+          },
+          {
+            "text": "Consultants / Owners' Engineers",
+            "level": "h3"
+          },
+          {
+            "text": "Suppliers",
+            "level": "h3"
+          },
+          {
+            "text": "End-to-End Execution Capability",
+            "level": "h3"
+          },
+          {
+            "text": "Proven Track Record of Reliability",
+            "level": "h3"
+          },
+          {
+            "text": "Client-Centric & Collaborative Approach",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Lenders to Developers - notes",
+            "headers": [
+              "Points"
+            ],
+            "rows": [
+              [
+                "\u2022 Trusted EPC partner for leading global and domestic lenders."
+              ],
+              [
+                "\u2022 Strong credibility ensures smooth financing and project execution."
+              ]
+            ]
+          },
+          {
+            "title": "Consultants / Owners' Engineers - notes",
+            "headers": [
+              "Points"
+            ],
+            "rows": [
+              [
+                "\u2022 Deep relationships with top-tier consultants and engineering firms."
+              ],
+              [
+                "\u2022 Their endorsements reinforce quality and compliance standards."
+              ]
+            ]
+          },
+          {
+            "title": "Suppliers - notes",
+            "headers": [
+              "Points"
+            ],
+            "rows": [
+              [
+                "\u2022 Strong alliances with a diversified network of local and global suppliers."
+              ],
+              [
+                "\u2022 Robust supply chain ensures timely delivery and operational reliability."
+              ]
+            ]
+          },
+          {
+            "title": "Customers / Developers",
+            "headers": [
+              "Name"
+            ],
+            "rows": [
+              [
+                "ArcelorMittal"
+              ],
+              [
+                "L&T"
+              ],
+              [
+                "Reliance Industries Limited"
+              ],
+              [
+                "MSL"
+              ],
+              [
+                "Aditya Birla Group"
+              ],
+              [
+                "NTPC"
+              ],
+              [
+                "Jindal Power"
+              ],
+              [
+                "MTC Group"
+              ],
+              [
+                "Kirloskar Ferrous"
+              ],
+              [
+                "Mondelez International"
+              ],
+              [
+                "Jindal Steel & Power"
+              ],
+              [
+                "SSP"
+              ],
+              [
+                "JSW"
+              ],
+              [
+                "Baidyanath Power"
+              ],
+              [
+                "Greenko"
+              ],
+              [
+                "acciona"
+              ],
+              [
+                "INOX Green"
+              ],
+              [
+                "RP- Sanjiv Goenka Group"
+              ]
+            ]
+          }
+        ],
+        "slide_summary": "WAAREE RTL demonstrates strong stakeholder credibility driven by deep lender relationships, endorsement from top-tier consultants and a diversified supplier network, which collectively underpin its ability to secure financing and execute projects reliably. The marquee customer roster comprised of large industrial and developer groups signals market trust and provides visible commercial validation, supporting consistent project pipeline access and operational scale. The slide implies the company\u2019s differentiated strengths are end-to-end execution capability, a proven track record of reliability, and a client-centric collaborative approach that reduce execution risk and facilitate smoother project delivery."
+      },
+      "page 8": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Waaree RTL Industry Overview cover slide featuring company logo and rooftop solar imagery."
+      },
+      "page 9": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Energy Transition",
+            "level": "h1"
+          },
+          {
+            "text": "Global Projected Annual Solar PV Capacity Additions\u00b9, GW",
+            "level": "h2"
+          },
+          {
+            "text": "RE \u2013 Projected Installed Capacity India\u00b2, GW",
+            "level": "h2"
+          },
+          {
+            "text": "Government Targets to Achieve Solar Power Capacity of ~280GW from 150GW in FY26\u00b3",
+            "level": "h2"
+          },
+          {
+            "text": "Solar Capacity Additions in India ~156-164 GW over Fiscals 2027-2030\u00b9",
+            "level": "h2"
+          },
+          {
+            "text": "Break-up of the Total Installed Capacity, India \u2013 FY25 vs FY30E\u00b9",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Global Projected Annual Solar PV Capacity Additions\u00b9, GW",
+            "type": "bar",
+            "x_axis": [
+              "CY24P",
+              "CY25P",
+              "CY26P",
+              "CY27P",
+              "CY28P"
+            ],
+            "y_axis": "GW",
+            "values": [
+              {
+                "label": "CY24P",
+                "value": "402.3"
+              },
+              {
+                "label": "CY25P",
+                "value": "421.7"
+              },
+              {
+                "label": "CY26P",
+                "value": "459.2"
+              },
+              {
+                "label": "CY27P",
+                "value": "493.9"
+              },
+              {
+                "label": "CY28P",
+                "value": "539.6"
+              }
+            ]
+          },
+          {
+            "title": "RE \u2013 Projected Installed Capacity India\u00b2, GW",
+            "type": "stacked_bar",
+            "x_axis": [
+              "FY23 (A)",
+              "FY 27",
+              "FY 30 (I)",
+              "FY30(II)",
+              "CEA (E)"
+            ],
+            "y_axis": "Installed Capacity (GW)",
+            "legend": [
+              "Fossil",
+              "RE+Hydro"
+            ],
+            "values": [
+              {
+                "label": "FY23 (A)",
+                "value": "246",
+                "series": "Fossil"
+              },
+              {
+                "label": "FY23 (A)",
+                "value": "191",
+                "series": "RE+Hydro"
+              },
+              {
+                "label": "FY 27",
+                "value": "254",
+                "series": "Fossil"
+              },
+              {
+                "label": "FY 27",
+                "value": "279",
+                "series": "RE+Hydro"
+              },
+              {
+                "label": "FY 30 (I)",
+                "value": "262",
+                "series": "Fossil"
+              },
+              {
+                "label": "FY 30 (I)",
+                "value": "400",
+                "series": "RE+Hydro"
+              },
+              {
+                "label": "FY30(II)",
+                "value": "262",
+                "series": "Fossil"
+              },
+              {
+                "label": "FY30(II)",
+                "value": "450",
+                "series": "RE+Hydro"
+              },
+              {
+                "label": "CEA (E)",
+                "value": "276",
+                "series": "Fossil"
+              },
+              {
+                "label": "CEA (E)",
+                "value": "500",
+                "series": "RE+Hydro"
+              }
+            ]
+          },
+          {
+            "title": "Government solar targets / Installed Capacity trajectory",
+            "type": "bar",
+            "x_axis": [
+              "FY17",
+              "FY18",
+              "FY20",
+              "FY22",
+              "FY24",
+              "FY25",
+              "FY26",
+              "2030E"
+            ],
+            "y_axis": "Installed Capacity (GW)",
+            "values": [
+              {
+                "label": "FY17",
+                "value": "7"
+              },
+              {
+                "label": "FY18",
+                "value": "22"
+              },
+              {
+                "label": "FY20",
+                "value": "35"
+              },
+              {
+                "label": "FY22",
+                "value": "54"
+              },
+              {
+                "label": "FY24",
+                "value": "82"
+              },
+              {
+                "label": "FY25",
+                "value": "106"
+              },
+              {
+                "label": "FY26",
+                "value": "150"
+              },
+              {
+                "label": "2030E",
+                "value": "280"
+              }
+            ]
+          },
+          {
+            "title": "Solar capacity additions in India (FY24-FY30P)",
+            "type": "bar",
+            "x_axis": [
+              "FY24",
+              "FY25",
+              "FY26P",
+              "FY27P",
+              "FY28P",
+              "FY29P",
+              "FY30P"
+            ],
+            "y_axis": "GW",
+            "values": [
+              {
+                "label": "FY24",
+                "value": "15"
+              },
+              {
+                "label": "FY25",
+                "value": "23"
+              },
+              {
+                "label": "FY26P",
+                "value": "26 \u2013 28"
+              },
+              {
+                "label": "FY27P",
+                "value": "30 \u2013 32"
+              },
+              {
+                "label": "FY28P",
+                "value": "38 \u2013 40"
+              },
+              {
+                "label": "FY29P",
+                "value": "42 \u2013 44"
+              },
+              {
+                "label": "FY30P",
+                "value": "46 \u2013 48"
+              }
+            ]
+          },
+          {
+            "title": "Break-up of the Total Installed Capacity, India \u2013 FY25",
+            "type": "pie",
+            "legend": [
+              "Solar",
+              "Wind",
+              "Large Hydro",
+              "Coal",
+              "Oil & Gas",
+              "Nuclear",
+              "Other RE"
+            ],
+            "values": [
+              {
+                "label": "Coal",
+                "value": "47%"
+              },
+              {
+                "label": "Solar",
+                "value": "22%"
+              },
+              {
+                "label": "Wind",
+                "value": "10%"
+              },
+              {
+                "label": "Large Hydro",
+                "value": "4%"
+              },
+              {
+                "label": "Oil & Gas",
+                "value": "2%"
+              },
+              {
+                "label": "Nuclear",
+                "value": "5%"
+              },
+              {
+                "label": "Other RE",
+                "value": "10%"
+              }
+            ]
+          },
+          {
+            "title": "Break-up of the Total Installed Capacity, India \u2013 FY30E",
+            "type": "pie",
+            "legend": [
+              "Solar",
+              "Wind",
+              "Large Hydro",
+              "Coal",
+              "Oil & Gas",
+              "Nuclear",
+              "Other RE"
+            ],
+            "values": [
+              {
+                "label": "Solar",
+                "value": "38%"
+              },
+              {
+                "label": "Wind",
+                "value": "11%"
+              },
+              {
+                "label": "Large Hydro",
+                "value": "8%"
+              },
+              {
+                "label": "Coal",
+                "value": "35%"
+              },
+              {
+                "label": "Oil & Gas",
+                "value": "3%"
+              },
+              {
+                "label": "Nuclear",
+                "value": "3%"
+              },
+              {
+                "label": "Other RE",
+                "value": "2%"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "For setting up of 450 GW RE + 19 GW PSP and 42 GW BESS to necessitate incremental debt of ~Rs 14 lakh crore",
+          "Solar capacity addition in FY26 is 44.61 GW; surpasses the estimate",
+          "Source: 1:Crisil Report, 2:Energy Storage Care EDGE Report 3: MNRE & pib.gov.in"
+        ],
+        "slide_summary": "India (slide by Waaree RTL) shows a clear acceleration in global and domestic solar deployment and a material pivot in India\u2019s generation mix toward renewables. Projected installed capacity pathways show renewable capacity rising strongly while fossil capacity remains broadly flat to modestly higher, implying renewables will occupy a much larger share of the mix and reduce coal\u2019s dominance. Government targets and recent actual additions demonstrate execution momentum in solar, increasing the expected share of solar and wind in the energy mix and necessitating large-scale financing and grid integration measures. The implied financing requirement and the changing mix underscore near-term investment needs in storage, transmission and funding to achieve the policy-led transition."
+      },
+      "page 10": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Supportive Government Policies Fueling Growth",
+            "level": "h1"
+          },
+          {
+            "text": "India-EPC Services Demand Across Solar Energy",
+            "level": "h2"
+          },
+          {
+            "text": "Market Potential of Indian O&M in Solar\u00b9",
+            "level": "h2"
+          },
+          {
+            "text": "State Wise Solar Parks as on Dec 2025 (MW)\u00b2",
+            "level": "h2"
+          },
+          {
+            "text": "Key initiatives by GOI for development of solar energy/capacity",
+            "level": "h2"
+          },
+          {
+            "text": "Solar Parks\u00b2",
+            "level": "h3"
+          },
+          {
+            "text": "PLI Scheme\u00b3",
+            "level": "h3"
+          },
+          {
+            "text": "Rooftop Solar\u00b3",
+            "level": "h3"
+          },
+          {
+            "text": "Energy Storage\u2074",
+            "level": "h3"
+          },
+          {
+            "text": "Others\u2075",
+            "level": "h3"
+          }
+        ],
+        "charts": [
+          {
+            "title": "India-EPC Services Demand Across Solar Energy",
+            "type": "bar",
+            "x_axis": [
+              "FY23",
+              "FY24F",
+              "FY28F"
+            ],
+            "y_axis": "Rs Bn",
+            "values": [
+              {
+                "label": "FY23",
+                "value": "605"
+              },
+              {
+                "label": "FY24F",
+                "value": "708"
+              },
+              {
+                "label": "FY28F",
+                "value": "1,705"
+              }
+            ]
+          },
+          {
+            "title": "Market Potential of Indian O&M in Solar",
+            "type": "bar",
+            "x_axis": [
+              "2022-23",
+              "2029-30"
+            ],
+            "y_axis": "Value (Rs. Bn and GW)",
+            "legend": [
+              "Estimated market (in Rs. Bn)",
+              "Estimated O&M market for 3rd party (GW)"
+            ],
+            "values": [
+              {
+                "label": "2022-23",
+                "value": "5.8",
+                "series": "Estimated market (in Rs. Bn)"
+              },
+              {
+                "label": "2022-23",
+                "value": "16.8",
+                "series": "Estimated O&M market for 3rd party (GW)"
+              },
+              {
+                "label": "2029-30",
+                "value": "25.5",
+                "series": "Estimated market (in Rs. Bn)"
+              },
+              {
+                "label": "2029-30",
+                "value": "73.0",
+                "series": "Estimated O&M market for 3rd party (GW)"
+              }
+            ]
+          },
+          {
+            "title": "State Wise Solar Parks as on Dec 2025 (MW)",
+            "type": "bar",
+            "x_axis": [
+              "Gujarat",
+              "Rajasthan",
+              "Madhya Pradesh",
+              "Andhra Pradesh",
+              "Uttar Pradesh",
+              "Karnataka",
+              "Maharashtra",
+              "Jharkhand",
+              "Others"
+            ],
+            "y_axis": "MW",
+            "legend": [
+              "Sanctioned Capacity",
+              "Capacity Commissioned"
+            ],
+            "values": [
+              {
+                "label": "Gujarat",
+                "value": "12,150",
+                "series": "Sanctioned Capacity"
+              },
+              {
+                "label": "Gujarat",
+                "value": "4,132",
+                "series": "Capacity Commissioned"
+              },
+              {
+                "label": "Rajasthan",
+                "value": "11,805",
+                "series": "Sanctioned Capacity"
+              },
+              {
+                "label": "Rajasthan",
+                "value": "4,691",
+                "series": "Capacity Commissioned"
+              },
+              {
+                "label": "Madhya Pradesh",
+                "value": "4,530",
+                "series": "Sanctioned Capacity"
+              },
+              {
+                "label": "Madhya Pradesh",
+                "value": "2,263",
+                "series": "Capacity Commissioned"
+              },
+              {
+                "label": "Andhra Pradesh",
+                "value": "4,300",
+                "series": "Sanctioned Capacity"
+              },
+              {
+                "label": "Andhra Pradesh",
+                "value": "3,050",
+                "series": "Capacity Commissioned"
+              },
+              {
+                "label": "Uttar Pradesh",
+                "value": "3,840",
+                "series": "Sanctioned Capacity"
+              },
+              {
+                "label": "Uttar Pradesh",
+                "value": "430",
+                "series": "Capacity Commissioned"
+              },
+              {
+                "label": "Karnataka",
+                "value": "2,000",
+                "series": "Sanctioned Capacity"
+              },
+              {
+                "label": "Karnataka",
+                "value": "2,000",
+                "series": "Capacity Commissioned"
+              },
+              {
+                "label": "Maharashtra",
+                "value": "1,105",
+                "series": "Sanctioned Capacity"
+              },
+              {
+                "label": "Maharashtra",
+                "value": "0",
+                "series": "Capacity Commissioned"
+              },
+              {
+                "label": "Jharkhand",
+                "value": "1,089",
+                "series": "Sanctioned Capacity"
+              },
+              {
+                "label": "Jharkhand",
+                "value": "0",
+                "series": "Capacity Commissioned"
+              },
+              {
+                "label": "Others",
+                "value": "415",
+                "series": "Sanctioned Capacity"
+              },
+              {
+                "label": "Others",
+                "value": "225",
+                "series": "Capacity Commissioned"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Source: Crisil Report; 1: saurenergy.com; 2: MoP Status report; 3: pib.gov.in; 4: MoP & pib.gov.in; 5: pib.gov.in & mint; *PSDF: Power System Development Fund; ^Inter-State Transmission System"
+        ],
+        "slide_summary": "Indian solar sector (Government of India policies) is positioned for accelerated near-term deployment with a material increase in EPC services demand and a rapidly expanding third\u2011party O&M market driven by a high expected CAGR, indicating growing recurring-service revenue opportunities. State-level solar park data show capacity concentration in a few leading states while commissioned capacity lags sanctioned capacity in many regions, highlighting a substantial pipeline of construction and commissioning work and uneven development stages across states. The listed GOI initiatives (solar parks, PLI, rooftop targets, energy storage support and others) provide policy tailwinds that derisk deployment and create sustained addressable markets for EPC contractors, O&M providers and energy storage investors."
+      },
+      "page 11": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Waaree RTL cover slide titled 'Company Overview' featuring the company logo and a solar farm background image."
+      },
+      "page 12": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Journey to Leadership in Solar EPC",
+            "level": "h1"
+          },
+          {
+            "text": "Waaree RTL Expands Market Presence in India",
+            "level": "h2"
+          },
+          {
+            "text": "Revenue (Rs. Cr.)",
+            "level": "h3"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Revenue (Rs. Cr.)",
+            "type": "bar",
+            "x_axis": [
+              "2022",
+              "2023",
+              "2024",
+              "2025",
+              "2026"
+            ],
+            "y_axis": "Revenue (Rs. Cr.)",
+            "values": [
+              {
+                "label": "2022",
+                "value": "162"
+              },
+              {
+                "label": "2023",
+                "value": "351"
+              },
+              {
+                "label": "2024",
+                "value": "876"
+              },
+              {
+                "label": "2025",
+                "value": "1,598"
+              },
+              {
+                "label": "2026",
+                "value": "3,331"
+              }
+            ]
+          }
+        ],
+        "tables": [
+          {
+            "title": "2026 highlights",
+            "headers": [
+              "Details"
+            ],
+            "rows": [
+              [
+                "Credit Rating upgraded: A+, Stable (CARE)"
+              ],
+              [
+                "Ground mounted solar Project \u2013 420 MWp"
+              ],
+              [
+                "Ground mounted solar Project \u2013 35 MWp"
+              ],
+              [
+                "Ground mounted solar Project \u2013 14 MWp"
+              ]
+            ]
+          },
+          {
+            "title": "2025 highlights",
+            "headers": [
+              "Details"
+            ],
+            "rows": [
+              [
+                "Credit Rating upgraded: A, Stable (CARE)"
+              ],
+              [
+                "Ground mounted solar Project \u2013 217.5 MWp"
+              ],
+              [
+                "Ground mounted solar Project \u2013 39.8 MWp"
+              ],
+              [
+                "Ground Mounted Solar Project \u2013 1,000 MWp"
+              ],
+              [
+                "Ground Mounted Solar Project \u2013 435 MWp"
+              ],
+              [
+                "Ground Mounted Solar Project \u2013 255 MWp"
+              ],
+              [
+                "90 MWh Battery Storage System"
+              ]
+            ]
+          },
+          {
+            "title": "GW Scale & Turnkey / MNC Customers",
+            "headers": [
+              "Details"
+            ],
+            "rows": [
+              [
+                "Jindal Renewables \u2013 2,012.47 MWp"
+              ],
+              [
+                "Greenko \u2013 980 MWp"
+              ],
+              [
+                "Turnkey Solutions NEEPCO \u2013 450 MWp"
+              ],
+              [
+                "MNC Customer Acciona Energy \u2013 412 MWp"
+              ]
+            ]
+          },
+          {
+            "title": "2023 project highlights",
+            "headers": [
+              "Details"
+            ],
+            "rows": [
+              [
+                "AM Green \u2013 296 MWp"
+              ],
+              [
+                "DRPL Tuticorin \u2013 153 MWp"
+              ],
+              [
+                "Continuum Project \u2013 150 MWp"
+              ]
+            ]
+          },
+          {
+            "title": "2022 project highlights",
+            "headers": [
+              "Details"
+            ],
+            "rows": [
+              [
+                "Cello Industries Rooftop Project"
+              ]
+            ]
+          }
+        ],
+        "slide_summary": "Waaree RTL is demonstrating rapid scaling of its EPC business with a clear upward revenue trajectory culminating in a pronounced acceleration in the most recent year, reflecting successful market expansion. The company\u2019s operational footprint is supported by a robust pipeline of large MWp ground-mounted projects, GW-scale customer wins and turnkey contracts, and the addition of battery storage capabilities, indicating diversification of services and growing project size. Credit profile improvements, reflected by upgrades to A and A+ (CARE), reduce perceived financial risk and support the company\u2019s capacity to execute on its enlarged project pipeline."
+      },
+      "page 13": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Complete Solutions with Proven Experience",
+            "level": "h1"
+          },
+          {
+            "text": "Engineering",
+            "level": "h2"
+          },
+          {
+            "text": "Procurement",
+            "level": "h2"
+          },
+          {
+            "text": "Construction",
+            "level": "h2"
+          },
+          {
+            "text": "Business Development",
+            "level": "h2"
+          },
+          {
+            "text": "Infrastructure Planning & Development",
+            "level": "h2"
+          },
+          {
+            "text": "Project Execution",
+            "level": "h2"
+          },
+          {
+            "text": "Testing and Commissioning",
+            "level": "h2"
+          },
+          {
+            "text": "Project Maintenance",
+            "level": "h2"
+          }
+        ],
+        "trees": [
+          {
+            "title": "End-to-end Solutions (Engineering, Procurement, Construction)",
+            "nodes": [
+              {
+                "label": "Engineering (01)",
+                "parent": null
+              },
+              {
+                "label": "Project Systems",
+                "parent": "Engineering (01)"
+              },
+              {
+                "label": "Electrical",
+                "parent": "Engineering (01)"
+              },
+              {
+                "label": "Structural & Civil",
+                "parent": "Engineering (01)"
+              },
+              {
+                "label": "Monitoring",
+                "parent": "Engineering (01)"
+              },
+              {
+                "label": "Evacuation",
+                "parent": "Engineering (01)"
+              },
+              {
+                "label": "Procurement (02)",
+                "parent": null
+              },
+              {
+                "label": "PV Modules",
+                "parent": "Procurement (02)"
+              },
+              {
+                "label": "Inverters",
+                "parent": "Procurement (02)"
+              },
+              {
+                "label": "Structures",
+                "parent": "Procurement (02)"
+              },
+              {
+                "label": "Cables",
+                "parent": "Procurement (02)"
+              },
+              {
+                "label": "Transformers",
+                "parent": "Procurement (02)"
+              },
+              {
+                "label": "Other BOS",
+                "parent": "Procurement (02)"
+              },
+              {
+                "label": "Construction (03)",
+                "parent": null
+              },
+              {
+                "label": "Land Development",
+                "parent": "Construction (03)"
+              },
+              {
+                "label": "Structure",
+                "parent": "Construction (03)"
+              },
+              {
+                "label": "Control Room",
+                "parent": "Construction (03)"
+              },
+              {
+                "label": "Road, Drainage & Connectivity",
+                "parent": "Construction (03)"
+              },
+              {
+                "label": "Evacuation of Power",
+                "parent": "Construction (03)"
+              }
+            ]
+          }
+        ],
+        "slide_summary": "Waaree RTL presents a vertically integrated, end-to-end solar solutions capability spanning Engineering, Procurement and Construction, signalling the company's ability to manage projects from design through supply chain to on-site execution. The breadth of engineering services (systems design, electrical, structural & civil, monitoring and evacuation) combined with in-house procurement of core components (PV modules, inverters, structures, cables, transformers and other BOS) suggests control over quality, lead times and cost exposure. Comprehensive construction capabilities including land development, civil structures, control rooms, site connectivity and power evacuation indicate the company can execute balance-of-plant and grid-interface works, supporting faster project delivery and lower coordination risk across the value chain."
+      },
+      "page 14": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Comprehensive RE EPC and O&M Expertise.....",
+            "level": "h1"
+          },
+          {
+            "text": "Key Financial Metrics",
+            "level": "h2"
+          },
+          {
+            "text": "Technologically advanced end to end solar solutions",
+            "level": "h2"
+          },
+          {
+            "text": "Design and Engineering",
+            "level": "h3"
+          },
+          {
+            "text": "Procurement",
+            "level": "h3"
+          },
+          {
+            "text": "Inspection & Process Control",
+            "level": "h3"
+          },
+          {
+            "text": "Construction",
+            "level": "h3"
+          },
+          {
+            "text": "Field quality monitoring",
+            "level": "h3"
+          },
+          {
+            "text": "O&M service",
+            "level": "h3"
+          },
+          {
+            "text": "EHS & Quality Procedure",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Key Financial Metrics",
+            "headers": [
+              "Value",
+              "Description"
+            ],
+            "rows": [
+              [
+                "Rs. 3,331.42 Cr",
+                "FY26 Revenue from Operations"
+              ],
+              [
+                "19.24%",
+                "FY26 EBITDA Margin"
+              ],
+              [
+                "111.73%",
+                "FY23-26 Revenue CAGR"
+              ],
+              [
+                "14.37%",
+                "FY26 PAT Margin"
+              ],
+              [
+                "Rs. 933.83 Cr",
+                "FY26 Net Worth"
+              ],
+              [
+                "Rs. 94.66 Cr",
+                "FY26 Cash & Cash Equivalents"
+              ],
+              [
+                "68.93%",
+                "FY26 ROE"
+              ],
+              [
+                "62.54%",
+                "FY26 ROCE"
+              ]
+            ]
+          },
+          {
+            "title": "EPC & O&M Capabilities",
+            "headers": [
+              "Function",
+              "Highlights"
+            ],
+            "rows": [
+              [
+                "Design and Engineering",
+                "Dedicated in-house design & engineering team of 32 professionals; India based cost effective structure"
+              ],
+              [
+                "Procurement",
+                "Selection of vendors after thorough due diligence; Well-defined quality management procedures"
+              ],
+              [
+                "Inspection & Process Control",
+                "3-stage quality assurance process including initial factory assessment, production monitoring at vendor\u2019s facility, and final pre-shipment inspection"
+              ],
+              [
+                "Construction",
+                "Final inspection and testing under the supervision of project manager to ensure new plant is safe and meets design objectives"
+              ],
+              [
+                "Field quality monitoring",
+                "Centralized monitoring with efficient tracking of under-construction plants"
+              ],
+              [
+                "O&M service",
+                "Long term O&M services for both own customers, and third-party projects"
+              ],
+              [
+                "EHS & Quality Procedure",
+                "Ensures EHS compliance, providing safety training, support health & wellness, control environment impacts, etc."
+              ]
+            ]
+          },
+          {
+            "title": "Project Solutions",
+            "headers": [
+              "Project Type"
+            ],
+            "rows": [
+              [
+                "Utility Scale Solar Projects (incl Turnkey & BOS)"
+              ],
+              [
+                "Rooftop Solar Projects"
+              ],
+              [
+                "Floating Solar Projects"
+              ],
+              [
+                "Solar + Energy Storage"
+              ],
+              [
+                "RESCO & CAPEX Models"
+              ]
+            ]
+          }
+        ],
+        "slide_summary": "Waaree RTL presents a strong financial and operational profile: the company exhibits a solid revenue base, healthy EBITDA and PAT margins, an exceptionally high revenue CAGR for FY23-26 and elevated return metrics, supported by meaningful net worth and cash balances, which together indicate robust profitability, liquidity and efficient capital deployment. Operationally, Waaree RTL positions itself as an end-to-end solar EPC and O&M provider across utility-scale, rooftop, floating, storage and RESCO/CAPEX models, underpinned by an in-house design team, disciplined procurement, multi-stage inspection and construction oversight, centralized field monitoring, long-term O&M offerings and EHS/quality procedures \u2014 implying strong execution capability to capture growth while maintaining quality and safety standards."
+      },
+      "page 15": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "...with end-to-end capabilities",
+            "level": "h1"
+          },
+          {
+            "text": "In House Dedicated Capabilities",
+            "level": "h2"
+          },
+          {
+            "text": "Single Location Aggregated & Developed Land on Free-Hold Basis",
+            "level": "h3"
+          },
+          {
+            "text": "Ready & Robust Evacuation Infrastructure (Transmission Line & GSS Bay) On Shared Basis",
+            "level": "h3"
+          },
+          {
+            "text": "Plug-n-Play Solution with proven Expertise of Waaree's EPC, Approvals & Asset Management Team",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "In House Dedicated Capabilities",
+            "headers": [
+              "Column 1",
+              "Column 2",
+              "Column 3"
+            ],
+            "rows": [
+              [
+                "Installation & Commissioning",
+                "Adherence to EHS and Quality",
+                "Power Evacuation"
+              ],
+              [
+                "Pre-Feasibility Studies",
+                "End to End Capabilities",
+                "Expertise in Statutory & Liasoning"
+              ],
+              [
+                "Land and Site Identification",
+                "Expert In House Design & Procurement Team",
+                "Design Services"
+              ]
+            ]
+          },
+          {
+            "title": "Additional Infrastructure & Solutions (Right panel)",
+            "headers": [
+              "Benefits"
+            ],
+            "rows": [
+              [
+                "Single Location Aggregated & Developed Land on Free-Hold Basis"
+              ],
+              [
+                "Ready & Robust Evacuation Infrastructure (Transmission Line & GSS Bay) On Shared Basis"
+              ],
+              [
+                "Plug-n-Play Solution with proven Expertise of Waaree's EPC, Approvals & Asset Management Team"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "14"
+        ],
+        "slide_summary": "Waaree RTL presents a comprehensive in-house capability set spanning site identification, pre-feasibility, in-house design & procurement, statutory liaison, EHS and quality compliance, installation and commissioning, and design services, indicating strong vertical integration and reduced dependency on external partners. Ownership of aggregated free-hold land combined with shared-ready evacuation infrastructure and a plug\u2011and\u2011play EPC/approvals/asset-management offering suggests the company can accelerate project deployment, lower execution and regulatory risk, and deliver more predictable, turnkey project outcomes for customers."
+      },
+      "page 16": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Major EPC Accomplishments",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Major EPC Accomplishments - KPIs",
+            "headers": [
+              "Metric",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "5.06 GWp",
+                "Project Commissioned"
+              ],
+              [
+                "2,832 MWp",
+                "Project site under execution"
+              ],
+              [
+                "59.26 MWp",
+                "Roof Top Projects Commissioned"
+              ],
+              [
+                "~1,180 MWp",
+                "O&M Portfolio of solar power plant assets"
+              ],
+              [
+                "2.29 MWp",
+                "Floating Solar Projects"
+              ],
+              [
+                "R&D Team",
+                "In House R&D team for New Technology Development"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "15"
+        ],
+        "slide_summary": "WAAREE RTL's EPC business demonstrates substantial scale and execution capability with a large commissioned capacity and a significant pipeline of sites under execution, implying a strong backlog and delivery capability. The mix of commissioned rooftop and floating solar assets alongside a material O&M portfolio indicates diversification across asset types and a recurring-service footprint that supports operational stability. An in-house R&D team highlights ongoing investment in technology and innovation, which should help drive efficiency improvements and support future project development."
+      },
+      "page 17": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Large Order Book with Strong Execution",
+            "level": "h1"
+          },
+          {
+            "text": "Unexecuted orderbook has been scaled up over years (MWp)...",
+            "level": "h2"
+          },
+          {
+            "text": ".... With stable rate of execution",
+            "level": "h2"
+          },
+          {
+            "text": "Key Orders Wins",
+            "level": "h2"
+          },
+          {
+            "text": "Engineering, Procurement and Construction (EPC) works of a project",
+            "level": "h3"
+          },
+          {
+            "text": "IPP Assets",
+            "level": "h3"
+          },
+          {
+            "text": "O&M Portfolio",
+            "level": "h3"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Unexecuted orderbook has been scaled up over years (MWp)...",
+            "type": "bar",
+            "x_axis": [
+              "2023",
+              "2024",
+              "2025",
+              "2026"
+            ],
+            "y_axis": "MWp",
+            "values": [
+              {
+                "label": "2023",
+                "value": "817"
+              },
+              {
+                "label": "2024",
+                "value": "2,365"
+              },
+              {
+                "label": "2025",
+                "value": "3,263"
+              },
+              {
+                "label": "2026",
+                "value": "2,832"
+              }
+            ]
+          },
+          {
+            "title": ".... With stable rate of execution",
+            "type": "bar",
+            "x_axis": [
+              "2023",
+              "2024",
+              "2025",
+              "2026"
+            ],
+            "y_axis": "Executed Order Book (MWp) / Revenue from Operations (Rs. Cr)",
+            "legend": [
+              "Executed Order Book (MWp)",
+              "Revenue from Operations (Rs. Cr)"
+            ],
+            "values": [
+              {
+                "label": "2023",
+                "value": "295",
+                "series": "Executed Order Book (MWp)"
+              },
+              {
+                "label": "2023",
+                "value": "351",
+                "series": "Revenue from Operations (Rs. Cr)"
+              },
+              {
+                "label": "2024",
+                "value": "704",
+                "series": "Executed Order Book (MWp)"
+              },
+              {
+                "label": "2024",
+                "value": "876",
+                "series": "Revenue from Operations (Rs. Cr)"
+              },
+              {
+                "label": "2025",
+                "value": "1,524",
+                "series": "Executed Order Book (MWp)"
+              },
+              {
+                "label": "2025",
+                "value": "1,598",
+                "series": "Revenue from Operations (Rs. Cr)"
+              },
+              {
+                "label": "2026",
+                "value": "2,727",
+                "series": "Executed Order Book (MWp)"
+              },
+              {
+                "label": "2026",
+                "value": "3,331",
+                "series": "Revenue from Operations (Rs. Cr)"
+              }
+            ]
+          }
+        ],
+        "tables": [
+          {
+            "title": "Engineering, Procurement and Construction (EPC) works of a project",
+            "headers": [
+              "Project"
+            ],
+            "rows": [
+              [
+                "420 MWp Ground Mounted solar power project (Order won in Q4FY26)"
+              ],
+              [
+                "35 MWp Ground Mounted solar power project (Order won in Q4FY26)"
+              ],
+              [
+                "14 MWp Ground Mounted solar power project (Order won in Q4FY26)"
+              ],
+              [
+                "217.5 MWp Ground Mounted solar power project (Order won in Q3FY26)"
+              ],
+              [
+                "39.8 MWp Ground Mounted solar power project (Order won in Q3FY26)"
+              ],
+              [
+                "1,000 MWp Ground Mounted solar power project (Order won in Q2FY26)"
+              ],
+              [
+                "29.4 MWp Ground Mounted solar power project (Order won in Q2FY26)"
+              ],
+              [
+                "435 MWp Ground Mounted solar power project (Order won in Q1FY26)"
+              ],
+              [
+                "131.6 MWp Ground Mounted solar power project  (Order won in Q1FY26)"
+              ]
+            ],
+            "unit_context": "MWp"
+          },
+          {
+            "title": "IPP Assets and O&M Portfolio",
+            "headers": [
+              "Detail"
+            ],
+            "rows": [
+              [
+                "The company has developed 54.82 MWp solar power generating assets"
+              ],
+              [
+                "Additionally, setting up 227.10 MWp Independent Power Producer (IPP) Plant"
+              ],
+              [
+                "The company has ~1,180 MWp of O&M Portfolio"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "16"
+        ],
+        "slide_summary": "Waaree RTL demonstrates a significantly expanded orderbook and a clear pipeline of sizable EPC projects, indicating a large backlog of work that supports future activity. Executed orderbook and reported revenue both show steady year-on-year growth, implying consistent conversion of the pipeline into billed operations and a stable execution cadence. The company is also building asset exposure through IPP developments and maintains a sizable O&M portfolio, signaling a mix of project execution and recurring asset-backed revenue streams which should support sustainability of operations going forward."
+      },
+      "page 18": {
+        "slide_type": "pipeline_launches",
+        "headings": [
+          {
+            "text": "Key Ongoing Projects",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Key Ongoing Projects",
+            "headers": [
+              "Project Caption"
+            ],
+            "rows": [
+              [
+                "2012 MWp Ground Mounted project at Bikaner, Rajasthan"
+              ],
+              [
+                "980 MWp Ground Mounted project at Kurnool, Andhra Pradesh"
+              ],
+              [
+                "450 MWp Ground Mounted project at Bikaner, Rajasthan"
+              ],
+              [
+                "1000 MWp Ground Mounted project, at Solapur, Maharashtra"
+              ],
+              [
+                "217.5 MWp Ground Mounted project at Solapur, Maharashtra"
+              ],
+              [
+                "105 MWp Ground Mounted project at Jamnagar, Gujarat"
+              ],
+              [
+                "435 MWp Ground Mounted project at Bikaner, Rajasthan"
+              ],
+              [
+                "180 MWp Ground Mounted project at Tuticorin, Tamil Nadu"
+              ],
+              [
+                "39.8 MWp Ground Mount project at Kadapa, Andhra Pradesh"
+              ],
+              [
+                "131 MWp Ground Mounted project at Nashik, Maharashtra"
+              ],
+              [
+                "255 MWp Ground Mounted project at Neemuch, Madhya Pradesh"
+              ],
+              [
+                "29.4 MWp Ground Mounted project at Yavatmal, Maharashtra"
+              ]
+            ],
+            "unit_context": "MWp"
+          }
+        ],
+        "slide_summary": "Waaree RTL's ongoing project portfolio is concentrated in large-scale ground-mounted solar plants across multiple Indian states, with several repeat locations (notably Bikaner and Solapur) indicating regional execution strength. The portfolio spans a wide range of project sizes from small-to-mid installations up to a few very large utility projects, highlighting both geographic diversification and a strategic emphasis on high-capacity deployments. This mix implies substantial near-term construction and project-management demand and positions the company to scale output materially where large plants are being developed."
+      },
+      "page 19": {
+        "slide_type": "cover_admin",
+        "slide_summary": "WAAREE RTL cover slide titled \"Future Strategy\" featuring an aerial image of floating solar arrays and the company logo."
+      },
+      "page 20": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Key Strengths",
+            "level": "h1"
+          },
+          {
+            "text": "WAAREE RTL Execution with Pace & Comfort",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Key Strengths",
+            "headers": [
+              "Left column",
+              "Right column"
+            ],
+            "rows": [
+              [
+                "Fast growing solar market with massive tailwinds",
+                "Supported by a strong parent company, enabling seamless integration with its module manufacturing business"
+              ],
+              [
+                "Comprehensive Solar EPC solutions provider with end-to-end capabilities",
+                "Well entrenched in the Indian market with large projects commissioned"
+              ],
+              [
+                "Expertise in handling projects of all sizes and complexities across the solar energy spectrum",
+                "Large order book backed by a proven track record of execution"
+              ],
+              [
+                "Ecosystem play within the group",
+                "Experienced management team"
+              ],
+              [
+                "Bankable EPC provider with marquee customers",
+                "Robust growth and financial performance backed by an asset-light business model"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "19"
+        ],
+        "slide_summary": "Waaree RTL is positioned to capitalise on a fast-growing solar market and benefit from vertical integration with its parent and module manufacturing capabilities, which should improve execution and supply synergy. The company presents a full-suite Solar EPC offering and an ecosystem play that supports handling projects of all sizes, while being bankable with marquee customers, which combined with an experienced management team and a proven track record provides strong execution credibility and a large order book for near-term visibility. Together these attributes underpin the company's claim to robust growth and financial performance driven by an asset-light business model and deep entrenchment in the Indian market with large commissioned projects."
+      },
+      "page 21": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Unique Propositions",
+            "level": "h1"
+          },
+          {
+            "text": "CUSTOMER CONNECT",
+            "level": "h2"
+          },
+          {
+            "text": "Strong customer base of respected industrial house/companies",
+            "level": "h3"
+          },
+          {
+            "text": "MARKET ACCEPTANCE",
+            "level": "h2"
+          },
+          {
+            "text": "Proven name & quality at competitive rate in national and international markets",
+            "level": "h3"
+          },
+          {
+            "text": "NETWORK",
+            "level": "h2"
+          },
+          {
+            "text": "Strong & proven network with all stakeholders/authorities with more than a decade of experience",
+            "level": "h3"
+          },
+          {
+            "text": "ON GROUND TRACK RECORD",
+            "level": "h2"
+          },
+          {
+            "text": "Large installations with long & proven on-ground performance",
+            "level": "h3"
+          },
+          {
+            "text": "QUALITY CERTIFICATION",
+            "level": "h2"
+          },
+          {
+            "text": "ISO 9001:2015 certificate received for Quality Management System (QMS)",
+            "level": "h3"
+          },
+          {
+            "text": "IN HOUSE TEAM",
+            "level": "h2"
+          },
+          {
+            "text": "Experienced & strong team with proven performance in solar (395 Manpower)",
+            "level": "h3"
+          },
+          {
+            "text": "INNOVATION",
+            "level": "h2"
+          },
+          {
+            "text": "Consistent introduction of new technologies & innovative products & solutions",
+            "level": "h3"
+          }
+        ],
+        "slide_summary": "WAAREE RTL demonstrates a clear set of execution strengths: it has a strong industrial customer base and proven market acceptance both nationally and internationally, supported by ISO 9001:2015 quality certification and a sizeable experienced in\u2011house team with proven performance in solar. Its extensive stakeholder network, consistent introduction of new technologies and products, and a track record of large on\u2011ground installations together indicate robust execution capability, market credibility and competitive positioning for further deployment and scaling."
+      },
+      "page 22": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Growth Strategy \u2013 Energy Transition",
+            "level": "h1"
+          },
+          {
+            "text": "Energy Transition",
+            "level": "h2"
+          },
+          {
+            "text": "Renewable",
+            "level": "h3"
+          },
+          {
+            "text": "Solar",
+            "level": "h3"
+          },
+          {
+            "text": "Storage",
+            "level": "h3"
+          },
+          {
+            "text": "O&M",
+            "level": "h3"
+          },
+          {
+            "text": "Achieve higher growth in the EPC segment",
+            "level": "h2"
+          },
+          {
+            "text": "Expand in O&M markets",
+            "level": "h2"
+          }
+        ],
+        "trees": [
+          {
+            "title": "Energy Transition",
+            "nodes": [
+              {
+                "label": "Energy Transition",
+                "parent": null
+              },
+              {
+                "label": "Renewable",
+                "parent": "Energy Transition"
+              },
+              {
+                "label": "Solar",
+                "parent": "Renewable"
+              },
+              {
+                "label": "Rooftop",
+                "parent": "Solar"
+              },
+              {
+                "label": "Floating",
+                "parent": "Solar"
+              },
+              {
+                "label": "Ground Mounted",
+                "parent": "Solar"
+              },
+              {
+                "label": "Solar Parks",
+                "parent": "Solar"
+              },
+              {
+                "label": "Wind",
+                "parent": "Renewable"
+              },
+              {
+                "label": "Hybrid",
+                "parent": "Renewable"
+              },
+              {
+                "label": "Green Hydrogen",
+                "parent": "Renewable"
+              },
+              {
+                "label": "Storage",
+                "parent": "Energy Transition"
+              },
+              {
+                "label": "Battery",
+                "parent": "Storage"
+              },
+              {
+                "label": "Pumped Hydro",
+                "parent": "Storage"
+              },
+              {
+                "label": "O&M",
+                "parent": "Energy Transition"
+              },
+              {
+                "label": "Services",
+                "parent": "O&M"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Evaluating opportunities in both international and domestic markets to secure more EPC contracts",
+          "Participating in government and private bidding process",
+          "Ecosystem of renewable energy from module to storage helps win clients",
+          "The size of the O&M market is expected to grow as more solar capacities are added",
+          "Evaluating third-party O&M opportunities in domestic markets through both organic and inorganic methods",
+          "Enhance value to customers by offering differentiating O&M services, such as drone thermography, strong analytics and predictions, underground cable fault finder etc."
+        ],
+        "slide_summary": "Waaree RTL's Energy Transition strategy is organized around three clear pillars: Renewable (with a strong solar focus segmented into rooftop, floating, ground-mounted and solar parks plus wind, hybrid and green hydrogen), Storage (battery and pumped hydro) and O&M (services). The company is prioritizing higher EPC growth by pursuing domestic and international bidding opportunities and leveraging an end-to-end renewable-to-storage ecosystem to win clients, while simultaneously targeting expansion of third-party O&M through organic and inorganic approaches and differentiated service offerings to capture a growing aftermarket. This dual focus implies a push to scale project execution capabilities alongside building recurring-service revenues as solar capacity additions expand the addressable O&M market."
+      },
+      "page 23": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Experienced Board Management",
+            "level": "h1"
+          },
+          {
+            "text": "Mr. Nilesh Bhogilal Gandhi",
+            "level": "h2"
+          },
+          {
+            "text": "Chairman & Non-Executive Independent Director",
+            "level": "h3"
+          },
+          {
+            "text": "Mr. Pujan Pankaj Doshi",
+            "level": "h2"
+          },
+          {
+            "text": "Managing Director",
+            "level": "h3"
+          },
+          {
+            "text": "Mr. Hitesh Pranjivan Mehta",
+            "level": "h2"
+          },
+          {
+            "text": "Whole Time Director",
+            "level": "h3"
+          },
+          {
+            "text": "Mr. Viren Chimanalal Doshi",
+            "level": "h2"
+          },
+          {
+            "text": "Whole Time Director",
+            "level": "h3"
+          },
+          {
+            "text": "Mr. Sunil Rathi",
+            "level": "h2"
+          },
+          {
+            "text": "Whole Time Director",
+            "level": "h3"
+          },
+          {
+            "text": "Mr. Sunil Jain",
+            "level": "h2"
+          },
+          {
+            "text": "Non-Executive Independent Director",
+            "level": "h3"
+          },
+          {
+            "text": "Mr. Sudhir Arya",
+            "level": "h2"
+          },
+          {
+            "text": "Non-Executive Independent Director",
+            "level": "h3"
+          },
+          {
+            "text": "Ms. Ambika Sharma",
+            "level": "h2"
+          },
+          {
+            "text": "Non-Executive Independent Director",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Board Members",
+            "headers": [
+              "Name",
+              "Role",
+              "Bio"
+            ],
+            "rows": [
+              [
+                "Mr. Nilesh Bhogilal Gandhi",
+                "Chairman & Non-Executive Independent Director",
+                "An accomplished professional with over three decades of experience in finance, power, and renewables, he holds a Bachelor's in Commerce, an LLB, and is a Fellow Chartered Accountant (FCA)."
+              ],
+              [
+                "Mr. Pujan Pankaj Doshi",
+                "Managing Director",
+                "He combines engineering expertise with visionary leadership. Holding a BE in Instrumentation from Mumbai University, he brings over a decade of experience in corporate strategy, business planning, and fostering international collaborations. His strategic acumen drives the company's innovative initiatives."
+              ],
+              [
+                "Mr. Hitesh Pranjivan Mehta",
+                "Whole Time Director",
+                "With over three decades of experience in engineering, solar, and oil industries, he combines strategic insight and financial expertise. Holding a Bachelor's in Commerce from the University of Bombay and being a member of the ICAI, he leads Waaree Group strategies, financial management, and corporate governance, ensuring strong financial stewardship."
+              ],
+              [
+                "Mr. Viren Chimanalal Doshi",
+                "Whole Time Director",
+                "He has been with the company since inception, and currently oversees the engineering, procurement, and construction of solar projects across the company and its subsidiaries. With over two decades of experience in the engineering industry, he brings extensive knowledge and expertise."
+              ],
+              [
+                "Mr. Sunil Rathi",
+                "Whole Time Director",
+                "He holds a BE in Electronics and an MBA in Marketing from ITM, Mumbai, with over three decades of experience in sales and marketing. His career spans leadership roles with reputed companies."
+              ],
+              [
+                "Mr. Sunil Jain",
+                "Non-Executive Independent Director",
+                "He has over three decades of experience. An award-winning leader in renewables, he serves as chair on several councils and holds an engineering degree from BIT Mesra along with an MBA from FMS, Delhi University."
+              ],
+              [
+                "Mr. Sudhir Arya",
+                "Non-Executive Independent Director",
+                "A fellow of ICMAI and ICFAI with a finance degree from MDI, Gurugram, he brings over four decades of experience, having served as CFO and Director (Finance) in PSU. His expertise spans project finance and financial reporting."
+              ],
+              [
+                "Ms. Ambika Sharma",
+                "Non-Executive Independent Director",
+                "She is a global business strategist with over three decades of experience in public affairs and international relations. A summa cum laude graduate in Economics from Delhi University, she also holds a Master's in Business Economics and has attended management programs at the EU and XLRI, Jamshedpur."
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "22"
+        ],
+        "slide_summary": "Waaree RTL's board is composed of senior executives and independent directors with extensive sector-specific and financial expertise, reflecting strong governance and depth in renewables, engineering and finance. Several directors have multi-decade experience and senior professional qualifications (BE, MBA, FCA, ICAI, ICMAI/ICFAI), indicating the board can support strategic growth, complex project execution and financial stewardship across the company and its subsidiaries. The mix of whole-time directors focused on operations and non-executive independent directors focused on oversight suggests a balance between execution capability and independent governance."
+      },
+      "page 24": {
+        "slide_type": "other",
+        "headings": [
+          {
+            "text": "Strong Leadership Team",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Strong Leadership Team - Biographies",
+            "headers": [
+              "Name",
+              "Position",
+              "Bio"
+            ],
+            "rows": [
+              [
+                "Mr. Manmohan Sharma",
+                "Chief Financial Officer",
+                "He is a Chartered Accountant with 30 years of experience in Project Finance, Accounts, Working Capital Management, Banking, Cash Flow Management, Budgeting, MIS, Ind AS Financials, Audits, Taxation, and Financial Modelling. His expertise lies in robust financial planning, control, system improvement, and establishing a strong governance framework."
+              ],
+              [
+                "Mr. Ravikesh Singh",
+                "Chief Operating Officer-EPC",
+                "He holds a B. Tech in Electrical Engineering & Post Graduate Diploma in Business Management. He has 25+ years of experience in power projects."
+              ],
+              [
+                "Mr. Mayur Mehta",
+                "Chief Procurement Officer",
+                "He holds a Diploma in Export-Import Management. He has 25+ years of experience in Supply Chain Management."
+              ],
+              [
+                "Ms. Heema Shah",
+                "Company Secretary & Compliance Officer",
+                "She holds a Bachelor's degree in Commerce and LLB from Mumbai University and is a Company Secretary from ICSI. She has over 14 years of experience in corporate compliance and governance."
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "WAAREE RTL",
+          "Execution with Pace & Comfort",
+          "23"
+        ],
+        "slide_summary": "WAAREE RTL's leadership team comprises senior executives with deep functional expertise across finance, operations (EPC), procurement and compliance, indicating the company is staffed for disciplined financial control, project execution and supply\u2011chain management while maintaining corporate governance. The CFO profile emphasizes strong financial planning, controls and governance which supports financial resilience; the COO\u2019s engineering and power project background suggests operational delivery capability for project work; the procurement lead and company secretary profiles point to robust supply\u2011chain experience and regulatory/compliance focus, respectively, implying the organization is positioned to manage large project flows and regulatory requirements effectively."
+      },
+      "page 25": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Waaree RTL section cover slide titled \"Financial Highlights\" featuring a solar-panel background and the company logo (Waaree RTL)."
+      },
+      "page 26": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Robust Financial Performance",
+            "level": "h1"
+          },
+          {
+            "text": "Revenue",
+            "level": "h2"
+          },
+          {
+            "text": "EBITDA & EBITDA Margin",
+            "level": "h2"
+          },
+          {
+            "text": "PAT & PAT Margin",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Revenue (Q4)",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q4FY26"
+            ],
+            "y_axis": "Revenue (Rs. in Cr)",
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "476.58"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "1,102.40"
+              },
+              {
+                "label": "Change",
+                "value": "+131.31%"
+              }
+            ]
+          },
+          {
+            "title": "EBITDA & EBITDA Margin (Q4)",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q4FY26"
+            ],
+            "y_axis": "EBITDA (Rs. in Cr) and EBITDA Margin (%)",
+            "legend": [
+              "EBITDA",
+              "EBITDA Margin"
+            ],
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "126.33",
+                "series": "EBITDA"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "206.82",
+                "series": "EBITDA"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "26.51%",
+                "series": "EBITDA Margin"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "18.76%",
+                "series": "EBITDA Margin"
+              },
+              {
+                "label": "Change",
+                "value": "+63.71%"
+              }
+            ]
+          },
+          {
+            "title": "PAT & PAT Margin (Q4)",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q4FY26"
+            ],
+            "y_axis": "PAT (Rs. in Cr) and PAT Margin (%)",
+            "legend": [
+              "PAT",
+              "PAT Margin"
+            ],
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "93.76",
+                "series": "PAT"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "155.72",
+                "series": "PAT"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "19.67%",
+                "series": "PAT Margin"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "14.13%",
+                "series": "PAT Margin"
+              },
+              {
+                "label": "Change",
+                "value": "+66.08%"
+              }
+            ]
+          },
+          {
+            "title": "Revenue (FY)",
+            "type": "bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Revenue (Rs. in Cr)",
+            "values": [
+              {
+                "label": "FY25",
+                "value": "1,597.75"
+              },
+              {
+                "label": "FY26",
+                "value": "3,331.42"
+              },
+              {
+                "label": "Change",
+                "value": "+108.51%"
+              }
+            ]
+          },
+          {
+            "title": "EBITDA & EBITDA Margin (FY)",
+            "type": "bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "EBITDA (Rs. in Cr) and EBITDA Margin (%)",
+            "legend": [
+              "EBITDA",
+              "EBITDA Margin"
+            ],
+            "values": [
+              {
+                "label": "FY25",
+                "value": "310.90",
+                "series": "EBITDA"
+              },
+              {
+                "label": "FY26",
+                "value": "641.10",
+                "series": "EBITDA"
+              },
+              {
+                "label": "FY25",
+                "value": "19.46%",
+                "series": "EBITDA Margin"
+              },
+              {
+                "label": "FY26",
+                "value": "19.24%",
+                "series": "EBITDA Margin"
+              },
+              {
+                "label": "Change",
+                "value": "+106.21%"
+              }
+            ]
+          },
+          {
+            "title": "PAT & PAT Margin (FY)",
+            "type": "bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "PAT (Rs. in Cr) and PAT Margin (%)",
+            "legend": [
+              "PAT",
+              "PAT Margin"
+            ],
+            "values": [
+              {
+                "label": "FY25",
+                "value": "228.92",
+                "series": "PAT"
+              },
+              {
+                "label": "FY26",
+                "value": "478.65",
+                "series": "PAT"
+              },
+              {
+                "label": "FY25",
+                "value": "14.33%",
+                "series": "PAT Margin"
+              },
+              {
+                "label": "FY26",
+                "value": "14.37%",
+                "series": "PAT Margin"
+              },
+              {
+                "label": "Change",
+                "value": "+109.09%"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "(Consolidated)",
+          "(Rs. in Cr)",
+          "25"
+        ],
+        "slide_summary": "Waaree RTL consolidated delivered very strong top-line expansion both in the quarter and full year, with revenue more than doubling in the reported periods which indicates significant growth in volumes and/or realizations. Despite the sharp revenue increase in the quarter, EBITDA and PAT also rose materially but did not keep pace with revenue growth in the quarter, producing lower EBITDA and PAT margins versus the prior quarter which suggests short-term margin compression likely from cost mix or pricing dynamics; on a full-year basis EBITDA and PAT expanded proportionately with revenue and margins remained broadly stable, implying the business scaled without permanent margin erosion over the year. Overall the pattern shows robust scale-up and profitability improvement in absolute terms, while quarterly margin variability signals potential short-term cost or mix pressures to monitor. "
+      },
+      "page 27": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Consolidated Income Statement",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Consolidated Income Statement",
+            "headers": [
+              "Particulars (Rs. Cr)",
+              "Q4FY26",
+              "Q4FY25",
+              "Y-o-Y",
+              "Q3FY26",
+              "Q-o-Q",
+              "FY26",
+              "FY25",
+              "Y-o-Y"
+            ],
+            "rows": [
+              [
+                "Revenue from Operations",
+                "1,102.40",
+                "476.58",
+                "",
+                "851.06",
+                "",
+                "3,331.42",
+                "1,597.75",
+                ""
+              ],
+              [
+                "Total Revenue",
+                "1,102.40",
+                "476.58",
+                "131.31%",
+                "851.06",
+                "29.53%",
+                "3,331.42",
+                "1,597.75",
+                "108.51%"
+              ],
+              [
+                "Cost of EPC contract",
+                "870.82",
+                "334.96",
+                "",
+                "673.01",
+                "",
+                "2,605.51",
+                "1,238.80",
+                ""
+              ],
+              [
+                "Employee Expenses",
+                "12.78",
+                "7.50",
+                "",
+                "13.64",
+                "",
+                "48.96",
+                "29.56",
+                ""
+              ],
+              [
+                "Other Expenses",
+                "11.98",
+                "7.79",
+                "",
+                "5.61",
+                "",
+                "35.85",
+                "18.49",
+                ""
+              ],
+              [
+                "EBITDA",
+                "206.82",
+                "126.33",
+                "63.71%",
+                "158.80",
+                "30.24%",
+                "641.10",
+                "310.90",
+                "106.21%"
+              ],
+              [
+                "EBITDA Margin (%)",
+                "18.76%",
+                "26.51%",
+                "",
+                "18.66%",
+                "",
+                "19.24%",
+                "19.46%",
+                ""
+              ],
+              [
+                "Other Income",
+                "6.05",
+                "4.86",
+                "",
+                "5.12",
+                "",
+                "20.43",
+                "14.80",
+                ""
+              ],
+              [
+                "Depreciation",
+                "2.09",
+                "1.63",
+                "",
+                "2.11",
+                "",
+                "8.62",
+                "6.37",
+                ""
+              ],
+              [
+                "Finance Cost",
+                "2.68",
+                "4.38",
+                "",
+                "3.42",
+                "",
+                "13.29",
+                "14.84",
+                ""
+              ],
+              [
+                "Profit before Tax",
+                "208.10",
+                "125.18",
+                "66.24%",
+                "158.39",
+                "31.38%",
+                "639.62",
+                "304.49",
+                "110.06%"
+              ],
+              [
+                "Profit before Tax (%)",
+                "18.77%",
+                "26.27%",
+                "",
+                "18.61%",
+                "",
+                "19.20%",
+                "19.06%",
+                ""
+              ],
+              [
+                "Exceptional Item",
+                "-",
+                "-4.02",
+                "",
+                "-",
+                "",
+                "-",
+                "-4.02",
+                ""
+              ],
+              [
+                "Tax",
+                "52.38",
+                "27.40",
+                "",
+                "38.19",
+                "",
+                "160.97",
+                "71.55",
+                ""
+              ],
+              [
+                "Profit After Tax",
+                "155.72",
+                "93.76",
+                "66.08%",
+                "120.20",
+                "29.55%",
+                "478.65",
+                "228.92",
+                "109.09%"
+              ],
+              [
+                "PAT Margin (%)",
+                "14.13%",
+                "19.67%",
+                "",
+                "14.12%",
+                "",
+                "14.37%",
+                "14.33%",
+                ""
+              ],
+              [
+                "EPS (As per Profit after tax)",
+                "14.96",
+                "9.00",
+                "",
+                "11.50",
+                "",
+                "45.91",
+                "22.00",
+                ""
+              ]
+            ],
+            "unit_context": "Rs. Cr"
+          }
+        ],
+        "slide_summary": "WAAREE RTL consolidated income statement shows strong top-line expansion both year-on-year and quarter-on-quarter that translated into materially higher EBITDA and PAT for the quarter and for FY26 versus the prior year. While absolute EBITDA and profit increased, Q4FY26 margins were compressed versus the year-ago quarter\u2014reflecting higher cost of EPC contracts\u2014whereas full-year EBITDA margin remained broadly steady; at the same time finance costs fell year-on-year supporting stronger pre-tax profitability even as tax expense rose in absolute terms, indicating earnings growth accompanied by some margin variability."
+      },
+      "page 28": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Consolidated Balance Sheet and Cash Flow Statement",
+            "level": "h1"
+          },
+          {
+            "text": "Particulars (Rs. Cr)",
+            "level": "h2"
+          },
+          {
+            "text": "Particulars (Rs. Cr)",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Consolidated Balance Sheet",
+            "headers": [
+              "Particulars (Rs. Cr)",
+              "FY26",
+              "FY25"
+            ],
+            "rows": [
+              [
+                "Shareholders funds",
+                "933.83",
+                "454.95"
+              ],
+              [
+                "Non-Current Liabilities",
+                "111.10",
+                "52.23"
+              ],
+              [
+                "Current Liabilities",
+                "1,328.87",
+                "612.94"
+              ],
+              [
+                "Total Equity & Liabilities",
+                "2,373.80",
+                "1,120.12"
+              ],
+              [
+                "Fixed Assets",
+                "450.09",
+                "254.19"
+              ],
+              [
+                "Other Non-Current Assets",
+                "134.08",
+                "54.42"
+              ],
+              [
+                "Total Current Assets",
+                "1,789.63",
+                "811.51"
+              ],
+              [
+                "Total Assets",
+                "2,373.80",
+                "1,120.12"
+              ]
+            ],
+            "unit_context": "Rs. Cr"
+          },
+          {
+            "title": "Consolidated Cash Flow Statement",
+            "headers": [
+              "Particulars (Rs. Cr)",
+              "FY26",
+              "FY25"
+            ],
+            "rows": [
+              [
+                "Net Cash Inflow / (Outflow) from Operating Activities",
+                "286.95",
+                "302.70"
+              ],
+              [
+                "Cash Flow from Investing Activities",
+                "-264.48",
+                "-236.93"
+              ],
+              [
+                "Cash Flow from Financing Activities",
+                "22.55",
+                "-48.57"
+              ],
+              [
+                "Net increase/ (decrease) in Cash & Cash equivalent",
+                "45.02",
+                "17.20"
+              ],
+              [
+                "Cash and cash equivalents as at 1st April",
+                "26.79",
+                "9.59"
+              ],
+              [
+                "Cash and cash equivalents as at 31st March",
+                "71.81",
+                "26.79"
+              ]
+            ],
+            "unit_context": "Rs. Cr"
+          }
+        ],
+        "slide_summary": "Waaree RTL consolidated shows a material expansion in scale year-on-year with the balance sheet broadly increasing driven by a larger equity base and notably higher current assets and liabilities, indicating growth and stronger working-capital activity. Operating cash generation was slightly weaker compared with the prior year while investing outflows increased, signalling ongoing capital deployment, and financing swung from a net outflow to a net inflow which supported the overall increase in cash balances. Together these patterns imply the company is funding expansion through a mix of increased internal generation and external financing while maintaining higher liquidity on the balance sheet."
+      },
+      "page 29": {
+        "slide_type": "other",
+        "headings": [
+          {
+            "text": "For further information, please contact:",
+            "level": "h1"
+          },
+          {
+            "text": "Company:",
+            "level": "h2"
+          },
+          {
+            "text": "Waaree Renewable Technologies Ltd.",
+            "level": "h2"
+          },
+          {
+            "text": "Investor Relations Advisors:",
+            "level": "h2"
+          },
+          {
+            "text": "MUFG Intime India Private Limited",
+            "level": "h2"
+          },
+          {
+            "text": "(A part of MUFG Corporate Markets, a division of MUFG Pension & Market Services)",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Company details",
+            "headers": [
+              "CIN",
+              "Website"
+            ],
+            "rows": [
+              [
+                "L93000MH1999PLC120470",
+                "www.waareertl.com"
+              ]
+            ]
+          },
+          {
+            "title": "Company contacts",
+            "headers": [
+              "Name",
+              "Role",
+              "Email"
+            ],
+            "rows": [
+              [
+                "Mr. Neeraj Vinayak",
+                "VP \u2013 Investor Relations",
+                "neerajvinayak@waaree.com"
+              ],
+              [
+                "Mr. Rohit Wade",
+                "GM \u2013 Investor Relations",
+                "rohitwade@waaree.com"
+              ]
+            ]
+          },
+          {
+            "title": "Investor Relations Advisors contacts (MUFG Intime India Private Limited)",
+            "headers": [
+              "Name",
+              "Email"
+            ],
+            "rows": [
+              [
+                "Mr. Prathmesh Parab",
+                "prathmesh.parab@in.mpms.mufg.com"
+              ],
+              [
+                "Ms. Mamta Nehra",
+                "mamta.nehra@in.mpms.mufg.com"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Execution with Pace & Comfort",
+          "Meeting Request: Link"
+        ],
+        "slide_summary": "Waaree Renewable Technologies Ltd. is providing investor engagement details, showing internal investor relations coverage alongside an external appointment of MUFG Intime India Private Limited as its investor relations advisor with named contacts. The slide supplies the company's CIN and website and provides a meeting request link, indicating clear channels for investor outreach and regulatory identification. The combination of in-house IR personnel and a professional advisor implies a structured approach to market communications and readiness for investor interactions."
+      },
+      "doc_id": "e9336d93993a7e601359445c"
+    },
+    "status": "ok",
+    "source_complete": true
+  },
+  "elapsed_seconds": 0.359
+}

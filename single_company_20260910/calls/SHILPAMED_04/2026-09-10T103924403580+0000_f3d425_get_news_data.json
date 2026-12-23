@@ -1,0 +1,45 @@
+{
+  "case_id": "SHILPAMED_04",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "mode": "filter",
+    "date_from": "2026-08-10",
+    "date_to": "2026-09-10",
+    "compute_trend": true,
+    "top_k": 6
+  },
+  "started_at": "2026-09-10T10:39:24.403580+00:00",
+  "elapsed_seconds": 1.172,
+  "exit_code": 0,
+  "raw_response": "[\n  {\n    \"id\": 95454,\n    \"ticker\": \"SHILPAMED\",\n    \"ric\": \"SHME.NS\",\n    \"company_name\": \"Shilpa Medicare Ltd\",\n    \"date\": \"2026-08-18\",\n    \"theme_name\": \"Product Recall and Financial Impact Assessment\",\n    \"theme_details\": \"Shilpa Medicare Ltd initiated a voluntary recall of 27,923 Pemetrexed Injection Vials in the US on July 29, 2026. This recall, classified as Class II (Hospital Level) by the US FDA, affects four batches due to atypical discoloration of the drug product. The company has clarified that the recall is limited to these specific batches and does not impact other products or overall supply. Importantly, no adverse events have been reported for the affected batches. Shilpa Medicare Ltd anticipates that this recall will not have a material impact on its financial position or operations.\",\n    \"positive\": 0.1,\n    \"negative\": 0.4,\n    \"neutral\": 0.5,\n    \"created_at\": \"2026-08-20T00:04:17.189971\"\n  },\n  {\n    \"id\": 95173,\n    \"ticker\": \"SHILPAMED\",\n    \"ric\": \"SHME.NS\",\n    \"company_name\": \"Shilpa Medicare Ltd\",\n    \"date\": \"2026-08-18\",\n    \"theme_name\": \"Product Recall and Financial Impact Assessment\",\n    \"theme_details\": \"Shilpa Medicare Ltd initiated a voluntary recall of 27,923 Pemetrexed Injection Vials in the US on July 29, 2026. This recall, classified as Class II (Hospital Level) by the US FDA, affects four batches due to atypical discoloration of the drug product. The company has clarified that the recall is limited to these specific batches and does not impact other products or overall supply. Importantly, no adverse events have been reported for the affected batches. Shilpa Medicare Ltd anticipates that this recall will not have a material impact on its financial position or operations.\",\n    \"positive\": 0.1,\n    \"negative\": 0.4,\n    \"neutral\": 0.5,\n    \"created_at\": \"2026-08-19T00:04:02.123113\"\n  }\n]\n",
+  "stderr": "",
+  "result": [
+    {
+      "id": 95454,
+      "ticker": "SHILPAMED",
+      "ric": "SHME.NS",
+      "company_name": "Shilpa Medicare Ltd",
+      "date": "2026-08-18",
+      "theme_name": "Product Recall and Financial Impact Assessment",
+      "theme_details": "Shilpa Medicare Ltd initiated a voluntary recall of 27,923 Pemetrexed Injection Vials in the US on July 29, 2026. This recall, classified as Class II (Hospital Level) by the US FDA, affects four batches due to atypical discoloration of the drug product. The company has clarified that the recall is limited to these specific batches and does not impact other products or overall supply. Importantly, no adverse events have been reported for the affected batches. Shilpa Medicare Ltd anticipates that this recall will not have a material impact on its financial position or operations.",
+      "positive": 0.1,
+      "negative": 0.4,
+      "neutral": 0.5,
+      "created_at": "2026-08-20T00:04:17.189971"
+    },
+    {
+      "id": 95173,
+      "ticker": "SHILPAMED",
+      "ric": "SHME.NS",
+      "company_name": "Shilpa Medicare Ltd",
+      "date": "2026-08-18",
+      "theme_name": "Product Recall and Financial Impact Assessment",
+      "theme_details": "Shilpa Medicare Ltd initiated a voluntary recall of 27,923 Pemetrexed Injection Vials in the US on July 29, 2026. This recall, classified as Class II (Hospital Level) by the US FDA, affects four batches due to atypical discoloration of the drug product. The company has clarified that the recall is limited to these specific batches and does not impact other products or overall supply. Importantly, no adverse events have been reported for the affected batches. Shilpa Medicare Ltd anticipates that this recall will not have a material impact on its financial position or operations.",
+      "positive": 0.1,
+      "negative": 0.4,
+      "neutral": 0.5,
+      "created_at": "2026-08-19T00:04:02.123113"
+    }
+  ]
+}

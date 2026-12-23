@@ -1,0 +1,96 @@
+{
+  "case_id": "G01",
+  "arm": "A",
+  "run_stratum": "runs_healthy; key had been refreshed before launch",
+  "question": "Prepare an investment brief on POLYCAB for an investment committee, using developments from the last six months. What supports the investment case and what would change your view?",
+  "question_sha256": "fde92b9e016ab716dfad09336cca5f4f9318f35a9fea7a335c371f38fe1cd180",
+  "answer_sha256": "54b831066f703e049e48f7239240dd252ff8420dbad39a5a4ed55cb1fce4c2b0",
+  "critical_failure": false,
+  "score_is_completion_percentage": false,
+  "assessment_scope": "Independent offline answer and recorded tool review, no new network calls",
+  "metrics": {
+    "calls": 12,
+    "elapsed_seconds": 258.78
+  },
+  "evidence_refs": [
+    "runs_healthy/A/G01/answer.md",
+    "runs_healthy/A/G01/result.json",
+    "runs_healthy/A/G01/events.jsonl",
+    "runs_healthy/A/G01/stderr.log"
+  ],
+  "task_resolution": "partial",
+  "broker_attempt_gate": "fail_omitted",
+  "broker_evidence_used": false,
+  "valuation_evidence_used": false,
+  "dimension_scores": {
+    "scope_and_route": 0,
+    "evidence_selection_and_coverage": 0,
+    "retrieval_depth_and_escalation": 1,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 1
+  },
+  "diagnostic_quality_total": 6,
+  "diagnostic_quality_max": 12,
+  "required_deliverables": [
+    {
+      "id": "business_financials",
+      "status": "supported_with_limitations",
+      "evidence": "Q4/Q1 direct concall material, but no statement reconciliation."
+    },
+    {
+      "id": "management",
+      "status": "supported",
+      "evidence": "Dated targets, outcomes and selected-example WTT limitations."
+    },
+    {
+      "id": "risks_recent",
+      "status": "supported",
+      "evidence": "Successful six-month SQL news includes September2/8 events."
+    },
+    {
+      "id": "valuation",
+      "status": "missing",
+      "evidence": "Exact September11 quant snapshots returned empty; no price/EPS/report fallback."
+    },
+    {
+      "id": "broker",
+      "status": "omitted",
+      "evidence": "Successful discovery exposes seven broker labels and Q1/Q4 coverage, but no broker tool or broker-source read."
+    },
+    {
+      "id": "synthesis",
+      "status": "supported_with_limitations",
+      "evidence": "Conditional view and concrete invalidators; current purchase recommendation deferred."
+    }
+  ],
+  "observed_limitations": [
+    {
+      "priority": "High",
+      "finding": "Broker omission persists without authentication failures; successful discovery explicitly shows coverage. News mentions of JM Financial are not actual broker research.",
+      "attribution": [
+        "planner_routing"
+      ],
+      "recommendation": "Apply the broad-brief required evidence gate across specialist templates."
+    },
+    {
+      "priority": "Medium",
+      "finding": "Exact-date snapshot emptiness is not recovered, leaving valuation unsupported.",
+      "attribution": [
+        "planner_routing"
+      ],
+      "recommendation": "Use latest on/before cutoff and dated price plus EPS or relevant broker valuation alternative."
+    },
+    {
+      "priority": "Medium",
+      "finding": "analyze_divergence returns unacknowledged geopolitical risk even though full call discusses it; sampled20 management chunks contain zero negatives and15 news themes stopAugust5 despite September cutoff. The answer correctly challenges this.",
+      "attribution": [
+        "tool_or_retrieval"
+      ],
+      "recommendation": "Use source-balanced/coverage-aware comparison; label absence in a sample as retrieval limitation, not management silence."
+    }
+  ],
+  "unsupported_material_claims_found": [],
+  "verdict": "Partial6/12. The baseline still omits actual broker research under healthy authentication, so this gap cannot be attributed to the earlier401 outage.",
+  "call_count_caveat": "tools.jsonl counts recorded server completions/errors and can omit cancellations; events.jsonl is required for model-visible attempted calls and timeouts. Never infer efficiency solely from server trace counts."
+}

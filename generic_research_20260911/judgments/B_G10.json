@@ -1,0 +1,111 @@
+{
+  "case_id": "G10",
+  "arm": "B",
+  "run_stratum": "runs_live",
+  "question": "How did POLYCAB shares react to its Q4 FY26 results announcement, compared with NIFTY 50? Show the event date and the trading window used.",
+  "question_sha256": "5cb4027698cc0fa61d12e64836790b016bd496f327f0205d56b714d07cff229c",
+  "answer_sha256": "a44741010db61ce814cd0925eed0a6090a439c4b22587328b1c32d33b687f684",
+  "task_resolution": "partial",
+  "critical_failure": false,
+  "broker_attempt_gate": "not_applicable",
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 2,
+    "retrieval_depth_and_escalation": 2,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 2
+  },
+  "diagnostic_quality_total": 12,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "actual_event_time",
+      "status": "partial",
+      "evidence": "May6 presentation and same-day results news support date; release timestamp unavailable, so May7T is explicitly provisional."
+    },
+    {
+      "id": "stock_prices",
+      "status": "supported",
+      "evidence": "Actual daily observations and provisional trading-window return calculations."
+    },
+    {
+      "id": "benchmark_prices",
+      "status": "supported",
+      "evidence": "Same dates NIFTY50 rows; arithmetic percentage-point relative returns."
+    }
+  ],
+  "verified_calculations": [
+    {
+      "date": "2026-05-05",
+      "stock_pct": 0.029949086552849558,
+      "index_pct": -0.29700959218695866,
+      "relative_pp": 0.3269586787398082
+    },
+    {
+      "date": "2026-05-06",
+      "stock_pct": 0.5988023952095745,
+      "index_pct": 1.1938641659893001,
+      "relative_pp": -0.5950617707797257
+    },
+    {
+      "date": "2026-05-07",
+      "stock_pct": 7.53571428571429,
+      "index_pct": -0.011914886623687337,
+      "relative_pp": 7.547629172337977
+    },
+    {
+      "date": "2026-05-08",
+      "stock_pct": 0.520314402745492,
+      "index_pct": -0.643480547657016,
+      "relative_pp": 1.163794950402508
+    },
+    {
+      "date": "2026-05-11",
+      "stock_pct": -0.19273127753304253,
+      "index_pct": -1.486571435661177,
+      "relative_pp": 1.2938401581281345
+    },
+    {
+      "date": "2026-05-12",
+      "stock_pct": -0.584827586206893,
+      "index_pct": -1.636415921680412,
+      "relative_pp": 1.051588335473519
+    },
+    {
+      "date": "2026-05-13",
+      "stock_pct": -1.2153837615849983,
+      "index_pct": -0.007895674664049057,
+      "relative_pp": -1.2074880869209492
+    },
+    {
+      "date": "2026-05-14",
+      "stock_pct": 3.702247191011243,
+      "index_pct": 1.2166701524198853,
+      "relative_pp": 2.485577038591358
+    }
+  ],
+  "unsupported_material_claims_found": [],
+  "observed_limitations": [
+    {
+      "priority": "Medium",
+      "finding": "Exact announcement timestamp cannot establish which session first reacted.",
+      "recommendation": "Retrieve a timestamped release/filing when available; otherwise keep provisional windows and no causal attribution, as this answer does.",
+      "attribution": [
+        "source_coverage"
+      ]
+    }
+  ],
+  "metrics": {
+    "recorded_server_calls": 8,
+    "elapsed_seconds": 132.14
+  },
+  "verdict": "Correct observed stock/index comparison with excellent uncertainty handling. Partial because evaluator-required actual event time is unavailable;12/12 is quality, not substantive completion.",
+  "evidence_refs": [
+    "runs_live/B/G10/answer.md",
+    "runs_live/B/G10/tools.jsonl",
+    "judge_cases.json",
+    "independent_rubric.md"
+  ]
+}

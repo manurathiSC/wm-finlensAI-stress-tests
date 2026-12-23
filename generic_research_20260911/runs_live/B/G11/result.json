@@ -1,0 +1,11 @@
+{
+  "case_id": "G11",
+  "arm": "B",
+  "question": "Give me the complete Q1 FY27 consolidated income statement, balance sheet and cash-flow statement for DLF, with source pages.",
+  "requested_model": "gpt-6-astra",
+  "elapsed_seconds": 179.94,
+  "process_exit": 0,
+  "timed_out": false,
+  "answer_present": true,
+  "mode": "native Codex CLI; local MCP candidate; live read-only backends"
+}

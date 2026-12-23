@@ -1,0 +1,17 @@
+{
+  "case_id": "IDEAFORGE_02",
+  "tool": "get_broker_data",
+  "arguments": {
+    "ticker": "IDEAFORGE",
+    "quarter": "Q1",
+    "fy": "FY27"
+  },
+  "started_at": "2026-09-10T11:02:20.968418+00:00",
+  "elapsed_seconds": 60.625,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

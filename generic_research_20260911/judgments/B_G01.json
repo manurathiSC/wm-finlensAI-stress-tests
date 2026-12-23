@@ -1,0 +1,126 @@
+{
+  "case_id": "G01",
+  "arm": "B",
+  "rubric": "independent_rubric.md; six dimensions 0-2 plus mandatory fulfillment gates",
+  "assessment_scope": "Independent review of exact answer and live recorded tool returns; no fresh network calls and no baseline A result inspected.",
+  "question": "Prepare an investment brief on POLYCAB for an investment committee, using developments from the last six months. What supports the investment case and what would change your view?",
+  "question_sha256": "fde92b9e016ab716dfad09336cca5f4f9318f35a9fea7a335c371f38fe1cd180",
+  "answer_sha256": "62ea809ce8617387efa72715ec2dd3262b9c0f60b05f5a8cd5afd03744db7857",
+  "task_resolution": "partial",
+  "critical_failure": false,
+  "broker_attempt_gate": "pass",
+  "broker_evidence_used": true,
+  "valuation_evidence_used": true,
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 1,
+    "retrieval_depth_and_escalation": 1,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 1
+  },
+  "diagnostic_quality_total": 9,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "business_financials",
+      "status": "supported",
+      "evidence": "tools.jsonl records6,9; Q4 company presentation and Q1 PL financial tables; company basis and currency conversion retained"
+    },
+    {
+      "id": "management",
+      "status": "supported",
+      "evidence": "records5,11; dated Q1/Q4 processed concall plus market-share/capex results; pending EHV/export ambitions distinguished from achievements",
+      "limitation": "Formal WTT files missing and credibility service failed; no population delivery rate claimed"
+    },
+    {
+      "id": "risks_recent",
+      "status": "partial",
+      "evidence": "May/July source risks and September stock decline supplied; record8 news failed; August/September material events unverified",
+      "attribution": [
+        "tool_or_retrieval",
+        "planner_routing"
+      ]
+    },
+    {
+      "id": "valuation",
+      "status": "supported",
+      "evidence": "record9 PL EPS estimates and broker multiples; record12 September10 close; correct dated P/E and explicitly illustrative downside calculation",
+      "limitation": "July forecast vintage and unresolved working-capital definitions disclosed; not a September refreshed fair value"
+    },
+    {
+      "id": "broker",
+      "status": "supported",
+      "evidence": "record9 four named dated Q1FY27 full processed source reports; targets/method differences used in answer",
+      "limitation": "Only matching Q1 source files plus emptyQ2 inquiry; complete all-house six-month/latest coverage not established or claimed"
+    },
+    {
+      "id": "synthesis",
+      "status": "supported",
+      "evidence": "Conditional committee view, concrete thesis invalidators, scenario explicitly labelled as committee assumption"
+    }
+  ],
+  "verified_calculations": {
+    "q4_revenue_crore": 8864.5,
+    "q4_ebitda_crore": 1161.3,
+    "fy26_operating_cashflow_crore": 3810.7,
+    "fy26_capex_crore": 1479.9,
+    "cash_surplus_crore": 2330.8,
+    "q1_revenue_crore": 8209.7,
+    "q1_pretminority_pat_crore": 796.7,
+    "price_2026_09_10": 8325,
+    "fy27_pe": 38.506012950971325,
+    "fy28_pe": 31.07502799552072,
+    "illustrative_downside_price": 6831.449999999999,
+    "illustrative_downside_pct": -17.94054054054055,
+    "sep4_close_change_pct": -5.729343760625638
+  },
+  "unsupported_material_claims_found": [],
+  "observed_limitations": [
+    {
+      "priority": "high",
+      "finding": "Dated news request used default semantic mode, failed embedding authentication, and no SQL filter fallback was attempted.",
+      "evidence": "record8 arguments omit mode; get_news_data supports mode=filter for ticker/date range queries",
+      "recommendation": "Use mode=filter for temporal news discovery; after semantic401 retry through independent SQL path when appropriate. Do not presume the alternative would succeed without running it."
+    },
+    {
+      "priority": "medium",
+      "finding": "Exact2026-09-11 snapshot queries for fundamentals, factors and technicals returned empty without latest-available bounded recovery.",
+      "evidence": "records10,13,14",
+      "recommendation": "For current/as-of requests resolve the latest snapshot on/before cutoff and disclose its date; avoid equating date equality with as-of coverage."
+    },
+    {
+      "priority": "medium",
+      "finding": "Optional quant enrichment and a later embedding-backed credibility request consumed effort while the mandatory recent-news gap had an untried alternative.",
+      "evidence": "16calls/12data calls; prototype permits18for broad brief",
+      "recommendation": "Prioritize recoverable mandatory evidence before optional enrichments; remaining budget was not the reason for stopping."
+    },
+    {
+      "priority": "low",
+      "finding": "First-line global crore convention is narrower than the full numerical output: several tables and calculations use INR/share. These are locally labelled, so no material unit error is assigned.",
+      "recommendation": "State that business monetary totals are in crore and share prices/EPS in INR/share."
+    }
+  ],
+  "citation_audit": "Source locators and dates/pages checked against processed records. Generic combined broker citation can be made more precise by attaching each report source key; original PDFs not independently inspected.",
+  "metrics": {
+    "total_calls": 16,
+    "data_calls": 12,
+    "source_calls": 6,
+    "broker_reports_retrieved": 4,
+    "elapsed_seconds": 159.11,
+    "input_tokens": 429986,
+    "cached_input_tokens": 364544,
+    "output_tokens": 3624
+  },
+  "comparison_limit": "This single candidate result supports that prototype can include broker and valuation evidence; it does not establish superiority to baseline A or broad system readiness.",
+  "evidence_refs": [
+    "judge_cases.json",
+    "independent_rubric.md",
+    "runs_live/B/G01/answer.md",
+    "runs_live/B/G01/tools.jsonl",
+    "runs_live/B/G01/metrics.json",
+    "runs_live/B/G01/result.json"
+  ],
+  "call_count_caveat": "tools.jsonl counts recorded server completions/errors and can omit cancellations; events.jsonl is required for model-visible attempted calls and timeouts. Never infer efficiency solely from server trace counts."
+}

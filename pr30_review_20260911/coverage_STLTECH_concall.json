@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "STLTECH",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "STLTECH_Q1FY27_6a69761901da9335ffc6b7e6",
+    "mode": "raw_files",
+    "broadcast_date": "2026-07-28T18:22:27.000Z",
+    "summary": "Management described a record quarter marked by sharp growth and an expanding pipeline, with revenue rising 87% year on year to INR 1,910 crores and EBITDA up 184% to INR 397 crores, while the open order book reached a record INR 18,618 crores. Order intake was especially strong at INR 13,100 crores, led by a $1.1 billion multiyear hyperscaler contract and additional large hyperscaler wins, reinforcing visibility into future revenue. The company emphasized its integrated optical connectivity model, spanning raw material processing through fiber, cable and connectivity products, and said this structure supports quality, cost efficiency and innovation. Management highlighted data centers as the fastest-growing source of demand and said AI-led workloads and hyperscaler investment are driving a larger role for integrated connectivity solutions. At the same time, it pointed to ongoing capacity expansion, raw material sourcing diversification and some polyethylene cost pressure that is partly passed through. Financially, the business turned net cash positive at INR 483 crores. Near term, management raised EBITDA margin guidance to 23% from 20% and said execution from the order book should support continued growth.",
+    "wtt": null
+  },
+  "elapsed_seconds": 2.922,
+  "checked_at": "2026-09-11T05:12:44.097187+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "STLTECH",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

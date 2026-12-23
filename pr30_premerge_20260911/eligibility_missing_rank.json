@@ -1,0 +1,13 @@
+{
+  "name": "eligibility_missing_rank",
+  "passed": true,
+  "result": [
+    {
+      "mf_sdp_check_all_cap": null,
+      "mf_sdp_check_smallcap": null,
+      "sdp_fail_flag": 0
+    }
+  ],
+  "elapsed_seconds": 0.031,
+  "checked_at": "2026-09-11T05:46:40.279256+00:00"
+}

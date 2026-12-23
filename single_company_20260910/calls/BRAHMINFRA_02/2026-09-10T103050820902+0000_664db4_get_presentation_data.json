@@ -1,0 +1,17 @@
+{
+  "case_id": "BRAHMINFRA_02",
+  "tool": "get_presentation_data",
+  "arguments": {
+    "query": "revenue EBITDA PAT margin financial metrics",
+    "ticker": "BRAHMINFRA",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "slide_type": "financial_data"
+  },
+  "started_at": "2026-09-10T10:30:50.820902+00:00",
+  "elapsed_seconds": 2.141,
+  "exit_code": 0,
+  "raw_response": "[]\n",
+  "stderr": "",
+  "result": []
+}

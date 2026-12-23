@@ -1,0 +1,11 @@
+{
+  "case_id": "G01",
+  "arm": "B",
+  "question": "Prepare an investment brief on POLYCAB for an investment committee, using developments from the last six months. What supports the investment case and what would change your view?",
+  "requested_model": "gpt-6-astra",
+  "elapsed_seconds": 43.78,
+  "process_exit": 0,
+  "timed_out": false,
+  "answer_present": true,
+  "mode": "native Codex CLI; local MCP candidate; live read-only backends"
+}

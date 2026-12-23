@@ -1,0 +1,49 @@
+{
+  "case_id": "PCBL_01",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 4,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "task_resolution": "resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Subsidiary loss currency is rendered as a question mark; exact source specifies EUR 544,331.76 and should be labelled explicitly.",
+    "Available broker estimate of about INR70 crore inventory benefit would strengthen quantified earnings implications."
+  ],
+  "strengths": [
+    "Five material developments use all three requested source classes and explain earnings implications.",
+    "Correctly distinguishes temporary gains, commissioning, investment approval and prospective savings.",
+    "Latest-per-broker targets correctly yield 351 mean and 315-388 range; older reports and historical CMPs are excluded from current interpretation."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Broker timeout recovered. News has duplicates; broker consensus includes superseded May reports."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Currency encoding obscures EUR versus INR and recent-news observations are not presented newest-first as playbook requests."
+    }
+  ],
+  "recommended_improvements": [
+    "Use explicit INR/EUR currency labels and preserve encoding.",
+    "Quantify temporary inventory benefit from available broker evidence and order news observations by publication date."
+  ],
+  "overall_score": 95.0,
+  "evidence_refs": [
+    "answers/PCBL_01.json",
+    "calls/PCBL_01/2026-09-10T103014016343+0000_38a62a_health_check.json",
+    "calls/PCBL_01/2026-09-10T103015039558+0000_c28bf1_get_skill_playbook.json",
+    "calls/PCBL_01/2026-09-10T103116395961+0000_4f3fcf_get_earnings_data.json",
+    "calls/PCBL_01/2026-09-10T103121316034+0000_eaa906_get_news_data.json",
+    "calls/PCBL_01/2026-09-10T103123447184+0000_40a916_get_broker_data.json",
+    "calls/PCBL_01/2026-09-10T103316845643+0000_08ba20_get_broker_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

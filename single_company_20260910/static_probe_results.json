@@ -1,0 +1,105 @@
+{
+  "scope": "Synthetic fixtures executing unchanged local function bodies; not deployed data",
+  "source_file": "C:\\Users\\manur\\Repos\\wm-finlensAI\\backend\\app\\mcp_server\\server.py",
+  "source_sha256": "904ce19f0b7079c7665b197f5cb0db96a850ec813e909f0395d69fd42cbb8a3a",
+  "wtt_true_met": 80,
+  "wtt_true_missed": 20,
+  "wtt_true_rate": 0.8,
+  "wtt_by_top_k": {
+    "10": {
+      "total_tracked": 10,
+      "met_count": 5,
+      "missed_count": 5,
+      "delivery_rate": 0.5
+    },
+    "20": {
+      "total_tracked": 20,
+      "met_count": 10,
+      "missed_count": 10,
+      "delivery_rate": 0.5
+    },
+    "50": {
+      "total_tracked": 45,
+      "met_count": 25,
+      "missed_count": 20,
+      "delivery_rate": 0.56
+    },
+    "100": {
+      "total_tracked": 70,
+      "met_count": 50,
+      "missed_count": 20,
+      "delivery_rate": 0.71
+    },
+    "200": {
+      "total_tracked": 100,
+      "met_count": 80,
+      "missed_count": 20,
+      "delivery_rate": 0.8
+    }
+  },
+  "divergence_counterexamples": {
+    "no_evidence": {
+      "ticker": "SYNTHETIC",
+      "period": "Q1 FY27",
+      "management_tone": {
+        "label": "neutral",
+        "P_ratio": 0.0,
+        "N_ratio": 0.0,
+        "top_positive_themes": [],
+        "top_negative_themes": [],
+        "summary_excerpt": null
+      },
+      "news_sentiment": {
+        "avg_positive": 0.0,
+        "avg_negative": 0.0,
+        "top_themes": []
+      },
+      "divergence": {
+        "overall_signal": "aligned",
+        "flags": []
+      }
+    },
+    "planned_negative": {
+      "ticker": "SYNTHETIC",
+      "period": "Q1 FY27",
+      "management_tone": {
+        "label": "bullish",
+        "P_ratio": 1.0,
+        "N_ratio": 0.0,
+        "top_positive_themes": [],
+        "top_negative_themes": [],
+        "summary_excerpt": null
+      },
+      "news_sentiment": {
+        "avg_positive": 0.0,
+        "avg_negative": 0.0,
+        "top_themes": []
+      },
+      "divergence": {
+        "overall_signal": "aligned",
+        "flags": []
+      }
+    },
+    "na_neutral": {
+      "ticker": "SYNTHETIC",
+      "period": "Q1 FY27",
+      "management_tone": {
+        "label": "cautious",
+        "P_ratio": 0.0,
+        "N_ratio": 1.0,
+        "top_positive_themes": [],
+        "top_negative_themes": [],
+        "summary_excerpt": null
+      },
+      "news_sentiment": {
+        "avg_positive": 0.0,
+        "avg_negative": 0.0,
+        "top_themes": []
+      },
+      "divergence": {
+        "overall_signal": "aligned",
+        "flags": []
+      }
+    }
+  }
+}

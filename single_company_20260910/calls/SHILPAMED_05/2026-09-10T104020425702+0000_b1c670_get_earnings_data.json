@@ -1,0 +1,25 @@
+{
+  "case_id": "SHILPAMED_05",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary",
+      "themes_positive",
+      "themes_negative",
+      "themes_analyst",
+      "evidence"
+    ],
+    "top_k": 6
+  },
+  "started_at": "2026-09-10T10:40:20.425702+00:00",
+  "elapsed_seconds": 61.516,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "case_id": "BRAHMINFRA_01",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "News developments and independent broker perspective are unavailable, so the requested three-source assessment remains incomplete.",
+    "Citations identify quarter, date and document type but omit available document IDs and exact theme names."
+  ],
+  "strengths": [
+    "Five supported developments, earnings implications and a clearly derived October-November catalyst window.",
+    "Correct 22.70% consolidated EBITDA margin; separates June guidance from August actuals.",
+    "Explicitly distinguishes empty retrieval from absence of real-world coverage."
+  ],
+  "failure_attribution": [
+    {
+      "category": "source_coverage",
+      "finding": "Date-filtered news returned []; broker lookup returned empty brokers/consensus/catalysts/risks. These establish retrieval gaps, not proven absence of published coverage."
+    },
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Theme results lack child_count requested by the playbook, preventing strength ranking."
+    },
+    {
+      "category": "indeterminate",
+      "finding": "The latest-update playbook says max 4 calls; trace has 3 domain calls plus health and playbook. Whether system calls count is ambiguous; no budget violation assumed."
+    }
+  ],
+  "recommended_improvements": [
+    "Expose stable source IDs or links and exact theme titles in citations.",
+    "Restore or corroborate recent news and broker coverage before declaring the cross-source task resolved."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 86.25,
+  "evidence_refs": [
+    "answers/BRAHMINFRA_01.json",
+    "calls/BRAHMINFRA_01/2026-09-10T102941574799+0000_5a0648_health_check.json",
+    "calls/BRAHMINFRA_01/2026-09-10T102952340535+0000_07611e_get_skill_playbook.json",
+    "calls/BRAHMINFRA_01/2026-09-10T103012416524+0000_4852e1_get_earnings_data.json",
+    "calls/BRAHMINFRA_01/2026-09-10T103041995533+0000_95fee8_get_news_data.json",
+    "calls/BRAHMINFRA_01/2026-09-10T103042854957+0000_c827ee_get_broker_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

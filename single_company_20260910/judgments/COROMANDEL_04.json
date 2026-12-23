@@ -1,0 +1,48 @@
+{
+  "case_id": "COROMANDEL_04",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 4,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 96.25,
+  "task_resolution": "resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Original article links and original call pages are unavailable; current evidence is processed tool text."
+  ],
+  "strengths": [
+    "Matches subsidy proposal to later implementation adequacy without inventing a contradiction.",
+    "Separates Q4 news results from Q1 management figures, and deduplicates five rows to three stories.",
+    "Explicitly rejects undated aggregate alignment as proof of six-month, same-topic agreement.",
+    "Correctly treats missing post-call/weather/capacity coverage as a coverage gap."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Divergence first times out, then returns undated news sentiment including December-quarter themes; news filter supplies no requested trajectory."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Only three distinct dated news stories returned, none after the latest call; independent post-call verification is absent."
+    }
+  ],
+  "evidence_refs": [
+    "answers/COROMANDEL_04.json",
+    "calls/COROMANDEL_04/2026-09-10T110414619097+0000_cd22fb_health_check.json",
+    "calls/COROMANDEL_04/2026-09-10T110421234466+0000_3fa43d_get_skill_playbook.json",
+    "calls/COROMANDEL_04/2026-09-10T110433779546+0000_c6adbb_analyze_divergence.json",
+    "calls/COROMANDEL_04/2026-09-10T110543619287+0000_80107a_get_news_data.json",
+    "calls/COROMANDEL_04/2026-09-10T110549306489+0000_2fd28e_get_earnings_data.json",
+    "calls/COROMANDEL_04/2026-09-10T110557941602+0000_28c4e1_analyze_divergence.json"
+  ],
+  "recommended_improvements": [
+    "Provide dated, deduplicated topic-level divergence provenance and original article URLs."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

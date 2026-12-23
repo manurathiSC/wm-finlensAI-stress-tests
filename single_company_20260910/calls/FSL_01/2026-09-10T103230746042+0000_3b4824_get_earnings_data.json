@@ -1,0 +1,171 @@
+{
+  "case_id": "FSL_01",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "FSL",
+    "since_date": "2026-03-10",
+    "content": [
+      "summary",
+      "themes_positive",
+      "themes_negative"
+    ]
+  },
+  "started_at": "2026-09-10T10:32:30.746042+00:00",
+  "elapsed_seconds": 3.625,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"FSL\",\n  \"period\": null,\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.2897,\n      \"index\": \"concall-summaries\",\n      \"broadcast_date_ts\": 1778524200,\n      \"sid\": \"FISO\",\n      \"doc_type\": \"overall_summary\",\n      \"text\": \"Management framed the quarter as a continued period of strong, profitable growth, with Q4 revenue of INR 25.8 billion and an improving EBIT margin of 12.2% that marked another quarter of margin expansion. They emphasized a strategic shift to an \\u201cIntelligence\\u2011that\\u2011operates\\u201d model\\u2014packaged as Kairos\\u2014to deliver accountable, agentic AI that moves commercial value from seats to outcomes, supported by investments in governance, model\\u2011agnostic architectures and domain\\u2011plus\\u2011AI talent. Management highlighted robust large\\u2011deal momentum and a record pipeline above US$1 billion, alongside 17 large deals closed in FY26, while noting several transformative wins will ramp in phases and therefore postpone some near\\u2011term revenue. Acquisitions contributed meaningfully to growth but also raised net debt (INR 16.3 billion), and management reiterated a capital\\u2011allocation stance that balances ~40\\u201350% cash returns with M&A, expecting debt to trend down over time. For FY27 they guided constant\\u2011currency revenue growth of 10\\u201313% with an EBIT margin of 12.25\\u201312.75%, building roughly 2% of inorganic contribution into that outlook and targeting multi\\u2011year margin expansion.\",\n      \"fy\": \"FY26\",\n      \"quarter\": \"Q4\",\n      \"broadcast_date\": \"2026-05-12\",\n      \"run_name\": \"FSL_Q4FY26_6a0544150149fd943fb833ea\",\n      \"doc_id\": \"6a0544150149fd943fb833ea\",\n      \"period\": \"Q4FY26\",\n      \"ticker\": \"FSL\"\n    },\n    {\n      \"score\": 0.2817,\n      \"index\": \"concall-summaries\",\n      \"quarter\": \"Q1\",\n      \"sid\": \"FISO\",\n      \"broadcast_date\": \"2026-08-11\",\n      \"broadcast_date_ts\": 1786386600,\n      \"text\": \"Management described a quarter of broad-based growth, margin expansion, and unusually strong large-deal momentum, while acknowledging a specific healthcare setback that was expected to be offset over time. Revenue reached INR27.2 billion, up 12.3% year on year in constant currency, marking an 11th straight quarter of sequential growth, while EBIT rose 34.8% to INR3,367 million and margin improved to 12.4%. The company signed four large deals for the sixth consecutive quarter, produced its highest ACV intake in four quarters, and continued to add new logos across its sales engine. Management said healthcare AI adoption is now embedded in production workflows, even as one BPaaS engagement is being wound down after a client leadership change and strategic reset, with a limited 1% to 1.5% impact on growth. Elsewhere, BFS, Europe, South Africa, and utilities remained strong, while CMT and healthcare payer revenue were affected by timing and recalibration. Management reaffirmed FY27 constant-currency revenue growth guidance of 10% to 13% and EBIT margin guidance of 12.25% to 12.75%, expecting pipeline wins and quick-ramping deals to offset the healthcare headwind.\",\n      \"doc_id\": \"6a7beb164f55f13979882d6f\",\n      \"fy\": \"FY27\",\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"doc_type\": \"overall_summary\",\n      \"period\": \"Q1FY27\",\n      \"ticker\": \"FSL\"\n    }\n  ],\n  \"themes_positive\": [\n    {\n      \"score\": 0.3069,\n      \"index\": \"concall-themes\",\n      \"fy\": \"FY26\",\n      \"broadcast_date_ts\": 1778524200,\n      \"sentiment_label\": \"positive\",\n      \"broadcast_date\": \"2026-05-12\",\n      \"doc_type\": \"pos_theme\",\n      \"ticker\": \"FSL\",\n      \"text\": \"Distinctive AI\\u2011native, outcomes\\u2011led proposition and operational platform (\\\"Intelligence that operates\\\" and Kairos): Firstsource is progressing a strategic shift to an AI\\u2011native, outcomes\\u2011linked operating model branded as \\u201cIntelligence that operates,\\u201d implemented through its Kairos delivery framework that encodes 25 years of domain expertise, governance guardrails and continuous learning to operationalize AI agents in regulated, high\\u2011stakes workflows. The company is commercially moving from seat\\u2011based pricing to outcome\\u2011linked contracts and is increasingly willing to underwrite results; Kairos is described as portable and model\\u2011agnostic to run within client environments. Early commercial traction and case examples\\u2014such as governed AI agents deployed to streamline collections for a large U.S. financial institution\\u2014illustrate the capability to convert AI investments into scalable, accountable operations and to expand addressable market opportunities beyond traditional BPM.\",\n      \"quarter\": \"Q4\",\n      \"theme_name\": \"Distinctive AI\\u2011native, outcomes\\u2011led proposition and operational platform (\\\"Intelligence that operates\\\" and Kairos)\",\n      \"doc_id\": \"6a0544150149fd943fb833ea\",\n      \"run_name\": \"FSL_Q4FY26_6a0544150149fd943fb833ea\",\n      \"sid\": \"FISO\"\n    },\n    {\n      \"score\": 0.2833,\n      \"index\": \"concall-themes\",\n      \"ticker\": \"FSL\",\n      \"broadcast_date\": \"2026-08-11\",\n      \"sentiment_label\": \"positive\",\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"sid\": \"FISO\",\n      \"broadcast_date_ts\": 1786386600,\n      \"fy\": \"FY27\",\n      \"theme_name\": \"Disciplined Execution, Talent Build, and Operational Strength\",\n      \"quarter\": \"Q1\",\n      \"doc_id\": \"6a7beb164f55f13979882d6f\",\n      \"text\": \"Disciplined Execution, Talent Build, and Operational Strength: Management highlighted consistent execution across operations, people, and cash generation. Headcount increased to 36,875 with net additions driven by client demand, and the company continued to invest in workforce intelligence, AI-enabled people operations, and early attrition-risk detection to improve retention and leadership decision-making. Cash generation remained strong, with free cash flow to PAT around 94% after normalization, indicating high earnings conversion. The company also received external recognition, including Major Contender status in revenue cycle management and multiple employer-brand awards, which reinforces its ability to attract talent and validate the quality of its delivery model.\",\n      \"doc_type\": \"pos_theme\"\n    },\n    {\n      \"score\": 0.273,\n      \"index\": \"concall-themes\",\n      \"sid\": \"FISO\",\n      \"broadcast_date_ts\": 1778524200,\n      \"doc_id\": \"6a0544150149fd943fb833ea\",\n      \"run_name\": \"FSL_Q4FY26_6a0544150149fd943fb833ea\",\n      \"quarter\": \"Q4\",\n      \"theme_name\": \"Robust financial performance, cash generation and disciplined capital allocation\",\n      \"doc_type\": \"pos_theme\",\n      \"text\": \"Robust financial performance, cash generation and disciplined capital allocation: Firstsource achieved a major revenue milestone by surpassing a $1.0 billion annual revenue run rate (FY26 revenue INR95.6 billion / US$1,082m) while delivering strong quarterly and full\\u2011year profitability metrics: Q4 revenue of INR25.8 billion (US$283m) with Q4 EBIT margin of 12.2% (up 100 bps YoY) and FY26 EBIT margin of 11.7% within guided ranges. Operating profit and PAT expanded materially (OCF to EBITDA of 78% and free cash flow to PAT of 160%), return on capital employed improved to 17.7% (from 15.6%), and the company maintained an active shareholder return program while preserving cash for strategic M&A. Management has guided FY27 constant\\u2011currency growth of 10\\u201313% and an FY27 EBIT band of 12.25\\u201312.75%, and reiterated a multi\\u2011year target to lift EBIT margins toward the 14\\u201315% range, reflecting both realized margin expansion (about 74 bps in FY26) and confidence in sustaining profitability through automation, offshoring/nearshoring and workflow re\\u2011design.\",\n      \"fy\": \"FY26\",\n      \"ticker\": \"FSL\",\n      \"broadcast_date\": \"2026-05-12\",\n      \"sentiment_label\": \"positive\"\n    },\n    {\n      \"score\": 0.2085,\n      \"index\": \"concall-themes\",\n      \"broadcast_date\": \"2026-08-11\",\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"broadcast_date_ts\": 1786386600,\n      \"fy\": \"FY27\",\n      \"doc_type\": \"pos_theme\",\n      \"theme_name\": \"AI-Led Delivery and Productized Transformation Capabilities\",\n      \"sid\": \"FISO\",\n      \"quarter\": \"Q1\",\n      \"text\": \"AI-Led Delivery and Productized Transformation Capabilities: The company is increasingly translating its AI strategy into live, production-scale delivery. Domain AI platforms are already running at scale in mortgage, healthcare intake, and collections, and management emphasized that these are real operations rather than pilots. A large US telecom client received AI-powered audit and GenAI tools to reduce unnecessary technician visits, improve first-time-right resolutions, and enhance QA and feedback analysis. The company also highlighted strong adoption of its AI-native operating system and the growing role of partnerships with hyperscalers and CX platforms, which are helping expand the business from traditional services into services-as-a-software and broader outcome-based transformation work.\",\n      \"doc_id\": \"6a7beb164f55f13979882d6f\",\n      \"sentiment_label\": \"positive\",\n      \"ticker\": \"FSL\"\n    }\n  ],\n  \"themes_negative\": [\n    {\n      \"score\": 0.3945,\n      \"index\": \"concall-themes\",\n      \"doc_type\": \"neg_theme\",\n      \"fy\": \"FY26\",\n      \"quarter\": \"Q4\",\n      \"run_name\": \"FSL_Q4FY26_6a0544150149fd943fb833ea\",\n      \"theme_name\": \"Guidance pullback and risk of organic growth deceleration\",\n      \"sentiment_label\": \"negative\",\n      \"ticker\": \"FSL\",\n      \"sid\": \"FISO\",\n      \"broadcast_date\": \"2026-05-12\",\n      \"text\": \"Guidance pullback and risk of organic growth deceleration: Management reiterated FY27 targets of 10\\u201313% constant-currency revenue growth and an EBIT margin of 12.25\\u201312.75%, a meaningful moderation from prior guidance ranges. Analysts highlighted that FY26 likely included roughly 1.5% contribution from M&A (implying about 12% organic growth), whereas FY27 guidance\\u2014which already builds in roughly a 2% inorganic contribution\\u2014implies organic growth nearer to the high single digits at the midpoint. Delivering the lower full-year range requires sustained quarter-on-quarter growth (roughly 2\\u20133% CQGR), and questions remain over whether acquisition benefits are largely captured, how delayed deals will ramp, and whether the sizable reported pipeline will convert fast enough to prevent further organic deceleration.\",\n      \"doc_id\": \"6a0544150149fd943fb833ea\",\n      \"broadcast_date_ts\": 1778524200\n    },\n    {\n      \"score\": 0.3744,\n      \"index\": \"concall-themes\",\n      \"sentiment_label\": \"negative\",\n      \"doc_id\": \"6a7beb164f55f13979882d6f\",\n      \"fy\": \"FY27\",\n      \"text\": \"Recoverability and Counterparty Risk in Complex Delivery Models: Management booked conservative reserves because one affected program involves a multi-partner structure in which the company must pay partners before recovering amounts, creating collection risk even where contractual recoverability exists. This also applies to other disputed amounts where the company is pursuing recovery through client discussions or insurance, underscoring that complex delivery and ecosystem arrangements can create timing uncertainty, working-capital strain, and residual downside despite optimistic recovery expectations.\",\n      \"doc_type\": \"neg_theme\",\n      \"theme_name\": \"Recoverability and Counterparty Risk in Complex Delivery Models\",\n      \"quarter\": \"Q1\",\n      \"broadcast_date_ts\": 1786386600,\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"ticker\": \"FSL\",\n      \"broadcast_date\": \"2026-08-11\",\n      \"sid\": \"FISO\"\n    },\n    {\n      \"score\": 0.3164,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Execution Volatility in Consumer Technology\",\n      \"doc_id\": \"6a7beb164f55f13979882d6f\",\n      \"broadcast_date_ts\": 1786386600,\n      \"doc_type\": \"neg_theme\",\n      \"sentiment_label\": \"negative\",\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"text\": \"Execution Volatility in Consumer Technology: Reported CMT performance has been affected by timing volatility in work packets and program transitions in certain consumer tech engagements, particularly in Silicon Valley. While underlying revenue still grew, the commentary indicates that near-term results in this segment can be uneven as deal and delivery timing shifts between quarters, creating execution noise and potentially delaying steady revenue recognition.\",\n      \"fy\": \"FY27\",\n      \"broadcast_date\": \"2026-08-11\",\n      \"quarter\": \"Q1\",\n      \"sid\": \"FISO\",\n      \"ticker\": \"FSL\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "FSL",
+    "period": null,
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.2897,
+        "index": "concall-summaries",
+        "broadcast_date_ts": 1778524200,
+        "sid": "FISO",
+        "doc_type": "overall_summary",
+        "text": "Management framed the quarter as a continued period of strong, profitable growth, with Q4 revenue of INR 25.8 billion and an improving EBIT margin of 12.2% that marked another quarter of margin expansion. They emphasized a strategic shift to an “Intelligence‑that‑operates” model—packaged as Kairos—to deliver accountable, agentic AI that moves commercial value from seats to outcomes, supported by investments in governance, model‑agnostic architectures and domain‑plus‑AI talent. Management highlighted robust large‑deal momentum and a record pipeline above US$1 billion, alongside 17 large deals closed in FY26, while noting several transformative wins will ramp in phases and therefore postpone some near‑term revenue. Acquisitions contributed meaningfully to growth but also raised net debt (INR 16.3 billion), and management reiterated a capital‑allocation stance that balances ~40–50% cash returns with M&A, expecting debt to trend down over time. For FY27 they guided constant‑currency revenue growth of 10–13% with an EBIT margin of 12.25–12.75%, building roughly 2% of inorganic contribution into that outlook and targeting multi‑year margin expansion.",
+        "fy": "FY26",
+        "quarter": "Q4",
+        "broadcast_date": "2026-05-12",
+        "run_name": "FSL_Q4FY26_6a0544150149fd943fb833ea",
+        "doc_id": "6a0544150149fd943fb833ea",
+        "period": "Q4FY26",
+        "ticker": "FSL"
+      },
+      {
+        "score": 0.2817,
+        "index": "concall-summaries",
+        "quarter": "Q1",
+        "sid": "FISO",
+        "broadcast_date": "2026-08-11",
+        "broadcast_date_ts": 1786386600,
+        "text": "Management described a quarter of broad-based growth, margin expansion, and unusually strong large-deal momentum, while acknowledging a specific healthcare setback that was expected to be offset over time. Revenue reached INR27.2 billion, up 12.3% year on year in constant currency, marking an 11th straight quarter of sequential growth, while EBIT rose 34.8% to INR3,367 million and margin improved to 12.4%. The company signed four large deals for the sixth consecutive quarter, produced its highest ACV intake in four quarters, and continued to add new logos across its sales engine. Management said healthcare AI adoption is now embedded in production workflows, even as one BPaaS engagement is being wound down after a client leadership change and strategic reset, with a limited 1% to 1.5% impact on growth. Elsewhere, BFS, Europe, South Africa, and utilities remained strong, while CMT and healthcare payer revenue were affected by timing and recalibration. Management reaffirmed FY27 constant-currency revenue growth guidance of 10% to 13% and EBIT margin guidance of 12.25% to 12.75%, expecting pipeline wins and quick-ramping deals to offset the healthcare headwind.",
+        "doc_id": "6a7beb164f55f13979882d6f",
+        "fy": "FY27",
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "doc_type": "overall_summary",
+        "period": "Q1FY27",
+        "ticker": "FSL"
+      }
+    ],
+    "themes_positive": [
+      {
+        "score": 0.3069,
+        "index": "concall-themes",
+        "fy": "FY26",
+        "broadcast_date_ts": 1778524200,
+        "sentiment_label": "positive",
+        "broadcast_date": "2026-05-12",
+        "doc_type": "pos_theme",
+        "ticker": "FSL",
+        "text": "Distinctive AI‑native, outcomes‑led proposition and operational platform (\"Intelligence that operates\" and Kairos): Firstsource is progressing a strategic shift to an AI‑native, outcomes‑linked operating model branded as “Intelligence that operates,” implemented through its Kairos delivery framework that encodes 25 years of domain expertise, governance guardrails and continuous learning to operationalize AI agents in regulated, high‑stakes workflows. The company is commercially moving from seat‑based pricing to outcome‑linked contracts and is increasingly willing to underwrite results; Kairos is described as portable and model‑agnostic to run within client environments. Early commercial traction and case examples—such as governed AI agents deployed to streamline collections for a large U.S. financial institution—illustrate the capability to convert AI investments into scalable, accountable operations and to expand addressable market opportunities beyond traditional BPM.",
+        "quarter": "Q4",
+        "theme_name": "Distinctive AI‑native, outcomes‑led proposition and operational platform (\"Intelligence that operates\" and Kairos)",
+        "doc_id": "6a0544150149fd943fb833ea",
+        "run_name": "FSL_Q4FY26_6a0544150149fd943fb833ea",
+        "sid": "FISO"
+      },
+      {
+        "score": 0.2833,
+        "index": "concall-themes",
+        "ticker": "FSL",
+        "broadcast_date": "2026-08-11",
+        "sentiment_label": "positive",
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "sid": "FISO",
+        "broadcast_date_ts": 1786386600,
+        "fy": "FY27",
+        "theme_name": "Disciplined Execution, Talent Build, and Operational Strength",
+        "quarter": "Q1",
+        "doc_id": "6a7beb164f55f13979882d6f",
+        "text": "Disciplined Execution, Talent Build, and Operational Strength: Management highlighted consistent execution across operations, people, and cash generation. Headcount increased to 36,875 with net additions driven by client demand, and the company continued to invest in workforce intelligence, AI-enabled people operations, and early attrition-risk detection to improve retention and leadership decision-making. Cash generation remained strong, with free cash flow to PAT around 94% after normalization, indicating high earnings conversion. The company also received external recognition, including Major Contender status in revenue cycle management and multiple employer-brand awards, which reinforces its ability to attract talent and validate the quality of its delivery model.",
+        "doc_type": "pos_theme"
+      },
+      {
+        "score": 0.273,
+        "index": "concall-themes",
+        "sid": "FISO",
+        "broadcast_date_ts": 1778524200,
+        "doc_id": "6a0544150149fd943fb833ea",
+        "run_name": "FSL_Q4FY26_6a0544150149fd943fb833ea",
+        "quarter": "Q4",
+        "theme_name": "Robust financial performance, cash generation and disciplined capital allocation",
+        "doc_type": "pos_theme",
+        "text": "Robust financial performance, cash generation and disciplined capital allocation: Firstsource achieved a major revenue milestone by surpassing a $1.0 billion annual revenue run rate (FY26 revenue INR95.6 billion / US$1,082m) while delivering strong quarterly and full‑year profitability metrics: Q4 revenue of INR25.8 billion (US$283m) with Q4 EBIT margin of 12.2% (up 100 bps YoY) and FY26 EBIT margin of 11.7% within guided ranges. Operating profit and PAT expanded materially (OCF to EBITDA of 78% and free cash flow to PAT of 160%), return on capital employed improved to 17.7% (from 15.6%), and the company maintained an active shareholder return program while preserving cash for strategic M&A. Management has guided FY27 constant‑currency growth of 10–13% and an FY27 EBIT band of 12.25–12.75%, and reiterated a multi‑year target to lift EBIT margins toward the 14–15% range, reflecting both realized margin expansion (about 74 bps in FY26) and confidence in sustaining profitability through automation, offshoring/nearshoring and workflow re‑design.",
+        "fy": "FY26",
+        "ticker": "FSL",
+        "broadcast_date": "2026-05-12",
+        "sentiment_label": "positive"
+      },
+      {
+        "score": 0.2085,
+        "index": "concall-themes",
+        "broadcast_date": "2026-08-11",
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "broadcast_date_ts": 1786386600,
+        "fy": "FY27",
+        "doc_type": "pos_theme",
+        "theme_name": "AI-Led Delivery and Productized Transformation Capabilities",
+        "sid": "FISO",
+        "quarter": "Q1",
+        "text": "AI-Led Delivery and Productized Transformation Capabilities: The company is increasingly translating its AI strategy into live, production-scale delivery. Domain AI platforms are already running at scale in mortgage, healthcare intake, and collections, and management emphasized that these are real operations rather than pilots. A large US telecom client received AI-powered audit and GenAI tools to reduce unnecessary technician visits, improve first-time-right resolutions, and enhance QA and feedback analysis. The company also highlighted strong adoption of its AI-native operating system and the growing role of partnerships with hyperscalers and CX platforms, which are helping expand the business from traditional services into services-as-a-software and broader outcome-based transformation work.",
+        "doc_id": "6a7beb164f55f13979882d6f",
+        "sentiment_label": "positive",
+        "ticker": "FSL"
+      }
+    ],
+    "themes_negative": [
+      {
+        "score": 0.3945,
+        "index": "concall-themes",
+        "doc_type": "neg_theme",
+        "fy": "FY26",
+        "quarter": "Q4",
+        "run_name": "FSL_Q4FY26_6a0544150149fd943fb833ea",
+        "theme_name": "Guidance pullback and risk of organic growth deceleration",
+        "sentiment_label": "negative",
+        "ticker": "FSL",
+        "sid": "FISO",
+        "broadcast_date": "2026-05-12",
+        "text": "Guidance pullback and risk of organic growth deceleration: Management reiterated FY27 targets of 10–13% constant-currency revenue growth and an EBIT margin of 12.25–12.75%, a meaningful moderation from prior guidance ranges. Analysts highlighted that FY26 likely included roughly 1.5% contribution from M&A (implying about 12% organic growth), whereas FY27 guidance—which already builds in roughly a 2% inorganic contribution—implies organic growth nearer to the high single digits at the midpoint. Delivering the lower full-year range requires sustained quarter-on-quarter growth (roughly 2–3% CQGR), and questions remain over whether acquisition benefits are largely captured, how delayed deals will ramp, and whether the sizable reported pipeline will convert fast enough to prevent further organic deceleration.",
+        "doc_id": "6a0544150149fd943fb833ea",
+        "broadcast_date_ts": 1778524200
+      },
+      {
+        "score": 0.3744,
+        "index": "concall-themes",
+        "sentiment_label": "negative",
+        "doc_id": "6a7beb164f55f13979882d6f",
+        "fy": "FY27",
+        "text": "Recoverability and Counterparty Risk in Complex Delivery Models: Management booked conservative reserves because one affected program involves a multi-partner structure in which the company must pay partners before recovering amounts, creating collection risk even where contractual recoverability exists. This also applies to other disputed amounts where the company is pursuing recovery through client discussions or insurance, underscoring that complex delivery and ecosystem arrangements can create timing uncertainty, working-capital strain, and residual downside despite optimistic recovery expectations.",
+        "doc_type": "neg_theme",
+        "theme_name": "Recoverability and Counterparty Risk in Complex Delivery Models",
+        "quarter": "Q1",
+        "broadcast_date_ts": 1786386600,
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "ticker": "FSL",
+        "broadcast_date": "2026-08-11",
+        "sid": "FISO"
+      },
+      {
+        "score": 0.3164,
+        "index": "concall-themes",
+        "theme_name": "Execution Volatility in Consumer Technology",
+        "doc_id": "6a7beb164f55f13979882d6f",
+        "broadcast_date_ts": 1786386600,
+        "doc_type": "neg_theme",
+        "sentiment_label": "negative",
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "text": "Execution Volatility in Consumer Technology: Reported CMT performance has been affected by timing volatility in work packets and program transitions in certain consumer tech engagements, particularly in Silicon Valley. While underlying revenue still grew, the commentary indicates that near-term results in this segment can be uneven as deal and delivery timing shifts between quarters, creating execution noise and potentially delaying steady revenue recognition.",
+        "fy": "FY27",
+        "broadcast_date": "2026-08-11",
+        "quarter": "Q1",
+        "sid": "FISO",
+        "ticker": "FSL"
+      }
+    ]
+  }
+}

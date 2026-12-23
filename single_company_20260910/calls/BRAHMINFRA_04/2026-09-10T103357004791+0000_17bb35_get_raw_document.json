@@ -1,0 +1,18 @@
+{
+  "case_id": "BRAHMINFRA_04",
+  "tool": "get_raw_document",
+  "arguments": {
+    "ticker": "BRAHMINFRA",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "source": "concall"
+  },
+  "started_at": "2026-09-10T10:33:57.004791+00:00",
+  "elapsed_seconds": 52.704,
+  "exit_code": 0,
+  "raw_response": "{\n  \"error\": \"File not found: aiConcall_output/BRAHMINFRA/Main_BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6.json\"\n}\n",
+  "stderr": "",
+  "result": {
+    "error": "File not found: aiConcall_output/BRAHMINFRA/Main_BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6.json"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "case_id": "PCBL_04",
+  "tool": "analyze_divergence",
+  "arguments": {
+    "ticker": "PCBL",
+    "quarter": "Q1",
+    "fy": "FY27"
+  },
+  "started_at": "2026-09-10T10:32:23.274857+00:00",
+  "elapsed_seconds": 6.703,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"PCBL\",\n  \"period\": \"Q1 FY27\",\n  \"management_tone\": {\n    \"label\": \"bullish\",\n    \"P_ratio\": 0.67,\n    \"N_ratio\": 0.11,\n    \"top_positive_themes\": [\n      \"Strong Quarterly Financial Recovery and Pricing Discipline\",\n      \"Structural Trade and Export Opportunity\",\n      \"Specialty Carbon Black Expansion and Scale-Up\"\n    ],\n    \"top_negative_themes\": [],\n    \"summary_excerpt\": \"Management described a strong quarter marked by sharp year-on-year gains in revenue, EBITDA and profit, with carbon black volumes steady, specialty sales growing robustly and power generation EBIT improving as realizations rose from INR3.66 to INR5.39. The tone was confident but disciplined: it high\"\n  },\n  \"news_sentiment\": {\n    \"avg_positive\": 0.636,\n    \"avg_negative\": 0.205,\n    \"top_themes\": [\n      \"Quarterly Financial Performance and Market Reaction\",\n      \"PCBL Chemical Stock Price Surge and Expert Outlook\",\n      \"PCBL Chemical Stock Price Surge and Expert Outlook\",\n      \"Ambitious Long-Term Financial Targets and Growth Strategy\",\n      \"Ambitious Long-Term Financial Targets and Growth Strategy\"\n    ]\n  },\n  \"divergence\": {\n    \"overall_signal\": \"partially_aligned\",\n    \"flags\": [\n      \"Potential unacknowledged risk: 'Quarterly Financial Performance and Market Reaction' (news negative=0.8) not reflected in concall negatives\"\n    ]\n  }\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "PCBL",
+    "period": "Q1 FY27",
+    "management_tone": {
+      "label": "bullish",
+      "P_ratio": 0.67,
+      "N_ratio": 0.11,
+      "top_positive_themes": [
+        "Strong Quarterly Financial Recovery and Pricing Discipline",
+        "Structural Trade and Export Opportunity",
+        "Specialty Carbon Black Expansion and Scale-Up"
+      ],
+      "top_negative_themes": [],
+      "summary_excerpt": "Management described a strong quarter marked by sharp year-on-year gains in revenue, EBITDA and profit, with carbon black volumes steady, specialty sales growing robustly and power generation EBIT improving as realizations rose from INR3.66 to INR5.39. The tone was confident but disciplined: it high"
+    },
+    "news_sentiment": {
+      "avg_positive": 0.636,
+      "avg_negative": 0.205,
+      "top_themes": [
+        "Quarterly Financial Performance and Market Reaction",
+        "PCBL Chemical Stock Price Surge and Expert Outlook",
+        "PCBL Chemical Stock Price Surge and Expert Outlook",
+        "Ambitious Long-Term Financial Targets and Growth Strategy",
+        "Ambitious Long-Term Financial Targets and Growth Strategy"
+      ]
+    },
+    "divergence": {
+      "overall_signal": "partially_aligned",
+      "flags": [
+        "Potential unacknowledged risk: 'Quarterly Financial Performance and Market Reaction' (news negative=0.8) not reflected in concall negatives"
+      ]
+    }
+  }
+}

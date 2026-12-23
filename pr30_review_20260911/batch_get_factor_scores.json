@@ -1,0 +1,583 @@
+{
+  "execution": "OK",
+  "result": {
+    "ADANIENT": {
+      "ticker": "ADANIENT",
+      "ric": "ADEL.NS",
+      "full_name": "Adani Enterprises Limited",
+      "isin": "INE423A01024",
+      "gics_sector_name": "Industrials",
+      "gics_industry_group_name": "Capital Goods",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 421633.2461,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 0.4802,
+          "score_rank": 480.0,
+          "score_percentile_rank": 0.0401,
+          "bucket": 1,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 1.7923,
+          "score_rank": 96.0,
+          "score_percentile_rank": 0.8053,
+          "bucket": 5,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 1.6241,
+          "score_rank": 96.0,
+          "score_percentile_rank": 0.7961,
+          "bucket": 4,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 0.6202,
+          "score_rank": 387.0,
+          "score_percentile_rank": 0.2265,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 0.7098,
+          "score_rank": 345.0,
+          "score_percentile_rank": 0.2602,
+          "bucket": 2,
+          "number_of_metrics_available": 1
+        }
+      }
+    },
+    "AURIONPRO": {
+      "ticker": "AURIONPRO",
+      "ric": "APSL.NS",
+      "full_name": "Aurionpro Solutions Ltd",
+      "isin": "INE132H01018",
+      "gics_sector_name": "Information Technology",
+      "gics_industry_group_name": "Software & Services",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 3811.397,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 0.9373,
+          "score_rank": 618.0,
+          "score_percentile_rank": 0.3824,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 0.4621,
+          "score_rank": 914.0,
+          "score_percentile_rank": 0.0674,
+          "bucket": 1,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 0.447,
+          "score_rank": 866.0,
+          "score_percentile_rank": 0.0011,
+          "bucket": 1,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 0.8519,
+          "score_rank": 646.0,
+          "score_percentile_rank": 0.3544,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 1.0106,
+          "score_rank": 570.0,
+          "score_percentile_rank": 0.3781,
+          "bucket": 2,
+          "number_of_metrics_available": 1
+        }
+      }
+    },
+    "BBOX": {
+      "ticker": "BBOX",
+      "ric": "BLAC.NS",
+      "full_name": "Black Box Ltd",
+      "isin": "INE676A01027",
+      "gics_sector_name": "Information Technology",
+      "gics_industry_group_name": "Software & Services",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 12649.5034,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 0.8445,
+          "score_rank": 487.0,
+          "score_percentile_rank": 0.3047,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 1.0889,
+          "score_rank": 294.0,
+          "score_percentile_rank": 0.5716,
+          "bucket": 3,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 2.183,
+          "score_rank": 81.0,
+          "score_percentile_rank": 0.8762,
+          "bucket": 5,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 0.6618,
+          "score_rank": 523.0,
+          "score_percentile_rank": 0.2532,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 1.269,
+          "score_rank": 331.0,
+          "score_percentile_rank": 0.4884,
+          "bucket": 3,
+          "number_of_metrics_available": 1
+        }
+      }
+    },
+    "CENTURYPLY": {
+      "ticker": "CENTURYPLY",
+      "ric": "CNTP.NS",
+      "full_name": "Century Plyboards (India) Ltd",
+      "isin": "INE348B01021",
+      "gics_sector_name": "Materials",
+      "gics_industry_group_name": "Materials",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 16628.5374,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 0.8894,
+          "score_rank": 325.0,
+          "score_percentile_rank": 0.3507,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 0.6963,
+          "score_rank": 319.0,
+          "score_percentile_rank": 0.3484,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 0.7156,
+          "score_rank": 259.0,
+          "score_percentile_rank": 0.4464,
+          "bucket": 3,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 1.406,
+          "score_rank": 172.0,
+          "score_percentile_rank": 0.6573,
+          "bucket": 4,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 1.9607,
+          "score_rank": 71.0,
+          "score_percentile_rank": 0.8495,
+          "bucket": 5,
+          "number_of_metrics_available": 1
+        }
+      }
+    },
+    "DLF": {
+      "ticker": "DLF",
+      "ric": "DLF.NS",
+      "full_name": "DLF Ltd",
+      "isin": "INE271C01023",
+      "gics_sector_name": "Real Estate",
+      "gics_industry_group_name": "Real Estate Management & Development",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 168791.5052,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 1.3425,
+          "score_rank": 123.0,
+          "score_percentile_rank": 0.7555,
+          "bucket": 4,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 0.9762,
+          "score_rank": 229.0,
+          "score_percentile_rank": 0.5328,
+          "bucket": 3,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 0.5846,
+          "score_rank": 346.0,
+          "score_percentile_rank": 0.2597,
+          "bucket": 2,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 0.4995,
+          "score_rank": 443.0,
+          "score_percentile_rank": 0.1142,
+          "bucket": 1,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 0.2921,
+          "score_rank": 442.0,
+          "score_percentile_rank": 0.0022,
+          "bucket": 1,
+          "number_of_metrics_available": 1
+        }
+      }
+    },
+    "E2E": {
+      "ticker": "E2E",
+      "ric": "EENE.NS",
+      "full_name": "E2E Networks Ltd",
+      "isin": "INE255Z01027",
+      "gics_sector_name": "Information Technology",
+      "gics_industry_group_name": "Software & Services",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 12359.3194,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 0.4408,
+          "score_rank": 679.0,
+          "score_percentile_rank": 0.03,
+          "bucket": 1,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 2.963,
+          "score_rank": 19.0,
+          "score_percentile_rank": 0.9737,
+          "bucket": 5,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 3.6158,
+          "score_rank": 1.0,
+          "score_percentile_rank": 0.9505,
+          "bucket": 5,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 0.4397,
+          "score_rank": 647.0,
+          "score_percentile_rank": 0.0758,
+          "bucket": 1,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 2.1114,
+          "score_rank": 1.0,
+          "score_percentile_rank": 0.941,
+          "bucket": 5,
+          "number_of_metrics_available": 1
+        }
+      }
+    },
+    "INOXWIND": {
+      "ticker": "INOXWIND",
+      "ric": "INWN.NS",
+      "full_name": "Inox Wind Limited",
+      "isin": "INE066P01011",
+      "gics_sector_name": "Industrials",
+      "gics_industry_group_name": "Capital Goods",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 12858.0894,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 0.4459,
+          "score_rank": 676.0,
+          "score_percentile_rank": 0.0343,
+          "bucket": 1,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 0.4114,
+          "score_rank": 674.0,
+          "score_percentile_rank": 0.0161,
+          "bucket": 1,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 0.4489,
+          "score_rank": 614.0,
+          "score_percentile_rank": 0.0015,
+          "bucket": 1,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 1.6997,
+          "score_rank": 135.0,
+          "score_percentile_rank": 0.8083,
+          "bucket": 5,
+          "number_of_metrics_available": 3
+        },
+        "stg": {
+          "score": 0.449,
+          "score_rank": 554.0,
+          "score_percentile_rank": 0.1426,
+          "bucket": 1,
+          "number_of_metrics_available": 1
+        }
+      }
+    },
+    "POLYCAB": {
+      "ticker": "POLYCAB",
+      "ric": "POLC.NS",
+      "full_name": "Polycab India Limited",
+      "isin": "INE455K01017",
+      "gics_sector_name": "Industrials",
+      "gics_industry_group_name": "Capital Goods",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 125074.018,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 1.3586,
+          "score_rank": 116.0,
+          "score_percentile_rank": 0.7695,
+          "bucket": 4,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 0.7852,
+          "score_rank": 286.0,
+          "score_percentile_rank": 0.416,
+          "bucket": 3,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 1.2267,
+          "score_rank": 152.0,
+          "score_percentile_rank": 0.676,
+          "bucket": 4,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 1.2176,
+          "score_rank": 219.0,
+          "score_percentile_rank": 0.5631,
+          "bucket": 3,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 1.9567,
+          "score_rank": 72.0,
+          "score_percentile_rank": 0.8473,
+          "bucket": 5,
+          "number_of_metrics_available": 1
+        }
+      }
+    },
+    "SAIL": {
+      "ticker": "SAIL",
+      "ric": "SAIL.NS",
+      "full_name": "Steel Authority of India Ltd",
+      "isin": "INE114A01011",
+      "gics_sector_name": "Materials",
+      "gics_industry_group_name": "Materials",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 81288.7377,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 0.8318,
+          "score_rank": 348.0,
+          "score_percentile_rank": 0.3046,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 1.3584,
+          "score_rank": 154.0,
+          "score_percentile_rank": 0.6865,
+          "bucket": 4,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 2.2308,
+          "score_rank": 56.0,
+          "score_percentile_rank": 0.882,
+          "bucket": 5,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 2.0396,
+          "score_rank": 16.0,
+          "score_percentile_rank": 0.9699,
+          "bucket": 5,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 1.2913,
+          "score_rank": 231.0,
+          "score_percentile_rank": 0.5054,
+          "bucket": 3,
+          "number_of_metrics_available": 1
+        }
+      }
+    },
+    "STLTECH": {
+      "ticker": "STLTECH",
+      "ric": "STTE.NS",
+      "full_name": "Sterlite Technologies Ltd",
+      "isin": "INE089C01029",
+      "gics_sector_name": "Information Technology",
+      "gics_industry_group_name": "Technology Hardware & Equipment",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 38621.2255,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 0.4945,
+          "score_rank": 473.0,
+          "score_percentile_rank": 0.0541,
+          "bucket": 1,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 2.8715,
+          "score_rank": 17.0,
+          "score_percentile_rank": 0.9672,
+          "bucket": 5,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 3.6629,
+          "score_rank": 1.0,
+          "score_percentile_rank": 0.9506,
+          "bucket": 5,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 0.6149,
+          "score_rank": 390.0,
+          "score_percentile_rank": 0.2204,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 2.0778,
+          "score_rank": 50.0,
+          "score_percentile_rank": 0.8946,
+          "bucket": 5,
+          "number_of_metrics_available": 1
+        }
+      }
+    },
+    "TATAPOWER": {
+      "ticker": "TATAPOWER",
+      "ric": "TTPW.NS",
+      "full_name": "Tata Power Company Ltd",
+      "isin": "INE245A01021",
+      "gics_sector_name": "Utilities",
+      "gics_industry_group_name": "Utilities",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 117588.4953,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 0.5476,
+          "score_rank": 450.0,
+          "score_percentile_rank": 0.1002,
+          "bucket": 1,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 0.4825,
+          "score_rank": 441.0,
+          "score_percentile_rank": 0.0984,
+          "bucket": 1,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 0.6223,
+          "score_rank": 321.0,
+          "score_percentile_rank": 0.3133,
+          "bucket": 2,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 1.7428,
+          "score_rank": 90.0,
+          "score_percentile_rank": 0.8216,
+          "bucket": 5,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 0.3925,
+          "score_rank": 417.0,
+          "score_percentile_rank": 0.1054,
+          "bucket": 1,
+          "number_of_metrics_available": 1
+        }
+      }
+    },
+    "WAAREERTL": {
+      "ticker": "WAAREERTL",
+      "ric": "WAAE.NS",
+      "full_name": "Waaree Renewable Technologies Ltd",
+      "isin": "INE299N01021",
+      "gics_sector_name": "Industrials",
+      "gics_industry_group_name": "Capital Goods",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 8965.6528,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 1.2962,
+          "score_rank": 210.0,
+          "score_percentile_rank": 0.721,
+          "bucket": 4,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 0.5482,
+          "score_rank": 546.0,
+          "score_percentile_rank": 0.2032,
+          "bucket": 2,
+          "number_of_metrics_available": 2
+        },
+        "rs": {
+          "score": 0.5594,
+          "score_rank": 506.0,
+          "score_percentile_rank": 0.2183,
+          "bucket": 2,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 1.4797,
+          "score_rank": 228.0,
+          "score_percentile_rank": 0.6753,
+          "bucket": 4,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 2.1114,
+          "score_rank": 1.0,
+          "score_percentile_rank": 0.941,
+          "bucket": 5,
+          "number_of_metrics_available": 1
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 0.735,
+  "checked_at": "2026-09-11T05:14:42.411118+00:00"
+}

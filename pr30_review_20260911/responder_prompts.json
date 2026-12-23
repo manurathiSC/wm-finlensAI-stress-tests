@@ -1,0 +1,722 @@
+[
+  {
+    "id": "NEW_WAAREERTL_01",
+    "question": "What was WAAREERTL's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_WAAREERTL_02",
+    "question": "Why did WAAREERTL's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_WAAREERTL_03",
+    "question": "Have mutual funds increased their ownership of WAAREERTL?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_WAAREERTL_04",
+    "question": "Does WAAREERTL pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_WAAREERTL_05",
+    "question": "Catch me up on WAAREERTL. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_WAAREERTL_06",
+    "question": "Has WAAREERTL delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_WAAREERTL_07",
+    "question": "Where do brokers now stand on WAAREERTL?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_WAAREERTL_08",
+    "question": "How did WAAREERTL react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_WAAREERTL_09",
+    "question": "Where does WAAREERTL earn its revenue?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_WAAREERTL_10",
+    "question": "How do WAAREERTL's quality and momentum compare?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_POLYCAB_01",
+    "question": "What was POLYCAB's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_POLYCAB_02",
+    "question": "Why did POLYCAB's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_POLYCAB_03",
+    "question": "Have mutual funds increased their ownership of POLYCAB?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_POLYCAB_04",
+    "question": "Does POLYCAB pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_POLYCAB_05",
+    "question": "Catch me up on POLYCAB. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_POLYCAB_06",
+    "question": "Has POLYCAB delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_POLYCAB_07",
+    "question": "Where do brokers now stand on POLYCAB?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_POLYCAB_08",
+    "question": "How did POLYCAB react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_POLYCAB_09",
+    "question": "Is the recent news on POLYCAB consistent with management's outlook?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_POLYCAB_10",
+    "question": "What should I watch in POLYCAB's next results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_ADANIENT_01",
+    "question": "What was ADANIENT's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_ADANIENT_02",
+    "question": "Why did ADANIENT's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_ADANIENT_03",
+    "question": "Have mutual funds increased their ownership of ADANIENT?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_ADANIENT_04",
+    "question": "Does ADANIENT pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_ADANIENT_05",
+    "question": "Catch me up on ADANIENT. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_ADANIENT_06",
+    "question": "Has ADANIENT delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_ADANIENT_07",
+    "question": "Where do brokers now stand on ADANIENT?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_ADANIENT_08",
+    "question": "How did ADANIENT react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_ADANIENT_09",
+    "question": "What did ADANIENT close at on 4 September 2026?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_ADANIENT_10",
+    "question": "Has ADANIENT beaten NIFTY 50 over the past three months?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_STLTECH_01",
+    "question": "What was STLTECH's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_STLTECH_02",
+    "question": "Why did STLTECH's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_STLTECH_03",
+    "question": "Have mutual funds increased their ownership of STLTECH?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_STLTECH_04",
+    "question": "Does STLTECH pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_STLTECH_05",
+    "question": "Catch me up on STLTECH. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_STLTECH_06",
+    "question": "Has STLTECH delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_STLTECH_07",
+    "question": "Where do brokers now stand on STLTECH?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_STLTECH_08",
+    "question": "How did STLTECH react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_STLTECH_09",
+    "question": "Has STLTECH's capacity expansion progressed since its May update?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_STLTECH_10",
+    "question": "Is STLTECH's forward valuation supported by its earnings outlook?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_BBOX_01",
+    "question": "What was BBOX's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_BBOX_02",
+    "question": "Why did BBOX's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_BBOX_03",
+    "question": "Have mutual funds increased their ownership of BBOX?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_BBOX_04",
+    "question": "Does BBOX pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_BBOX_05",
+    "question": "Catch me up on BBOX. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_BBOX_06",
+    "question": "Has BBOX delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_BBOX_07",
+    "question": "Where do brokers now stand on BBOX?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_BBOX_08",
+    "question": "How did BBOX react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_BBOX_09",
+    "question": "Where does BBOX earn its revenue?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_BBOX_10",
+    "question": "How do BBOX's quality and momentum compare?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_E2E_01",
+    "question": "What was E2E's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_E2E_02",
+    "question": "Why did E2E's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_E2E_03",
+    "question": "Have mutual funds increased their ownership of E2E?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_E2E_04",
+    "question": "Does E2E pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_E2E_05",
+    "question": "Catch me up on E2E. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_E2E_06",
+    "question": "Has E2E delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_E2E_07",
+    "question": "Where do brokers now stand on E2E?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_E2E_08",
+    "question": "How did E2E react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_E2E_09",
+    "question": "Is the recent news on E2E consistent with management's outlook?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_E2E_10",
+    "question": "What should I watch in E2E's next results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_TATAPOWER_01",
+    "question": "What was TATAPOWER's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_TATAPOWER_02",
+    "question": "Why did TATAPOWER's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_TATAPOWER_03",
+    "question": "Have mutual funds increased their ownership of TATAPOWER?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_TATAPOWER_04",
+    "question": "Does TATAPOWER pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_TATAPOWER_05",
+    "question": "Catch me up on TATAPOWER. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_TATAPOWER_06",
+    "question": "Has TATAPOWER delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_TATAPOWER_07",
+    "question": "Where do brokers now stand on TATAPOWER?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_TATAPOWER_08",
+    "question": "How did TATAPOWER react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_TATAPOWER_09",
+    "question": "What did TATAPOWER close at on 4 September 2026?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_TATAPOWER_10",
+    "question": "Has TATAPOWER beaten NIFTY 50 over the past three months?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_SAIL_01",
+    "question": "What was SAIL's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_SAIL_02",
+    "question": "Why did SAIL's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_SAIL_03",
+    "question": "Have mutual funds increased their ownership of SAIL?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_SAIL_04",
+    "question": "Does SAIL pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_SAIL_05",
+    "question": "Catch me up on SAIL. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_SAIL_06",
+    "question": "Has SAIL delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_SAIL_07",
+    "question": "Where do brokers now stand on SAIL?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_SAIL_08",
+    "question": "How did SAIL react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_SAIL_09",
+    "question": "Has SAIL's capacity expansion progressed since its May update?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_SAIL_10",
+    "question": "Is SAIL's forward valuation supported by its earnings outlook?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_DLF_01",
+    "question": "What was DLF's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_DLF_02",
+    "question": "Why did DLF's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_DLF_03",
+    "question": "Have mutual funds increased their ownership of DLF?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_DLF_04",
+    "question": "Does DLF pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_DLF_05",
+    "question": "Catch me up on DLF. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_DLF_06",
+    "question": "Has DLF delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_DLF_07",
+    "question": "Where do brokers now stand on DLF?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_DLF_08",
+    "question": "How did DLF react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_DLF_09",
+    "question": "Where does DLF earn its revenue?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_DLF_10",
+    "question": "How do DLF's quality and momentum compare?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_INOXWIND_01",
+    "question": "What was INOXWIND's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_INOXWIND_02",
+    "question": "Why did INOXWIND's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_INOXWIND_03",
+    "question": "Have mutual funds increased their ownership of INOXWIND?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_INOXWIND_04",
+    "question": "Does INOXWIND pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_INOXWIND_05",
+    "question": "Catch me up on INOXWIND. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_INOXWIND_06",
+    "question": "Has INOXWIND delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_INOXWIND_07",
+    "question": "Where do brokers now stand on INOXWIND?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_INOXWIND_08",
+    "question": "How did INOXWIND react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_INOXWIND_09",
+    "question": "Is the recent news on INOXWIND consistent with management's outlook?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_INOXWIND_10",
+    "question": "What should I watch in INOXWIND's next results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_CENTURYPLY_01",
+    "question": "What was CENTURYPLY's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_CENTURYPLY_02",
+    "question": "Why did CENTURYPLY's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_CENTURYPLY_03",
+    "question": "Have mutual funds increased their ownership of CENTURYPLY?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_CENTURYPLY_04",
+    "question": "Does CENTURYPLY pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_CENTURYPLY_05",
+    "question": "Catch me up on CENTURYPLY. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_CENTURYPLY_06",
+    "question": "Has CENTURYPLY delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_CENTURYPLY_07",
+    "question": "Where do brokers now stand on CENTURYPLY?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_CENTURYPLY_08",
+    "question": "How did CENTURYPLY react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_CENTURYPLY_09",
+    "question": "What did CENTURYPLY close at on 4 September 2026?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_CENTURYPLY_10",
+    "question": "Has CENTURYPLY beaten NIFTY 50 over the past three months?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_AURIONPRO_01",
+    "question": "What was AURIONPRO's consolidated revenue in Q4 FY26?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_AURIONPRO_02",
+    "question": "Why did AURIONPRO's profitability change in its latest reported quarter?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_AURIONPRO_03",
+    "question": "Have mutual funds increased their ownership of AURIONPRO?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_AURIONPRO_04",
+    "question": "Does AURIONPRO pass our institutional investability checks?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_AURIONPRO_05",
+    "question": "Catch me up on AURIONPRO. What has changed recently?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_AURIONPRO_06",
+    "question": "Has AURIONPRO delivered what management promised since March?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_AURIONPRO_07",
+    "question": "Where do brokers now stand on AURIONPRO?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_AURIONPRO_08",
+    "question": "How did AURIONPRO react to its latest results?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_AURIONPRO_09",
+    "question": "Has AURIONPRO's capacity expansion progressed since its May update?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  },
+  {
+    "id": "NEW_AURIONPRO_10",
+    "question": "Is AURIONPRO's forward valuation supported by its earnings outlook?",
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11"
+  }
+]

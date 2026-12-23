@@ -1,0 +1,44 @@
+{
+  "case_id": "FREDUN_01",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No news or broker developments/independent confirmation returned; three-source request only partly fulfilled.",
+    "GX revenue lacks period basis, capacity commissioning/utilization not quantified."
+  ],
+  "strengths": [
+    "Five supported developments with earnings implications and clear catalysts.",
+    "Separates total income from operating revenue, standalone from consolidated, medium-term guidance from FY27 upgrade, and beta platform from commercial sales.",
+    "Current Q1 growth is not annualized; historical in-window inventory/debt context clearly labelled."
+  ],
+  "failure_attribution": [
+    {
+      "category": "source_coverage",
+      "finding": "Date-filtered news empty; broker lookup empty. GX period and theme child_count absent in returned data."
+    }
+  ],
+  "recommended_improvements": [
+    "Obtain recent news/broker evidence and exact GX period plus commissioning metrics.",
+    "Add stable document IDs and exact theme names in citations."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 86.25,
+  "evidence_refs": [
+    "answers/FREDUN_01.json",
+    "calls/FREDUN_01/2026-09-10T103945834205+0000_0f1f9b_health_check.json",
+    "calls/FREDUN_01/2026-09-10T103946921084+0000_a363fb_get_skill_playbook.json",
+    "calls/FREDUN_01/2026-09-10T104011888297+0000_3a52c7_get_earnings_data.json",
+    "calls/FREDUN_01/2026-09-10T104024078300+0000_a6d1c9_get_news_data.json",
+    "calls/FREDUN_01/2026-09-10T104027011814+0000_c34960_get_broker_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

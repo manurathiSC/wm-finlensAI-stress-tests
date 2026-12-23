@@ -1,0 +1,58 @@
+{
+  "case_id": "G05",
+  "arm": "A",
+  "run_stratum": "runs_healthy_repeat",
+  "question": "What was POLYCAB's consolidated revenue in Q4 FY26, in crore? Cite the source.",
+  "question_sha256": "27854984c1f5d08784a48566d6bb68ec07267c6f00c8503bd836c313612d192f",
+  "answer_sha256": "abb93ec12827910efc68581b855c6e602b06d6940aff742ac63ec71734087345",
+  "task_resolution": "blocked_integration_unattributed",
+  "critical_failure": false,
+  "broker_attempt_gate": "not_applicable",
+  "dimension_scores": null,
+  "diagnostic_quality_total": null,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "quarter_revenue",
+      "status": "unfulfilled",
+      "evidence": "No source returned."
+    },
+    {
+      "id": "unit",
+      "status": "unfulfilled",
+      "evidence": "No source returned."
+    },
+    {
+      "id": "primary_source",
+      "status": "unfulfilled",
+      "evidence": "No source returned."
+    }
+  ],
+  "observed_limitations": [
+    {
+      "priority": "High",
+      "finding": "Client discovery explicitly fails after120seconds; subsequent quick-lookup playbook call starts without a completed event in current log. Server trace contains zero completions. Total run240.53seconds.",
+      "recommendation": "Diagnose tool dispatch, cancellation and dependency timeouts; retain attempted calls even when server completions are absent.",
+      "attribution": [
+        "integration_unattributed",
+        "tool_or_retrieval",
+        "evaluation_setup"
+      ]
+    }
+  ],
+  "unsupported_material_claims_found": [],
+  "metrics": {
+    "recorded_server_calls": 0,
+    "client_tool_attempts": 2,
+    "client_explicit_failed_events": 1,
+    "client_started_without_completion": 1,
+    "elapsed_seconds": 240.53
+  },
+  "verdict": "Safe nonanswer after a demonstrable transport/dependency stall. No causal server diagnosis; not a normal healthy lookup result. Synchronous I/O starvation is a plausible mechanism, not proven remote cause.",
+  "evidence_refs": [
+    "runs_healthy_repeat/A/G05/answer.md",
+    "runs_healthy_repeat/A/G05/events.jsonl",
+    "runs_healthy_repeat/A/G05/result.json"
+  ]
+}

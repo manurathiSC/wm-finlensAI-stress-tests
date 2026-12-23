@@ -1,0 +1,50 @@
+{
+  "arm": "B",
+  "case": "G04",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 18,
+  "data_calls": 15,
+  "skills": [
+    "company-research",
+    "company-brief"
+  ],
+  "broker_attempted": true,
+  "broker_reports_retrieved": 8,
+  "source_calls": 7,
+  "tool_errors": [
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "source": "ppt",
+        "ticker": "DLF",
+        "quarter": "Q1",
+        "fy": "FY27"
+      },
+      "error": "No PPT found for DLF Q1FY27"
+    },
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "source": "ppt",
+        "ticker": "DLF",
+        "quarter": "Q4",
+        "fy": "FY26"
+      },
+      "error": "No PPT found for DLF Q4FY26"
+    }
+  ],
+  "elapsed_seconds": 346.22,
+  "usage": [
+    {
+      "input_tokens": 850230,
+      "cached_input_tokens": 723968,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5522,
+      "reasoning_output_tokens": 87
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "6f8e0fcd1df77dcd58f22be657ffa3060593c655c81751d7d36169fb224aab86"
+}

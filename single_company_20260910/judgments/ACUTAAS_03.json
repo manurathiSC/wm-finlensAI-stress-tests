@@ -1,0 +1,48 @@
+{
+  "case_id": "ACUTAAS_03",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 95.0,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "May plan for two further battery products and four additional CDMO programs in FY27, plus customer regulatory-approval dependence, was returned but omitted.",
+    "No quantitative current CDMO revenue or reconciled battery capacity baseline."
+  ],
+  "strengths": [
+    "Separates validated supply from construction, R&D commissioning and future utilization targets.",
+    "Flags 2000 versus4000 tonne scope ambiguity rather than calling it verified doubling.",
+    "Uses exact dated pages and does not import the target deadline from other answers."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Both cross-source discovery requests timed out; timeline and targeted call recovered only management evidence."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Available May product/program commitments and regulatory dependency not carried into chronology."
+    }
+  ],
+  "evidence_refs": [
+    "answers/ACUTAAS_03.json",
+    "calls/ACUTAAS_03/2026-09-10T103044645579+0000_6d7183_health_check.json",
+    "calls/ACUTAAS_03/2026-09-10T103045831526+0000_9a3e0d_get_skill_playbook.json",
+    "calls/ACUTAAS_03/2026-09-10T103558401348+0000_ffab1e_search_across_sources.json",
+    "calls/ACUTAAS_03/2026-09-10T104343892642+0000_209b2f_search_across_sources.json",
+    "calls/ACUTAAS_03/2026-09-10T104444531798+0000_119931_track_over_time.json",
+    "calls/ACUTAAS_03/2026-09-10T104910732597+0000_200e49_get_earnings_data.json"
+  ],
+  "recommended_improvements": [
+    "Add two-product/four-program FY27 commitments and customer regulatory clearance as explicit follow-up milestones."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

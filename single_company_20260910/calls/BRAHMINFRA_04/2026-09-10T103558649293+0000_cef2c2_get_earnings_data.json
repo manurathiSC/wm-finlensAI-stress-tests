@@ -1,0 +1,18 @@
+{
+  "case_id": "BRAHMINFRA_04",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "BRAHMINFRA",
+    "since_date": "2026-03-10",
+    "query": "commitments guidance actual delivery order book mall launch receivables cash flow pledge",
+    "top_k": 20
+  },
+  "started_at": "2026-09-10T10:35:58.649293+00:00",
+  "elapsed_seconds": 60.797,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

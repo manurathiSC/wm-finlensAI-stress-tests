@@ -1,0 +1,39 @@
+{
+  "case_id": "coverage_FREDUN",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "FREDUN",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:27:21.955526+00:00",
+  "elapsed_seconds": 4.546,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"FREDUN\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.5368,\n      \"index\": \"concall-summaries\",\n      \"run_name\": \"FREDUN_Q1FY27_6a83d4178509acd766659584\",\n      \"period\": \"Q1FY27\",\n      \"doc_type\": \"overall_summary\",\n      \"ticker\": \"FREDUN\",\n      \"doc_id\": \"6a83d4178509acd766659584\",\n      \"sid\": \"FRE\",\n      \"fy\": \"FY27\",\n      \"broadcast_date\": \"2026-08-17\",\n      \"text\": \"Management opened on a clearly upbeat note, saying the quarter marked a sharp year-on-year rebound in operating performance, with total income, EBITDA and net profit all rising strongly and margins improving modestly. It framed the business around two growth engines: faster-expanding new-age brands and the more mature vintage portfolio, supported by capacity additions at its own facility, and said blended growth of roughly 30% to 35% is expected over the next three years. Management also pointed to the still-small GX business, with revenue around INR100-110 crores and presence in about 19 states, as evidence of a long domestic runway given low pharma penetration and strong repeat purchase behavior. Alongside core manufacturing, it described an expanding Wagr and pet care ecosystem, with major brands nearly fully onboarded, a beta portal in place, and service layers being built out. The call also acknowledged seasonality and some pricing-related distortions in Q1. Near term, management said growth should continue broadly at the current quarter\\u2019s pace, while capex of INR30 crore to INR40 crore is guided for FY27 as it scales capacity and upgrades facilities.\",\n      \"broadcast_date_ts\": 1786905000,\n      \"quarter\": \"Q1\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "FREDUN",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.5368,
+        "index": "concall-summaries",
+        "run_name": "FREDUN_Q1FY27_6a83d4178509acd766659584",
+        "period": "Q1FY27",
+        "doc_type": "overall_summary",
+        "ticker": "FREDUN",
+        "doc_id": "6a83d4178509acd766659584",
+        "sid": "FRE",
+        "fy": "FY27",
+        "broadcast_date": "2026-08-17",
+        "text": "Management opened on a clearly upbeat note, saying the quarter marked a sharp year-on-year rebound in operating performance, with total income, EBITDA and net profit all rising strongly and margins improving modestly. It framed the business around two growth engines: faster-expanding new-age brands and the more mature vintage portfolio, supported by capacity additions at its own facility, and said blended growth of roughly 30% to 35% is expected over the next three years. Management also pointed to the still-small GX business, with revenue around INR100-110 crores and presence in about 19 states, as evidence of a long domestic runway given low pharma penetration and strong repeat purchase behavior. Alongside core manufacturing, it described an expanding Wagr and pet care ecosystem, with major brands nearly fully onboarded, a beta portal in place, and service layers being built out. The call also acknowledged seasonality and some pricing-related distortions in Q1. Near term, management said growth should continue broadly at the current quarter’s pace, while capex of INR30 crore to INR40 crore is guided for FY27 as it scales capacity and upgrades facilities.",
+        "broadcast_date_ts": 1786905000,
+        "quarter": "Q1"
+      }
+    ]
+  }
+}

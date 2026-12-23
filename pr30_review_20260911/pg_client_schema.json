@@ -1,0 +1,9 @@
+{
+  "execution": "OK",
+  "result": {
+    "merged_historical_data_with_rics": null,
+    "index_price_data": null
+  },
+  "elapsed_seconds": 0.782,
+  "checked_at": "2026-09-11T05:07:40.035573+00:00"
+}

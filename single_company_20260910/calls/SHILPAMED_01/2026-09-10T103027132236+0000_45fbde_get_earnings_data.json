@@ -1,0 +1,155 @@
+{
+  "case_id": "SHILPAMED_01",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "since_date": "2026-03-10",
+    "content": [
+      "summary",
+      "themes_positive",
+      "themes_negative"
+    ]
+  },
+  "started_at": "2026-09-10T10:30:27.132236+00:00",
+  "elapsed_seconds": 4.032,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"SHILPAMED\",\n  \"period\": null,\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.3801,\n      \"index\": \"concall-summaries\",\n      \"quarter\": \"Q4\",\n      \"broadcast_date\": \"2026-05-26\",\n      \"fy\": \"FY26\",\n      \"sid\": \"SHME\",\n      \"doc_id\": \"6a16679d8c01eb6595e29662\",\n      \"broadcast_date_ts\": 1779733800,\n      \"period\": \"Q4FY26\",\n      \"doc_type\": \"overall_summary\",\n      \"ticker\": \"SHILPAMED\",\n      \"run_name\": \"SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662\",\n      \"text\": \"Strong results and a deliberate pivot to a multi\\u2011platform pharmaceutical model were the dominant messages, anchored by Q4 FY26 revenue of INR 439 crore (+30% YoY) and FY26 EBITDA of INR 445 crore (29% margin). Management struck a constructive, disciplined tone, describing FY26 as a foundation\\u2011building year as the company broadens from APIs into specialty formulations, biologics, ADCs and integrated CDMO services while prioritizing higher manufacturing utilization, near\\u2011to\\u2011mid\\u2011term revenue projects and conservative capital allocation. They highlighted record margins and adjusted PAT growth alongside significant capacity additions \\u2014 oncology and peptide blocks, a dedicated OLC production block and biologics/ADC manufacturing \\u2014 yet acknowledged many platforms remain early in monetization and that service/licensing income (~INR 200 crore) is lumpy. Management noted operational tensions including an increased net debt of INR 613 crore, remediated FDA observations with supply shifting for complex products, and competitive/tender risks for certain generics; they did not provide formal FY27 guidance but expect a continued healthy growth trajectory, expect FY27 capex broadly in line with FY26, and see CDMO/licensing and upcoming approvals as near\\u2011term drivers.\"\n    },\n    {\n      \"score\": 0.3445,\n      \"index\": \"concall-summaries\",\n      \"sid\": \"SHME\",\n      \"ticker\": \"SHILPAMED\",\n      \"broadcast_date_ts\": 1786300200,\n      \"run_name\": \"SHILPAMED_Q1FY27_6a7a999b4f55f139790e3a3c\",\n      \"fy\": \"FY27\",\n      \"broadcast_date\": \"2026-08-10\",\n      \"quarter\": \"Q1\",\n      \"doc_type\": \"overall_summary\",\n      \"text\": \"Management described a quarter of exceptional momentum, with record revenue and EBITDA for the fourth straight period, as revenue rose 43% year on year to INR469 crores and margins remained strong at 71% gross margin and 30% EBITDA margin. The business saw broad-based strength across APIs, formulations, biologics and CDMO, while management also emphasized that prior investments are beginning to monetize and improve operating leverage. API revenue increased 15% to INR260 crores, supported by higher utilization and specialty CDMO demand, while formulation revenue more than doubled to INR198 crores on the back of Nor-UDCA and a pipeline of commercial and near-term launches. Biologics also grew 42% to INR52 crores, and the company highlighted more than 25 NCE programs and several milestone opportunities across biosimilars, NBEs and ADCs. At the same time, management noted some margin pressure from higher raw material costs, partly offset by a richer product mix. Capex was about INR114 crores, funded mainly from internal accruals, and management said no major new spending cycle is expected for at least three years in biologics or albumin, with ROCE and the credit profile both improving.\",\n      \"period\": \"Q1FY27\",\n      \"doc_id\": \"6a7a999b4f55f139790e3a3c\"\n    }\n  ],\n  \"themes_positive\": [\n    {\n      \"score\": 0.3089,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Strong Near-Term Commercial Momentum in Formulations\",\n      \"broadcast_date_ts\": 1786300200,\n      \"broadcast_date\": \"2026-08-10\",\n      \"quarter\": \"Q1\",\n      \"ticker\": \"SHILPAMED\",\n      \"sentiment_label\": \"positive\",\n      \"fy\": \"FY27\",\n      \"doc_id\": \"6a7a999b4f55f139790e3a3c\",\n      \"text\": \"Strong Near-Term Commercial Momentum in Formulations: The formulations business is showing solid execution, led by Nor-UDCA and three commercial 505(b)(2) products that are growing quarter on quarter. Nor-UDCA has strong order visibility for FY27, positive early clinical outcomes, and is being advanced globally with Phase II studies planned for FY27, while additional launches such as Abraxane, Enzalutamide, Abiraterone, and Rotigotine create a visible pipeline for FY28 and beyond.\",\n      \"doc_type\": \"pos_theme\",\n      \"sid\": \"SHME\",\n      \"run_name\": \"SHILPAMED_Q1FY27_6a7a999b4f55f139790e3a3c\"\n    },\n    {\n      \"score\": 0.3001,\n      \"index\": \"concall-themes\",\n      \"doc_id\": \"6a16679d8c01eb6595e29662\",\n      \"broadcast_date\": \"2026-05-26\",\n      \"fy\": \"FY26\",\n      \"sentiment_label\": \"positive\",\n      \"doc_type\": \"pos_theme\",\n      \"broadcast_date_ts\": 1779733800,\n      \"sid\": \"SHME\",\n      \"theme_name\": \"Strategic transformation into a multi-technology pharmaceutical platform\",\n      \"quarter\": \"Q4\",\n      \"run_name\": \"SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662\",\n      \"ticker\": \"SHILPAMED\",\n      \"text\": \"Strategic transformation into a multi-technology pharmaceutical platform: The business has evolved from a single-vertical model into a diversified pharmaceutical platform spanning complex APIs, specialty formulations, biologics and ADCs with integrated CDMO capabilities. This breadth\\u2014covering small molecules through advanced biologics and ADCs plus CDMO services\\u2014positions the company among a small set of domestic peers with comparable capabilities and has shifted the revenue mix toward higher value-added products (roughly a 50/50 split between API and formulation/biologics), underpinning future margin and return expansion.\"\n    },\n    {\n      \"score\": 0.2808,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Associate turnaround and disciplined capital allocation\",\n      \"fy\": \"FY26\",\n      \"sentiment_label\": \"positive\",\n      \"doc_type\": \"pos_theme\",\n      \"broadcast_date_ts\": 1779733800,\n      \"doc_id\": \"6a16679d8c01eb6595e29662\",\n      \"quarter\": \"Q4\",\n      \"run_name\": \"SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662\",\n      \"ticker\": \"SHILPAMED\",\n      \"sid\": \"SHME\",\n      \"broadcast_date\": \"2026-05-26\",\n      \"text\": \"Associate turnaround and disciplined capital allocation: A previously loss-making associate has materially improved performance, prompting reinstatement of the carrying value and recognition of the company\\u2019s share of profit, which now contributes to consolidated results. At the same time, management is maintaining disciplined capital allocation\\u2014committing only to projects with near- to mid-term revenue potential, keeping FY27 capex broadly in line with FY26 and planning to fund most future capex from internal accruals\\u2014supporting balance sheet stability while continuing to invest in monetizable growth opportunities.\"\n    }\n  ],\n  \"themes_negative\": [\n    {\n      \"score\": 0.5179,\n      \"index\": \"concall-themes\",\n      \"text\": \"Regulatory and approval-pathway uncertainty: The clearest downside theme is regulatory risk, which management identified as the main factor that could interrupt the company\\u2019s growth trajectory. The concern is that unexpected regulator interpretation, compliance issues, or broader pharmaceutical approval scrutiny could delay execution and temporarily slow expansion even if the underlying business trend remains intact. This risk is also visible in the partnered Unicycive program, where the FDA has already issued a complete response letter and the partner plans to refile in the third quarter, underscoring that regulatory setbacks are not just theoretical but can already affect program timing.\",\n      \"quarter\": \"Q1\",\n      \"doc_id\": \"6a7a999b4f55f139790e3a3c\",\n      \"sid\": \"SHME\",\n      \"ticker\": \"SHILPAMED\",\n      \"sentiment_label\": \"negative\",\n      \"run_name\": \"SHILPAMED_Q1FY27_6a7a999b4f55f139790e3a3c\",\n      \"fy\": \"FY27\",\n      \"broadcast_date_ts\": 1786300200,\n      \"doc_type\": \"neg_theme\",\n      \"theme_name\": \"Regulatory and approval-pathway uncertainty\",\n      \"broadcast_date\": \"2026-08-10\"\n    },\n    {\n      \"score\": 0.4207,\n      \"index\": \"concall-themes\",\n      \"broadcast_date_ts\": 1779733800,\n      \"fy\": \"FY26\",\n      \"doc_type\": \"neg_theme\",\n      \"broadcast_date\": \"2026-05-26\",\n      \"doc_id\": \"6a16679d8c01eb6595e29662\",\n      \"run_name\": \"SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662\",\n      \"sid\": \"SHME\",\n      \"sentiment_label\": \"negative\",\n      \"theme_name\": \"Operational setbacks: regulatory holds and product discontinuation\",\n      \"text\": \"Operational setbacks: regulatory holds and product discontinuation: Commercial execution has been hampered by regulatory and market setbacks: the Tranexamic Acid spray has not been launched in India due to unresolved government regulatory requirements, and a previously launched Green Tea Film product has been discontinued. These outcomes signal executional and regulatory hurdles that have already removed expected revenue streams and could indicate broader challenges in product launches and market acceptance.\",\n      \"quarter\": \"Q4\",\n      \"ticker\": \"SHILPAMED\"\n    },\n    {\n      \"score\": 0.389,\n      \"index\": \"concall-themes\",\n      \"broadcast_date\": \"2026-05-26\",\n      \"text\": \"Lack of disclosure on quantum of strategic investments: The company reported adjusted ROCE excluding investments in high\\u2011growth biologics and NBE but declined to disclose the quantum of those excluded investments when queried (investor suggested ~INR700\\u2013800 crore), referring the question for follow\\u2011up. This absence of clear disclosure on the scale of strategic investments reduces investor visibility into capital allocation, potential dilution of reported returns and the true funding needs and timing for high\\u2011growth programs, posing governance and forecasting risks.\",\n      \"fy\": \"FY26\",\n      \"broadcast_date_ts\": 1779733800,\n      \"doc_type\": \"neg_theme\",\n      \"run_name\": \"SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662\",\n      \"sentiment_label\": \"negative\",\n      \"theme_name\": \"Lack of disclosure on quantum of strategic investments\",\n      \"sid\": \"SHME\",\n      \"quarter\": \"Q4\",\n      \"doc_id\": \"6a16679d8c01eb6595e29662\",\n      \"ticker\": \"SHILPAMED\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "SHILPAMED",
+    "period": null,
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.3801,
+        "index": "concall-summaries",
+        "quarter": "Q4",
+        "broadcast_date": "2026-05-26",
+        "fy": "FY26",
+        "sid": "SHME",
+        "doc_id": "6a16679d8c01eb6595e29662",
+        "broadcast_date_ts": 1779733800,
+        "period": "Q4FY26",
+        "doc_type": "overall_summary",
+        "ticker": "SHILPAMED",
+        "run_name": "SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662",
+        "text": "Strong results and a deliberate pivot to a multi‑platform pharmaceutical model were the dominant messages, anchored by Q4 FY26 revenue of INR 439 crore (+30% YoY) and FY26 EBITDA of INR 445 crore (29% margin). Management struck a constructive, disciplined tone, describing FY26 as a foundation‑building year as the company broadens from APIs into specialty formulations, biologics, ADCs and integrated CDMO services while prioritizing higher manufacturing utilization, near‑to‑mid‑term revenue projects and conservative capital allocation. They highlighted record margins and adjusted PAT growth alongside significant capacity additions — oncology and peptide blocks, a dedicated OLC production block and biologics/ADC manufacturing — yet acknowledged many platforms remain early in monetization and that service/licensing income (~INR 200 crore) is lumpy. Management noted operational tensions including an increased net debt of INR 613 crore, remediated FDA observations with supply shifting for complex products, and competitive/tender risks for certain generics; they did not provide formal FY27 guidance but expect a continued healthy growth trajectory, expect FY27 capex broadly in line with FY26, and see CDMO/licensing and upcoming approvals as near‑term drivers."
+      },
+      {
+        "score": 0.3445,
+        "index": "concall-summaries",
+        "sid": "SHME",
+        "ticker": "SHILPAMED",
+        "broadcast_date_ts": 1786300200,
+        "run_name": "SHILPAMED_Q1FY27_6a7a999b4f55f139790e3a3c",
+        "fy": "FY27",
+        "broadcast_date": "2026-08-10",
+        "quarter": "Q1",
+        "doc_type": "overall_summary",
+        "text": "Management described a quarter of exceptional momentum, with record revenue and EBITDA for the fourth straight period, as revenue rose 43% year on year to INR469 crores and margins remained strong at 71% gross margin and 30% EBITDA margin. The business saw broad-based strength across APIs, formulations, biologics and CDMO, while management also emphasized that prior investments are beginning to monetize and improve operating leverage. API revenue increased 15% to INR260 crores, supported by higher utilization and specialty CDMO demand, while formulation revenue more than doubled to INR198 crores on the back of Nor-UDCA and a pipeline of commercial and near-term launches. Biologics also grew 42% to INR52 crores, and the company highlighted more than 25 NCE programs and several milestone opportunities across biosimilars, NBEs and ADCs. At the same time, management noted some margin pressure from higher raw material costs, partly offset by a richer product mix. Capex was about INR114 crores, funded mainly from internal accruals, and management said no major new spending cycle is expected for at least three years in biologics or albumin, with ROCE and the credit profile both improving.",
+        "period": "Q1FY27",
+        "doc_id": "6a7a999b4f55f139790e3a3c"
+      }
+    ],
+    "themes_positive": [
+      {
+        "score": 0.3089,
+        "index": "concall-themes",
+        "theme_name": "Strong Near-Term Commercial Momentum in Formulations",
+        "broadcast_date_ts": 1786300200,
+        "broadcast_date": "2026-08-10",
+        "quarter": "Q1",
+        "ticker": "SHILPAMED",
+        "sentiment_label": "positive",
+        "fy": "FY27",
+        "doc_id": "6a7a999b4f55f139790e3a3c",
+        "text": "Strong Near-Term Commercial Momentum in Formulations: The formulations business is showing solid execution, led by Nor-UDCA and three commercial 505(b)(2) products that are growing quarter on quarter. Nor-UDCA has strong order visibility for FY27, positive early clinical outcomes, and is being advanced globally with Phase II studies planned for FY27, while additional launches such as Abraxane, Enzalutamide, Abiraterone, and Rotigotine create a visible pipeline for FY28 and beyond.",
+        "doc_type": "pos_theme",
+        "sid": "SHME",
+        "run_name": "SHILPAMED_Q1FY27_6a7a999b4f55f139790e3a3c"
+      },
+      {
+        "score": 0.3001,
+        "index": "concall-themes",
+        "doc_id": "6a16679d8c01eb6595e29662",
+        "broadcast_date": "2026-05-26",
+        "fy": "FY26",
+        "sentiment_label": "positive",
+        "doc_type": "pos_theme",
+        "broadcast_date_ts": 1779733800,
+        "sid": "SHME",
+        "theme_name": "Strategic transformation into a multi-technology pharmaceutical platform",
+        "quarter": "Q4",
+        "run_name": "SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662",
+        "ticker": "SHILPAMED",
+        "text": "Strategic transformation into a multi-technology pharmaceutical platform: The business has evolved from a single-vertical model into a diversified pharmaceutical platform spanning complex APIs, specialty formulations, biologics and ADCs with integrated CDMO capabilities. This breadth—covering small molecules through advanced biologics and ADCs plus CDMO services—positions the company among a small set of domestic peers with comparable capabilities and has shifted the revenue mix toward higher value-added products (roughly a 50/50 split between API and formulation/biologics), underpinning future margin and return expansion."
+      },
+      {
+        "score": 0.2808,
+        "index": "concall-themes",
+        "theme_name": "Associate turnaround and disciplined capital allocation",
+        "fy": "FY26",
+        "sentiment_label": "positive",
+        "doc_type": "pos_theme",
+        "broadcast_date_ts": 1779733800,
+        "doc_id": "6a16679d8c01eb6595e29662",
+        "quarter": "Q4",
+        "run_name": "SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662",
+        "ticker": "SHILPAMED",
+        "sid": "SHME",
+        "broadcast_date": "2026-05-26",
+        "text": "Associate turnaround and disciplined capital allocation: A previously loss-making associate has materially improved performance, prompting reinstatement of the carrying value and recognition of the company’s share of profit, which now contributes to consolidated results. At the same time, management is maintaining disciplined capital allocation—committing only to projects with near- to mid-term revenue potential, keeping FY27 capex broadly in line with FY26 and planning to fund most future capex from internal accruals—supporting balance sheet stability while continuing to invest in monetizable growth opportunities."
+      }
+    ],
+    "themes_negative": [
+      {
+        "score": 0.5179,
+        "index": "concall-themes",
+        "text": "Regulatory and approval-pathway uncertainty: The clearest downside theme is regulatory risk, which management identified as the main factor that could interrupt the company’s growth trajectory. The concern is that unexpected regulator interpretation, compliance issues, or broader pharmaceutical approval scrutiny could delay execution and temporarily slow expansion even if the underlying business trend remains intact. This risk is also visible in the partnered Unicycive program, where the FDA has already issued a complete response letter and the partner plans to refile in the third quarter, underscoring that regulatory setbacks are not just theoretical but can already affect program timing.",
+        "quarter": "Q1",
+        "doc_id": "6a7a999b4f55f139790e3a3c",
+        "sid": "SHME",
+        "ticker": "SHILPAMED",
+        "sentiment_label": "negative",
+        "run_name": "SHILPAMED_Q1FY27_6a7a999b4f55f139790e3a3c",
+        "fy": "FY27",
+        "broadcast_date_ts": 1786300200,
+        "doc_type": "neg_theme",
+        "theme_name": "Regulatory and approval-pathway uncertainty",
+        "broadcast_date": "2026-08-10"
+      },
+      {
+        "score": 0.4207,
+        "index": "concall-themes",
+        "broadcast_date_ts": 1779733800,
+        "fy": "FY26",
+        "doc_type": "neg_theme",
+        "broadcast_date": "2026-05-26",
+        "doc_id": "6a16679d8c01eb6595e29662",
+        "run_name": "SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662",
+        "sid": "SHME",
+        "sentiment_label": "negative",
+        "theme_name": "Operational setbacks: regulatory holds and product discontinuation",
+        "text": "Operational setbacks: regulatory holds and product discontinuation: Commercial execution has been hampered by regulatory and market setbacks: the Tranexamic Acid spray has not been launched in India due to unresolved government regulatory requirements, and a previously launched Green Tea Film product has been discontinued. These outcomes signal executional and regulatory hurdles that have already removed expected revenue streams and could indicate broader challenges in product launches and market acceptance.",
+        "quarter": "Q4",
+        "ticker": "SHILPAMED"
+      },
+      {
+        "score": 0.389,
+        "index": "concall-themes",
+        "broadcast_date": "2026-05-26",
+        "text": "Lack of disclosure on quantum of strategic investments: The company reported adjusted ROCE excluding investments in high‑growth biologics and NBE but declined to disclose the quantum of those excluded investments when queried (investor suggested ~INR700–800 crore), referring the question for follow‑up. This absence of clear disclosure on the scale of strategic investments reduces investor visibility into capital allocation, potential dilution of reported returns and the true funding needs and timing for high‑growth programs, posing governance and forecasting risks.",
+        "fy": "FY26",
+        "broadcast_date_ts": 1779733800,
+        "doc_type": "neg_theme",
+        "run_name": "SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662",
+        "sentiment_label": "negative",
+        "theme_name": "Lack of disclosure on quantum of strategic investments",
+        "sid": "SHME",
+        "quarter": "Q4",
+        "doc_id": "6a16679d8c01eb6595e29662",
+        "ticker": "SHILPAMED"
+      }
+    ]
+  }
+}

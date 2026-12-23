@@ -1,0 +1,51 @@
+{
+  "case_id": "STYL_05",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 3,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 83.75,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No two valid holdings snapshots, stock quantities or company-level ownership denominator; accumulation unresolved.",
+    "Active classification provisional and holders ranked by portfolio weight rather than ownership shares."
+  ],
+  "strengths": [
+    "Correctly identifies plan duplication, six zero-weight rows and meaningless cross-fund sum as ownership percentage.",
+    "Distinguishes NAV/AUM effects from purchases and rejects false long-horizon returns computed from ten rows.",
+    "Reports current holder exposure with precise weights and explicit data-date versus publication-date limits."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Shareholding missing table; fund-universe timeout; NAV return horizons all0.39 despite short series."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Earlier exact-date holdings empty, units/quantities/publication dates absent."
+    }
+  ],
+  "evidence_refs": [
+    "answers/STYL_05.json",
+    "calls/STYL_05/2026-09-10T105743389164+0000_4b30be_health_check.json",
+    "calls/STYL_05/2026-09-10T105744276022+0000_9c7480_get_skill_playbook.json",
+    "calls/STYL_05/2026-09-10T105744873861+0000_d5c40a_discover_data.json",
+    "calls/STYL_05/2026-09-10T105753814591+0000_7b18b8_get_shareholding_data.json",
+    "calls/STYL_05/2026-09-10T105754709234+0000_dafae6_get_mf_holdings.json",
+    "calls/STYL_05/2026-09-10T105838561579+0000_f7080c_get_mf_holdings.json",
+    "calls/STYL_05/2026-09-10T105850351427+0000_a5dbbf_get_mf_universe.json",
+    "calls/STYL_05/2026-09-10T110000387524+0000_3105ea_get_mf_holdings.json",
+    "calls/STYL_05/2026-09-10T110011754287+0000_242da5_get_mf_nav.json"
+  ],
+  "recommended_improvements": [
+    "Provide available snapshot calendar, unique scheme IDs, stock quantities/market value and active/passive classification; compute returns only with valid horizon coverage."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

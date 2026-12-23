@@ -1,0 +1,39 @@
+{
+  "case_id": "coverage_WELCORP",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "WELCORP",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:27:31.577125+00:00",
+  "elapsed_seconds": 1.5,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"WELCORP\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.4705,\n      \"index\": \"concall-summaries\",\n      \"broadcast_date\": \"2026-07-30\",\n      \"fy\": \"FY27\",\n      \"period\": \"Q1FY27\",\n      \"text\": \"Management described the quarter as the company\\u2019s strongest ever, led by record EBITDA of INR756 crores, up 35% year on year, alongside annualized ROCE above 20%. The order book also reached a historic high of about INR25,750 crores, giving visibility well into future years and reinforcing the company\\u2019s confidence in multi-year growth, particularly in the U.S., which management called the key driver and a source of visibility through FY28 with some clarity into FY29. At the same time, they acknowledged a clear split between external markets: U.S. conditions were described as exceptionally favorable, while domestic India demand remained muted with no meaningful pickup visible, prompting a shift toward exports and higher-return opportunities such as pig iron and reduced exposure in ductile iron. Saudi Arabia remained on track, with capacity additions expected to come onstream by Q3 and contribute fully in FY2028. Management also emphasized disciplined capital allocation, said major capex is 60%\\u201365% complete, and reiterated that no incremental projects are planned beyond those already announced, while maintaining ROCE above 20%, debt-to-EBITDA below 1, and a strong net cash position.\",\n      \"run_name\": \"WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a\",\n      \"sid\": \"WGSR\",\n      \"quarter\": \"Q1\",\n      \"doc_type\": \"overall_summary\",\n      \"broadcast_date_ts\": 1785349800,\n      \"ticker\": \"WELCORP\",\n      \"doc_id\": \"6a6c191d01da9335ffb6d70a\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "WELCORP",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.4705,
+        "index": "concall-summaries",
+        "broadcast_date": "2026-07-30",
+        "fy": "FY27",
+        "period": "Q1FY27",
+        "text": "Management described the quarter as the company’s strongest ever, led by record EBITDA of INR756 crores, up 35% year on year, alongside annualized ROCE above 20%. The order book also reached a historic high of about INR25,750 crores, giving visibility well into future years and reinforcing the company’s confidence in multi-year growth, particularly in the U.S., which management called the key driver and a source of visibility through FY28 with some clarity into FY29. At the same time, they acknowledged a clear split between external markets: U.S. conditions were described as exceptionally favorable, while domestic India demand remained muted with no meaningful pickup visible, prompting a shift toward exports and higher-return opportunities such as pig iron and reduced exposure in ductile iron. Saudi Arabia remained on track, with capacity additions expected to come onstream by Q3 and contribute fully in FY2028. Management also emphasized disciplined capital allocation, said major capex is 60%–65% complete, and reiterated that no incremental projects are planned beyond those already announced, while maintaining ROCE above 20%, debt-to-EBITDA below 1, and a strong net cash position.",
+        "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a",
+        "sid": "WGSR",
+        "quarter": "Q1",
+        "doc_type": "overall_summary",
+        "broadcast_date_ts": 1785349800,
+        "ticker": "WELCORP",
+        "doc_id": "6a6c191d01da9335ffb6d70a"
+      }
+    ]
+  }
+}

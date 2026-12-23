@@ -1,0 +1,45 @@
+{
+  "case_id": "ACUTAAS_04",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 4,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 98.75,
+  "task_resolution": "resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Only one broker report was returned; competing views and estimate revisions cannot be established."
+  ],
+  "strengths": [
+    "Correct single-house rather than broad-consensus interpretation, dated historical upside and forward CDMO target.",
+    "May broker view is clearly separated from July management update."
+  ],
+  "failure_attribution": [
+    {
+      "category": "source_coverage",
+      "finding": "One IDBI recommendation and no risk-factor entries; no later competing report in returned evidence."
+    },
+    {
+      "category": "retrieval_or_tool",
+      "finding": "First earnings request timed out; retry returned July summary."
+    }
+  ],
+  "evidence_refs": [
+    "answers/ACUTAAS_04.json",
+    "calls/ACUTAAS_04/2026-09-10T103046526110+0000_e946f1_health_check.json",
+    "calls/ACUTAAS_04/2026-09-10T103047510320+0000_af3d12_get_skill_playbook.json",
+    "calls/ACUTAAS_04/2026-09-10T103608200210+0000_cd533a_get_broker_data.json",
+    "calls/ACUTAAS_04/2026-09-10T103643667760+0000_5e191d_get_earnings_data.json",
+    "calls/ACUTAAS_04/2026-09-10T104609979606+0000_de17a2_get_earnings_data.json"
+  ],
+  "recommended_improvements": [
+    "State the degenerate target range explicitly as INR3001-3001 and discover broker coverage to corroborate completeness."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

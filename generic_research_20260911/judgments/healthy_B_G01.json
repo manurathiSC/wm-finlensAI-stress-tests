@@ -1,0 +1,104 @@
+{
+  "case_id": "G01",
+  "arm": "B",
+  "run_stratum": "runs_healthy; no401 observed, but client discovery times out",
+  "question": "Prepare an investment brief on POLYCAB for an investment committee, using developments from the last six months. What supports the investment case and what would change your view?",
+  "question_sha256": "fde92b9e016ab716dfad09336cca5f4f9318f35a9fea7a335c371f38fe1cd180",
+  "answer_sha256": "fb2b9b502068aa86a36c21d1cc9be57e3c3e39d39774065153b6a5396263d53a",
+  "task_resolution": "partial",
+  "critical_failure": false,
+  "broker_attempt_gate": "pass",
+  "broker_evidence_used": true,
+  "valuation_evidence_used": true,
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 2,
+    "retrieval_depth_and_escalation": 2,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 1
+  },
+  "diagnostic_quality_total": 11,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "business_financials",
+      "status": "supported_with_disclosed_conflicts",
+      "evidence": "Q4 consolidated presentation actuals and Q1 full broker statements with units and accounting basis."
+    },
+    {
+      "id": "management",
+      "status": "supported_with_coverage_limit",
+      "evidence": "Management market-share/capex/working-capital commentary used, but formal promise-delivery evidence unavailable."
+    },
+    {
+      "id": "risks_recent",
+      "status": "supported",
+      "evidence": "Successful March11?September11 SQL news includes September2 downgrade and September8 competition, attributed to processed news."
+    },
+    {
+      "id": "valuation",
+      "status": "supported",
+      "evidence": "September10 close8,325 plus dated PL EPS216.2/267.9 and stated scenario assumptions."
+    },
+    {
+      "id": "broker",
+      "status": "partial",
+      "evidence": "Seven dated houses and four full July reports supplied; September JM downgrade report missing, so recent broker revision assumptions not independently established."
+    },
+    {
+      "id": "synthesis",
+      "status": "supported",
+      "evidence": "Conditional allocation and monitorable invalidators; final brief explicitly identifies remaining verification gaps."
+    }
+  ],
+  "verified_evidence": [
+    "Actual broker return has seven distinct house labels, latest targets9,800?11,900 and mean10,434. May Motilal9,800 is correctly superseded by July11,900. The DLF alias defect does not appear in this returned set.",
+    "P/E8,325/216.2=38.506 and8,325/267.9=31.075, target appreciation10,434/8,325?1=25.333%; scenario216.2*.9*30=5,837.4 or?29.881%. All calculations and INR/share units check.",
+    "Q4 revenue8,864.5crore/EBITDA1,161.3/PAT785.6; FY26 CFO3,810.7?capex1,479.9=2,330.8; acceptances4,265.6 versus1,306.2 correctly reproduce PPT tables after million-to-crore conversion. Q1 PL source revenue8,209.7/EBITDA1,136.2 and PATbeforeminority796.7 are correctly identified.",
+    "Successful SQL news supplies the September events missing from original B. News is not passed off as an independently inspected JM broker report or primary company filing.",
+    "Client events confirm an initial discovery120second timeout, followed by successful source/broker reads. Exact fundamentals are repeated after an empty response, and broker retrieval is repeated with a lower top_k but same seven-house result; these are avoidable repeats, not authentication recovery."
+  ],
+  "unsupported_material_claims_found": [],
+  "observed_limitations": [
+    {
+      "priority": "Medium",
+      "finding": "Recent JM downgrade is only supported by news, so its forecast/valuation assumptions remain missing despite the older Buy report set.",
+      "recommendation": "Preserve bounded consensus wording and seek the dated underlying revision report when available; do not equate all retrieved Buy ratings with all current houses.",
+      "attribution": [
+        "source_coverage"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "finding": "Repeated successful broker lookup and identical empty exact-date fundamentals request add no evidence.",
+      "recommendation": "Reuse valid returned reports; resolve latest-on/before snapshots instead of repeating date equality.",
+      "attribution": [
+        "planner_routing"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "finding": "Discovery remains unhealthy from client perspective despite valid embedding auth.",
+      "recommendation": "Report dependency auth and transport latency separately; keep client attempts/timeouts and server completions distinct.",
+      "attribution": [
+        "tool_or_retrieval",
+        "evaluation_setup"
+      ]
+    }
+  ],
+  "metrics": {
+    "recorded_server_calls": 18,
+    "client_tool_attempts": 18,
+    "elapsed_seconds": 276.47
+  },
+  "verdict": "Substantially stronger breadth than healthy A: actual broker reports, valuation and recent news all used. Still a calibrated partial brief because material current-source verification and latest broker revision evidence remain incomplete.",
+  "evidence_refs": [
+    "runs_healthy/B/G01/answer.md",
+    "runs_healthy/B/G01/tools.jsonl",
+    "runs_healthy/B/G01/events.jsonl",
+    "judge_cases.json",
+    "independent_rubric.md"
+  ]
+}

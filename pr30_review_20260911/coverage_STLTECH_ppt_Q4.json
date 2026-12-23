@@ -1,0 +1,2853 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "STLTECH",
+    "period": "Q4FY26",
+    "source": "ppt",
+    "presentation": {
+      "pdf_name": "STLTECH_May_2026.pdf",
+      "ticker": "STLTECH",
+      "period": "Q4FY26",
+      "total_pages": 34,
+      "page 1": {
+        "slide_type": "cover_admin",
+        "slide_summary": "STL earnings presentation cover slide for the Earnings Call Q4FY26 dated 29th April 2026."
+      },
+      "page 2": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Sterlite Technologies Limited Safe Harbour disclaimer stating that the presentation contains forward-looking statements subject to risks, uncertainties and assumptions, is not independently verified, should not be relied upon as a guarantee of future performance, and may be changed or restricted without notice."
+      },
+      "page 3": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Ankit Agarwal",
+            "level": "h1"
+          },
+          {
+            "text": "Managing Director",
+            "level": "h2"
+          }
+        ],
+        "slide_summary": "Ankit Agarwal, Managing Director at STL, is presented as a purpose-led executive driving STL's growth and sustainability agenda. He is leading the company's Net\u2011Zero by 2030 target and emphasises digital inclusion, health, education and environmental initiatives, signalling that STL is prioritising sustainable, impact-driven growth alongside commercial expansion. His recognition as a \"40 under 40\" leader and focus on mentoring, fitness and long-distance running suggest he promotes a high-performance, talent-development culture within the organisation."
+      },
+      "page 4": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Sterlite Technologies Limited slide titled \"Strategic Priorities for FY27\" serving as a section header with navigation items for four sections (Strategic Priorities for FY27; Industry Tailwinds & Market Opportunity; Business Performance Update; Financial Performance Update) and company branding."
+      },
+      "page 5": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "STL is a leading player in global digital connectivity infrastructure",
+            "level": "h1"
+          },
+          {
+            "text": "Customer Segments",
+            "level": "h2"
+          },
+          {
+            "text": "Offerings",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Key metrics (right panel)",
+            "headers": [
+              "Value",
+              "Description"
+            ],
+            "rows": [
+              [
+                "#1",
+                "End-to-end optical manufacturer in India"
+              ],
+              [
+                "8%",
+                "Global Market Share in OFC (Ex-China)"
+              ],
+              [
+                "30+",
+                "Years of industry leadership"
+              ],
+              [
+                "780+",
+                "Global Patent Filed and granted"
+              ],
+              [
+                "10+",
+                "Advanced manufacturing facilities with ZERO waste to landfill & Liquid Discharge"
+              ]
+            ]
+          },
+          {
+            "title": "Customer Segments",
+            "headers": [
+              "Segment"
+            ],
+            "rows": [
+              [
+                "Telcos"
+              ],
+              [
+                "DC and Cloud"
+              ],
+              [
+                "Citizen Networks"
+              ],
+              [
+                "Large Enterprises"
+              ]
+            ]
+          },
+          {
+            "title": "Offerings",
+            "headers": [
+              "Product / Offering"
+            ],
+            "rows": [
+              [
+                "Optical Fibre"
+              ],
+              [
+                "Optical Fibre Cables"
+              ],
+              [
+                "Specialty Cables"
+              ],
+              [
+                "Optical Connectivity"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "5"
+        ],
+        "slide_summary": "Sterlite Technologies Limited (STL) presents itself as a market-leading, full-stack provider in digital connectivity with diversified end-markets across telecom operators, data centre/cloud providers, citizen networks and large enterprises. The company combines a broad product portfolio spanning optical fibre, fibre cables, specialty cables and connectivity components with a significant manufacturing footprint and an intellectual property base, underpinning a durable competitive position. This positioning implies scale and vertical integration that support market share leadership outside China, sustained industry tenure and a defensible technology moat through numerous patents and advanced, low-waste manufacturing capabilities."
+      },
+      "page 6": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Glass to Gigabit Connectivity \u2013 Presence Across Value Chain",
+            "level": "h1"
+          },
+          {
+            "text": "Breakthrough Innovations Redefining Optical Infrastructure",
+            "level": "h2"
+          },
+          {
+            "text": "Stellar\u2122 Bend-Insensitive Fiber",
+            "level": "h3"
+          },
+          {
+            "text": "Celesta Ribbon Cables",
+            "level": "h3"
+          },
+          {
+            "text": "Multiverse Multicore Fiber",
+            "level": "h3"
+          },
+          {
+            "text": "OptoBlaze Plug\u2018n\u2019Play Solution",
+            "level": "h3"
+          }
+        ],
+        "trees": [
+          {
+            "title": "Presence Across Value Chain",
+            "nodes": [
+              {
+                "label": "Glass to Gigabit Connectivity \u2013 Presence Across Value Chain",
+                "parent": null
+              },
+              {
+                "label": "01 Purest Grade Silicon",
+                "parent": "Glass to Gigabit Connectivity \u2013 Presence Across Value Chain"
+              },
+              {
+                "label": "02 SiCl4 Formation",
+                "parent": "Glass to Gigabit Connectivity \u2013 Presence Across Value Chain"
+              },
+              {
+                "label": "03 Chemical vapour Deposition",
+                "parent": "Glass to Gigabit Connectivity \u2013 Presence Across Value Chain"
+              },
+              {
+                "label": "04 High Precision Sintering",
+                "parent": "Glass to Gigabit Connectivity \u2013 Presence Across Value Chain"
+              },
+              {
+                "label": "05 Ultra Pure Glass Preform",
+                "parent": "Glass to Gigabit Connectivity \u2013 Presence Across Value Chain"
+              },
+              {
+                "label": "06 Highest Grade Fibre",
+                "parent": "Glass to Gigabit Connectivity \u2013 Presence Across Value Chain"
+              },
+              {
+                "label": "07 High Density Fibre Cable",
+                "parent": "Glass to Gigabit Connectivity \u2013 Presence Across Value Chain"
+              },
+              {
+                "label": "08 Reliable Connectivity Products",
+                "parent": "Glass to Gigabit Connectivity \u2013 Presence Across Value Chain"
+              },
+              {
+                "label": "09 Data Centre & Telcos",
+                "parent": "Glass to Gigabit Connectivity \u2013 Presence Across Value Chain"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "6"
+        ],
+        "slide_summary": "Sterlite Technologies (STL) presents an integrated, end-to-end optical connectivity value chain demonstrating vertical integration from raw silicon through fiber and cable to datacenter and telco customers. The slide highlights a product-led strategy with emphasis on high-density, high-capacity and deployment-friendly offerings \u2014 including bend-insensitive fiber, high-density ribbon cables, multicore fiber for capacity increase, and plug-and-play connectivity solutions \u2014 implying the company is positioned to serve dense datacenter and hyperscale deployments and to accelerate telco rollouts. The visual flow from material (silicon/SiCl4) to finished products and end-markets signals control across manufacturing stages, which supports claims of innovation, improved performance, and faster, more reliable field deployments."
+      },
+      "page 7": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Strategic priorities for FY27",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Strategic priorities",
+            "headers": [
+              "Priority"
+            ],
+            "rows": [
+              [
+                "Grow OFC market share and optical connectivity attach rate"
+              ],
+              [
+                "Scale \u2018Enterprise & DC\u2019 segment\u2019s revenue contribution"
+              ],
+              [
+                "Technology leadership in next-gen optical platforms"
+              ],
+              [
+                "Relentless focus on cost"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "7"
+        ],
+        "slide_summary": "Sterlite Technologies Limited is prioritizing expansion of its core fiber business and deeper optical connectivity penetration, indicating a push to increase market share and per-customer connectivity metrics. The company is simultaneously aiming to grow the Enterprise and Data Center revenue contribution, signaling a strategic diversification toward higher-value B2B segments. Emphasis on technology leadership in next-generation optical platforms shows a focus on product and R&D differentiation to capture advanced network upgrades, while a relentless focus on cost highlights management intent to protect or improve margins as the business scales."
+      },
+      "page 8": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Industry Tailwinds & Market Opportunity",
+            "level": "h1"
+          },
+          {
+            "text": "Strategic Priorities for FY27",
+            "level": "h2"
+          },
+          {
+            "text": "Industry Tailwinds & Market Opportunity",
+            "level": "h2"
+          },
+          {
+            "text": "Business Performance Update",
+            "level": "h2"
+          },
+          {
+            "text": "Financial Performance Update",
+            "level": "h2"
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "8"
+        ],
+        "slide_summary": "Sterlite Technologies Limited: this slide opens the 'Industry Tailwinds & Market Opportunity' section, signalling management's intent to highlight favourable external market dynamics and the opportunity set that underpins the company's strategic priorities. Placed as section 2 in the deck (after Strategic Priorities for FY27 and before Business and Financial Performance updates), it implies the company will use market context to justify and frame its FY27 strategic initiatives and subsequent performance expectations. The emphasis on branding and section placement indicates a narrative flow from strategy to market opportunity to performance rather than presenting near-term financial metrics on this slide."
+      },
+      "page 9": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Three investments cycles coinciding",
+            "level": "h1"
+          },
+          {
+            "text": "FTTx",
+            "level": "h2"
+          },
+          {
+            "text": "Data Centres",
+            "level": "h2"
+          },
+          {
+            "text": "5G",
+            "level": "h2"
+          },
+          {
+            "text": "Global",
+            "level": "h3"
+          },
+          {
+            "text": "North America",
+            "level": "h3"
+          },
+          {
+            "text": "India",
+            "level": "h3"
+          },
+          {
+            "text": "Supported by:",
+            "level": "h2"
+          },
+          {
+            "text": "Government programs",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Global FTTx deployments \u2013 OFC mfkm",
+            "type": "bar",
+            "x_axis": [
+              "2025",
+              "2030P"
+            ],
+            "y_axis": "OFC mfkm",
+            "values": [
+              {
+                "label": "2025",
+                "value": "151"
+              },
+              {
+                "label": "2030P",
+                "value": "170"
+              }
+            ]
+          },
+          {
+            "title": "FTTx in NA in M fkm",
+            "type": "bar",
+            "x_axis": [
+              "2025",
+              "2026",
+              "2027",
+              "2028",
+              "2029",
+              "2030"
+            ],
+            "y_axis": "M fkm",
+            "values": [
+              {
+                "label": "2025",
+                "value": "41"
+              },
+              {
+                "label": "2026",
+                "value": "45"
+              },
+              {
+                "label": "2027",
+                "value": "50"
+              },
+              {
+                "label": "2028",
+                "value": "53"
+              },
+              {
+                "label": "2029",
+                "value": "61"
+              },
+              {
+                "label": "2030",
+                "value": "67"
+              }
+            ]
+          },
+          {
+            "title": "Indian Telcos Capex Spend ($ Mn)",
+            "type": "bar",
+            "x_axis": [
+              "FY24",
+              "FY25"
+            ],
+            "y_axis": "$ Mn",
+            "values": [
+              {
+                "label": "FY24",
+                "value": "19,723"
+              },
+              {
+                "label": "FY25",
+                "value": "22,120"
+              }
+            ]
+          },
+          {
+            "title": "Installed Data Centre Capacity (Thousand MW)",
+            "type": "bar",
+            "x_axis": [
+              "2025",
+              "2030P"
+            ],
+            "y_axis": "Thousand MW",
+            "values": [
+              {
+                "label": "2025",
+                "value": "60.3"
+              },
+              {
+                "label": "2030P",
+                "value": "114.4"
+              }
+            ]
+          },
+          {
+            "title": "Installed Data Centre Capacity (MW) - India",
+            "type": "bar",
+            "x_axis": [
+              "2025",
+              "2030"
+            ],
+            "y_axis": "MW",
+            "values": [
+              {
+                "label": "2025",
+                "value": "1,668"
+              },
+              {
+                "label": "2030",
+                "value": "8,120"
+              }
+            ]
+          },
+          {
+            "title": "Rise in no of Global 5G Operators",
+            "type": "bar",
+            "x_axis": [
+              "Q2 24",
+              "Q3 24",
+              "Q4 24",
+              "Q1 25",
+              "Q2 25",
+              "Q3 25",
+              "Q4 25",
+              "Q1 26",
+              "Q2 26",
+              "Q3 26",
+              "Q4 26P"
+            ],
+            "y_axis": "Number of Global 5G Operators",
+            "values": [
+              {
+                "label": "Q2 24",
+                "value": "617"
+              },
+              {
+                "label": "Q3 24",
+                "value": "619"
+              },
+              {
+                "label": "Q4 24",
+                "value": "623"
+              },
+              {
+                "label": "Q1 25",
+                "value": "633"
+              },
+              {
+                "label": "Q2 25",
+                "value": "638"
+              },
+              {
+                "label": "Q3 25",
+                "value": "643"
+              },
+              {
+                "label": "Q4 25",
+                "value": "647"
+              },
+              {
+                "label": "Q1 26",
+                "value": "652"
+              },
+              {
+                "label": "Q2 26",
+                "value": "658"
+              },
+              {
+                "label": "Q3 26",
+                "value": "668"
+              },
+              {
+                "label": "Q4 26P",
+                "value": "675"
+              }
+            ]
+          },
+          {
+            "title": "Blended average fiberized Mobile Sites of total mobile sites",
+            "type": "bar",
+            "x_axis": [
+              "2025",
+              "2029P"
+            ],
+            "y_axis": "Share (%)",
+            "values": [
+              {
+                "label": "2025",
+                "value": "46%"
+              },
+              {
+                "label": "2029P",
+                "value": "80%"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "CRU projects global optical cable demand growth from data centres at +39.6% y/y in 2026.",
+          ">100 Mn US homes await FTTH",
+          "10%* (annotated CAGR on NA FTTx chart)",
+          "13.6% CAGR (annotated on Data Centre Capacity chart)",
+          "Data Centre Market at ~US$250+ bn by 2030 (2025: ~US$154 bn; 10.5 % CAGR)  Mordor",
+          "40% (large typographic callout associated with Data Centres)",
+          "6.4 Bn: Global 5G subscriptions by 2030, making up 67% of total mobile subscriptions",
+          "80%: Share of total mobile data traffic expected to be carried by 5G by 2030",
+          "4.1 Bn: Projected 5G Standalone (SA) subscriptions globally by 2031",
+          "Big Tech\u2019s Data Centre capex is expected to increase to ~$762 bn in CY2026 as per Morgan Stanley report",
+          "DCs giving rise to long haul fibre deployments for inter DC connectivity.",
+          ">INR 30 Bn investments till 2030 (Jefferies) (associated with India Data Centre capacity)",
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "Years are Calendar Years, * - CAGR, Source: Jefferies, FTTH Council Europe, Industry News,GSA, Deloitte & CRU",
+          "Source: Analysys Mason, 2024",
+          "www.ericsson.com"
+        ],
+        "slide_summary": "Sterlite Technologies Limited: Global FTTx is projected to grow modestly while North America shows a steady multi-year uplift and a large untapped US FTTH opportunity, implying continued fibre deployment demand. Data centre capacity is set to expand materially worldwide and especially in India, indicating a multi-year market expansion that will drive significant optical cable demand and related capex. The global 5G footprint is widening quarter-on-quarter and 5G subscriptions and data traffic are expected to dominate mobile usage, while the share of fiberized mobile sites is set to rise sharply, collectively supporting sustained long-haul fibre and infrastructure investment driven by operators and large cloud/Big Tech capex."
+      },
+      "page 10": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Fiber remains the backbone of all digital infrastructure",
+            "level": "h1"
+          },
+          {
+            "text": "5G, FTTH, AI-DC all bank on the DNA that is optical fiber",
+            "level": "h2"
+          },
+          {
+            "text": "\u201cAT&T is focused on expanding where it can offer fiber in a variety of ways\u201d",
+            "level": "h3"
+          },
+          {
+            "text": "Airtel accelerating fibre rollout to power broadband growth",
+            "level": "h3"
+          },
+          {
+            "text": "\u201cCharter\u2019s broader strategy to add more than 100,000 miles of fiber nationwide.\u201d",
+            "level": "h3"
+          },
+          {
+            "text": "\u201cThe momentum of, our full fiber program is such that we are now raising our build target by 20 percent to up to 5m UK premises in FY26\u201d",
+            "level": "h3"
+          },
+          {
+            "text": "Fiber is the mission critical connective tissue for broadband delivery",
+            "level": "h3"
+          },
+          {
+            "text": "\u201cAWS has built over nine million kilometers of network infrastructure, so vast it could reach from Earth to the Moon and back more than 11 times\u201d",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Industry quotes and visible operational metrics",
+            "headers": [
+              "Company",
+              "Quote / Context",
+              "Operational data (exact visible text)"
+            ],
+            "rows": [
+              [
+                "AT&T",
+                "\u201cAT&T is focused on expanding where it can offer fiber in a variety of ways\u201d We're proud to now pass more than 30 million fiber locations \u2014 halfway to our goal of reaching approximately 60 million homes and businesses across America",
+                "more than 30 million fiber locations \u2014 halfway to our goal of reaching approximately 60 million homes and businesses across America"
+              ],
+              [
+                "Airtel",
+                "Airtel accelerating fibre rollout to power broadband growth we are future-proofing our network with accelerated fibre deployment reflected in over 1,30,000 kilometres fibre rollout in the last three years. We continue to expand fibre home passes for our broadband businesses along with FWA rollout across 2,500 cities.",
+                "over 1,30,000 kilometres fibre rollout in the last three years; FWA rollout across 2,500 cities"
+              ],
+              [
+                "Charter Communications",
+                "\u201cCharter\u2019s broader strategy to add more than 100,000 miles of fiber nationwide.\u201d",
+                "more than 100,000 miles of fiber nationwide"
+              ],
+              [
+                "BT",
+                "\u201cThe momentum of, our full fiber program is such that we are now raising our build target by 20 percent to up to 5m UK premises in FY26\u201d The company is on course for its 25 million target",
+                "raising our build target by 20 percent to up to 5m UK premises in FY26; on course for its 25 million target"
+              ],
+              [
+                "Uniti",
+                "Fiber is the mission critical connective tissue for broadband delivery Uniti owns approximately 147,000 fiber route miles, 8.8 million fiber strand miles, and other communications real estate throughout the United States",
+                "approximately 147,000 fiber route miles; 8.8 million fiber strand miles"
+              ],
+              [
+                "AWS / Microsoft (cloud providers)",
+                "\u201cAWS has built over nine million kilometers of network infrastructure, so vast it could reach from Earth to the Moon and back more than 11 times\u201d \u201cHollow-core fiber provides the advanced data speeds necessary to solve AI latency and scalability challenges.\u201d",
+                "over nine million kilometers of network infrastructure; could reach from Earth to the Moon and back more than 11 times"
+              ]
+            ],
+            "unit_context": ""
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "Source: Newspaper Reports, Investor Decks & Insights",
+          "10"
+        ],
+        "slide_summary": "Sterlite Technologies Limited: the slide highlights a broad industry acceleration in fiber deployment across major telcos, cable operators, and cloud providers. Leading operators are rapidly expanding fiber footprint and raising build targets while fixed wireless and FTTH rollouts scale, cloud providers are deploying global fiber infrastructure and citing fiber as essential for AI and data-center performance, and these combined trends imply sustained, large-scale demand for fiber capacity and related products and services across multiple geographies and customer segments."
+      },
+      "page 11": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AI revolution and data centre expansion presenting unprecedented opportunity",
+            "level": "h1"
+          },
+          {
+            "text": "Opportunity Size",
+            "level": "h2"
+          },
+          {
+            "text": "Estimated global data centre capacity demand, gigawatts",
+            "level": "h3"
+          },
+          {
+            "text": "STL's AI-DC Portfolio",
+            "level": "h2"
+          },
+          {
+            "text": "Make in India for the World",
+            "level": "h3"
+          },
+          {
+            "text": "End to end portfolio for DCs",
+            "level": "h3"
+          },
+          {
+            "text": "Evolving GPU Architecture",
+            "level": "h2"
+          },
+          {
+            "text": "Fibre explosion in DCI",
+            "level": "h2"
+          },
+          {
+            "text": "The Density Journey",
+            "level": "h2"
+          },
+          {
+            "text": "Fibres per Switch Rack \u2014 Cloud to AI Era",
+            "level": "h3"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Estimated global data centre capacity demand, gigawatts",
+            "type": "bar",
+            "x_axis": [
+              "2025",
+              "2026",
+              "2027",
+              "2028",
+              "2029",
+              "2030"
+            ],
+            "y_axis": "Capacity (gigawatts)",
+            "legend": [
+              "Non-AI Workload",
+              "AI Workload"
+            ],
+            "values": [
+              {
+                "label": "2025",
+                "value": "44",
+                "series": "AI Workload"
+              },
+              {
+                "label": "2025",
+                "value": "38",
+                "series": "Non-AI Workload"
+              },
+              {
+                "label": "2026",
+                "value": "62",
+                "series": "AI Workload"
+              },
+              {
+                "label": "2026",
+                "value": "40",
+                "series": "Non-AI Workload"
+              },
+              {
+                "label": "2027",
+                "value": "83",
+                "series": "AI Workload"
+              },
+              {
+                "label": "2027",
+                "value": "45",
+                "series": "Non-AI Workload"
+              },
+              {
+                "label": "2028",
+                "value": "102",
+                "series": "AI Workload"
+              },
+              {
+                "label": "2028",
+                "value": "50",
+                "series": "Non-AI Workload"
+              },
+              {
+                "label": "2029",
+                "value": "124",
+                "series": "AI Workload"
+              },
+              {
+                "label": "2029",
+                "value": "56",
+                "series": "Non-AI Workload"
+              },
+              {
+                "label": "2030",
+                "value": "156",
+                "series": "AI Workload"
+              },
+              {
+                "label": "2030",
+                "value": "64",
+                "series": "Non-AI Workload"
+              }
+            ]
+          },
+          {
+            "title": "Evolving GPU Architecture",
+            "type": "other",
+            "x_axis": [
+              "400G",
+              "800G",
+              "1.6T"
+            ],
+            "y_axis": "Throughput / Generation",
+            "values": [
+              {
+                "label": "400G",
+                "value": "Standard (Netflix-scale)"
+              },
+              {
+                "label": "800G",
+                "value": "Current AI Sweet Spot"
+              },
+              {
+                "label": "1.6T",
+                "value": "Upcoming \"Super-Highway\""
+              }
+            ]
+          },
+          {
+            "title": "Fibre explosion in DCI",
+            "type": "other",
+            "x_axis": [
+              "2 DCs \u2192 1 DCI",
+              "3 DCs \u2192 3 DCIs",
+              "4 DCs \u2192 6 DCIs",
+              "5 DCs \u2192 8 DCIs",
+              "6 DCs \u2192 15 DCIs"
+            ],
+            "y_axis": "DCI mapping (illustrative)",
+            "values": [
+              {
+                "label": "2 DCs \u2192 1 DCI",
+                "value": "2 DCs \u2192 1 DCI"
+              },
+              {
+                "label": "3 DCs \u2192 3 DCIs",
+                "value": "3 DCs \u2192 3 DCIs"
+              },
+              {
+                "label": "4 DCs \u2192 6 DCIs",
+                "value": "4 DCs \u2192 6 DCIs"
+              },
+              {
+                "label": "5 DCs \u2192 8 DCIs",
+                "value": "5 DCs \u2192 8 DCIs"
+              },
+              {
+                "label": "6 DCs \u2192 15 DCIs",
+                "value": "6 DCs \u2192 15 DCIs"
+              }
+            ]
+          },
+          {
+            "title": "Fibres per Switch Rack \u2014 Cloud to AI Era",
+            "type": "line",
+            "x_axis": [
+              "Cloud (<2023)",
+              "32 GPU AI Node (2023\u201324)",
+              "72 GPU AI Node (2025\u201326)",
+              "144\u2013288 GPU AI Node (Future)"
+            ],
+            "y_axis": "Fibres per Switch Rack",
+            "values": [
+              {
+                "label": "Cloud (<2023)",
+                "value": "500"
+              },
+              {
+                "label": "32 GPU AI Node (2023\u201324)",
+                "value": "4,000"
+              },
+              {
+                "label": "72 GPU AI Node (2025\u201326)",
+                "value": "12,000"
+              },
+              {
+                "label": "144\u2013288 GPU AI Node (Future)",
+                "value": "16,000"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "70% of Demand for AI-specific infrastructure by 2030",
+          "Data Center IT Capex to reach $2.8T by 2029",
+          "Source: Mckinsey",
+          "Source: Morgan Stanley, Citi Research",
+          "Source: MarketsandMarkets",
+          "*Source- JLL, Mckinsey, Bharatnet.in, Economic Times, Press Releases, STL Analysis",
+          "\u00a9 2026-2027 Sterlite Technologies Limited"
+        ],
+        "slide_summary": "Sterlite Technologies (STL) is presenting the AI-driven data centre opportunity where global capacity demand rises materially through 2030 with AI workloads taking an increasing and dominant share of new gigawatt demand, implying structurally higher infrastructure needs and hyperscaler capex. As GPU architectures scale from 400G to 800G and toward 1.6T, copper reach limits are being met and fibre adoption accelerates, driving materially denser fibre counts per rack and multiplying inter-datacentre interconnect (DCI) requirements as the number of AI data centres grows. STL\u2019s positioning as an end-to-end AI-DC portfolio provider (Make in India for the World) targets this multi-year structural upswing in fibre density, DCI complexity and hyperscaler capex. "
+      },
+      "page 12": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "India Data Centre Expansion \u2013 A Structural Optical Fibre Tailwind",
+            "level": "h1"
+          },
+          {
+            "text": "India's data centre expansion is creating a multi-year fibre demand tailwind, with optical cable demand projected to grow at ~11% CAGR from 17.6M F-km (2025) to 31.5M F-km (2030).",
+            "level": "h2"
+          },
+          {
+            "text": "India DC Capacity Expansion",
+            "level": "h2"
+          },
+          {
+            "text": "Strategic Announcements",
+            "level": "h2"
+          },
+          {
+            "text": "Policy Tailwinds",
+            "level": "h2"
+          },
+          {
+            "text": "Higher DC Capex = Higher Fibre Intensity Across:",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "India DC Capacity Expansion",
+            "type": "bar",
+            "x_axis": [
+              "2025",
+              "2030E"
+            ],
+            "y_axis": "Capacity (GW)",
+            "values": [
+              {
+                "label": "2025",
+                "value": "1.4 GW"
+              },
+              {
+                "label": "2030E",
+                "value": "8 GW"
+              }
+            ]
+          }
+        ],
+        "tables": [
+          {
+            "title": "Strategic Announcements",
+            "headers": [
+              "Company",
+              "Announcement"
+            ],
+            "rows": [
+              [
+                "TCS",
+                "1GW+ DC Capacity Plan"
+              ],
+              [
+                "sify",
+                "50MW Vizag DC"
+              ],
+              [
+                "Google",
+                "US$15Bn Vizag DC"
+              ],
+              [
+                "adani",
+                "US$100Bn | 5GW by 2035"
+              ],
+              [
+                "Microsoft",
+                "US$17.5Bn India DC Buildout"
+              ],
+              [
+                "Reliance",
+                "~1GW Jamnagar DC"
+              ],
+              [
+                "CtrlS",
+                "60MW Kolkata | 900MW Expandable"
+              ]
+            ]
+          },
+          {
+            "title": "Policy Tailwinds",
+            "headers": [
+              "Policy Tailwind",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "State Incentives",
+                "Subsidies & Power Benefits"
+              ],
+              [
+                "Tax Holidays till 2047",
+                "Income Tax Exemptions"
+              ],
+              [
+                "Digital Infrastructure Push",
+                "AI & Connectivity Boost"
+              ]
+            ]
+          },
+          {
+            "title": "Higher DC Capex = Higher Fibre Intensity Across",
+            "headers": [
+              "Areas"
+            ],
+            "rows": [
+              [
+                "DCI Links"
+              ],
+              [
+                "Metro Fibre"
+              ],
+              [
+                "Long-Haul Backbone"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "Source: CRU, Jefferies, CFO.com (The Economic Times)"
+        ],
+        "slide_summary": "India data centre expansion is creating a sustained, multi-year structural tailwind for optical fibre demand driven by material capacity buildout and large commitments from hyperscalers and conglomerates. Projected rapid demand growth and the move from current to much higher aggregate DC capacity imply a significant uplift in fibre intensity across inter-DC links, metro fibre and long\u2011haul backbone networks. Government policy support in the form of state incentives, long-dated tax holidays and a push on digital infrastructure further de\u2011risks and accelerates investment, making India a clear growth market for fibre and related capex investments."
+      },
+      "page 13": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "A clear multi-year upcycle in global fibre demand building from 2025",
+            "level": "h1"
+          },
+          {
+            "text": "Reflections",
+            "level": "h2"
+          },
+          {
+            "text": "Future Outlook",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "OFC Demand by Calendar Year",
+            "type": "stacked_bar",
+            "x_axis": [
+              "2023",
+              "2024",
+              "2025",
+              "2026",
+              "2027",
+              "2028",
+              "2029",
+              "2030"
+            ],
+            "y_axis": "OFC Demand (Mn Fkm)",
+            "legend": [
+              "North America",
+              "Europe",
+              "India",
+              "APAC (ex China, India)",
+              "RoW",
+              "China"
+            ],
+            "values": [
+              {
+                "label": "2023",
+                "value": "537"
+              },
+              {
+                "label": "2024",
+                "value": "528"
+              },
+              {
+                "label": "2025",
+                "value": "549"
+              },
+              {
+                "label": "2026",
+                "value": "586"
+              },
+              {
+                "label": "2027",
+                "value": "620"
+              },
+              {
+                "label": "2028",
+                "value": "657"
+              },
+              {
+                "label": "2029",
+                "value": "691"
+              },
+              {
+                "label": "2030",
+                "value": "725"
+              }
+            ]
+          },
+          {
+            "title": "N.America & Europe (Mn Fkm)",
+            "type": "other",
+            "x_axis": [
+              "2023",
+              "2024",
+              "2025",
+              "2026",
+              "2027",
+              "2028",
+              "2029",
+              "2030"
+            ],
+            "y_axis": "N.America & Europe (Mn Fkm)",
+            "values": [
+              {
+                "label": "2023",
+                "value": "166"
+              },
+              {
+                "label": "2024",
+                "value": "173"
+              },
+              {
+                "label": "2025",
+                "value": "191"
+              },
+              {
+                "label": "2026",
+                "value": "220"
+              },
+              {
+                "label": "2027",
+                "value": "248"
+              },
+              {
+                "label": "2028",
+                "value": "276"
+              },
+              {
+                "label": "2029",
+                "value": "303"
+              },
+              {
+                "label": "2030",
+                "value": "329"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "As per CRU; Global mid-term optical cable demand outlook strengthened: Following stabilisation in 2025, CRU projects demand growth to accelerate to ~6.8% y/y in 2026, with upward revisions driven by improved project visibility and accelerating AI-led and data-centre deployments.",
+          "Supply-demand tightness has become more visible: Demand acceleration, particularly in high-value applications, is increasingly outpacing fibre and preform availability, leading to high utilisation rates and longer lead times across key markets.",
+          "As per CRU; Growth to be increasingly concentrated in North America and APAC ex-China: Driven by AI-led data centres, DCI and broadband rollouts in North America, with India and Southeast Asia driving incremental growth in APAC ex-China.",
+          "11.3% CAGR (callout associated with N.America & Europe data)",
+          "STL's focus markets North America expected to lead demand growth, with CRU projecting a 15% CAGR through 2030.",
+          "Source: CRU Optical Fibre & Cable Market Outlook, February 2026; STL Analysis",
+          "\u00a9 2026-2027 Sterlite Technologies Limited"
+        ],
+        "slide_summary": "Global optical fibre and cable demand (CRU/STL analysis) is set to enter a multi-year upcycle beginning in 2025, with total OFC demand steadily increasing through 2030 driven by stronger project visibility and accelerating AI-led and data\u2011centre deployments. CRU anticipates an acceleration in growth rates around 2026, and demand growth is becoming increasingly concentrated in North America and APAC ex\u2011China, making North America the lead growth market; this regional concentration implies faster market tightness and pricing pressure in those geographies. Supply constraints are now visible as demand outpaces fibre and preform availability, which points to higher utilisation rates and longer lead times across key markets and supports elevated medium-term investment and capacity prioritisation in STL's focus regions."
+      },
+      "page 14": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Execution Excellence & Competitive Differentiation",
+            "level": "h1"
+          },
+          {
+            "text": "1\nStrategic Priorities for FY27",
+            "level": "h2"
+          },
+          {
+            "text": "2\nIndustry Tailwinds & Market Opportunity",
+            "level": "h2"
+          },
+          {
+            "text": "3\nBusiness Performance Update",
+            "level": "h2"
+          },
+          {
+            "text": "4\nFinancial Performance Update",
+            "level": "h2"
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited"
+        ],
+        "slide_summary": "Sterlite Technologies Limited is signalling a strategic focus on execution excellence and competitive differentiation, indicating management intends to prioritise operational improvements and market positioning. The slide serves as a section header within a four-part agenda \u2014 strategic priorities for FY27, industry tailwinds and market opportunity, business performance update (emphasised), and financial performance update \u2014 which implies the near-term emphasis will be on delivering measurable operational performance against market opportunities. Highlighting the Business Performance Update suggests the upcoming content will prioritise operational metrics and performance progress as the main investor narrative."
+      },
+      "page 15": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "STL poised to outpace market growth with strengthening order momentum",
+            "level": "h1"
+          },
+          {
+            "text": "Order Intake (INR Cr.)",
+            "level": "h2"
+          },
+          {
+            "text": "Key Strategic Wins",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Order Intake (INR Cr.)",
+            "type": "bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Order Intake (INR Cr.)",
+            "values": [
+              {
+                "label": "FY25",
+                "value": "3,672"
+              },
+              {
+                "label": "FY26",
+                "value": "7,687"
+              },
+              {
+                "label": "YoY change (FY25 to FY26)",
+                "value": "+109%"
+              }
+            ]
+          }
+        ],
+        "tables": [
+          {
+            "title": "Key Strategic Wins",
+            "headers": [
+              "Key Strategic Wins"
+            ],
+            "rows": [
+              [
+                "Large-Scale DC Wins: Order inflows supported by large-scale data-centre projects, primarily in North America"
+              ],
+              [
+                "Tier-1 Indian Telco win: Secured a long-term order from a Tier-1 Indian telecom operator"
+              ],
+              [
+                "Diversified Order Book: Healthy mix of order intakes from all customer segments and product categories across regions"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "15"
+        ],
+        "slide_summary": "Sterlite Technologies Limited (STL) is demonstrating a strong acceleration in commercial momentum, with order intake more than doubling year-on-year, indicating a significant pickup in demand. The jump is driven by large-scale data-centre project wins\u2014primarily in North America\u2014and a secured long-term order from a Tier-1 Indian telecom operator, which together signal both geographic and customer-segment expansion. The highlighted diversified order book suggests reduced customer concentration risk and a healthier mix of product and regional demand that should underpin revenue growth visibility going forward."
+      },
+      "page 16": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Driving Innovation Leadership - Technology Update",
+            "level": "h1"
+          },
+          {
+            "text": "Key Developments This Quarter",
+            "level": "h2"
+          },
+          {
+            "text": "IP Portfolio",
+            "level": "h2"
+          },
+          {
+            "text": "New Product Launches",
+            "level": "h2"
+          },
+          {
+            "text": "Awards and accolades",
+            "level": "h2"
+          },
+          {
+            "text": "Building Next-gen capability",
+            "level": "h2"
+          },
+          {
+            "text": "'First in the World / India'",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Key Developments This Quarter",
+            "headers": [
+              "Item",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Neuralis (AI DCs)",
+                "Launched a U.S. AI-focused data center connectivity portfolio at Data Center World 2026, Washington, D.C., enabling ultra-high-density cabling and high-speed interconnects for GPU-intensive workloads."
+              ],
+              [
+                "Hollow Core Fibre (HCF)",
+                "Introduced India\u2019s first Hollow Core Fibre cable for data centers, enabling ~46% faster transmission and ultra-low latency through air-core fibre."
+              ]
+            ]
+          },
+          {
+            "title": "IP Portfolio",
+            "headers": [
+              "Metric",
+              "Value"
+            ],
+            "rows": [
+              [
+                "patents (filed and granted)",
+                "780+ patents (filed and granted)"
+              ],
+              [
+                "new patents filed in Q4FY26",
+                "21 new patents filed in Q4FY26"
+              ]
+            ]
+          },
+          {
+            "title": "New Product Launches",
+            "headers": [
+              "Category",
+              "Details"
+            ],
+            "rows": [
+              [
+                "OFC - IBR Portfolio",
+                "Expanded our IBR portfolio with 1728F and a DC-specific 3456F & 6912 high-count variant."
+              ],
+              [
+                "OFC - HD microcable",
+                "Expanded our HD microcable portfolio with a 432F, 200\u03bcm fibre cable."
+              ],
+              [
+                "Optical Connectivity - NanODC",
+                "NanODC compact closure up to 24F Splice capacity added."
+              ],
+              [
+                "Optical Connectivity - OptoFit",
+                "OptoFit Pre connectorized drop solution co developed with European customer."
+              ],
+              [
+                "Copper LAN Certifications",
+                "CAT6 UTP flame-plenum test cleared at UL; Dca classification obtained for CAT7A S/FTP 22AWG cable."
+              ]
+            ]
+          },
+          {
+            "title": "Awards and accolades",
+            "headers": [
+              "Award",
+              "Details"
+            ],
+            "rows": [
+              [
+                "24th Edition Datacenter Summit & Awards 2025",
+                "STL Won the award for Innovation - New Infrastructure Solution."
+              ],
+              [
+                "CInM Cabling Innovators Award 2025",
+                "STL Multiverse \u2013 Multi-Core Fiber (Platinum Honoree)."
+              ],
+              [
+                "The Indian Social Impact Award 2025",
+                "Best Rural Healthcare Initiative of the Year."
+              ],
+              [
+                "CII\u2019s Industrial Innovation Awards 2025",
+                "Outstanding innovation capabilities."
+              ]
+            ]
+          },
+          {
+            "title": "Building Next-gen capability",
+            "headers": [
+              "Item",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Hollow-Core Fibre (HCF)",
+                "Pioneering low-latency, low-loss communications for future networks."
+              ],
+              [
+                "AI\u2013Fibre Optic Sensing (Sensron)",
+                "Solution sees expanding commercial adoption."
+              ]
+            ]
+          },
+          {
+            "title": "'First in the World / India' highlights",
+            "headers": [
+              "Item",
+              "Details"
+            ],
+            "rows": [
+              [
+                "India\u2019s First Quantum-Secured Network",
+                "Breakthrough with Multi-Core Fibre."
+              ],
+              [
+                "Green Hydrogen",
+                "Pioneering Sustainability in the Optical Industry."
+              ],
+              [
+                "160 micron fibre",
+                "World\u2019s Slimmest Optical Fibre."
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "16"
+        ],
+        "slide_summary": "Sterlite Technologies Limited is accelerating its technology leadership by commercialising data-center focused connectivity (Neuralis) and introducing hollow-core fibre targeted at ultra-low-latency, high-speed workloads, signalling a clear push into GPU-centric and next-generation network infrastructure. The company is broadening its product breadth with very high-count fibre variants, microcables and optical connectivity solutions while securing certifications, and it is building IP and commercial momentum as evidenced by a substantial patent portfolio and recent industry awards, which together enhance its differentiation and go-to-market readiness. These developments imply stronger positioning to capture data-center and advanced-network opportunities and to monetise new technologies at scale. "
+      },
+      "page 17": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "STL Neuralis: AI-Era Data Center Portfolio",
+            "level": "h1"
+          },
+          {
+            "text": "TWO MISSION-CRITICAL PILLARS",
+            "level": "h2"
+          },
+          {
+            "text": "AI WHITESPACE",
+            "level": "h3"
+          },
+          {
+            "text": "HIGH-SPEED DCI",
+            "level": "h3"
+          },
+          {
+            "text": "FEATURED PRODUCT PORTFOLIO",
+            "level": "h2"
+          },
+          {
+            "text": "Pre-Terminated Fiber Trunks",
+            "level": "h3"
+          },
+          {
+            "text": "Fiber Array Cords & Assemblies",
+            "level": "h3"
+          },
+          {
+            "text": "Celesta IBR Cables",
+            "level": "h3"
+          },
+          {
+            "text": "Fiber Enclosures & Panels",
+            "level": "h3"
+          },
+          {
+            "text": "NEURALIS WEBSITE SNAPSHOT",
+            "level": "h2"
+          },
+          {
+            "text": "STRATEGIC VALUE",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Two Mission-Critical Pillars",
+            "headers": [
+              "Pillar",
+              "Name",
+              "Connectivity",
+              "Key points"
+            ],
+            "rows": [
+              [
+                "1",
+                "AI WHITESPACE",
+                "Internal Connectivity",
+                "Ultra-high-density MMC / MPO cabling; Factory termination for faster deployment; Scales to support massive GPU clusters"
+              ],
+              [
+                "2",
+                "HIGH-SPEED DCI",
+                "External Connectivity",
+                "Campus-edge interconnect; Petabyte-scale data movement; Celesta IBR up to 6,912 fibres"
+              ]
+            ]
+          },
+          {
+            "title": "Featured Product Portfolio",
+            "headers": [
+              "#",
+              "Product",
+              "Description"
+            ],
+            "rows": [
+              [
+                "1",
+                "Pre-Terminated Fiber Trunks",
+                "Factory-ready rapid deployment"
+              ],
+              [
+                "2",
+                "Fiber Array Cords & Assemblies",
+                "Ultra-high-density backbone cable"
+              ],
+              [
+                "3",
+                "Celesta IBR Cables",
+                "Optimized for 400G / 800G networks"
+              ],
+              [
+                "4",
+                "Fiber Enclosures & Panels",
+                "Maximize rack density and simplify management"
+              ]
+            ]
+          },
+          {
+            "title": "Strategic Value",
+            "headers": [
+              "Value propositions"
+            ],
+            "rows": [
+              [
+                "AI data center adjacency in a high-growth market"
+              ],
+              [
+                "Vertically integrated portfolio across fibre, connectivity & solutions"
+              ],
+              [
+                "Launched in the U.S. to strengthen strategic presence"
+              ],
+              [
+                "Cross-sell opportunity across fibre, connectivity and services"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "STL Neuralis emerges as the \u201ccentral nervous system\u201d for modern data centers\u2014built to power AI workloads with speed, scale and simplicity.",
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "17"
+        ],
+        "slide_summary": "STL Neuralis is positioned as a purpose-built portfolio targeting AI-era data centers, structured around two mission-critical pillars addressing internal whitespace and external DCI connectivity. The product mix emphasizes ultra-high-density, factory-terminated connectivity and rapid-deployment solutions designed to scale to GPU-cluster and hyperscale network needs, while Celesta IBR and associated enclosures target very high-capacity backbone and rack-density optimization for next-generation 400G/800G environments. Strategically, the offering leverages vertical integration and geographic expansion to the U.S. to capture adjacency to AI data center demand and to enable cross-sell opportunities across fibre, connectivity and services."
+      },
+      "page 18": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Multi-Core Fibre: Innovation for Quantum-Safe, Multi-Terabit Networks",
+            "level": "h1"
+          },
+          {
+            "text": "Secure More. Transmit More",
+            "level": "h2"
+          },
+          {
+            "text": "Multi-Core Fibre for Quantum-Safe Networks",
+            "level": "h3"
+          },
+          {
+            "text": "Proof of Capability",
+            "level": "h2"
+          },
+          {
+            "text": "Partnership with Colt Technologies (UK)",
+            "level": "h2"
+          },
+          {
+            "text": "India\u2019s First QKD over MCF",
+            "level": "h3"
+          },
+          {
+            "text": "India\u2019s First MCF Testbed",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Key Features",
+            "headers": [
+              "Feature"
+            ],
+            "rows": [
+              [
+                "Multi-Core Fibre (MCF) contains multiple independent data cores within a single optical fibre strand."
+              ],
+              [
+                "Enables 4x\u20137x higher data capacity compared to standard single-core fibre."
+              ],
+              [
+                "Maintains the same physical size, resulting in space efficiency."
+              ],
+              [
+                "Reduces deployment and infrastructure costs."
+              ],
+              [
+                "Ideal for AI-driven data centres, long-haul 5G networks, and high-performance interconnects."
+              ]
+            ]
+          },
+          {
+            "title": "Proof of Capability",
+            "headers": [
+              "Initiative",
+              "Details"
+            ],
+            "rows": [
+              [
+                "India\u2019s First QKD over MCF",
+                "STL + C-DOT: quantum + high-speed data on same fibre; 100 km real-world transmission; Validates security, isolation, and performance; Press Release"
+              ],
+              [
+                "India\u2019s First MCF Testbed",
+                "5+ km live testbed @ IIT Madras; Underground + aerial deployment; Open for R&D \u2013 STL as ecosystem enabler; Press Release"
+              ]
+            ]
+          },
+          {
+            "title": "Partnerships",
+            "headers": [
+              "Partner",
+              "Note"
+            ],
+            "rows": [
+              [
+                "Colt",
+                "STL completes successful trial of Multi-Core Fibre (MCF) with Colt in the UK, powering next-gen optical connectivity"
+              ]
+            ]
+          },
+          {
+            "title": "Image Text / Labels",
+            "headers": [
+              "Label"
+            ],
+            "rows": [
+              [
+                "QUANTUM KEY DISTRIBUTION"
+              ],
+              [
+                "SENDER"
+              ],
+              [
+                "RECEIVER"
+              ],
+              [
+                "MULTI-CORE FIBRE"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "First globally to deploy MCF in both aerial & underground networks. Now leading global standards in MCF design and testing.",
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "Press Release"
+        ],
+        "slide_summary": "Sterlite Technologies Limited (STL) positions its Multi-Core Fibre (MCF) as a quantum-safe, high-capacity optical solution that materially increases data throughput while maintaining the same physical footprint and lowering deployment and infrastructure costs. The technology is demonstrated in real-world deployments and testbeds in India and through a successful UK trial with Colt, indicating readiness for commercial adoption across AI-driven data centres, long-haul 5G networks and high-performance interconnects, and supporting STL\u2019s role as an ecosystem enabler and standards leader in MCF design and testing."
+      },
+      "page 19": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Next-Generation Fiber Portfolio: G.654.E and Hollow Core",
+            "level": "h1"
+          },
+          {
+            "text": "G654E",
+            "level": "h2"
+          },
+          {
+            "text": "Applications:",
+            "level": "h3"
+          },
+          {
+            "text": "Hollow Core Fiber",
+            "level": "h2"
+          },
+          {
+            "text": "Applications:",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "G654E - Key features and applications",
+            "headers": [
+              "Notes"
+            ],
+            "rows": [
+              [
+                "G654E 125 Fibre"
+              ],
+              [
+                "30% lower signal loss"
+              ],
+              [
+                "50% larger core area"
+              ],
+              [
+                "This allows it to handle the extreme power of next-gen lasers used in AI-driven networks"
+              ],
+              [
+                "Applications:"
+              ],
+              [
+                "Long-haul terrestrial & backbone networks"
+              ],
+              [
+                "High-capacity DWDM systems (400G/800G and beyond)."
+              ],
+              [
+                "Data Center Interconnect (DCI)"
+              ],
+              [
+                "Subsea landing links"
+              ]
+            ]
+          },
+          {
+            "title": "Hollow Core Fiber - Key features and applications",
+            "headers": [
+              "Notes"
+            ],
+            "rows": [
+              [
+                "Diagram labels: Coating; Air-core; Cladding"
+              ],
+              [
+                "Light travels mainly through an air-filled core instead of solid silica"
+              ],
+              [
+                "~30\u201347% lower latency"
+              ],
+              [
+                "Uses a broader spectrum, supporting very high-band signals (800G\u20131.6T and beyond)"
+              ],
+              [
+                "Applications:"
+              ],
+              [
+                "Data Centre Interconnect (DCI)"
+              ],
+              [
+                "Sensing & high-power laser delivery (industrial & defense)."
+              ],
+              [
+                "Quantum communications"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Received 1st commercial order for G654E!",
+          "Launched India\u2019s first Hollow Core Fiber (HCF) Cable!",
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "19"
+        ],
+        "slide_summary": "Sterlite Technologies Limited's next-generation fiber portfolio positions the company to serve higher-performance networking markets: the G.654.E product offers materially lower signal loss and a substantially larger core area enabling it to tolerate the high power levels required for next\u2011generation lasers and AI-driven network applications, making it suited to long\u2011haul, backbone, DWDM and subsea use cases. The Hollow Core Fiber provides a fundamentally different transmission path that reduces latency and expands usable spectrum, aligning it with ultra\u2011low latency and ultra\u2011high bandwidth needs such as data center interconnects, sensing/high\u2011power laser delivery and quantum communications. The presence of a first commercial order for G.654.E and the launch of India\u2019s first HCF cable indicate early commercial traction and progression from development into deployment."
+      },
+      "page 20": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Market share and optical connectivity attach rate",
+            "level": "h1"
+          },
+          {
+            "text": "Global (ex-China) OFC market share",
+            "level": "h2"
+          },
+          {
+            "text": "Optical connectivity attach rate",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Global (ex-China) OFC market share",
+            "type": "bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Market share (%)",
+            "values": [
+              {
+                "label": "FY25",
+                "value": "8%"
+              },
+              {
+                "label": "FY26",
+                "value": "8%"
+              }
+            ]
+          },
+          {
+            "title": "Optical connectivity attach rate",
+            "type": "bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Optical connectivity attach rate (%)",
+            "values": [
+              {
+                "label": "FY25",
+                "value": "22%"
+              },
+              {
+                "label": "FY26",
+                "value": "15%"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Market Share = STL Sales Volume / Total Market Demand",
+          "Attach rate = Optical connectivity revenue / OFC revenue",
+          "\u00a9 2026-2027 Sterlite Technologies Limited"
+        ],
+        "slide_summary": "Sterlite Technologies Limited's Global (ex-China) OFC market share remained broadly stable year-on-year, indicating steady penetration and scope for management to prioritise market share growth. In contrast, the optical connectivity attach rate moderated year-on-year, reflecting a short-term weakening in attach performance that could temper attach-driven revenue contributions, though management views the long-term attach opportunity as intact."
+      },
+      "page 21": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Built to Win : Across Markets, Cycles, and Technologies",
+            "level": "h1"
+          },
+          {
+            "text": "1 Local capacities: Completed capacity expansions, positioned closer to focused markets and well placed to win in the market - seeing good traction in the North American market",
+            "level": "h2"
+          },
+          {
+            "text": "2 Cost structure: Actions taken are starting to show positive effects and we continue to focus on both the variable & fixed costs",
+            "level": "h2"
+          },
+          {
+            "text": "3 Product development & innovation: 780+ patents\u00b9 with continued focus on product innovation creating category first products. Focus on data centre product portfolio",
+            "level": "h2"
+          },
+          {
+            "text": "4 Customer focus: Co-developing end-to-end customized products and solutions \u2013 continue scaling the Optical connectivity business",
+            "level": "h2"
+          },
+          {
+            "text": "5 Trade tailwinds: US-China tariff dynamics opening new opportunities for India-sourced manufacturing \u2013 well-positioned to capture incremental demand",
+            "level": "h2"
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "1 \u2014 as of Q4FY26, total filed and granted",
+          "21"
+        ],
+        "slide_summary": "Sterlite Technologies Limited is emphasizing strategic positioning across markets by completing local capacity expansions and moving closer to focused markets, which is already yielding traction in North America and supporting operational resilience. Cost-structure initiatives are starting to produce positive effects with continued emphasis on both variable and fixed costs, while a substantial patent-backed product development program\u2014with a specific focus on data-centre products\u2014supports product differentiation and future revenue streams. Combined with customer co-development aimed at scaling the optical connectivity business and favorable US\u2013China tariff dynamics that create opportunities for India-sourced manufacturing, the company is positioned to capture incremental demand and improve margin and growth prospects."
+      },
+      "page 22": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "[Name withheld]",
+            "level": "h1"
+          },
+          {
+            "text": "Chief Financial Officer",
+            "level": "h2"
+          }
+        ],
+        "pdf_text": [
+          "[Name withheld] is Chartered Accountant and has a rich experience of nearly 15 years bring a deep expertise in the areas of fundraising, capital allocation, merger & acquisition, treasury management, and Business partnering.",
+          "As the Chief Financial Officer at STL, his vision is to bolster the company's strategy to deliver consistent shareholder value and profitable growth.",
+          "He joined STL as a Management Trainee and has held various leadership positions within the company before becoming CFO for Optical Networking Business last year."
+        ],
+        "slide_summary": "STL's Chief Financial Officer brings a strong finance background as a Chartered Accountant with deep expertise in fundraising, capital allocation, M&A, treasury management and business partnering, which positions the role to lead disciplined capital allocation and support strategic transactions. The CFO's stated vision to bolster the company's strategy to deliver consistent shareholder value and profitable growth signals a focus on sustained, value-oriented performance. The internal career progression from management trainee to CFO of the Optical Networking Business indicates continuity of leadership and operational knowledge that should aid execution of STL's financial and strategic initiatives."
+      },
+      "page 23": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Sterlite Technologies Limited \u2014 highlights a strategic focus on maintaining operating profitability and reducing debt as a top priority."
+      },
+      "page 24": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "STL financial highlights",
+            "level": "h1"
+          },
+          {
+            "text": "Revenue* (INR Crs)",
+            "level": "h2"
+          },
+          {
+            "text": "EBITDA %   EBITDA (INR Crs)",
+            "level": "h2"
+          },
+          {
+            "text": "PAT* (INR Crs)",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Revenue* (INR Crs)",
+            "type": "bar",
+            "x_axis": [
+              "Q1FY26",
+              "Q2FY26",
+              "Q3FY26",
+              "Q4FY25",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Revenue (INR Crs)",
+            "values": [
+              {
+                "label": "Q1FY26",
+                "value": "1,020"
+              },
+              {
+                "label": "Q2FY26",
+                "value": "1,034"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "1,257"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "1,052"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "1,441"
+              },
+              {
+                "label": "FY25",
+                "value": "3,996"
+              },
+              {
+                "label": "FY26",
+                "value": "4,745"
+              }
+            ]
+          },
+          {
+            "title": "EBITDA and EBITDA %",
+            "type": "combo",
+            "x_axis": [
+              "Q1FY26",
+              "Q2FY26",
+              "Q3FY26",
+              "Q4FY25",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "EBITDA (INR Crs) and EBITDA (%)",
+            "legend": [
+              "EBITDA (INR Crs)",
+              "EBITDA %"
+            ],
+            "values": [
+              {
+                "label": "Q1FY26",
+                "value": "140",
+                "series": "EBITDA (INR Crs)"
+              },
+              {
+                "label": "Q1FY26",
+                "value": "13.7%",
+                "series": "EBITDA %"
+              },
+              {
+                "label": "Q2FY26",
+                "value": "141",
+                "series": "EBITDA (INR Crs)"
+              },
+              {
+                "label": "Q2FY26",
+                "value": "13.6%",
+                "series": "EBITDA %"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "129",
+                "series": "EBITDA (INR Crs)"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "10.3%",
+                "series": "EBITDA %"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "146",
+                "series": "EBITDA (INR Crs)"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "13.9%",
+                "series": "EBITDA %"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "218",
+                "series": "EBITDA (INR Crs)"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "15.1%",
+                "series": "EBITDA %"
+              },
+              {
+                "label": "FY25",
+                "value": "452",
+                "series": "EBITDA (INR Crs)"
+              },
+              {
+                "label": "FY25",
+                "value": "11.3%",
+                "series": "EBITDA %"
+              },
+              {
+                "label": "FY26",
+                "value": "628",
+                "series": "EBITDA (INR Crs)"
+              },
+              {
+                "label": "FY26",
+                "value": "13.2%",
+                "series": "EBITDA %"
+              }
+            ]
+          },
+          {
+            "title": "PAT* (INR Crs)",
+            "type": "bar",
+            "x_axis": [
+              "Q1FY26",
+              "Q2FY26",
+              "Q3FY26",
+              "Q4FY25",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "PAT (INR Crs)",
+            "values": [
+              {
+                "label": "Q1FY26",
+                "value": "10"
+              },
+              {
+                "label": "Q2FY26",
+                "value": "4"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "-17"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "5"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "59"
+              },
+              {
+                "label": "FY25",
+                "value": "-72"
+              },
+              {
+                "label": "FY26",
+                "value": "56"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Q4 FY26 Revenue INR 1,441 Cr",
+          "FY26 revenue at INR 4,745 Cr",
+          "Reflecting strong growth momentum",
+          "Q4 FY26 EBITDA margin at 15.1%",
+          "FY26 EBITDA margin at 13.2%",
+          "Margin expanded, supported by scale benefits and operating efficiencies.",
+          "* from continued operations",
+          "\u00a9 2026-2027 Sterlite Technologies Limited"
+        ],
+        "slide_summary": "Sterlite Technologies Limited (STL) delivered clear revenue growth into FY26 with FY26 revenue above the prior year and sequential improvement culminating in a stronger Q4, indicating sustained top-line momentum. Profitability expanded as EBITDA margins recovered from a mid-year dip to a peak in Q4, driving a meaningful increase in absolute EBITDA and reflecting scale benefits and operating efficiencies. The company returned to positive PAT in FY26 after a prior-year loss, showing improved bottom-line conversion alongside margin expansion."
+      },
+      "page 25": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Operational Margin Expansion Continues Amid External Headwinds",
+            "level": "h1"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Operational EBITDA % and US Tariff impact %",
+            "type": "bar",
+            "x_axis": [
+              "Q3 FY25",
+              "Q4 FY25",
+              "Q1 FY26",
+              "Q2 FY26",
+              "Q3 FY26",
+              "Q4 FY26"
+            ],
+            "y_axis": "%",
+            "legend": [
+              "Operational EBITDA %",
+              "US Tariff impact %"
+            ],
+            "values": [
+              {
+                "label": "Q3 FY25",
+                "value": "11.1",
+                "series": "Operational EBITDA %"
+              },
+              {
+                "label": "Q4 FY25",
+                "value": "13.8",
+                "series": "Operational EBITDA %"
+              },
+              {
+                "label": "Q1 FY26 (top)",
+                "value": "13.7",
+                "series": "Operational EBITDA %"
+              },
+              {
+                "label": "Q1 FY26 (inner)",
+                "value": "14.4",
+                "series": "Operational EBITDA %"
+              },
+              {
+                "label": "Q1 FY26 (US tariff)",
+                "value": "-0.7",
+                "series": "US Tariff impact %"
+              },
+              {
+                "label": "Q2 FY26 (top)",
+                "value": "13.6",
+                "series": "Operational EBITDA %"
+              },
+              {
+                "label": "Q2 FY26 (inner)",
+                "value": "16.7",
+                "series": "Operational EBITDA %"
+              },
+              {
+                "label": "Q2 FY26 (US tariff)",
+                "value": "-3.1",
+                "series": "US Tariff impact %"
+              },
+              {
+                "label": "Q3 FY26 (top)",
+                "value": "10.3",
+                "series": "Operational EBITDA %"
+              },
+              {
+                "label": "Q3 FY26 (inner)",
+                "value": "17.9",
+                "series": "Operational EBITDA %"
+              },
+              {
+                "label": "Q3 FY26 (US tariff)",
+                "value": "-7.6",
+                "series": "US Tariff impact %"
+              },
+              {
+                "label": "Q4 FY26 (top)",
+                "value": "15.1",
+                "series": "Operational EBITDA %"
+              },
+              {
+                "label": "Q4 FY26 (inner)",
+                "value": "21.1",
+                "series": "Operational EBITDA %"
+              },
+              {
+                "label": "Q4 FY26 (US tariff)",
+                "value": "-6.0",
+                "series": "US Tariff impact %"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Operational EBITDA margins improved sequentially over the last six quarters, driven by higher utilization, improved product mix, and operating leverage.",
+          "U.S. tariffs have moderated from peak levels of ~50% to ~18% following the U.S.\u2013India trade arrangement and later transitioned to a temporary ~10\u201315% tariff regime. This tariff easing provides a direct and meaningful margin benefit.",
+          "However, war-led geopolitical tensions in West Asia have emerged as a new headwind, driving cost inflation in helium and polymer-based jacketing compounds, which will exert cost pressure in near term.",
+          "\u00a9 2026-2027 Sterlite Technologies Limited"
+        ],
+        "slide_summary": "Sterlite Technologies Limited shows an overall expansion in operational EBITDA margins across the periods shown, with a mid-period dip followed by recovery, indicating improving underlying operational performance driven by utilization, product mix and operating leverage. The US tariff impact acted as a material negative headwind through the middle periods and softened thereafter, which partly restored margin benefit as tariffs eased. Despite the margin recovery, geopolitical tensions and input cost inflation remain a new source of near-term cost pressure that could limit further margin upside."
+      },
+      "page 26": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Diversified revenue mix",
+            "level": "h1"
+          },
+          {
+            "text": "Segment distribution",
+            "level": "h2"
+          },
+          {
+            "text": "Revenues* (INR Cr.)",
+            "level": "h3"
+          },
+          {
+            "text": "Geographical distribution",
+            "level": "h2"
+          },
+          {
+            "text": "Revenues* (INR Cr.)",
+            "level": "h3"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Segment distribution Revenues* (INR Cr.)",
+            "type": "stacked_bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Revenues* (INR Cr.)",
+            "legend": [
+              "Enterprise and Data Centre",
+              "Telecom & Citizen Networks"
+            ],
+            "values": [
+              {
+                "label": "FY25",
+                "value": "79%",
+                "series": "Telecom & Citizen Networks"
+              },
+              {
+                "label": "FY25",
+                "value": "21%",
+                "series": "Enterprise and Data Centre"
+              },
+              {
+                "label": "FY26",
+                "value": "81%",
+                "series": "Telecom & Citizen Networks"
+              },
+              {
+                "label": "FY26",
+                "value": "19%",
+                "series": "Enterprise and Data Centre"
+              },
+              {
+                "label": "FY25",
+                "value": "3,996",
+                "series": "Total"
+              },
+              {
+                "label": "FY26",
+                "value": "4,745",
+                "series": "Total"
+              }
+            ]
+          },
+          {
+            "title": "Geographical distribution Revenues* (INR Cr.)",
+            "type": "stacked_bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Revenues* (INR Cr.)",
+            "legend": [
+              "Americas",
+              "Europe",
+              "ROW"
+            ],
+            "values": [
+              {
+                "label": "FY25",
+                "value": "25%",
+                "series": "Americas"
+              },
+              {
+                "label": "FY25",
+                "value": "47%",
+                "series": "Europe"
+              },
+              {
+                "label": "FY25",
+                "value": "28%",
+                "series": "ROW"
+              },
+              {
+                "label": "FY26",
+                "value": "39%",
+                "series": "Americas"
+              },
+              {
+                "label": "FY26",
+                "value": "39%",
+                "series": "Europe"
+              },
+              {
+                "label": "FY26",
+                "value": "22%",
+                "series": "ROW"
+              },
+              {
+                "label": "FY25",
+                "value": "3,996",
+                "series": "Total"
+              },
+              {
+                "label": "FY26",
+                "value": "4,745",
+                "series": "Total"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "* from continued operations"
+        ],
+        "slide_summary": "Sterlite Technologies Limited shows a revenue mix dominated by Telecom & Citizen Networks with Enterprise and Data Centre remaining a much smaller portion and little change in segment mix year-on-year, indicating stable core-service concentration. Overall revenues increased year-on-year while geographic mix shifted materially toward the Americas at the expense of Europe and ROW, signalling stronger commercial traction in the Americas and reduced exposure to prior high-share regions. The combination of steady segment concentration and improving geographic diversification suggests revenue growth driven by regional expansion rather than a change in core product mix."
+      },
+      "page 27": {
+        "slide_type": "pipeline_launches",
+        "headings": [
+          {
+            "text": "Order book highlights",
+            "level": "h1"
+          },
+          {
+            "text": "Open order book (INR Cr.)",
+            "level": "h2"
+          },
+          {
+            "text": "Order book spread (INR Cr.)",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Open order book (INR Cr.)",
+            "type": "bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "INR Cr.",
+            "values": [
+              {
+                "label": "FY25",
+                "value": "4,378"
+              },
+              {
+                "label": "FY26",
+                "value": "7,309"
+              },
+              {
+                "label": "YoY change FY25-FY26",
+                "value": "+67%"
+              }
+            ]
+          },
+          {
+            "title": "Order book spread (INR Cr.)",
+            "type": "bar",
+            "x_axis": [
+              "Q1 FY27",
+              "Q2 FY27 & Beyond"
+            ],
+            "y_axis": "INR Cr.",
+            "values": [
+              {
+                "label": "Q1 FY27",
+                "value": "1,468"
+              },
+              {
+                "label": "Q2 FY27 & Beyond",
+                "value": "5,841"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited"
+        ],
+        "slide_summary": "Sterlite Technologies Limited's order book shows meaningful growth year-on-year with the open order book annotated as increasing substantially (+67%), indicating strong booking momentum and an expanded backlog. The order book composition is skewed toward the later period (Q2 FY27 & Beyond), providing medium-term revenue visibility while signalling that near-term revenue recognition is comparatively limited. Together, these patterns imply improving demand and a healthy pipeline, though conversion into near-term revenue may be weighted to future periods."
+      },
+      "page 28": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Consolidated financials: Abridged version",
+            "level": "h1"
+          },
+          {
+            "text": "Key Updates (Q4FY26)",
+            "level": "h2"
+          },
+          {
+            "text": "FY27 Target",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "P&L (INR Cr.)",
+            "headers": [
+              "P&L (INR Cr.)",
+              "Q4 FY25",
+              "Q3 FY26",
+              "Q4 FY26",
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "Revenue*",
+                "1,052",
+                "1,257",
+                "1,441",
+                "3,996",
+                "4,745"
+              ],
+              [
+                "EBITDA*",
+                "146",
+                "129",
+                "218",
+                "452",
+                "628"
+              ],
+              [
+                "EBITDA %",
+                "13.9%",
+                "10.3%",
+                "15.1%",
+                "11.3%",
+                "13.2%"
+              ],
+              [
+                "Depreciation",
+                "(79)",
+                "(79)",
+                "(77)",
+                "(316)",
+                "(313)"
+              ],
+              [
+                "EBIT*",
+                "67",
+                "50",
+                "141",
+                "136",
+                "315"
+              ],
+              [
+                "Finance Costs",
+                "(65)",
+                "(56)",
+                "(63)",
+                "(241)",
+                "(224)"
+              ],
+              [
+                "Exceptional Items",
+                "-",
+                "(15)",
+                "31",
+                "-",
+                "16"
+              ],
+              [
+                "PBT* (Before share of Associates and JV)",
+                "2",
+                "(21)",
+                "109",
+                "(105)",
+                "107"
+              ],
+              [
+                "Tax",
+                "3",
+                "4",
+                "(50)",
+                "33",
+                "(51)"
+              ],
+              [
+                "Net Profit* (After minority Interest & share of JV)",
+                "5",
+                "(17)",
+                "59",
+                "(72)",
+                "56"
+              ],
+              [
+                "Profit ( loss ) from discontinued operations",
+                "(45)",
+                "-",
+                "-",
+                "(51)",
+                "-"
+              ],
+              [
+                "Net Profit",
+                "(40)",
+                "(17)",
+                "59",
+                "(123)",
+                "56"
+              ]
+            ],
+            "unit_context": "INR Cr."
+          }
+        ],
+        "pdf_text": [
+          "Net Debt stands at 1,128 Cr#",
+          "Net Debt to Equity ratio stands at 0.5",
+          "Net Debt to EBITDA at 1.3x",
+          "*From Continued operations",
+          "#Excludes 372 Crs of restricted cash allocated for a legal matter related to the US entity",
+          "\u00a9 2026-2027 Sterlite Technologies Limited"
+        ],
+        "slide_summary": "Sterlite Technologies Limited consolidated showed clear operational improvement in the latest quarter and financial year, with top-line growth translating into higher EBITDA and an improved EBITDA margin versus prior periods. Profitability progressed through the income statement as EBIT and PBT strengthened and the company returned to net profit in the latest reporting period after prior losses, helped by a swing in exceptional items and lower finance costs year-on-year. Leverage appears moderate and manageable with net-debt metrics indicating capacity to pursue the FY27 target of reduced net-debt-to-EBITDA, supporting financial flexibility going forward."
+      },
+      "page 29": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "STL Digital : business & financial highlights",
+            "level": "h1"
+          },
+          {
+            "text": "Revenue* (INR Cr.)",
+            "level": "h2"
+          },
+          {
+            "text": "EBITDA* (INR Cr.)",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Revenue* (INR Cr.)",
+            "type": "bar",
+            "x_axis": [
+              "Q1FY26",
+              "Q2FY26",
+              "Q3FY26",
+              "Q4FY25",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "INR Cr.",
+            "values": [
+              {
+                "label": "Q1FY26",
+                "value": "64"
+              },
+              {
+                "label": "Q2FY26",
+                "value": "65"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "86"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "78"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "69"
+              },
+              {
+                "label": "FY25",
+                "value": "290"
+              },
+              {
+                "label": "FY26",
+                "value": "284"
+              }
+            ]
+          },
+          {
+            "title": "EBITDA* (INR Cr.)",
+            "type": "bar",
+            "x_axis": [
+              "Q1FY26",
+              "Q2FY26",
+              "Q3FY26",
+              "Q4FY25",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "INR Cr.",
+            "values": [
+              {
+                "label": "Q1FY26",
+                "value": "1"
+              },
+              {
+                "label": "Q2FY26",
+                "value": "1"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "1"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "5"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "0.2"
+              },
+              {
+                "label": "FY25",
+                "value": "-23"
+              },
+              {
+                "label": "FY26",
+                "value": "3"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Q4 FY26 Revenue at INR 69 Cr",
+          "FY26 revenue at INR 284 Cr",
+          "Q4 FY26 EBITDA at INR 0.2 Cr",
+          "FY26 EBITDA at INR 3 Cr",
+          "\u2022 EBITDA turned positive on a full-year basis, marking a significant improvement over FY25",
+          "Added 1 new logo in Q4, \u2013 a UK-based Personal Healthcare company, where we will provide Data Engineering, Power BI & Technical Product management services",
+          "With 9 new customer logos added in FY26, our current customer count is 35",
+          "* from continued operations",
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "29"
+        ],
+        "slide_summary": "STL Digital delivered broadly stable revenue across the year with FY26 revenue slightly below the prior-year level while quarterly revenue peaked mid-year and moderated in Q4, indicating near-term softness versus peak quarters. The business swung from a full-year EBITDA loss in FY25 to a positive full-year EBITDA in FY26, showing a meaningful improvement in underlying profitability, although Q4 profitability was marginal. The pattern implies improving cost or margin dynamics driving year-on-year recovery in operating profitability even as revenue growth was subdued, and the business continued to add new customers during the year."
+      },
+      "page 30": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Transforming lives through social responsibility initiatives",
+            "level": "h1"
+          },
+          {
+            "text": "RoboEdge",
+            "level": "h2"
+          },
+          {
+            "text": "Jeewan Jyoti",
+            "level": "h2"
+          },
+          {
+            "text": "4523 kWp Solar Panels",
+            "level": "h2"
+          },
+          {
+            "text": "Swashthya Suraksha",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "CSR program metrics and descriptions",
+            "headers": [
+              "Program",
+              "Description"
+            ],
+            "rows": [
+              [
+                "RoboEdge",
+                "3 Prizes in the International Robotex Championship 2025 in Estonia. Empowering students with NextGen skills & focus on Robotics. Covered 12 schools and benefitted 10,000 students"
+              ],
+              [
+                "Jeewan Jyoti",
+                "Empowering underprivileged women by training them in vocational skills. Benefitted 6,400+ women."
+              ],
+              [
+                "4523 kWp Solar Panels",
+                "4523 kWp Solar Panels Installed across plants to reduce Carbon Footprint | Afforestation and water replenishment efforts with 53 villages creating 100 water structures, replenishing 2.69 Mn m3 of water in Maharashtra. Planting & maintaining 4+ Lakh saplings."
+              ],
+              [
+                "Swashthya Suraksha",
+                "Hybrid healthcare programs across Aurangabad, Gadchiroli and Nandurbar, impacting 27 lakh lives. Recognition as Best Rural Healthcare Initiative of the Year - 2025 at Indian Social Impact Awards."
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "30"
+        ],
+        "slide_summary": "Sterlite Technologies Limited's social responsibility initiatives span STEM education and robotics, women\u2019s vocational training, renewable energy and water/afforestation projects, and rural healthcare, demonstrating broad, multi-sector community engagement. The programs collectively indicate substantial scale and external recognition, suggesting the company is building social capital, supporting local skills and livelihoods, and addressing environmental sustainability which can enhance stakeholder goodwill and long-term operational resilience. The mix of skill-development (NextGen/robotics), vocational training, and infrastructure-focused interventions (solar, water replenishment, afforestation, healthcare) points to a strategic balance between human-capital development and resource/energy sustainability."
+      },
+      "page 31": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Committed to net-zero emissions by 2030",
+            "level": "h1"
+          },
+          {
+            "text": "Synesgy \"A\" Rating",
+            "level": "h2"
+          },
+          {
+            "text": "ENVIRONMENTALLY SUSTAINABLE",
+            "level": "h2"
+          },
+          {
+            "text": "SOCIALLY RESPONSIBLE",
+            "level": "h2"
+          },
+          {
+            "text": "GOVERNED WITH CARE",
+            "level": "h2"
+          },
+          {
+            "text": "Eco-labelled products",
+            "level": "h3"
+          },
+          {
+            "text": "Committed to the UN SDGs1",
+            "level": "h3"
+          },
+          {
+            "text": "Strong internal governance",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "ENVIRONMENTALLY SUSTAINABLE",
+            "headers": [
+              "Item"
+            ],
+            "rows": [
+              [
+                "Eco-labelled products"
+              ],
+              [
+                "282,000+ MT\nWaste diverted from landfills (FY19 \u2013 Q4FY26)"
+              ],
+              [
+                "44,000+ tCO2e\nReduced through energy efficiency initiatives (FY21 \u2013 Q4FY26)"
+              ],
+              [
+                "11,25,000+ m3\nof water recycled (FY19 \u2013 Q4FY26)"
+              ],
+              [
+                "36.04%\nProcurement (by value) done locally (FY26)"
+              ],
+              [
+                "Collaborated with Hygenco for supply of Green Hydrogen"
+              ]
+            ]
+          },
+          {
+            "title": "SOCIALLY RESPONSIBLE",
+            "headers": [
+              "Item"
+            ],
+            "rows": [
+              [
+                "Committed to the UN SDGs1"
+              ],
+              [
+                "16\nAligned with 16 of the 17 SDGs"
+              ],
+              [
+                "920,000+\nLives benefitted through STL\u2019s ed-tech & women empowerment programmes (FY19 \u2013 Q4FY26)"
+              ],
+              [
+                "2.7 mn+\nLives benefitted through STL\u2019s healthcare programmes (FY19 \u2013 Q4FY26)"
+              ],
+              [
+                "4,523 kWp\nSolar panels installed; reducing carbon footprint"
+              ]
+            ]
+          },
+          {
+            "title": "GOVERNED WITH CARE",
+            "headers": [
+              "Item"
+            ],
+            "rows": [
+              [
+                "Strong internal governance"
+              ],
+              [
+                "Two of the Big Four\nas statutory & internal auditors"
+              ],
+              [
+                "Executive and Management committees in place"
+              ],
+              [
+                "100+ ESG awards\nwon (FY19 \u2013 Q4FY26)"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "STL becomes world\u2019s first optical manufacturer to be zero liquid discharge certified & zero waste to landfill certified",
+          "Source : 1 Cumulative till Q4FY26, SDG \u2013 Sustainable Development Goals",
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "31"
+        ],
+        "slide_summary": "Sterlite Technologies Limited (STL) is positioning itself as a net-zero-by-2030 company with an A rating from Synesgy, demonstrating a clear shift toward operational sustainability, social impact and strengthened governance. The company\u2019s environmental initiatives show material operational changes\u2014significant waste diversion, energy-efficiency driven emissions reductions, substantial water recycling and local procurement\u2014indicating reduced operational footprints and greater resource circularity. On the social front, STL\u2019s programmes align with most UN SDGs and have reached large beneficiary cohorts through education, women\u2019s empowerment and healthcare initiatives, implying scalable social impact tied to its operations. Governance appears robust, with leading audit firms engaged, formal executive oversight structures and recognized external ESG awards, which supports credibility of the ESG claims and reduces stakeholder risk."
+      },
+      "page 32": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Summary focus areas",
+            "level": "h1"
+          },
+          {
+            "text": "Drive technology and cost leadership",
+            "level": "h2"
+          },
+          {
+            "text": "Increase sales in focus markets",
+            "level": "h2"
+          },
+          {
+            "text": "Increase OFC market share and attach rate",
+            "level": "h2"
+          },
+          {
+            "text": "Scaling enterprise & data centre business",
+            "level": "h2"
+          },
+          {
+            "text": "Play a crucial role of a connectivity company in building global Digital Infrastructure",
+            "level": "h2"
+          }
+        ],
+        "pdf_text": [
+          "\u00a92026-2027 Sterlite Technologies Limited",
+          "32"
+        ],
+        "slide_summary": "Sterlite Technologies Limited is prioritizing strategic initiatives to strengthen its market position by focusing on technology and cost leadership, expanding sales in targeted markets, and growing optical fibre cable (OFC) market share and attach rates. The company is also scaling its enterprise and data centre business and positioning itself as a key connectivity player in building global digital infrastructure, signaling a shift toward higher-value, infrastructure-centric offerings and deeper market penetration. Collectively, these focus areas imply an emphasis on operational efficiency, market expansion, and capture of adjacent enterprise and data-centre opportunities to drive long-term growth and competitive differentiation."
+      },
+      "page 33": {
+        "slide_type": "other",
+        "headings": [
+          {
+            "text": "Lets answer your queries!",
+            "level": "h1"
+          }
+        ],
+        "pdf_text": [
+          "\u00a9 2026-2027 Sterlite Technologies Limited",
+          "33"
+        ],
+        "slide_summary": "Sterlite Technologies Limited: This slide is an explicit prompt to transition the presentation into an interactive Q&A, indicating management is prepared to take questions from the audience. It contains no financial or operational metrics and therefore provides no analytical data \u2014 its purpose is purely to signal the closing/engagement portion of the meeting."
+      },
+      "page 34": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Sterlite Technologies (STL) cover/contact slide featuring the company logo and tagline 'beyond tomorrow', with registered office details (Pune) and investor relations contact Rahul Darak."
+      },
+      "doc_id": "f109af7dabf9d4379bb793e6"
+    }
+  },
+  "elapsed_seconds": 2.219,
+  "checked_at": "2026-09-11T05:13:46.316305+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "ppt",
+    "ticker": "STLTECH",
+    "quarter": "Q4",
+    "fy": "FY26"
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

@@ -1,0 +1,84 @@
+{
+  "name": "nav_short_history",
+  "passed": true,
+  "result": {
+    "count": 1,
+    "results": {
+      "M_IILP": {
+        "mf_id": "M_IILP",
+        "latest_date": "2026-09-11",
+        "latest_aum": 559.347855,
+        "latest_nav_date": "2026-09-10",
+        "latest_nav": 25.6232,
+        "series": [
+          {
+            "mf_id": "M_IILP",
+            "date": "2026-09-11",
+            "nav": null,
+            "aum": 559.347855
+          },
+          {
+            "mf_id": "M_IILP",
+            "date": "2026-09-10",
+            "nav": 25.6232,
+            "aum": 559.347855
+          },
+          {
+            "mf_id": "M_IILP",
+            "date": "2026-09-09",
+            "nav": 25.633,
+            "aum": 569.882704
+          },
+          {
+            "mf_id": "M_IILP",
+            "date": "2026-09-08",
+            "nav": 25.6288,
+            "aum": 559.347855
+          },
+          {
+            "mf_id": "M_IILP",
+            "date": "2026-09-07",
+            "nav": 25.6275,
+            "aum": 559.347855
+          }
+        ],
+        "return_periods": {
+          "1m": {
+            "target_date": "2026-08-10",
+            "start_date": null,
+            "end_date": "2026-09-10",
+            "status": "insufficient_history",
+            "basis": "calendar months; last NAV on/before target within 7 days; return in percent"
+          },
+          "3m": {
+            "target_date": "2026-06-10",
+            "start_date": null,
+            "end_date": "2026-09-10",
+            "status": "insufficient_history",
+            "basis": "calendar months; last NAV on/before target within 7 days; return in percent"
+          },
+          "6m": {
+            "target_date": "2026-03-10",
+            "start_date": null,
+            "end_date": "2026-09-10",
+            "status": "insufficient_history",
+            "basis": "calendar months; last NAV on/before target within 7 days; return in percent"
+          },
+          "1y": {
+            "target_date": "2025-09-10",
+            "start_date": null,
+            "end_date": "2026-09-10",
+            "status": "insufficient_history",
+            "basis": "calendar months; last NAV on/before target within 7 days; return in percent"
+          }
+        },
+        "return_1m": null,
+        "return_3m": null,
+        "return_6m": null,
+        "return_1y": null
+      }
+    }
+  },
+  "elapsed_seconds": 0.078,
+  "checked_at": "2026-09-11T05:46:40.494377+00:00"
+}

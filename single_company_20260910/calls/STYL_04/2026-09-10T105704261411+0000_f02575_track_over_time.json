@@ -1,0 +1,31 @@
+{
+  "case_id": "STYL_04",
+  "tool": "track_over_time",
+  "arguments": {
+    "ticker": "STYL",
+    "query": "target price rating broker recommendation",
+    "quarters_back": 2,
+    "sources": [
+      "broker"
+    ]
+  },
+  "started_at": "2026-09-10T10:57:04.261411+00:00",
+  "elapsed_seconds": 2.438,
+  "exit_code": 0,
+  "raw_response": "{\n  \"query\": \"target price rating broker recommendation\",\n  \"ticker\": \"STYL\",\n  \"quarters_covered\": [\n    \"Q4FY26\",\n    \"Q1FY27\"\n  ],\n  \"by_quarter\": {\n    \"Q4FY26\": {},\n    \"Q1FY27\": {}\n  },\n  \"trajectory\": \"new\",\n  \"persistence_signals\": []\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "query": "target price rating broker recommendation",
+    "ticker": "STYL",
+    "quarters_covered": [
+      "Q4FY26",
+      "Q1FY27"
+    ],
+    "by_quarter": {
+      "Q4FY26": {},
+      "Q1FY27": {}
+    },
+    "trajectory": "new",
+    "persistence_signals": []
+  }
+}

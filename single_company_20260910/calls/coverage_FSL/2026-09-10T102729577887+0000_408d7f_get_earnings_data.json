@@ -1,0 +1,39 @@
+{
+  "case_id": "coverage_FSL",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "FSL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:27:29.577887+00:00",
+  "elapsed_seconds": 1.984,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"FSL\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.5359,\n      \"index\": \"concall-summaries\",\n      \"period\": \"Q1FY27\",\n      \"doc_id\": \"6a7beb164f55f13979882d6f\",\n      \"ticker\": \"FSL\",\n      \"broadcast_date_ts\": 1786386600,\n      \"doc_type\": \"overall_summary\",\n      \"text\": \"Management described a quarter of broad-based growth, margin expansion, and unusually strong large-deal momentum, while acknowledging a specific healthcare setback that was expected to be offset over time. Revenue reached INR27.2 billion, up 12.3% year on year in constant currency, marking an 11th straight quarter of sequential growth, while EBIT rose 34.8% to INR3,367 million and margin improved to 12.4%. The company signed four large deals for the sixth consecutive quarter, produced its highest ACV intake in four quarters, and continued to add new logos across its sales engine. Management said healthcare AI adoption is now embedded in production workflows, even as one BPaaS engagement is being wound down after a client leadership change and strategic reset, with a limited 1% to 1.5% impact on growth. Elsewhere, BFS, Europe, South Africa, and utilities remained strong, while CMT and healthcare payer revenue were affected by timing and recalibration. Management reaffirmed FY27 constant-currency revenue growth guidance of 10% to 13% and EBIT margin guidance of 12.25% to 12.75%, expecting pipeline wins and quick-ramping deals to offset the healthcare headwind.\",\n      \"sid\": \"FISO\",\n      \"quarter\": \"Q1\",\n      \"broadcast_date\": \"2026-08-11\",\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"fy\": \"FY27\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "FSL",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.5359,
+        "index": "concall-summaries",
+        "period": "Q1FY27",
+        "doc_id": "6a7beb164f55f13979882d6f",
+        "ticker": "FSL",
+        "broadcast_date_ts": 1786386600,
+        "doc_type": "overall_summary",
+        "text": "Management described a quarter of broad-based growth, margin expansion, and unusually strong large-deal momentum, while acknowledging a specific healthcare setback that was expected to be offset over time. Revenue reached INR27.2 billion, up 12.3% year on year in constant currency, marking an 11th straight quarter of sequential growth, while EBIT rose 34.8% to INR3,367 million and margin improved to 12.4%. The company signed four large deals for the sixth consecutive quarter, produced its highest ACV intake in four quarters, and continued to add new logos across its sales engine. Management said healthcare AI adoption is now embedded in production workflows, even as one BPaaS engagement is being wound down after a client leadership change and strategic reset, with a limited 1% to 1.5% impact on growth. Elsewhere, BFS, Europe, South Africa, and utilities remained strong, while CMT and healthcare payer revenue were affected by timing and recalibration. Management reaffirmed FY27 constant-currency revenue growth guidance of 10% to 13% and EBIT margin guidance of 12.25% to 12.75%, expecting pipeline wins and quick-ramping deals to offset the healthcare headwind.",
+        "sid": "FISO",
+        "quarter": "Q1",
+        "broadcast_date": "2026-08-11",
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "fy": "FY27"
+      }
+    ]
+  }
+}

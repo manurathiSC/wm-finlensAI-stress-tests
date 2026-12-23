@@ -1,0 +1,2340 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "tools": [
+      {
+        "name": "discover_data",
+        "description": "Discover what tickers, quarters, and data types are indexed across all sources.\n\n    Always call this first to confirm what data is available before querying\n    with Layer 1 or Layer 2 tools. Avoids wasted calls on tickers/quarters\n    that have no data.\n\n    Args:\n        ticker: Optional ticker to filter (e.g. \"TATASTEEL\"). If omitted, returns all.\n        source: Optional data source filter: \"concall\" | \"ppt\" | \"broker\" | \"news\" | \"all\".\n                Defaults to \"concall\" (most common). Use \"all\" for full discovery.\n\n    Returns:\n        JSON with available runs. Each run has ticker, quarter, fy, run_name.\n        Also includes a summary of which sources have data per ticker when source=\"all\".\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "source": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Source"
+            }
+          },
+          "title": "discover_dataArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "discover_dataOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_skill_playbook",
+        "description": "Load the full playbook for a named skill.\n\n    Skills are analyst workflow patterns. The system prompt lists skill names\n    and 1-line descriptions. Call this tool when a skill is relevant to get\n    the complete instructions: tool sequence, extraction rules, output format.\n\n    Available skills:\n      adaptive-sector-report \u2014 Dynamic sector report for emerging/thematic sectors\n      broker-view          \u2014 Full broker consensus: ratings, TP range, catalysts, risks\n      company-brief        \u2014 Full investment note on a single company\n      company-profile      \u2014 PPT-first business profile: segments, geography, management\n      conviction-check     \u2014 Multi-signal conviction: quant + narrative + WTT + technicals\n      credibility-audit    \u2014 WTT delivery scorecard + behavioral patterns\n      earnings-preview     \u2014 What to watch before upcoming results\n      earnings-reaction    \u2014 Stock price reaction around earnings date (T-2 to T+5)\n      entity-tracker       \u2014 Track a named project/product/segment across time\n      financial-deep-dive  \u2014 Numbers-first analysis from PPT + broker data\n      fund-view            \u2014 Fund profile: NAV performance, AUM, top holdings\n      latest-update        \u2014 Recency-first snapshot across concall + news + broker\n      narrative-divergence \u2014 Management vs market gap analysis\n      peer-comparison      \u2014 Head-to-head 2-3 companies with verdict\n      peer-quant-compare   \u2014 Side-by-side factor scores + technicals for 2-4 tickers\n      price-context        \u2014 Point-in-time stock and index prices on a date\n      price-momentum       \u2014 52-week return vs benchmark, YTD performance\n      quant-profile        \u2014 Full quant scorecard: factor scores, technicals, surveillance\n      quick-lookup         \u2014 Simple factual queries, max 2 tools\n      risk-radar           \u2014 Risk assessment with persistence tracking\n      risk-screen          \u2014 Risk flags: surveillance + liquidity + quality + eligibility\n      sector-report        \u2014 Comprehensive sector comparison (3+ companies)\n      sector-scan          \u2014 Factor leaderboard: top/bottom stocks by factor within sector\n      smart-money          \u2014 MF institutional ownership: which funds hold it and at what %\n\n    Args:\n        skill_name: Skill identifier (e.g. \"credibility-audit\").\n\n    Returns:\n        Full playbook text as a string. Follow it exactly.\n    ",
+        "inputSchema": {
+          "properties": {
+            "skill_name": {
+              "title": "Skill Name",
+              "type": "string"
+            }
+          },
+          "required": [
+            "skill_name"
+          ],
+          "title": "get_skill_playbookArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_skill_playbookOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "health_check",
+        "description": "Check that the MCP server and all data source dependencies are healthy.\n\n    Verifies OpenAI API key, AWS S3 Vector buckets (concall / PPT / news / broker),\n    and PostgreSQL price database connectivity.\n\n    Always call this first in an evaluation session or when tools return\n    unexpected empty results.\n\n    Returns:\n        JSON with status (\"ok\" | \"degraded\" | \"unhealthy\"), message, and checks dict.\n        status=\"ok\"       \u2014 all sources healthy.\n        status=\"degraded\" \u2014 one source is down; other tools may still work.\n        status=\"unhealthy\"\u2014 core S3 Vector dependencies (OpenAI + AWS) are both down.\n    ",
+        "inputSchema": {
+          "properties": {},
+          "title": "health_checkArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "health_checkOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "filter_vectors",
+        "description": "Metadata-only lookup across S3 vector indexes \u2014 no semantic ranking, like Ctrl+F.\n\n    Use when you need all vectors matching metadata criteria rather than top-k\n    semantically similar results. Scores are irrelevant and stripped from output.\n    Results sorted newest-first: by date (news) or fy+quarter (concall/ppt/broker).\n\n    source values:\n      \"concall\" \u2014 all concall indexes (chunks, themes, summaries, wtt)\n      \"ppt\"     \u2014 investor presentation slides, charts, tables\n      \"news\"    \u2014 news article themes\n      \"broker\"  \u2014 broker analyst reports\n      \"all\"     \u2014 all four sources above\n\n    Example use cases:\n    - \"All news for SOUTHBANK\"         \u2192 source=\"news\", ticker=\"SOUTHBANK\"\n    - \"All WTT entries for DLF FY26\"   \u2192 source=\"concall\", doc_type=\"wtt_action\",\n                                          ticker=\"DLF\", fy=\"FY26\"\n    - \"Every Q3FY26 PPT slide for CENTURYPLY\" \u2192 source=\"ppt\", ticker=\"CENTURYPLY\",\n                                                 quarter=\"Q3\", fy=\"FY26\"\n\n    Args:\n        source: Data source. One of \"concall\", \"ppt\", \"news\", \"broker\", \"all\".\n        ticker: Filter by company ticker (e.g. \"SOUTHBANK\").\n        quarter: Filter by quarter (e.g. \"Q3\").\n        fy: Filter by fiscal year (e.g. \"FY26\").\n        doc_type: Filter by document type within the index (e.g. \"wtt_action\",\n                  \"pos_theme\", \"pres_table\", \"overall_summary\").\n        date_from: ISO date lower bound for news (e.g. \"2026-01-01\").\n        date_to: ISO date upper bound for news (e.g. \"2026-06-01\").\n        top_k: Max results per index. Default 200. Raise for exhaustive lookups.\n\n    Returns:\n        Single source: JSON with \"source\", \"total\", \"results\" array (score stripped).\n        source=\"all\": JSON with \"total\" and \"by_source\" dict (one key per source).\n    ",
+        "inputSchema": {
+          "properties": {
+            "source": {
+              "title": "Source",
+              "type": "string"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "quarter": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Quarter"
+            },
+            "fy": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Fy"
+            },
+            "doc_type": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Doc Type"
+            },
+            "date_from": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Date From"
+            },
+            "date_to": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Date To"
+            },
+            "top_k": {
+              "default": 200,
+              "title": "Top K",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "source"
+          ],
+          "title": "filter_vectorsArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "filter_vectorsOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_broker_data",
+        "description": "Search broker/analyst reports for ratings, target prices, investment hypotheses,\n    risk factors, catalysts, and page-level analysis.\n\n    Two modes:\n\n    RETRIEVAL MODE (no query): Returns full broker view for ticker+period.\n      Fetches recommendation chunks (one per broker), computes a consensus block\n      (ratings distribution, avg/min/max TP), then fetches catalysts and risk factors.\n      Use when you want the complete broker picture: \"get all broker data for CENTURYPLY Q3FY26\".\n\n    SEARCH MODE (query provided): Semantic search across broker report chunks.\n      Use when looking for specific content: \"MDF expansion catalyst\" or \"raw material risk\".\n\n    chunk_type filter options:\n      \"recommendation\" \u2014 one per broker per period; rating, target_price, CMP,\n                         investment_hypothesis, price_movement_potential.\n      \"risk_factor\"    \u2014 individual risk items extracted per broker.\n      \"catalyst\"       \u2014 individual catalyst items extracted per broker.\n      \"page_summary\"   \u2014 per-page LLM summaries from the report.\n\n    Filterable: ticker, company_name, quarter, fy, broker_name, rating, chunk_type.\n\n    IMPORTANT \u2014 ticker vs company_name:\n      The ticker stored in vector metadata is extracted from the broker PDF and may\n      differ from the canonical NSE ticker (e.g. a broker may write \"AERIND\" for\n      Aeroflex Industries instead of \"AEROFLEX\"). If a ticker lookup returns no\n      results, retry using company_name (e.g. company_name=\"Aeroflex Industries\").\n      company_name is the full company name as written in the broker report and is\n      more consistent across brokers than the ticker field.\n\n    Args:\n        query: Semantic search query. Omit for retrieval mode.\n        ticker: Company ticker as stored in broker report (e.g. \"CENTURYPLY\").\n                May differ from canonical NSE ticker \u2014 use company_name as fallback.\n        company_name: Full company name (e.g. \"Aeroflex Industries\"). Use when\n                      ticker lookup returns no results or ticker is uncertain.\n        quarter: Quarter filter (e.g. \"Q3\").\n        fy: Fiscal year filter (e.g. \"FY26\").\n        broker_name: Full broker name filter (e.g. \"ICICI Securities\").\n        rating: Rating filter: \"Buy\" | \"Sell\" | \"Hold\" | \"Neutral\".\n        chunk_type: Chunk type filter (recommendation | risk_factor | catalyst | page_summary).\n        since_date: ISO date (YYYY-MM-DD). Filters to reports published on or after this date\n                    using server-side date_of_recommendation_ts range filter. Use for \"latest\n                    broker view\" queries without a specific quarter.\n        top_k: Max results. Default 15.\n\n    Returns:\n        SEARCH MODE: JSON array of broker report chunks with score, text,\n                     broker_name, ticker, company_name, rating, target_price, chunk_type.\n        RETRIEVAL MODE: JSON with brokers (per-broker recommendation details),\n                        consensus (ratings count, avg/range TP),\n                        catalysts, and risk_factors lists.\n    ",
+        "inputSchema": {
+          "properties": {
+            "query": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Query"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "company_name": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Company Name"
+            },
+            "quarter": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Quarter"
+            },
+            "fy": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Fy"
+            },
+            "broker_name": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Broker Name"
+            },
+            "rating": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Rating"
+            },
+            "chunk_type": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Chunk Type"
+            },
+            "since_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Since Date"
+            },
+            "top_k": {
+              "default": 15,
+              "title": "Top K",
+              "type": "integer"
+            }
+          },
+          "title": "get_broker_dataArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_broker_dataOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_credibility_data",
+        "description": "Access Walk-The-Talk credibility data for a company.\n\n    Single gateway to the concall-wtt index. Supports two modes:\n\n    Full report mode (no query): Returns all requested content facets.\n    Verify mode (query provided): Searches for a specific named commitment.\n\n    content options:\n      \"scorecard\"    \u2014 delivery_rate + met/missed lists (cv_met + cv_missed).\n      \"patterns\"     \u2014 behavioral patterns with consistency_score (cv_theme).\n      \"narrative\"    \u2014 credibility narrative chunks (cv_overall_chunk).\n      \"commitments\"  \u2014 WTT-tracked commitments with deviation_assessment (wtt_action).\n\n    Set top_k=50 for comprehensive audits (DLF has ~25 tracked commitments).\n    Use content_tag to filter by WTT topic (e.g. \"Debt Reduction\", \"New Launches\").\n\n    The deviation_assessment field is the primary credibility signal \u2014 always read it\n    verbatim. It explains exactly how a commitment deviated from what was promised.\n\n    Args:\n        ticker: Stock ticker (e.g. \"DLF\").\n        query: Optional commitment to verify (e.g. \"Dahlias launch timeline\").\n               When provided \u2192 verify mode: searches wtt_action docs.\n               When omitted \u2192 full report mode: returns requested content facets.\n        fy: Optional fiscal year scope (e.g. \"FY26\").\n        content: List of facets to return. Default: [\"scorecard\",\"patterns\",\"narrative\"].\n        content_tag: WTT topic tag filter (e.g. \"Capital Expenditure\", \"Debt Reduction\").\n        top_k: Results per facet. Default 20. Use 50 for comprehensive audits.\n\n    Returns:\n        JSON with requested facets. Scorecard includes delivery_rate.\n        All WTT results include deviation_assessment where available.\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "title": "Ticker",
+              "type": "string"
+            },
+            "query": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Query"
+            },
+            "fy": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Fy"
+            },
+            "content": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Content"
+            },
+            "content_tag": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Content Tag"
+            },
+            "top_k": {
+              "default": 20,
+              "title": "Top K",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "ticker"
+          ],
+          "title": "get_credibility_dataArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_credibility_dataOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_earnings_data",
+        "description": "Access earnings call data \u2014 summaries, themes, and transcripts.\n\n    Single gateway to all three concall indexes (concall-chunks, concall-themes,\n    concall-summaries). Replaces 10 separate tools.\n\n    Two modes controlled by the query parameter:\n\n    Retrieval mode (no query): Fetches known documents by ticker+quarter+fy.\n    Use the content list to control which facets to return. One query_indexes\n    call per content type \u2014 batch everything in one call.\n\n    Search mode (query provided): Semantic search across relevant indexes.\n    The content parameter is ignored; filters (tag, sentiment, doc_type,\n    theme_name, keywords, page) narrow the search results.\n\n    content options (retrieval mode):\n      \"summary\"              \u2014 full narrative summary (concall-summaries).\n      \"themes_positive\"      \u2014 positive themes with child_count.\n      \"themes_negative\"      \u2014 negative themes with child_count.\n      \"themes_analyst\"       \u2014 analyst Q&A cluster themes.\n      \"evidence\"             \u2014 verbatim supporting chunks (concall-chunks).\n                               Adds evidence for any sentiment requested.\n      \"actions_planned\"      \u2014 forward commitments (doc_type=plan chunks).\n      \"actions_executed\"     \u2014 execution claims (doc_type=exec chunks).\n      \"sentiment_distribution\" \u2014 sentiment counts + top pos/neg quotes.\n\n    Metadata keyword filters (search mode):\n      theme_name: exact match on theme name field.\n      keywords:   exact match on keywords field (descriptive tags, NOT entity names).\n      page:       exact match on PDF page number.\n\n    NOTE: keywords field stores descriptive tags (e.g. \"unit size, floor height\"),\n    NOT entity names. Use semantic query for entity cross-referencing instead.\n\n    Args:\n        ticker: Stock ticker (e.g. \"TATASTEEL\").\n        quarter: Quarter (e.g. \"Q3\"). Required for retrieval mode.\n        fy: Fiscal year (e.g. \"FY26\"). Required for retrieval mode.\n        query: Semantic search query. Activates search mode when provided.\n        content: Facets to return in retrieval mode. Default: [\"summary\"].\n        tag: E (executed) / P (planned) / N (neutral) filter (search mode).\n        sentiment: positive / negative / neutral filter (search mode).\n        doc_type: Override doc_type filter (search mode).\n        theme_name: Exact theme name filter (cross-referencing).\n        keywords: Exact keywords field filter (descriptive tags only).\n        page: PDF page number filter (stringified int, e.g. \"12\").\n        since_date: ISO date (YYYY-MM-DD). Filters to calls broadcast on or after this date\n                    using server-side broadcast_date_ts range filter. Use for \"latest\" queries\n                    without a specific quarter \u2014 e.g. since_date=\"2025-10-01\" for Q3FY26+.\n        top_k: Results per facet or search. Default 10; use 30+ for comprehensive coverage.\n\n    Returns:\n        JSON with requested facets in retrieval mode, or search results in search mode.\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "title": "Ticker",
+              "type": "string"
+            },
+            "quarter": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Quarter"
+            },
+            "fy": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Fy"
+            },
+            "query": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Query"
+            },
+            "content": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Content"
+            },
+            "tag": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Tag"
+            },
+            "sentiment": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Sentiment"
+            },
+            "doc_type": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Doc Type"
+            },
+            "theme_name": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Theme Name"
+            },
+            "keywords": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Keywords"
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Page"
+            },
+            "since_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Since Date"
+            },
+            "top_k": {
+              "default": 10,
+              "title": "Top K",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "ticker"
+          ],
+          "title": "get_earnings_dataArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_earnings_dataOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_news_data",
+        "description": "Access news article themes for one or more companies.\n\n    Two modes \u2014 choose based on the type of query:\n\n    mode=\"filter\" (DEFAULT for recency/date-range queries \u2014 queries PostgreSQL directly):\n        Use when the question is time-based or ticker-based with no semantic intent:\n        \"latest news for DLF\", \"all DLF news in the last month\", \"news since date X\".\n        Pass ticker + date_from/date_to. No query embedding \u2014 fast SQL on news_themes table.\n        Results ordered newest-first. query param is ignored in this mode.\n\n    mode=\"search\" (for semantic/topic queries \u2014 queries S3 Vector index):\n        Use when the question requires semantic matching: \"criminal case against DLF\",\n        \"news about debt concerns\", \"negative sentiment around luxury launches\".\n        Requires a meaningful query string for embedding.\n        Single ticker search: pass ticker (replaces search_news_themes).\n        Trend analysis: pass compute_trend=True + date_from/date_to for trajectory.\n        Cross-ticker: pass tickers=[list] to classify shared vs company-specific themes.\n\n    Metadata filters (both modes):\n      theme_name: substring match on news theme name.\n      date:       exact date filter (YYYY-MM-DD, search mode only).\n\n    Args:\n        query: Semantic search query. Required for mode=\"search\"; ignored for mode=\"filter\".\n        ticker: Single company ticker filter.\n        tickers: Multi-company list (search mode: shared vs company-specific classification).\n        date_from: ISO date lower bound (e.g. \"2026-01-15\").\n        date_to: ISO date upper bound.\n        compute_trend: When True (search mode only), adds trajectory and sentiment_summary.\n        theme_name: Theme name filter (substring match).\n        date: Exact publication date filter (YYYY-MM-DD, search mode only).\n        top_k: Results. Default 20.\n        mode: \"filter\" for SQL/recency queries (PostgreSQL); \"search\" for semantic queries (S3 Vector).\n\n    Returns:\n        JSON array of news results with theme_name, theme_details, positive/negative/neutral\n        sentiment scores (0-1), date, ticker, company_name, ric.\n        mode=\"search\" with compute_trend=True: adds sentiment_summary and trajectory.\n        mode=\"search\" with tickers list: returns per_ticker_results + shared/company_specific themes.\n    ",
+        "inputSchema": {
+          "properties": {
+            "query": {
+              "default": "",
+              "title": "Query",
+              "type": "string"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "tickers": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Tickers"
+            },
+            "date_from": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Date From"
+            },
+            "date_to": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Date To"
+            },
+            "compute_trend": {
+              "default": false,
+              "title": "Compute Trend",
+              "type": "boolean"
+            },
+            "theme_name": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Theme Name"
+            },
+            "date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Date"
+            },
+            "top_k": {
+              "default": 20,
+              "title": "Top K",
+              "type": "integer"
+            },
+            "mode": {
+              "default": "search",
+              "title": "Mode",
+              "type": "string"
+            }
+          },
+          "title": "get_news_dataArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_news_dataOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_presentation_data",
+        "description": "Search investor presentation slides, charts, and tables.\n\n    Single gateway to the ppt-summaries index. Replaces search_presentation_slides\n    and get_financial_snapshot (2 tools \u2192 1).\n\n    For entity cross-referencing: use semantic query (e.g. query=\"Dahlias financial\n    metrics\") \u2014 this reliably finds the entity within PPT table data. The headings\n    field stores the FULL heading string (e.g. \"Projects Summary [as on 31.12.2025]\n    > All figures in Rs crore\") and uses exact equality match, so it's only useful\n    when you already know the exact stored heading from a prior search result.\n\n    slide_type options: financial_data, operating_metrics, pipeline_launches,\n    strategic_overview, corporate_structure, cover_admin.\n    doc_type: not reliably populated in the index \u2014 do not filter by this. Use slide_type instead.\n\n    Args:\n        query: Semantic search query.\n        ticker: Optional ticker filter.\n        quarter: Optional quarter filter.\n        fy: Optional fiscal year filter.\n        slide_type: Filter by slide category.\n        doc_type: Deprecated \u2014 not reliably populated. Pass None; use slide_type instead.\n        page: Exact page number filter (stringified int, e.g. \"12\").\n        chart_type: Filter by chart type (e.g. \"bar\", \"line\").\n        headings: Exact heading path filter \u2014 primary entity cross-reference filter.\n        include_call_summary: When True, also fetches the concall narrative summary\n                              (replaces get_financial_snapshot behaviour).\n        top_k: Results to return.\n\n    Returns:\n        JSON with ppt_results (slides/charts/tables) and optionally call_summary.\n        Each PPT result includes text, slide_type, doc_type, page, chart_type, headings.\n    ",
+        "inputSchema": {
+          "properties": {
+            "query": {
+              "title": "Query",
+              "type": "string"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "quarter": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Quarter"
+            },
+            "fy": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Fy"
+            },
+            "slide_type": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Slide Type"
+            },
+            "doc_type": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Doc Type"
+            },
+            "page": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Page"
+            },
+            "chart_type": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Chart Type"
+            },
+            "headings": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Headings"
+            },
+            "include_call_summary": {
+              "default": false,
+              "title": "Include Call Summary",
+              "type": "boolean"
+            },
+            "top_k": {
+              "default": 10,
+              "title": "Top K",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "query"
+          ],
+          "title": "get_presentation_dataArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_presentation_dataOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_raw_document",
+        "description": "Fetch a complete raw JSON document from S3 storage (not vector search).\n\n    Returns the FULL structured data without top_k limits or semantic ranking.\n    Use this for deep analysis requiring complete data: all themes, all chunks,\n    all WTT entries, exact financial tables.\n\n    Pattern B \u2014 Full Context Loading: Call this first in a credibility audit or\n    financial deep-dive to load the complete dataset, then use Layer 1/2 tools\n    for targeted cross-referencing of specific entities found in the raw data.\n\n    source options:\n      \"ppt\"     \u2014 investor presentation JSON from wm-qtrly-ppt bucket.\n                  Contains structured tables (headers + rows), slide summaries,\n                  charts. Use for exact financial metrics.\n      \"broker\"  \u2014 broker report JSON from wm-broker-report bucket.\n                  Contains investment hypothesis, risk_factors, catalysts,\n                  financial estimates. Returns all broker reports for this\n                  ticker/period as a list (one entry per broker).\n      \"concall\" \u2014 wm-aiConcall processing output from wm-concall bucket.\n                  Contains all themes, all chunks, full WTT analysis.\n                  No top_k limit \u2014 complete dataset for this company-quarter.\n\n    section: Optional filter to extract a sub-section. For PPT: \"tables\",\n             \"financial_data\", or a page number string like \"page 3\".\n             For concall: \"themes\", \"chunks\", \"wtt\".\n\n    Args:\n        ticker: Stock ticker (e.g. \"DLF\").\n        quarter: Quarter (e.g. \"Q3\").\n        fy: Fiscal year (e.g. \"FY26\").\n        source: \"ppt\" | \"broker\" | \"concall\".\n        section: Optional section filter within the document.\n\n    Returns:\n        JSON document (or sub-section). Large response \u2014 process for entities\n        and claims, then cross-reference with Layer 1 tools.\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "title": "Ticker",
+              "type": "string"
+            },
+            "quarter": {
+              "title": "Quarter",
+              "type": "string"
+            },
+            "fy": {
+              "title": "Fy",
+              "type": "string"
+            },
+            "source": {
+              "title": "Source",
+              "type": "string"
+            },
+            "section": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Section"
+            }
+          },
+          "required": [
+            "ticker",
+            "quarter",
+            "fy",
+            "source"
+          ],
+          "title": "get_raw_documentArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_raw_documentOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_index_prices",
+        "description": "Daily OHLCV data for market indices (NIFTY 50, SENSEX, sector indices).\n\n    Queries the index_price_data PostgreSQL table. Two modes:\n\n    mode=\"by_ticker\" (time-series for one index):\n        Required: ticker (e.g. \"NIFTY 50\", \"NIFTY BANK\", \"NIFTY IT\").\n        Optional: start_date, end_date (YYYY-MM-DD). Results ordered ASC by date.\n        Use for: charting, momentum analysis, earnings-date price reactions.\n        Tip: limit=252 returns approximately one trading year of data.\n\n    mode=\"by_date\" (cross-section on one calendar date):\n        Required: trade_date (YYYY-MM-DD).\n        Optional: tickers list to narrow results. Omit for all indices on that date.\n        Use for: market snapshot on a specific date, sector-level index comparison.\n\n    Columns returned: date, ticker, name, exchange, open, high, low, close, volume, last_updated.\n\n    Args:\n        mode: \"by_ticker\" | \"by_date\". Required.\n        ticker: Index ticker for by_ticker mode (e.g. \"NIFTY 50\").\n        trade_date: Calendar date for by_date mode (YYYY-MM-DD).\n        tickers: Optional list of index tickers to filter in by_date mode.\n        start_date: Start date filter for by_ticker mode (YYYY-MM-DD, inclusive).\n        end_date: End date filter for by_ticker mode (YYYY-MM-DD, inclusive).\n        limit: Row cap, 1\u201310000. Default 1000.\n\n    Returns:\n        JSON array of OHLCV rows. Returns [] if no data found.\n        Returns {\"error\": \"...\"} if mode is invalid or required params are missing.\n    ",
+        "inputSchema": {
+          "properties": {
+            "mode": {
+              "title": "Mode",
+              "type": "string"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "trade_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Trade Date"
+            },
+            "tickers": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Tickers"
+            },
+            "start_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Start Date"
+            },
+            "end_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "End Date"
+            },
+            "limit": {
+              "default": 1000,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "mode"
+          ],
+          "title": "get_index_pricesArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_index_pricesOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_stock_prices",
+        "description": "Daily OHLCV data for NSE-listed stocks from merged_historical_data_with_rics.\n\n    Queries the merged_historical_data_with_rics PostgreSQL table. Two modes:\n\n    mode=\"by_ticker\" (time-series for one stock):\n        Required: ticker (e.g. \"RELIANCE\", \"TATASTEEL\", \"DLF\").\n        Optional: start_date, end_date (YYYY-MM-DD). Results ordered ASC by date.\n        Use for: earnings reaction windows, 52-week momentum, pre/post event analysis.\n        Tip: limit=252 returns approximately one trading year of data.\n\n    mode=\"by_date\" (all stocks on one calendar date):\n        Required: trade_date (YYYY-MM-DD).\n        Optional: tickers list to narrow. Omit for full market snapshot (use sparingly).\n        Use for: peer group price comparison on a specific date.\n\n    Columns returned: date, ticker, ric, open, high, low, close, volume, last_updated.\n    The ric column is the Reuters Instrument Code for cross-referencing external data.\n\n    Args:\n        mode: \"by_ticker\" | \"by_date\". Required.\n        ticker: NSE ticker for by_ticker mode (e.g. \"RELIANCE\").\n        trade_date: Calendar date for by_date mode (YYYY-MM-DD).\n        tickers: Optional list of NSE tickers to filter in by_date mode.\n        start_date: Start date filter (YYYY-MM-DD, inclusive).\n        end_date: End date filter (YYYY-MM-DD, inclusive).\n        limit: Row cap, 1\u201310000. Default 1000.\n\n    Returns:\n        JSON array of OHLCV rows. Returns [] if no data found.\n        Returns {\"error\": \"...\"} if mode is invalid or required params are missing.\n    ",
+        "inputSchema": {
+          "properties": {
+            "mode": {
+              "title": "Mode",
+              "type": "string"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "trade_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Trade Date"
+            },
+            "tickers": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Tickers"
+            },
+            "start_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Start Date"
+            },
+            "end_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "End Date"
+            },
+            "limit": {
+              "default": 1000,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "mode"
+          ],
+          "title": "get_stock_pricesArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_stock_pricesOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_factor_scores",
+        "description": "Factor scores (Quality / Momentum / RS / Value / STG) for one or more NSE stocks.\n\n    Queries the windmill PostgreSQL DB (scores_*_clean_scores tables). Returns\n    per-ticker, per-factor: score, percentile rank, bucket (0\u20134), and number of\n    metrics that went into the score.\n\n    Bucket interpretation (higher = more attractive signal):\n      4 = top decile  |  3 = above average  |  2 = average\n      1 = below average  |  0 = bottom decile\n\n    Use ticker for a single stock or tickers list for peer comparison.\n    factors defaults to all five if not specified.\n\n    Args:\n        ticker: Single NSE ticker (e.g. \"RELIANCE\"). Use this or tickers, not both.\n        tickers: List of NSE tickers for peer comparison (e.g. [\"HDFCBANK\",\"ICICIBANK\"]).\n        factors: Which factors to return. Default: all five.\n                 Options: \"quality\" | \"momentum\" | \"rs\" | \"value\" | \"stg\"\n        rebal_date: Rebalance date to query (YYYY-MM-DD). Default: latest available (2026-04-13).\n        sector_rank: If true, also return the ticker's percentile rank within its GICS sector.\n                     Adds one DB query per factor per ticker. Default false.\n\n    Returns:\n        JSON dict keyed by ticker. Each entry has:\n          rebal_date, ticker, ric, full_name, gics_sector_name, mcap_scaled_in_cr,\n          factors: { <factor>: { score, score_rank, score_percentile_rank, bucket,\n                                  number_of_metrics_available [, sector_percentile_rank] } }\n        Returns {\"error\": \"...\"} on invalid input or DB failure.\n\n    Examples:\n        Single stock, all factors:\n          get_factor_scores(ticker=\"RELIANCE\")\n        Peer comparison, two factors:\n          get_factor_scores(tickers=[\"HDFCBANK\",\"ICICIBANK\"], factors=[\"quality\",\"momentum\"])\n        With sector rank:\n          get_factor_scores(ticker=\"TCS\", factors=[\"quality\"], sector_rank=True)\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "tickers": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Tickers"
+            },
+            "factors": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Factors"
+            },
+            "rebal_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Rebal Date"
+            },
+            "sector_rank": {
+              "default": false,
+              "title": "Sector Rank",
+              "type": "boolean"
+            }
+          },
+          "title": "get_factor_scoresArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_factor_scoresOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_factor_leaderboard",
+        "description": "Ranked list of stocks by a single factor score \u2014 the quant screen tool.\n\n    Queries the windmill PostgreSQL DB (scores_*_clean_scores tables). Returns\n    the top (or bottom) N stocks ranked by factor score on the latest rebal date,\n    with optional filters by GICS sector, broad sector, or market cap floor.\n\n    Args:\n        factor: Which factor to rank by. Required.\n                \"quality\" | \"momentum\" | \"rs\" | \"value\" | \"stg\"\n        direction: \"top\" = highest-scoring stocks first (default).\n                   \"bottom\" = lowest-scoring stocks first (identifies laggards).\n        top_n: Number of stocks to return. Default 20, max 1000.\n        sector: GICS sector name filter (e.g. \"Information Technology\", \"Financials\",\n                \"Consumer Discretionary\", \"Health Care\"). Case-sensitive.\n        broad_sector: Coarser filter \u2014 \"financials\" or \"non_financials\".\n                      Always available even when GICS sector is null.\n        min_mcap_cr: Market cap floor in \u20b9 Crore (e.g. 500.0 for \u20b9500 Cr+).\n        rebal_date: Rebalance date (YYYY-MM-DD). Default: latest available.\n\n    Returns:\n        JSON array of stocks, each with:\n          rebal_date, ticker, ric, full_name, isin,\n          gics_sector_name, gics_industry_group_name, broad_sector,\n          mcap_scaled_in_cr, mcap_rank,\n          factor, score, score_rank, score_percentile_rank, bucket,\n          number_of_metrics_available\n        Returns {\"error\": \"...\"} on invalid input or DB failure.\n\n    Examples:\n        Top 10 quality stocks overall:\n          get_factor_leaderboard(factor=\"quality\", top_n=10)\n        Top momentum stocks in IT sector:\n          get_factor_leaderboard(factor=\"momentum\", sector=\"Information Technology\")\n        Bottom value stocks above \u20b9500 Cr mcap:\n          get_factor_leaderboard(factor=\"value\", direction=\"bottom\", min_mcap_cr=500)\n        Top STG stocks in financials:\n          get_factor_leaderboard(factor=\"stg\", broad_sector=\"financials\", top_n=15)\n    ",
+        "inputSchema": {
+          "properties": {
+            "factor": {
+              "title": "Factor",
+              "type": "string"
+            },
+            "direction": {
+              "default": "top",
+              "title": "Direction",
+              "type": "string"
+            },
+            "top_n": {
+              "default": 20,
+              "title": "Top N",
+              "type": "integer"
+            },
+            "sector": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Sector"
+            },
+            "broad_sector": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Broad Sector"
+            },
+            "min_mcap_cr": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Min Mcap Cr"
+            },
+            "rebal_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Rebal Date"
+            }
+          },
+          "required": [
+            "factor"
+          ],
+          "title": "get_factor_leaderboardArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_factor_leaderboardOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_fundamentals",
+        "description": "\n    Fetch fundamental financial metrics for one or more stocks from the\n    rebal_data_bank table, enriched with PE ratio from negative_list_raw_data.\n\n    Returns revenue, EPS, operating margins, ROE, ROCE, D/E, FCF, analyst\n    consensus (buy/hold/sell ratios + 3-month changes), MF ownership count,\n    and PE ratio (TTM and forward). Use this alongside get_factor_scores and\n    get_stock_technicals for a comprehensive quant snapshot.\n\n    Args:\n        ticker:     Single NSE ticker (e.g., \"RELIANCE\"). Use ticker or tickers.\n        tickers:    List of NSE tickers (e.g., [\"RELIANCE\", \"KEI\", \"ABB\"]).\n                    Max 200. Preferred for batch portfolio analysis.\n        rebal_date: Date for which to fetch data (YYYY-MM-DD).\n                    Defaults to the latest available rebal_date in the table.\n\n    Returns:\n        JSON array \u2014 one dict per ticker found, with keys:\n        ticker, full_name, ric, rebal_date,\n        total_revenue_2024/2025, total_revenue_actvalue_2024,\n        three_year_revenue_growth, fy1_total_revenue_growth_estimate,\n        eps_2024/2025, eps_actvalue_2024, three_year_eps_growth,\n        fy1_eps_growth_estimate, fy1/fy2_eps_growth_estimate_via_smart_estimate,\n        operating_profit_2024/2025, operating_profit_margin_2024/2025,\n        net_income_2024/2025/ltm,\n        roe_2024/2025, roce_2024/2025,\n        debt_to_equity_2024/2025, total_equity_2024, total_capital_2024,\n        free_cash_flow_2024, fcf_actvalue_2024,\n        three_year_fcf_growth, fcf_1_year_growth_estimate,\n        num_recommendations, buy_ratio, hold_ratio, sell_ratio, rec_days_since_new,\n        num_recommendations_3m_ago, buy_ratio_3m_ago, hold_ratio_3m_ago, sell_ratio_3m_ago,\n        delta_buy (computed), delta_sell (computed),\n        num_mfs_holding,\n        pe (TTM, from negative_list_raw_data), raw_fwd_pe, pe_median,\n        raw_sdp (StarMine 1-yr default probability \u2014 from rebal_data_dump_merged),\n        fwd_pe_1y_via_smart_estimate, fwd_pe_2y_via_smart_estimate\n          (forward P/E via Refinitiv Smart Estimate \u2014 more reliable than raw_fwd_pe),\n        eps_smart_estimate_2027, eps_smart_estimate_2028\n          (absolute EPS Smart Estimate values for FY2027/2028).\n        Revenue/profit values are in INR crores where applicable.\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "tickers": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Tickers"
+            },
+            "rebal_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Rebal Date"
+            }
+          },
+          "title": "get_fundamentalsArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_fundamentalsOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_shareholding_data",
+        "description": "\n    MF ownership %, promoter pledging, DII/FII shareholding flows, and\n    institutional eligibility flags for one or more NSE-listed stocks.\n\n    Queries rebal_data_dump_merged (CollateAll snapshot). Returns the latest\n    available rebalancing snapshot \u2014 not a time series.\n\n    Use this tool when the query involves:\n    - \"MF ownership\", \"how much do mutual funds own\", \"institutional holding %\" \u2192\n      mf_shareholding_pct_t and dii_shareholding_pct_t\n    - \"promoter pledge\", \"pledging risk\" \u2192 promoter_pledged_shareholding_pct_t\n    - \"institutional eligibility\", \"MF-SDP check\", \"is it investable\" \u2192\n      mf_sdp_check_all_cap (pass=1, fail=0)\n    - \"FII flows\", \"foreign ownership change\" \u2192 fii_shareholding_pct_abs_change\n    - smart-money and risk-screen skills\n\n    Args:\n        ticker:  Single NSE ticker (e.g., \"HDFCBANK\").\n        tickers: List of NSE tickers (max 200). Preferred for batch queries.\n\n    Returns:\n        JSON array \u2014 one dict per ticker found, with keys:\n        ticker, ric, full_name, dump_date,\n        mcap_rank_trading_universe, mcap_scaled_in_cr,\n        gics_sector_name, broad_sector,\n        mf_shareholding_pct_t (% total shares owned by MFs),\n        mf_shareholding_pct_abs_change (QoQ change in MF %),\n        dii_shareholding_pct_t, dii_shareholding_pct_abs_change,\n        fii_shareholding_pct_t, fii_shareholding_pct_abs_change,\n        promoter_shareholding_pct_t, promoter_shareholding_pct_abs_change,\n        promoter_pledged_shareholding_pct_t (null if no pledging),\n        pledged_shareholding_pct_t (null if no pledging),\n        pledged_shareholding_pct_abs_change,\n        mf_sdp_check_all_cap (1=pass, 0=fail \u2014 MF%>2% AND StarMine SDP<20%),\n        mf_sdp_check_smallcap (1=pass, 0=fail \u2014 for rank>250 stocks only),\n        promoter_pledge_flag (1=pass, 0=fail \u2014 pledge within 75th percentile),\n        mf_sdp_all_cap_fail_comment, mf_sdp_small_fail_comment,\n        promoter_pledge_fail_comment,\n        raw_sdp (StarMine 1-yr default probability \u2014 lower is safer),\n        raw_roe_percent, ptt_fail (1=not PTT-restricted, 0=restricted).\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "tickers": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Tickers"
+            }
+          },
+          "title": "get_shareholding_dataArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_shareholding_dataOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "screen_stocks",
+        "description": "\n    Multi-criteria stock screener using the CollateAll full dump\n    (rebal_data_dump_merged). Filters the 1,100-stock universe by any\n    combination of sector, factor quality thresholds, MF ownership, and\n    market cap \u2014 returns a ranked list ready for analyst review.\n\n    Use for skills: sector-scan (multi-criteria), risk-screen (eligibility gate),\n    conviction-check (universe generation), peer-quant-compare (build peer set).\n\n    Filter parameters (all optional \u2014 combine freely):\n        sector                \u2014 GICS sector name, case-sensitive\n                                (e.g. \"Information Technology\", \"Financials\",\n                                \"Consumer Staples\", \"Health Care\", \"Industrials\",\n                                \"Consumer Discretionary\", \"Energy\", \"Materials\",\n                                \"Real Estate\", \"Communication Services\", \"Utilities\")\n        broad_sector          \u2014 Internal classification: \"financials\" | \"non_financials\"\n        min_quality_bucket    \u2014 Minimum quality bucket 0\u20134 (4=top decile). Use 3 for\n                                \"quality stocks\"; use 2 for \"decent quality\".\n        min_momentum_bucket   \u2014 Minimum momentum bucket 0\u20134.\n        min_value_bucket      \u2014 Minimum value bucket 0\u20134.\n        min_mf_shareholding_pct \u2014 Minimum % of total shares owned by mutual funds\n                                (e.g. 2.0 = \"at least 2% MF ownership\").\n        min_mcap_cr           \u2014 Market cap floor in \u20b9 Crore (e.g. 5000 = \u20b95,000 Cr).\n        max_mcap_cr           \u2014 Market cap ceiling in \u20b9 Crore.\n        eligibility_filter    \u2014 If True, restrict to stocks that pass BOTH\n                                mf_sdp_check_all_cap (MF%>2% AND SDP<20%) AND\n                                promoter_pledge_flag (pledge \u2264 75th percentile).\n                                Use for institutional screening.\n\n    Sorting parameters:\n        sort_factor \u2014 Sort key: \"quality\" | \"momentum\" | \"value\" | \"stg\" | \"rs\"\n                      Defaults to \"quality\" if not specified.\n        direction   \u2014 \"top\" (highest score first) | \"bottom\" (lowest score first).\n        top_n       \u2014 Max results to return (default 20, max 200).\n\n    Returns:\n        JSON array \u2014 one dict per stock, with keys:\n        ticker, ric, full_name, dump_date,\n        mcap_rank_trading_universe, mcap_scaled_in_cr,\n        gics_sector_name, broad_sector,\n        quality_score, quality_bucket, momentum_score, momentum_bucket,\n        value_score, value_bucket, stg_score, stg_bucket,\n        rs1yr_score, rs1yr_bucket,\n        mf_shareholding_pct_t, mf_sdp_check_all_cap, promoter_pledge_flag,\n        raw_sdp, fwd_pe_1y_via_smart_estimate, eps_smart_estimate_2027,\n        ptt_fail, roe_bottom_10_perc_flag, sdp_fail_flag.\n        Sorted by sort_factor (direction). Null scores sorted last.\n    ",
+        "inputSchema": {
+          "properties": {
+            "sector": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Sector"
+            },
+            "broad_sector": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Broad Sector"
+            },
+            "min_quality_bucket": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Min Quality Bucket"
+            },
+            "min_momentum_bucket": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Min Momentum Bucket"
+            },
+            "min_value_bucket": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Min Value Bucket"
+            },
+            "min_mf_shareholding_pct": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Min Mf Shareholding Pct"
+            },
+            "min_mcap_cr": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Min Mcap Cr"
+            },
+            "max_mcap_cr": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Max Mcap Cr"
+            },
+            "eligibility_filter": {
+              "default": false,
+              "title": "Eligibility Filter",
+              "type": "boolean"
+            },
+            "sort_factor": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Sort Factor"
+            },
+            "direction": {
+              "default": "top",
+              "title": "Direction",
+              "type": "string"
+            },
+            "top_n": {
+              "default": 20,
+              "title": "Top N",
+              "type": "integer"
+            }
+          },
+          "title": "screen_stocksArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "screen_stocksOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_index_constituents",
+        "description": "\n    Fetch the constituent stocks of an NSE index for a given snapshot date.\n\n    Use this tool when the user asks which stocks are in an index, or wants\n    to filter a universe to large/mid/small cap members of a specific index.\n\n    Args:\n        index_name:        NSE index name. Available: \"NIFTY 100\", \"NIFTY MIDCAP 150\",\n                           \"NIFTY SMALLCAP 250\", \"NIFTY MICROCAP 250\".\n                           Use exact name \u2014 case-sensitive.\n        market_cap_bucket: Optional filter. \"Large Cap\" | \"Mid Cap\" | \"Small Cap\".\n        snapshot_date:     YYYY-MM-DD. Default: latest available (2026-04-09).\n\n    Returns:\n        JSON list of {snapshot_date, index_name, symbol, company_name, isin, market_cap_bucket}.\n\n    Examples:\n        get_index_constituents(index_name=\"NIFTY 100\")\n        get_index_constituents(index_name=\"NIFTY 100\", market_cap_bucket=\"Large Cap\")\n        get_index_constituents(index_name=\"NIFTY MIDCAP 150\")\n    ",
+        "inputSchema": {
+          "properties": {
+            "index_name": {
+              "title": "Index Name",
+              "type": "string"
+            },
+            "market_cap_bucket": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Market Cap Bucket"
+            },
+            "snapshot_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Snapshot Date"
+            }
+          },
+          "required": [
+            "index_name"
+          ],
+          "title": "get_index_constituentsArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_index_constituentsOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_liquidity_profile",
+        "description": "\n    Fetch the liquidity profile for one or more NSE-listed stocks.\n\n    Use this to check if a stock is investable at institutional scale before\n    making a recommendation. Liquid stocks (>\u20b910 Cr avg daily turnover) can\n    absorb institutional-size orders; illiquid stocks cannot.\n\n    Args:\n        ticker:  Single NSE ticker (e.g. \"DLF\"). Use ticker OR tickers, not both.\n        tickers: List of NSE tickers (e.g. [\"DLF\",\"GODREJPROP\",\"PRESTIGE\"]).\n\n    Returns:\n        JSON dict keyed by ticker. Each entry has:\n          avg_liq_in_cr, liq_perc_days_rpt, liq_one_mil_perc_rpt, liq_max_rpt,\n          raw_turnover_mean_scaled_in_cr, lookback_start_date, lookback_end_date,\n          liquidity_grade (\"high\" >10 Cr avg | \"medium\" 1\u201310 Cr | \"low\" <1 Cr)\n\n    Examples:\n        get_liquidity_profile(ticker=\"HDFCBANK\")\n        get_liquidity_profile(tickers=[\"DLF\",\"GODREJPROP\",\"PRESTIGE\"])\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "tickers": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Tickers"
+            }
+          },
+          "title": "get_liquidity_profileArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_liquidity_profileOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_stock_eligibility",
+        "description": "\n    Institutional eligibility flags for one or more NSE-listed stocks.\n\n    Queries rebal_data_dump_merged (CollateAll snapshot). Returns a set of\n    binary pass/fail flags used to gate institutional investment, with fail\n    comments explaining each rejection.\n\n    Use when the query involves:\n    - \"Can institutions invest in this?\" / \"is it eligible?\" \u2192 mf_sdp_check_all_cap\n    - \"PTT restriction\" / \"permitted to trade\" \u2192 ptt_fail\n    - \"promoter pledge OK?\" \u2192 promoter_pledge_flag\n    - \"ROE quality gate\" \u2192 roe_bottom_10_perc_flag\n    - \"StarMine credit risk\" / \"SDP\" \u2192 sdp_fail_flag + raw_sdp\n    - risk-screen skill's eligibility layer\n\n    All flags follow pass=1 / fail=0 convention.\n\n    Args:\n        ticker:  Single NSE ticker (e.g., \"ADANIENT\").\n        tickers: List of NSE tickers.\n\n    Returns:\n        JSON array \u2014 one dict per ticker found, with keys:\n        ticker, ric, full_name, dump_date,\n        mcap_rank_trading_universe, mcap_scaled_in_cr,\n        gics_sector_name, broad_sector,\n        mf_sdp_check_all_cap (1=pass: MF%>2% AND SDP<20%; or rank\u2264100 and MF%>2%),\n        mf_sdp_check_smallcap (1=pass: for rank>250 only; MF%>0.5% AND SDP<20%),\n        promoter_pledge_flag (1=pass: pledge \u2264 75th percentile of cutoff universe),\n        roe_bottom_10_perc_flag (1=pass: ROE above bottom decile),\n        sdp_fail_flag (1=pass: StarMine default prob < 20%),\n        ptt_fail (1=pass: not on NSE PTT restricted list; 0=restricted \u2014 do not trade),\n        raw_sdp (StarMine 1-yr default probability \u2014 threshold 0.20),\n        raw_roe_percent (ROE % from Refinitiv),\n        mf_shareholding_pct_t (MF ownership % \u2014 input to mf_sdp_check),\n        promoter_pledged_shareholding_pct_t,\n        mf_sdp_all_cap_fail_comment, mf_sdp_small_fail_comment,\n        promoter_pledge_fail_comment, quality_fail_comment, ptt_fail_comment,\n        quality_score, quality_bucket, scores_bottom_comment.\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "tickers": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Tickers"
+            }
+          },
+          "title": "get_stock_eligibilityArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_stock_eligibilityOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_stock_technicals",
+        "description": "\n    Fetch technical price indicators for one or more NSE-listed stocks.\n\n    Use this tool when the user asks about price-derived signals: how far a\n    stock is from its peak, whether it's above the 200-day MA, RSI overbought/\n    oversold status, CAGR performance, drawdown severity, or relative strength\n    vs NIFTY 50.\n\n    Args:\n        ticker:  Single NSE ticker (e.g. \"RELIANCE\"). Use ticker OR tickers.\n        tickers: List of NSE tickers for comparison.\n        fields:  Specific indicators to return. Default returns key set:\n                 [dist_52wk_high, dist_200d_ma, dist_all_time_high,\n                  rsi_14d, volatility_3mo, volatility_1yr, cagr_1yr, cagr_3yr,\n                  max_drawdown_to_date, rel_strength_nifty50, ma_50d, ma_200d]\n                 Full list: dist_52wk_high, dist_200d_ma, dist_all_time_high,\n                 return_3m, return_6m, return_12m, return_1yr_rolling,\n                 return_3yr_rolling, return_5yr_rolling, return_daily,\n                 return_weekly, return_yearly, drawdown_pct, days_in_drawdown,\n                 max_drawdown_to_date, median_drawdown, volatility_3mo,\n                 volatility_6mo, volatility_1yr, volatility_3yr, volatility_5yr,\n                 rel_strength_nifty50, cagr, cagr_1yr, cagr_3yr, cagr_5yr,\n                 cagr_10yr, ma_50d, ma_100d, ma_200d, rsi_14d\n        date:    YYYY-MM-DD. Default: latest available (2026-04-20).\n\n    Returns:\n        JSON dict keyed by ticker with the requested technical fields.\n\n    Examples:\n        get_stock_technicals(ticker=\"HDFCBANK\")\n        get_stock_technicals(tickers=[\"TCS\",\"INFY\",\"HCLTECH\"], fields=[\"rsi_14d\",\"cagr_1yr\",\"dist_52wk_high\"])\n        get_stock_technicals(ticker=\"RELIANCE\", fields=[\"dist_200d_ma\",\"max_drawdown_to_date\",\"volatility_1yr\"])\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "tickers": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Tickers"
+            },
+            "fields": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Fields"
+            },
+            "date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Date"
+            }
+          },
+          "title": "get_stock_technicalsArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_stock_technicalsOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_surveillance_status",
+        "description": "\n    Check ASM (Additional Surveillance Measure) and/or GSM (Graded Surveillance\n    Measure) regulatory status for one or more NSE-listed stocks.\n\n    ALWAYS call this tool before recommending a stock for investment. Stocks on\n    ASM/GSM face trading restrictions and are high-risk from a regulatory standpoint.\n\n    Args:\n        ticker:  Single NSE ticker. Use ticker OR tickers, not both.\n        tickers: List of NSE tickers (batch check for a peer group).\n        check:   \"asm\" | \"gsm\" | \"both\" (default: \"both\")\n\n    Returns:\n        JSON dict keyed by ticker. Each entry has:\n          surveillance_flag: \"clean\" | \"asm_only\" | \"gsm_only\" | \"both\"\n          currently_on_asm: bool, asm_stage, asm_time, asm_as_on_date\n          currently_on_gsm: bool, gsm_stage, gsm_time, gsm_desc, gsm_as_on_date\n\n    Examples:\n        get_surveillance_status(ticker=\"ADANIENT\")\n        get_surveillance_status(tickers=[\"RELIANCE\",\"HDFCBANK\",\"DLF\"], check=\"asm\")\n        get_surveillance_status(tickers=[\"IREDA\",\"NHPC\",\"NTPC\"], check=\"both\")\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "tickers": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Tickers"
+            },
+            "check": {
+              "default": "both",
+              "title": "Check",
+              "type": "string"
+            }
+          },
+          "title": "get_surveillance_statusArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_surveillance_statusOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_mf_holdings",
+        "description": "\n    Mutual fund holdings in two modes:\n      mode=\"by_fund\"  \u2014 top holdings of a specific fund (what does this fund own?)\n      mode=\"by_stock\" \u2014 reverse lookup: which funds hold a given NSE stock, and at what weight?\n\n    The by_stock reverse lookup reveals institutional MF accumulation \u2014 a signal\n    currently unavailable from any other FinLensAI tool.\n\n    Args:\n        mode:       \"by_fund\" | \"by_stock\". Required.\n        mf_id:      Fund ID (required for by_fund). Get from get_mf_universe.\n                    Example: \"M_HDEF\" for HDFC Equity Fund.\n        ticker:     NSE ticker (required for by_stock). Example: \"HDFCBANK\".\n        as_of:      YYYY-MM-DD. Default: latest available (2026-04-13).\n        min_weight: Minimum holding weight % to include (e.g. 1.0 filters to >1% holdings).\n\n    Returns (by_fund):\n        {mf_id, as_of, holding_count, holdings: [{ticker, ric, weight, type, title}]}\n        Sorted descending by weight.\n\n    Returns (by_stock):\n        {ticker, as_of, fund_count, aggregate_weight, funds: [{mf_id, fund_name, amc, weight, type}]}\n        Sorted descending by weight. aggregate_weight = sum of all fund weights in this stock.\n\n    Examples:\n        get_mf_holdings(mode=\"by_fund\", mf_id=\"M_HDEF\")\n        get_mf_holdings(mode=\"by_fund\", mf_id=\"M_HDEF\", min_weight=1.0)\n        get_mf_holdings(mode=\"by_stock\", ticker=\"HDFCBANK\")\n        get_mf_holdings(mode=\"by_stock\", ticker=\"DLF\", min_weight=0.5)\n    ",
+        "inputSchema": {
+          "properties": {
+            "mode": {
+              "title": "Mode",
+              "type": "string"
+            },
+            "mf_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Mf Id"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "as_of": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "As Of"
+            },
+            "min_weight": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Min Weight"
+            }
+          },
+          "required": [
+            "mode"
+          ],
+          "title": "get_mf_holdingsArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_mf_holdingsOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_mf_nav",
+        "description": "\n    Fetch NAV and AUM time series for one or more mutual funds.\n    Optionally computes approximate 1M/3M/6M/1Y NAV returns from the series.\n\n    Use this to evaluate fund performance, compare competing funds,\n    or check AUM trends (growing AUM = fund inflows = institutional conviction).\n\n    Args:\n        mf_id:           Single fund ID. Use mf_id OR mf_ids, not both.\n                         Get fund IDs from get_mf_universe first.\n        mf_ids:          List of fund IDs for multi-fund comparison.\n        start_date:      YYYY-MM-DD start of series window.\n        end_date:        YYYY-MM-DD end of series window.\n        compute_returns: Auto-compute 1M/3M/6M/1Y NAV returns (default: true).\n        limit:           Max rows per fund. Default 252 (\u22481 trading year).\n\n    Returns:\n        JSON dict keyed by mf_id. Each entry:\n          {latest_date, latest_nav, latest_aum, return_1m, return_3m,\n           return_6m, return_1y (if compute_returns), series: [{date, nav, aum}]}\n\n    Examples:\n        get_mf_nav(mf_id=\"M_HDEF\")\n        get_mf_nav(mf_ids=[\"M_HDEF\",\"M_TDYF\"], compute_returns=True)\n        get_mf_nav(mf_id=\"M_HDEF\", start_date=\"2025-01-01\", end_date=\"2026-04-20\")\n    ",
+        "inputSchema": {
+          "properties": {
+            "mf_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Mf Id"
+            },
+            "mf_ids": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Mf Ids"
+            },
+            "start_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Start Date"
+            },
+            "end_date": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "End Date"
+            },
+            "compute_returns": {
+              "default": true,
+              "title": "Compute Returns",
+              "type": "boolean"
+            },
+            "limit": {
+              "default": 252,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          "title": "get_mf_navArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_mf_navOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "get_mf_universe",
+        "description": "\n    Search and filter the mutual fund universe to discover fund IDs (mf_id).\n\n    ALWAYS call this first when a user asks about a specific fund by name \u2014\n    you need the mf_id to call get_mf_nav or get_mf_holdings.\n\n    Args:\n        sector:              \"Equity\" | \"Debt\" | \"Hybrid\" | \"Solution Oriented\" | \"Other\".\n        amc:                 AMC name partial match (case-insensitive).\n                             Examples: \"HDFC\", \"Mirae\", \"Axis\", \"SBI\", \"Kotak\".\n        risk_classification: Partial match. Examples: \"Very High\", \"High\", \"Moderate\", \"Low\".\n        active:              Filter to active funds only (default: true).\n        benchmark_idx:       Partial match on benchmark. Examples: \"NIFTY 50\", \"NIFTY 500\".\n        name_search:         Partial match on fund name. Examples: \"Flexi Cap\", \"Large Cap\".\n\n    Returns:\n        JSON list of {mf_id, name, amc, sector, subsector, risk_classification,\n                       expense_ratio, benchmark_idx, fm_names, fund_start_date_derived}.\n\n    Examples:\n        get_mf_universe(sector=\"Equity\", amc=\"HDFC\")\n        get_mf_universe(name_search=\"Flexi Cap\", risk_classification=\"Very High\")\n        get_mf_universe(benchmark_idx=\"NIFTY 50\", sector=\"Equity\")\n        get_mf_universe(amc=\"Mirae\", active=True)\n    ",
+        "inputSchema": {
+          "properties": {
+            "sector": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Sector"
+            },
+            "amc": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Amc"
+            },
+            "risk_classification": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Risk Classification"
+            },
+            "active": {
+              "default": true,
+              "title": "Active",
+              "type": "boolean"
+            },
+            "benchmark_idx": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Benchmark Idx"
+            },
+            "name_search": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Name Search"
+            }
+          },
+          "title": "get_mf_universeArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "get_mf_universeOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "analyze_divergence",
+        "description": "Compare management narrative from the earnings call against news/market sentiment.\n\n    Surfaces divergence between what management said on the call and how the\n    market/media covered the same company and period. Identifies unacknowledged\n    risks, market scepticism, or cases where the market is more optimistic than\n    management.\n\n    Layer 2 tool: queries 4 indexes across 2 S3 buckets (concall + news) and\n    computes P/N ratios, tone classification, and divergence flags.\n\n    Args:\n        ticker: Stock ticker (e.g. \"DLF\").\n        quarter: Quarter string (e.g. \"Q3\").\n        fy: Fiscal year (e.g. \"FY26\").\n\n    Returns:\n        JSON with management_tone (label, P_ratio, N_ratio, themes),\n        news_sentiment (avg_positive, avg_negative, top_themes),\n        and divergence (overall_signal, flags).\n    ",
+        "inputSchema": {
+          "properties": {
+            "ticker": {
+              "title": "Ticker",
+              "type": "string"
+            },
+            "quarter": {
+              "title": "Quarter",
+              "type": "string"
+            },
+            "fy": {
+              "title": "Fy",
+              "type": "string"
+            }
+          },
+          "required": [
+            "ticker",
+            "quarter",
+            "fy"
+          ],
+          "title": "analyze_divergenceArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "analyze_divergenceOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "compare_peers",
+        "description": "Multi-company peer comparison at configurable depth.\n\n    Replaces compare_companies, compare_peer_risk_and_sentiment,\n    get_sector_thematic_pulse, and compare_sector_companies (4 tools \u2192 1).\n\n    depth=\"summary\": per-ticker summary + top themes (light).\n    depth=\"themes\":  + risk/opportunity/analyst themes + sector-level aggregation.\n    depth=\"deep\":    + WTT credibility scorecard + management tone + news sentiment\n                     + cross-company signals (credibility_ranking, common_risks).\n\n    Layer 2 tool: fires 2-8 queries per ticker depending on depth.\n    For 5 tickers at depth=\"deep\" this is 40+ internal queries.\n\n    Args:\n        tickers: 2+ company tickers (e.g. [\"DLF\", \"PRESTIGE\", \"GODREJPROP\"]).\n        quarter: Quarter (e.g. \"Q3\").\n        fy: Fiscal year (e.g. \"FY26\").\n        depth: \"summary\" | \"themes\" | \"deep\".\n        include_wtt: Include WTT delivery scorecard (depth=\"deep\" only).\n        include_news: Include news sentiment (depth=\"deep\" only).\n        query: Thematic focus for retrieval. Default covers broad sector view.\n        top_k_per_company: Results per company per category.\n\n    Returns:\n        JSON with period, companies (per-ticker data), and cross_company_signals\n        (common_risks, common_opportunities, credibility_ranking, tone_ranking).\n    ",
+        "inputSchema": {
+          "properties": {
+            "tickers": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Tickers",
+              "type": "array"
+            },
+            "quarter": {
+              "title": "Quarter",
+              "type": "string"
+            },
+            "fy": {
+              "title": "Fy",
+              "type": "string"
+            },
+            "depth": {
+              "default": "deep",
+              "title": "Depth",
+              "type": "string"
+            },
+            "include_wtt": {
+              "default": true,
+              "title": "Include Wtt",
+              "type": "boolean"
+            },
+            "include_news": {
+              "default": true,
+              "title": "Include News",
+              "type": "boolean"
+            },
+            "query": {
+              "default": "sector themes risks opportunities management credibility outlook",
+              "title": "Query",
+              "type": "string"
+            },
+            "top_k_per_company": {
+              "default": 5,
+              "title": "Top K Per Company",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "tickers",
+            "quarter",
+            "fy"
+          ],
+          "title": "compare_peersArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "compare_peersOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "search_across_sources",
+        "description": "Universal semantic search across ALL data source indexes simultaneously.\n\n    Replaces enrich_context_cross_index. Searches all concall indexes, WTT,\n    PPT, and news in one call. Returns results grouped by source with a\n    sources_with_results routing signal \u2014 tells the agent which domains to\n    drill into with Layer 1 tools.\n\n    When quarters_back is provided: discovers available quarters for the ticker\n    and searches each quarter, returning results grouped BY QUARTER (chronological\n    timeline). Use for entity persistence checks and multi-quarter analysis.\n\n    Use this tool to:\n      - Discover where an entity (project/product/segment) appears across sources.\n      - Check if a risk or theme is present in multiple sources (concall + news + WTT).\n      - Get a coverage overview before drilling into specific Layer 1 tools.\n\n    Layer 2 tool: fires 7+ queries in parallel across all indexes.\n\n    Args:\n        query: Entity, concept, or topic to search for\n               (e.g. \"Dahlias ultra luxury project\", \"copper raw material risk\").\n        ticker: Optional ticker to scope the search.\n        quarter: Optional quarter filter.\n        fy: Optional fiscal year filter.\n        quarters_back: When set, searches across the last N quarters and returns\n                       results grouped by quarter (timeline view).\n        top_k: Results per source per quarter. Default 5.\n\n    Returns:\n        Without quarters_back: {results_by_source, sources_with_results, total_results}\n        With quarters_back: {timeline (per-quarter), quarters_covered, presence_summary}\n    ",
+        "inputSchema": {
+          "properties": {
+            "query": {
+              "title": "Query",
+              "type": "string"
+            },
+            "ticker": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Ticker"
+            },
+            "quarter": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Quarter"
+            },
+            "fy": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Fy"
+            },
+            "quarters_back": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Quarters Back"
+            },
+            "top_k": {
+              "default": 5,
+              "title": "Top K",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "query"
+          ],
+          "title": "search_across_sourcesArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "search_across_sourcesOutput",
+          "type": "object"
+        }
+      },
+      {
+        "name": "track_over_time",
+        "description": "Track how a topic, entity, or commitment has evolved across multiple quarters.\n\n    Replaces track_guidance_evolution and enrich_context_historical.\n\n    Unlike search_across_sources (which groups by source), this tool groups\n    results BY QUARTER \u2014 showing the chronological evolution of a topic.\n    Essential for: entity timelines, risk persistence, guidance evolution,\n    commitment tracking.\n\n    sources options: \"concall\", \"wtt\", \"ppt\", \"news\", \"broker\". Default: [\"concall\"].\n    Use [\"concall\",\"wtt\"] for credibility tracking.\n    Use [\"concall\",\"wtt\",\"ppt\"] for entity deep-dives with PPT data.\n    Use [\"broker\"] or [\"concall\",\"broker\"] to track how broker thesis/TP evolved over quarters.\n\n    Persistence signals: topics appearing in \u22653 quarters are flagged.\n    Trajectory: \"escalating\" | \"stable\" | \"resolving\" | \"new\" based on\n    whether results appear more in recent vs early quarters.\n\n    Layer 2 tool: requires list_s3_runs() for quarter discovery + N queries\n    per quarter per source. For 6 quarters \u00d7 2 sources = 12+ internal queries.\n\n    Args:\n        query: Topic/entity/commitment to track (e.g. \"Dahlias project launch\",\n               \"gross debt reduction\", \"copper cost headwind\").\n        ticker: Stock ticker. Required.\n        fy: Optional fiscal year scope.\n        quarters_back: How many quarters of history. Default 6.\n        sources: Which domains to track. Default: [\"concall\"].\n        top_k: Results per quarter per source.\n\n    Returns:\n        JSON with quarters_covered, by_quarter results (oldest first),\n        trajectory label, and persistence_signals (topics in \u22653 quarters).\n    ",
+        "inputSchema": {
+          "properties": {
+            "query": {
+              "title": "Query",
+              "type": "string"
+            },
+            "ticker": {
+              "title": "Ticker",
+              "type": "string"
+            },
+            "fy": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Fy"
+            },
+            "quarters_back": {
+              "default": 6,
+              "title": "Quarters Back",
+              "type": "integer"
+            },
+            "sources": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Sources"
+            },
+            "top_k": {
+              "default": 5,
+              "title": "Top K",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "query",
+            "ticker"
+          ],
+          "title": "track_over_timeArguments",
+          "type": "object"
+        },
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "title": "Result",
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "track_over_timeOutput",
+          "type": "object"
+        }
+      }
+    ]
+  }
+}

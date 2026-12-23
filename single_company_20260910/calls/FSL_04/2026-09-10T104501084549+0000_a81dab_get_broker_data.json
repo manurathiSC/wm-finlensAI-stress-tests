@@ -1,0 +1,20 @@
+{
+  "case_id": "FSL_04",
+  "tool": "get_broker_data",
+  "arguments": {
+    "ticker": "FSL",
+    "quarter": "Q1",
+    "fy": "FY27"
+  },
+  "started_at": "2026-09-10T10:45:01.084549+00:00",
+  "elapsed_seconds": 2.718,
+  "exit_code": 0,
+  "raw_response": "{\n  \"brokers\": [],\n  \"consensus\": {},\n  \"catalysts\": [],\n  \"risk_factors\": []\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "brokers": [],
+    "consensus": {},
+    "catalysts": [],
+    "risk_factors": []
+  }
+}

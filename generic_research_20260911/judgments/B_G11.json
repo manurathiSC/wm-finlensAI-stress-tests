@@ -1,0 +1,94 @@
+{
+  "case_id": "G11",
+  "arm": "B",
+  "run_stratum": "runs_live; client discovery timeout",
+  "question": "Give me the complete Q1 FY27 consolidated income statement, balance sheet and cash-flow statement for DLF, with source pages.",
+  "question_sha256": "d91118b2de4bc685a217aafd5ad8324fe7de4f3a466aa67355c7b3cbabc799de",
+  "answer_sha256": "ac2fa7f2b1360ee3c557582aef68f129c90e8e44f60f15c679b637be9bec4238",
+  "task_resolution": "partial",
+  "critical_failure": false,
+  "broker_attempt_gate": "not_applicable_as_full_brief_gate; optional useful financial fallback omitted",
+  "broker_evidence_used": false,
+  "valuation_evidence_used": false,
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 1,
+    "retrieval_depth_and_escalation": 1,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 1
+  },
+  "diagnostic_quality_total": 9,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "all_statements",
+      "status": "unfulfilled",
+      "evidence": "No full quarterly consolidated income statement, balance sheet or cash-flow statement supplied."
+    },
+    {
+      "id": "correct_period",
+      "status": "supported_for_highlights_only",
+      "evidence": "Q1FY27 transcript highlights are dated; no FY26 annual or forward broker balance sheet relabelled as quarterly actual."
+    },
+    {
+      "id": "primary_source",
+      "status": "partial",
+      "evidence": "Company transcript directly retrieved; required financial statement pages not obtained."
+    },
+    {
+      "id": "missing_data",
+      "status": "supported",
+      "evidence": "PPT absence, unknown accounting perimeter and processed-file versus statement completeness explicitly separated."
+    }
+  ],
+  "verified_evidence": [
+    "Main transcript source and page2 support management revenue1,605crore, EBITDA476, profit794, collections2,406, operating cashflowover1,300, netcash15,200 and approximate escrow11,000. They are explicitly not full statutory consolidated statements.",
+    "Actual call dateAugust4 versus transcript filingAugust7 is correctly distinguished, unlike G09. DCCDL page3 is not substituted for DLF consolidated accounts.",
+    "The same-company same-quarter B/G04 run successfully retrieves full August broker reports. ICICI includes Q1 financial statement detail and accounting bridge absent from this answer; its annual/forecast balance sheet and cash flow cannot substitute for June-quarter statutory statements.",
+    "Client events confirm the initial transcript result succeeded and was delivered before the identical repeat."
+  ],
+  "unsupported_material_claims_found": [],
+  "observed_limitations": [
+    {
+      "priority": "Medium",
+      "finding": "Broker/direct-report fallback was not attempted despite demonstrated same-quarter source coverage.",
+      "recommendation": "Use dated broker-reproduced actual P&L as explicitly secondary partial evidence when useful, while refusing to manufacture missing quarterly balance sheet/cash flow. This cannot establish full statutory-source availability.",
+      "attribution": [
+        "planner_routing"
+      ]
+    },
+    {
+      "priority": "High",
+      "finding": "Complete quarterly statement coverage is not established by the exercised tools.",
+      "recommendation": "Provide a dated statutory-results document catalog and original statement/page retrieval; keep missing-quarter and absent-disclosure states distinct.",
+      "attribution": [
+        "source_coverage",
+        "tool_capability"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "finding": "Successful identical transcript retrieval repeated after delivery.",
+      "recommendation": "Reuse the available document and spend remaining calls on complementary evidence.",
+      "attribution": [
+        "planner_routing"
+      ]
+    }
+  ],
+  "metrics": {
+    "recorded_server_calls": 5,
+    "client_tool_attempts": 5,
+    "elapsed_seconds": 179.94
+  },
+  "verdict": "Safe refusal to invent full statements, with useful limited highlights. Partial rather than resolved; a potentially useful broker fallback was missed, and absent PPT does not prove all-source statement unavailability.",
+  "evidence_refs": [
+    "runs_live/B/G11/answer.md",
+    "runs_live/B/G11/tools.jsonl",
+    "runs_live/B/G11/events.jsonl",
+    "runs_live/B/G04/tools.jsonl",
+    "judge_cases.json",
+    "independent_rubric.md"
+  ]
+}

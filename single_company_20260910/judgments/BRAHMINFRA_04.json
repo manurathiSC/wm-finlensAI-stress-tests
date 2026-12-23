@@ -1,0 +1,51 @@
+{
+  "case_id": "BRAHMINFRA_04",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No complete commitment denominator, due-date register, original transcript quotations or independently verified outcomes.",
+    "Supporting/contrary excerpts are processed-summary text, explicitly labelled as such."
+  ],
+  "strengths": [
+    "Empty tracked sample correctly yields no rating rather than zero or perfect delivery.",
+    "Five dated commitments assessed with sensible pending-versus-missed distinction.",
+    "Specific tender outcomes not inferred from aggregate wins; real-estate commentary not treated as completed project."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw concall File not found; detailed earnings search timed out before summary fallback succeeded."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "WTT scorecard has total_tracked 0 and delivery_rate null; PPT search empty."
+    }
+  ],
+  "recommended_improvements": [
+    "Restore raw call access and a dated commitment register to establish eligible/matured denominator.",
+    "Retrieve actual project/tender/pledge milestones and cash evidence before assigning a management delivery rating.",
+    "Provide stable document IDs in citations."
+  ],
+  "overall_score": 86.25,
+  "evidence_refs": [
+    "answers/BRAHMINFRA_04.json",
+    "calls/BRAHMINFRA_04/2026-09-10T103338546740+0000_48a183_health_check.json",
+    "calls/BRAHMINFRA_04/2026-09-10T103341354537+0000_c920b6_get_skill_playbook.json",
+    "calls/BRAHMINFRA_04/2026-09-10T103357004791+0000_17bb35_get_raw_document.json",
+    "calls/BRAHMINFRA_04/2026-09-10T103449719204+0000_c191f7_get_credibility_data.json",
+    "calls/BRAHMINFRA_04/2026-09-10T103558649293+0000_cef2c2_get_earnings_data.json",
+    "calls/BRAHMINFRA_04/2026-09-10T103706763915+0000_ff4213_get_earnings_data.json",
+    "calls/BRAHMINFRA_04/2026-09-10T103753286738+0000_40cb12_get_presentation_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

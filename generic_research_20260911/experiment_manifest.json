@@ -1,0 +1,32 @@
+{
+  "captured_at": "2026-09-11T08:04:18.146056+00:00",
+  "base_commit": "61e94be91c6d43fb7303fde9d37ffb9f187504d0",
+  "cli_version": "0.154.0 (isolated install)",
+  "model": "gpt-6-astra (user-configured)",
+  "source_mode": "live",
+  "mcp_tools": 31,
+  "production_specialists": 24,
+  "candidate_generic_skill": "company-research (experiment-only)",
+  "arms": {
+    "A": "existing specialists and server instructions",
+    "B": "generic planning instructions plus same specialists/tools"
+  },
+  "live_destination_approved": "Codex/OpenAI explicitly approved by user in this conversation",
+  "hashes": {
+    "backend\\app\\mcp_server\\server.py": "8c44d41458e86cb1826c402382151737651df29783e4531ba39a8b404748c793",
+    "scripts\\eval\\results\\generic_research_20260911\\company-research.md": "f42d5d7216a32ab1f4b83fcfe88ca8980c321d39c82552adb161d8f261951129",
+    "scripts\\eval\\results\\generic_research_20260911\\questions.json": "0ab01709f6ca436fa732dcbd37ac9606e11b566109b9abed57e04c13e5d0440c",
+    "scripts\\eval\\results\\generic_research_20260911\\judge_cases.json": "0b7e3fbe555ae6cd64bd9630d208ef9d76222e4745a392f0f766d7536aa45640",
+    "scripts\\eval\\results\\generic_research_20260911\\candidate_stdio.py": "72675a59fcc1fb3f4c614e8a9bee4979623584cd427c43fa55f9284da69c6407",
+    "scripts\\eval\\results\\generic_research_20260911\\run_codex.py": "0088b1ab24ebb0f6bc868100207be795d195b9b7a52734114b5ff1170695fa20"
+  },
+  "preflight_exclusions": [
+    "0.143 CLI/model incompatibility",
+    "noninteractive MCP permission denial before tool execution"
+  ],
+  "reporting_limits": [
+    "Pilot evidence only; not the full120-question answer benchmark",
+    "Do not infer completeness from safe abstention",
+    "Compare plans/evidence and final answers, not one fixed tool sequence"
+  ]
+}

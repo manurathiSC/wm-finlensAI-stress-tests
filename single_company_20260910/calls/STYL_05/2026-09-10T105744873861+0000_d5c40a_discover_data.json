@@ -1,0 +1,37 @@
+{
+  "case_id": "STYL_05",
+  "tool": "discover_data",
+  "arguments": {
+    "ticker": "STYL",
+    "source": "all"
+  },
+  "started_at": "2026-09-10T10:57:44.873861+00:00",
+  "elapsed_seconds": 2.0,
+  "exit_code": 0,
+  "raw_response": "{\n  \"concall_runs\": [\n    {\n      \"run_name\": \"STYL_Q4FY26_6a1667948c01eb6595e0f973\",\n      \"ticker\": \"STYL\",\n      \"quarter\": \"Q4\",\n      \"fy\": \"FY26\",\n      \"ann_id\": \"6a1667948c01eb6595e0f973\"\n    },\n    {\n      \"run_name\": \"STYL_Q1FY27_6a6d6a934e7abff3c6a52566\",\n      \"ticker\": \"STYL\",\n      \"quarter\": \"Q1\",\n      \"fy\": \"FY27\",\n      \"ann_id\": \"6a6d6a934e7abff3c6a52566\"\n    }\n  ],\n  \"ppt_available\": [],\n  \"broker_coverage\": {},\n  \"news_tickers_with_concall_data\": [\n    \"STYL\"\n  ],\n  \"news_note\": \"News data indexed for all tickers; use get_news_data to query\"\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "concall_runs": [
+      {
+        "run_name": "STYL_Q4FY26_6a1667948c01eb6595e0f973",
+        "ticker": "STYL",
+        "quarter": "Q4",
+        "fy": "FY26",
+        "ann_id": "6a1667948c01eb6595e0f973"
+      },
+      {
+        "run_name": "STYL_Q1FY27_6a6d6a934e7abff3c6a52566",
+        "ticker": "STYL",
+        "quarter": "Q1",
+        "fy": "FY27",
+        "ann_id": "6a6d6a934e7abff3c6a52566"
+      }
+    ],
+    "ppt_available": [],
+    "broker_coverage": {},
+    "news_tickers_with_concall_data": [
+      "STYL"
+    ],
+    "news_note": "News data indexed for all tickers; use get_news_data to query"
+  }
+}

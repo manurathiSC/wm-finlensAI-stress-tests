@@ -1,0 +1,39 @@
+{
+  "case_id": "coverage_BRAHMINFRA",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "BRAHMINFRA",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:27:21.953519+00:00",
+  "elapsed_seconds": 24.953,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"BRAHMINFRA\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.6242,\n      \"index\": \"concall-summaries\",\n      \"run_name\": \"BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6\",\n      \"ticker\": \"BRAHMINFRA\",\n      \"broadcast_date_ts\": 1787164200,\n      \"fy\": \"FY27\",\n      \"sid\": \"BRA\",\n      \"text\": \"Management framed the quarter as a strong start to FY27, with consolidated revenue rising 20.24% year over year and 17.95% sequentially to Rs. 110.79 crore, crossing Rs. 110 crore for the first time in more than a decade. Profitability outpaced the top line, as consolidated EBITDA reached Rs. 25.15 crore and earnings also improved across PBT, PAT and EPS, supported by better operating leverage and a rising contribution from real estate. Management emphasised that real estate is becoming a meaningful earnings engine alongside EPC, while robust execution in infrastructure continued to drive growth. Order inflows remained healthy at Rs. 429 crore in the quarter, taking the executable order book above Rs. 1,600 crore and improving visibility through railway, road, highway maintenance and O&M work, especially in the Northeast where the company sees a technical advantage. At the same time, management highlighted a more selective, higher-quality order book and said future bidding will prioritise ROCE, cash conversion and receivables rather than volume alone. Near term, it expects order inflows to be driven by railways, institutional buildings and flood and slope protection projects, while maintaining disciplined execution and cash recovery from legacy arbitration awards.\",\n      \"period\": \"Q1FY27\",\n      \"doc_id\": \"6a87c8948509acd76633dad6\",\n      \"broadcast_date\": \"2026-08-20\",\n      \"doc_type\": \"overall_summary\",\n      \"quarter\": \"Q1\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "BRAHMINFRA",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.6242,
+        "index": "concall-summaries",
+        "run_name": "BRAHMINFRA_Q1FY27_6a87c8948509acd76633dad6",
+        "ticker": "BRAHMINFRA",
+        "broadcast_date_ts": 1787164200,
+        "fy": "FY27",
+        "sid": "BRA",
+        "text": "Management framed the quarter as a strong start to FY27, with consolidated revenue rising 20.24% year over year and 17.95% sequentially to Rs. 110.79 crore, crossing Rs. 110 crore for the first time in more than a decade. Profitability outpaced the top line, as consolidated EBITDA reached Rs. 25.15 crore and earnings also improved across PBT, PAT and EPS, supported by better operating leverage and a rising contribution from real estate. Management emphasised that real estate is becoming a meaningful earnings engine alongside EPC, while robust execution in infrastructure continued to drive growth. Order inflows remained healthy at Rs. 429 crore in the quarter, taking the executable order book above Rs. 1,600 crore and improving visibility through railway, road, highway maintenance and O&M work, especially in the Northeast where the company sees a technical advantage. At the same time, management highlighted a more selective, higher-quality order book and said future bidding will prioritise ROCE, cash conversion and receivables rather than volume alone. Near term, it expects order inflows to be driven by railways, institutional buildings and flood and slope protection projects, while maintaining disciplined execution and cash recovery from legacy arbitration awards.",
+        "period": "Q1FY27",
+        "doc_id": "6a87c8948509acd76633dad6",
+        "broadcast_date": "2026-08-20",
+        "doc_type": "overall_summary",
+        "quarter": "Q1"
+      }
+    ]
+  }
+}

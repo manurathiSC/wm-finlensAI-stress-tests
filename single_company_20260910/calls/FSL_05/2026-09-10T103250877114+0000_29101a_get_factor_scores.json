@@ -1,0 +1,62 @@
+{
+  "case_id": "FSL_05",
+  "tool": "get_factor_scores",
+  "arguments": {
+    "ticker": "FSL"
+  },
+  "started_at": "2026-09-10T10:32:50.877114+00:00",
+  "elapsed_seconds": 1.532,
+  "exit_code": 0,
+  "raw_response": "{\n  \"FSL\": {\n    \"ticker\": \"FSL\",\n    \"ric\": \"FISO.NS\",\n    \"full_name\": \"Firstsource Solutions Ltd\",\n    \"isin\": \"INE684F01012\",\n    \"gics_sector_name\": \"Industrials\",\n    \"gics_industry_group_name\": \"Commercial  & Professional Services\",\n    \"broad_sector\": \"non_financials\",\n    \"mcap_scaled_in_cr\": 18290.8272,\n    \"rebal_date\": \"2026-09-04\",\n    \"factors\": {\n      \"quality\": {\n        \"score\": 1.3365,\n        \"score_rank\": 126.0,\n        \"score_percentile_rank\": 0.7495,\n        \"bucket\": 4,\n        \"number_of_metrics_available\": 4\n      },\n      \"momentum\": {\n        \"score\": 0.699,\n        \"score_rank\": 316.0,\n        \"score_percentile_rank\": 0.3545,\n        \"bucket\": 2,\n        \"number_of_metrics_available\": 4\n      },\n      \"rs\": {\n        \"score\": 0.4904,\n        \"score_rank\": 419.0,\n        \"score_percentile_rank\": 0.103,\n        \"bucket\": 1,\n        \"number_of_metrics_available\": 1\n      },\n      \"value\": {\n        \"score\": 1.9115,\n        \"score_rank\": 46.0,\n        \"score_percentile_rank\": 0.9098,\n        \"bucket\": 5,\n        \"number_of_metrics_available\": 4\n      },\n      \"stg\": {\n        \"score\": 1.8508,\n        \"score_rank\": 94.0,\n        \"score_percentile_rank\": 0.8,\n        \"bucket\": 4,\n        \"number_of_metrics_available\": 1\n      }\n    }\n  }\n}\n",
+  "stderr": "",
+  "result": {
+    "FSL": {
+      "ticker": "FSL",
+      "ric": "FISO.NS",
+      "full_name": "Firstsource Solutions Ltd",
+      "isin": "INE684F01012",
+      "gics_sector_name": "Industrials",
+      "gics_industry_group_name": "Commercial  & Professional Services",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 18290.8272,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 1.3365,
+          "score_rank": 126.0,
+          "score_percentile_rank": 0.7495,
+          "bucket": 4,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 0.699,
+          "score_rank": 316.0,
+          "score_percentile_rank": 0.3545,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 0.4904,
+          "score_rank": 419.0,
+          "score_percentile_rank": 0.103,
+          "bucket": 1,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 1.9115,
+          "score_rank": 46.0,
+          "score_percentile_rank": 0.9098,
+          "bucket": 5,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 1.8508,
+          "score_rank": 94.0,
+          "score_percentile_rank": 0.8,
+          "bucket": 4,
+          "number_of_metrics_available": 1
+        }
+      }
+    }
+  }
+}

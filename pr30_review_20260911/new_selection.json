@@ -1,0 +1,19 @@
+{
+  "seed": 20260911,
+  "rule": "random sample from Q1FY27 concall tickers with any PPT source files; recent PPT and WTT still require verification",
+  "eligible_count": 39,
+  "tickers": [
+    "WAAREERTL",
+    "POLYCAB",
+    "ADANIENT",
+    "STLTECH",
+    "BBOX",
+    "E2E",
+    "TATAPOWER",
+    "SAIL",
+    "DLF",
+    "INOXWIND",
+    "CENTURYPLY",
+    "AURIONPRO"
+  ]
+}

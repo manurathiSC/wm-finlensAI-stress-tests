@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "ADANIENT",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "ADANIENT_Q1FY27_6a7402184e7abff3c63b4d80",
+    "mode": "raw_files",
+    "broadcast_date": "2026-08-05T19:21:53.000Z",
+    "summary": "Management described Q1 FY27 as an inflection point, with the portfolio moving from heavy build-out toward value realization across its core infrastructure businesses. Reported earnings improved sharply, helped by new assets coming onstream, including the copper smelter, while continuing profit before tax stayed positive despite the group\u2019s high capex phase. The company reiterated that it remains in one of its most capital-intensive years, with the FY27/FY28 spending plan unchanged and a Rs 15,000 crore QIP completed without altering the investment roadmap. Airports were presented as a regulated asset base business, with the regulatory base expected to rise from about INR 37,000 crores to close to INR 70,000 crores, even as depreciation will remain heavy in the near term; management said clearer cash-earnings reporting should emerge over the next 12 months. In airports, traffic, tariff gains and non-aero revenue drove strong growth, while Navi Mumbai and the Ganga Expressway are still early in their ramp. Near term, management expects accelerated value creation to become clearer over the next few quarters.",
+    "wtt": null
+  },
+  "elapsed_seconds": 2.61,
+  "checked_at": "2026-09-11T05:12:42.237882+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "ADANIENT",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

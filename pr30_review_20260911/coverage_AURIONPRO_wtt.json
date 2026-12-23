@@ -1,0 +1,17 @@
+{
+  "execution": "OK",
+  "result": {
+    "error": "Unknown source 'wtt'. Valid: concall, ppt, news, broker, all"
+  },
+  "elapsed_seconds": 0.125,
+  "checked_at": "2026-09-11T05:12:54.162125+00:00",
+  "tool": "filter_vectors",
+  "arguments": {
+    "source": "wtt",
+    "ticker": "AURIONPRO",
+    "fy": "FY27",
+    "doc_type": "wtt_action",
+    "top_k": 2
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

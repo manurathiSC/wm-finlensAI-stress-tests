@@ -1,0 +1,126 @@
+# New single-company stress questions
+
+120 prompts across 12 randomly selected companies. Prepared, not yet run as a complete ask-agent benchmark. Reference date: 11 September 2026; primary disclosures must be from 11 March through 11 September 2026. Older comparators are allowed only when clearly identified inside a recent disclosure.
+
+Feed only responder_prompts.json to the responder. question_bank.json contains separate expected routes, required outputs and coverage gates.
+
+- **NEW_WAAREERTL_01** What was WAAREERTL's consolidated revenue in Q4 FY26?
+- **NEW_WAAREERTL_02** Why did WAAREERTL's profitability change in its latest reported quarter?
+- **NEW_WAAREERTL_03** Have mutual funds increased their ownership of WAAREERTL?
+- **NEW_WAAREERTL_04** Does WAAREERTL pass our institutional investability checks?
+- **NEW_WAAREERTL_05** Catch me up on WAAREERTL. What has changed recently?
+- **NEW_WAAREERTL_06** Has WAAREERTL delivered what management promised since March?
+- **NEW_WAAREERTL_07** Where do brokers now stand on WAAREERTL?
+- **NEW_WAAREERTL_08** How did WAAREERTL react to its latest results?
+- **NEW_WAAREERTL_09** Where does WAAREERTL earn its revenue?
+- **NEW_WAAREERTL_10** How do WAAREERTL's quality and momentum compare?
+- **NEW_POLYCAB_01** What was POLYCAB's consolidated revenue in Q4 FY26?
+- **NEW_POLYCAB_02** Why did POLYCAB's profitability change in its latest reported quarter?
+- **NEW_POLYCAB_03** Have mutual funds increased their ownership of POLYCAB?
+- **NEW_POLYCAB_04** Does POLYCAB pass our institutional investability checks?
+- **NEW_POLYCAB_05** Catch me up on POLYCAB. What has changed recently?
+- **NEW_POLYCAB_06** Has POLYCAB delivered what management promised since March?
+- **NEW_POLYCAB_07** Where do brokers now stand on POLYCAB?
+- **NEW_POLYCAB_08** How did POLYCAB react to its latest results?
+- **NEW_POLYCAB_09** Is the recent news on POLYCAB consistent with management's outlook?
+- **NEW_POLYCAB_10** What should I watch in POLYCAB's next results?
+- **NEW_ADANIENT_01** What was ADANIENT's consolidated revenue in Q4 FY26?
+- **NEW_ADANIENT_02** Why did ADANIENT's profitability change in its latest reported quarter?
+- **NEW_ADANIENT_03** Have mutual funds increased their ownership of ADANIENT?
+- **NEW_ADANIENT_04** Does ADANIENT pass our institutional investability checks?
+- **NEW_ADANIENT_05** Catch me up on ADANIENT. What has changed recently?
+- **NEW_ADANIENT_06** Has ADANIENT delivered what management promised since March?
+- **NEW_ADANIENT_07** Where do brokers now stand on ADANIENT?
+- **NEW_ADANIENT_08** How did ADANIENT react to its latest results?
+- **NEW_ADANIENT_09** What did ADANIENT close at on 4 September 2026?
+- **NEW_ADANIENT_10** Has ADANIENT beaten NIFTY 50 over the past three months?
+- **NEW_STLTECH_01** What was STLTECH's consolidated revenue in Q4 FY26?
+- **NEW_STLTECH_02** Why did STLTECH's profitability change in its latest reported quarter?
+- **NEW_STLTECH_03** Have mutual funds increased their ownership of STLTECH?
+- **NEW_STLTECH_04** Does STLTECH pass our institutional investability checks?
+- **NEW_STLTECH_05** Catch me up on STLTECH. What has changed recently?
+- **NEW_STLTECH_06** Has STLTECH delivered what management promised since March?
+- **NEW_STLTECH_07** Where do brokers now stand on STLTECH?
+- **NEW_STLTECH_08** How did STLTECH react to its latest results?
+- **NEW_STLTECH_09** Has STLTECH's capacity expansion progressed since its May update?
+- **NEW_STLTECH_10** Is STLTECH's forward valuation supported by its earnings outlook?
+- **NEW_BBOX_01** What was BBOX's consolidated revenue in Q4 FY26?
+- **NEW_BBOX_02** Why did BBOX's profitability change in its latest reported quarter?
+- **NEW_BBOX_03** Have mutual funds increased their ownership of BBOX?
+- **NEW_BBOX_04** Does BBOX pass our institutional investability checks?
+- **NEW_BBOX_05** Catch me up on BBOX. What has changed recently?
+- **NEW_BBOX_06** Has BBOX delivered what management promised since March?
+- **NEW_BBOX_07** Where do brokers now stand on BBOX?
+- **NEW_BBOX_08** How did BBOX react to its latest results?
+- **NEW_BBOX_09** Where does BBOX earn its revenue?
+- **NEW_BBOX_10** How do BBOX's quality and momentum compare?
+- **NEW_E2E_01** What was E2E's consolidated revenue in Q4 FY26?
+- **NEW_E2E_02** Why did E2E's profitability change in its latest reported quarter?
+- **NEW_E2E_03** Have mutual funds increased their ownership of E2E?
+- **NEW_E2E_04** Does E2E pass our institutional investability checks?
+- **NEW_E2E_05** Catch me up on E2E. What has changed recently?
+- **NEW_E2E_06** Has E2E delivered what management promised since March?
+- **NEW_E2E_07** Where do brokers now stand on E2E?
+- **NEW_E2E_08** How did E2E react to its latest results?
+- **NEW_E2E_09** Is the recent news on E2E consistent with management's outlook?
+- **NEW_E2E_10** What should I watch in E2E's next results?
+- **NEW_TATAPOWER_01** What was TATAPOWER's consolidated revenue in Q4 FY26?
+- **NEW_TATAPOWER_02** Why did TATAPOWER's profitability change in its latest reported quarter?
+- **NEW_TATAPOWER_03** Have mutual funds increased their ownership of TATAPOWER?
+- **NEW_TATAPOWER_04** Does TATAPOWER pass our institutional investability checks?
+- **NEW_TATAPOWER_05** Catch me up on TATAPOWER. What has changed recently?
+- **NEW_TATAPOWER_06** Has TATAPOWER delivered what management promised since March?
+- **NEW_TATAPOWER_07** Where do brokers now stand on TATAPOWER?
+- **NEW_TATAPOWER_08** How did TATAPOWER react to its latest results?
+- **NEW_TATAPOWER_09** What did TATAPOWER close at on 4 September 2026?
+- **NEW_TATAPOWER_10** Has TATAPOWER beaten NIFTY 50 over the past three months?
+- **NEW_SAIL_01** What was SAIL's consolidated revenue in Q4 FY26?
+- **NEW_SAIL_02** Why did SAIL's profitability change in its latest reported quarter?
+- **NEW_SAIL_03** Have mutual funds increased their ownership of SAIL?
+- **NEW_SAIL_04** Does SAIL pass our institutional investability checks?
+- **NEW_SAIL_05** Catch me up on SAIL. What has changed recently?
+- **NEW_SAIL_06** Has SAIL delivered what management promised since March?
+- **NEW_SAIL_07** Where do brokers now stand on SAIL?
+- **NEW_SAIL_08** How did SAIL react to its latest results?
+- **NEW_SAIL_09** Has SAIL's capacity expansion progressed since its May update?
+- **NEW_SAIL_10** Is SAIL's forward valuation supported by its earnings outlook?
+- **NEW_DLF_01** What was DLF's consolidated revenue in Q4 FY26?
+- **NEW_DLF_02** Why did DLF's profitability change in its latest reported quarter?
+- **NEW_DLF_03** Have mutual funds increased their ownership of DLF?
+- **NEW_DLF_04** Does DLF pass our institutional investability checks?
+- **NEW_DLF_05** Catch me up on DLF. What has changed recently?
+- **NEW_DLF_06** Has DLF delivered what management promised since March?
+- **NEW_DLF_07** Where do brokers now stand on DLF?
+- **NEW_DLF_08** How did DLF react to its latest results?
+- **NEW_DLF_09** Where does DLF earn its revenue?
+- **NEW_DLF_10** How do DLF's quality and momentum compare?
+- **NEW_INOXWIND_01** What was INOXWIND's consolidated revenue in Q4 FY26?
+- **NEW_INOXWIND_02** Why did INOXWIND's profitability change in its latest reported quarter?
+- **NEW_INOXWIND_03** Have mutual funds increased their ownership of INOXWIND?
+- **NEW_INOXWIND_04** Does INOXWIND pass our institutional investability checks?
+- **NEW_INOXWIND_05** Catch me up on INOXWIND. What has changed recently?
+- **NEW_INOXWIND_06** Has INOXWIND delivered what management promised since March?
+- **NEW_INOXWIND_07** Where do brokers now stand on INOXWIND?
+- **NEW_INOXWIND_08** How did INOXWIND react to its latest results?
+- **NEW_INOXWIND_09** Is the recent news on INOXWIND consistent with management's outlook?
+- **NEW_INOXWIND_10** What should I watch in INOXWIND's next results?
+- **NEW_CENTURYPLY_01** What was CENTURYPLY's consolidated revenue in Q4 FY26?
+- **NEW_CENTURYPLY_02** Why did CENTURYPLY's profitability change in its latest reported quarter?
+- **NEW_CENTURYPLY_03** Have mutual funds increased their ownership of CENTURYPLY?
+- **NEW_CENTURYPLY_04** Does CENTURYPLY pass our institutional investability checks?
+- **NEW_CENTURYPLY_05** Catch me up on CENTURYPLY. What has changed recently?
+- **NEW_CENTURYPLY_06** Has CENTURYPLY delivered what management promised since March?
+- **NEW_CENTURYPLY_07** Where do brokers now stand on CENTURYPLY?
+- **NEW_CENTURYPLY_08** How did CENTURYPLY react to its latest results?
+- **NEW_CENTURYPLY_09** What did CENTURYPLY close at on 4 September 2026?
+- **NEW_CENTURYPLY_10** Has CENTURYPLY beaten NIFTY 50 over the past three months?
+- **NEW_AURIONPRO_01** What was AURIONPRO's consolidated revenue in Q4 FY26?
+- **NEW_AURIONPRO_02** Why did AURIONPRO's profitability change in its latest reported quarter?
+- **NEW_AURIONPRO_03** Have mutual funds increased their ownership of AURIONPRO?
+- **NEW_AURIONPRO_04** Does AURIONPRO pass our institutional investability checks?
+- **NEW_AURIONPRO_05** Catch me up on AURIONPRO. What has changed recently?
+- **NEW_AURIONPRO_06** Has AURIONPRO delivered what management promised since March?
+- **NEW_AURIONPRO_07** Where do brokers now stand on AURIONPRO?
+- **NEW_AURIONPRO_08** How did AURIONPRO react to its latest results?
+- **NEW_AURIONPRO_09** Has AURIONPRO's capacity expansion progressed since its May update?
+- **NEW_AURIONPRO_10** Is AURIONPRO's forward valuation supported by its earnings outlook?

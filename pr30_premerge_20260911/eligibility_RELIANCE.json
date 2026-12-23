@@ -1,0 +1,38 @@
+{
+  "name": "eligibility_RELIANCE",
+  "passed": true,
+  "result": [
+    {
+      "ticker": "RELIANCE",
+      "ric": "RELI.NS",
+      "isin": "INE002A01018",
+      "full_name": "Reliance Industries Ltd",
+      "fundamentals_date": "2026-08-28",
+      "shareholding_date": "2026-08-31",
+      "valuation_date": "2026-09-04",
+      "mcap_rank": 1.0,
+      "mcap_scaled_in_cr": 1741637.7335,
+      "gics_sector_name": "Energy",
+      "broad_sector": "non_financials",
+      "raw_sdp": 0.0342,
+      "raw_roe_percent": 14.098,
+      "mf_shareholding_pct_t": 9.934796771091774,
+      "promoter_pledged_shareholding_pct_t": 0.0,
+      "quality_score": 1.15,
+      "quality_bucket": 3,
+      "quality_date": "2026-09-04",
+      "mf_sdp_check_all_cap": 1,
+      "mf_sdp_check_smallcap": null,
+      "sdp_fail_flag": 1,
+      "eligibility_complete": false,
+      "unavailable_checks": [
+        "ptt_fail",
+        "promoter_pledge_flag",
+        "roe_bottom_10_perc_flag"
+      ],
+      "eligibility_note": "Only MF/SDP criteria are evaluated; full WM eligibility is not established."
+    }
+  ],
+  "elapsed_seconds": 0.328,
+  "checked_at": "2026-09-11T05:46:38.785042+00:00"
+}

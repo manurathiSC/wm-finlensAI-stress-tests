@@ -1,0 +1,19 @@
+{
+  "case_id": "PCBL_04",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "PCBL",
+    "mode": "filter",
+    "date_from": "2026-08-05",
+    "date_to": "2026-09-10",
+    "top_k": 20
+  },
+  "started_at": "2026-09-10T10:34:37.068844+00:00",
+  "elapsed_seconds": 60.672,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "SAIL",
+    "period": "Q4FY26",
+    "source": "concall",
+    "run_name": "SAIL_Q4FY26_6a0df8ff8c01eb65958544d8",
+    "mode": "raw_files",
+    "broadcast_date": "2026-05-20T16:02:01.000Z",
+    "summary": "Management framed the quarter as one of operational strength and disciplined capital allocation, targeting standalone sales of approximately 22.0 million tonnes for FY27 while guiding FY26\u201327 capital expenditure around INR15,000 crore. They emphasized that recent profit gains stem from core operations \u2014 operational efficiencies, inventory drawdown and cost optimisation \u2014 and stressed priorities of debottlenecking, improving coke rates and rolling out brownfield expansions while keeping large greenfield additions off the near-term agenda. Management acknowledged tensions from rising raw\u2011material costs and regional geopolitical uncertainty that could constrain inputs and seasonal demand softness in the first half, but said stronger raw\u2011material usage and ongoing efficiency measures have largely offset recent input headwinds. Workforce rationalisation and inventory reductions have supported cashflow and deleveraging, and the company intends to fund most near\u2011term capex from internal accruals, using long\u2011term loans only if required. Near term, they expect to maintain steady price realisations, avoid adding inventory in Q1, see a softer Q2, and pursue further utilisation gains through operational improvements.",
+    "wtt": null
+  },
+  "elapsed_seconds": 2.39,
+  "checked_at": "2026-09-11T05:13:54.680156+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "SAIL",
+    "quarter": "Q4",
+    "fy": "FY26",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

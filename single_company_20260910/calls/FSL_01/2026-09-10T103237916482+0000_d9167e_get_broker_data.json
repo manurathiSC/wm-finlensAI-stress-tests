@@ -1,0 +1,305 @@
+{
+  "case_id": "FSL_01",
+  "tool": "get_broker_data",
+  "arguments": {
+    "ticker": "FSL",
+    "since_date": "2026-03-10"
+  },
+  "started_at": "2026-09-10T10:32:37.916482+00:00",
+  "elapsed_seconds": 2.156,
+  "exit_code": 0,
+  "raw_response": "{\n  \"brokers\": [\n    {\n      \"score\": 0.5563,\n      \"index\": \"wm-brokers\",\n      \"target_price\": 320,\n      \"company_name\": \"FIRSTSOURCE SOLUTIONS\",\n      \"chunk_type\": \"recommendation\",\n      \"investment_hypothesis\": \"The upgrade to BUY is based on management's FY27 revenue growth guidance of 10\\u201313% (including ~2% inorganic) and EBIT margin guidance of 12.25\\u201312.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26\\u201328. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.\",\n      \"previous_target_price\": 350,\n      \"ticker\": \"FSL\",\n      \"source_pdf\": \"0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf\",\n      \"analyst_names\": [\n        \"Vibhor Singhal\",\n        \"Nikhil Choudhary\",\n        \"Yukti Khemani\"\n      ],\n      \"target_price_currency\": \"INR\",\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"period\": \"Q4FY26\",\n      \"rating\": \"Buy\",\n      \"text\": \"Nuvama Institutional Equities rates FIRSTSOURCE SOLUTIONS (FSL) as Buy \\u2014 TP INR320, CMP INR243, Q4FY26, 2026-05-06\\n\\nThe upgrade to BUY is based on management's FY27 revenue growth guidance of 10\\u201313% (including ~2% inorganic) and EBIT margin guidance of 12.25\\u201312.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26\\u201328. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.\",\n      \"date_of_recommendation\": \"2026-05-06\",\n      \"fy\": \"FY26\",\n      \"date_of_recommendation_ts\": 1778005800,\n      \"quarter\": \"Q4\",\n      \"current_market_price\": 243,\n      \"exchange\": \"NSE\"\n    }\n  ],\n  \"consensus\": {\n    \"broker_count\": 1,\n    \"brokers\": [\n      \"Nuvama Institutional Equities\"\n    ],\n    \"ratings\": {\n      \"Buy\": 1\n    },\n    \"avg_target_price\": 320.0,\n    \"tp_range\": [\n      320,\n      320\n    ]\n  },\n  \"catalysts\": [\n    {\n      \"score\": 0.519,\n      \"index\": \"wm-brokers\",\n      \"previous_target_price\": 350,\n      \"quarter\": \"Q4\",\n      \"source_pdf\": \"0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf\",\n      \"target_price_currency\": \"INR\",\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"ticker\": \"FSL\",\n      \"exchange\": \"NSE\",\n      \"current_market_price\": 243,\n      \"text\": \"Catalyst for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Management guidance of FY27 revenue and EBIT margin bands being met\",\n      \"target_price\": 320,\n      \"company_name\": \"FIRSTSOURCE SOLUTIONS\",\n      \"fy\": \"FY26\",\n      \"rating\": \"Buy\",\n      \"chunk_type\": \"catalyst\",\n      \"analyst_names\": [\n        \"Vibhor Singhal\",\n        \"Nikhil Choudhary\",\n        \"Yukti Khemani\"\n      ],\n      \"period\": \"Q4FY26\",\n      \"date_of_recommendation_ts\": 1778005800,\n      \"investment_hypothesis\": \"The upgrade to BUY is based on management's FY27 revenue growth guidance of 10\\u201313% (including ~2% inorganic) and EBIT margin guidance of 12.25\\u201312.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26\\u201328. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.\",\n      \"date_of_recommendation\": \"2026-05-06\"\n    },\n    {\n      \"score\": 0.517,\n      \"index\": \"wm-brokers\",\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"chunk_type\": \"catalyst\",\n      \"date_of_recommendation_ts\": 1778005800,\n      \"fy\": \"FY26\",\n      \"period\": \"Q4FY26\",\n      \"previous_target_price\": 350,\n      \"rating\": \"Buy\",\n      \"date_of_recommendation\": \"2026-05-06\",\n      \"current_market_price\": 243,\n      \"company_name\": \"FIRSTSOURCE SOLUTIONS\",\n      \"investment_hypothesis\": \"The upgrade to BUY is based on management's FY27 revenue growth guidance of 10\\u201313% (including ~2% inorganic) and EBIT margin guidance of 12.25\\u201312.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26\\u201328. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.\",\n      \"target_price\": 320,\n      \"ticker\": \"FSL\",\n      \"exchange\": \"NSE\",\n      \"quarter\": \"Q4\",\n      \"source_pdf\": \"0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf\",\n      \"text\": \"Catalyst for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: TeleMedik acquisition expanding healthcare delivery presence\",\n      \"target_price_currency\": \"INR\",\n      \"analyst_names\": [\n        \"Vibhor Singhal\",\n        \"Nikhil Choudhary\",\n        \"Yukti Khemani\"\n      ]\n    },\n    {\n      \"score\": 0.5094,\n      \"index\": \"wm-brokers\",\n      \"date_of_recommendation_ts\": 1778005800,\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"quarter\": \"Q4\",\n      \"analyst_names\": [\n        \"Vibhor Singhal\",\n        \"Nikhil Choudhary\",\n        \"Yukti Khemani\"\n      ],\n      \"rating\": \"Buy\",\n      \"target_price_currency\": \"INR\",\n      \"text\": \"Catalyst for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: PDC acquisition strengthening UK utilities positioning\",\n      \"period\": \"Q4FY26\",\n      \"previous_target_price\": 350,\n      \"chunk_type\": \"catalyst\",\n      \"date_of_recommendation\": \"2026-05-06\",\n      \"investment_hypothesis\": \"The upgrade to BUY is based on management's FY27 revenue growth guidance of 10\\u201313% (including ~2% inorganic) and EBIT margin guidance of 12.25\\u201312.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26\\u201328. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.\",\n      \"source_pdf\": \"0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf\",\n      \"current_market_price\": 243,\n      \"exchange\": \"NSE\",\n      \"ticker\": \"FSL\",\n      \"fy\": \"FY26\",\n      \"target_price\": 320,\n      \"company_name\": \"FIRSTSOURCE SOLUTIONS\"\n    }\n  ],\n  \"risk_factors\": [\n    {\n      \"score\": 0.5658,\n      \"index\": \"wm-brokers\",\n      \"period\": \"Q4FY26\",\n      \"source_pdf\": \"0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf\",\n      \"text\": \"Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Highly competitive market\",\n      \"target_price_currency\": \"INR\",\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"date_of_recommendation\": \"2026-05-06\",\n      \"exchange\": \"NSE\",\n      \"investment_hypothesis\": \"The upgrade to BUY is based on management's FY27 revenue growth guidance of 10\\u201313% (including ~2% inorganic) and EBIT margin guidance of 12.25\\u201312.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26\\u201328. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.\",\n      \"current_market_price\": 243,\n      \"target_price\": 320,\n      \"rating\": \"Buy\",\n      \"previous_target_price\": 350,\n      \"date_of_recommendation_ts\": 1778005800,\n      \"company_name\": \"FIRSTSOURCE SOLUTIONS\",\n      \"ticker\": \"FSL\",\n      \"fy\": \"FY26\",\n      \"analyst_names\": [\n        \"Vibhor Singhal\",\n        \"Nikhil Choudhary\",\n        \"Yukti Khemani\"\n      ],\n      \"quarter\": \"Q4\",\n      \"chunk_type\": \"risk_factor\"\n    },\n    {\n      \"score\": 0.5553,\n      \"index\": \"wm-brokers\",\n      \"company_name\": \"FIRSTSOURCE SOLUTIONS\",\n      \"ticker\": \"FSL\",\n      \"current_market_price\": 243,\n      \"date_of_recommendation_ts\": 1778005800,\n      \"chunk_type\": \"risk_factor\",\n      \"text\": \"Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Client concentration remains high\",\n      \"previous_target_price\": 350,\n      \"quarter\": \"Q4\",\n      \"investment_hypothesis\": \"The upgrade to BUY is based on management's FY27 revenue growth guidance of 10\\u201313% (including ~2% inorganic) and EBIT margin guidance of 12.25\\u201312.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26\\u201328. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.\",\n      \"source_pdf\": \"0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf\",\n      \"fy\": \"FY26\",\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"period\": \"Q4FY26\",\n      \"target_price_currency\": \"INR\",\n      \"date_of_recommendation\": \"2026-05-06\",\n      \"target_price\": 320,\n      \"exchange\": \"NSE\",\n      \"analyst_names\": [\n        \"Vibhor Singhal\",\n        \"Nikhil Choudhary\",\n        \"Yukti Khemani\"\n      ],\n      \"rating\": \"Buy\"\n    },\n    {\n      \"score\": 0.5541,\n      \"index\": \"wm-brokers\",\n      \"period\": \"Q4FY26\",\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"text\": \"Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Currency risk\",\n      \"source_pdf\": \"0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf\",\n      \"target_price_currency\": \"INR\",\n      \"date_of_recommendation_ts\": 1778005800,\n      \"fy\": \"FY26\",\n      \"investment_hypothesis\": \"The upgrade to BUY is based on management's FY27 revenue growth guidance of 10\\u201313% (including ~2% inorganic) and EBIT margin guidance of 12.25\\u201312.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26\\u201328. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.\",\n      \"quarter\": \"Q4\",\n      \"analyst_names\": [\n        \"Vibhor Singhal\",\n        \"Nikhil Choudhary\",\n        \"Yukti Khemani\"\n      ],\n      \"previous_target_price\": 350,\n      \"ticker\": \"FSL\",\n      \"current_market_price\": 243,\n      \"rating\": \"Buy\",\n      \"exchange\": \"NSE\",\n      \"target_price\": 320,\n      \"date_of_recommendation\": \"2026-05-06\",\n      \"company_name\": \"FIRSTSOURCE SOLUTIONS\",\n      \"chunk_type\": \"risk_factor\"\n    },\n    {\n      \"score\": 0.5508,\n      \"index\": \"wm-brokers\",\n      \"date_of_recommendation_ts\": 1778005800,\n      \"target_price_currency\": \"INR\",\n      \"chunk_type\": \"risk_factor\",\n      \"ticker\": \"FSL\",\n      \"exchange\": \"NSE\",\n      \"source_pdf\": \"0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf\",\n      \"period\": \"Q4FY26\",\n      \"fy\": \"FY26\",\n      \"current_market_price\": 243,\n      \"quarter\": \"Q4\",\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"previous_target_price\": 350,\n      \"target_price\": 320,\n      \"company_name\": \"FIRSTSOURCE SOLUTIONS\",\n      \"rating\": \"Buy\",\n      \"analyst_names\": [\n        \"Vibhor Singhal\",\n        \"Nikhil Choudhary\",\n        \"Yukti Khemani\"\n      ],\n      \"investment_hypothesis\": \"The upgrade to BUY is based on management's FY27 revenue growth guidance of 10\\u201313% (including ~2% inorganic) and EBIT margin guidance of 12.25\\u201312.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26\\u201328. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.\",\n      \"date_of_recommendation\": \"2026-05-06\",\n      \"text\": \"Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Revenue concentration risk\"\n    },\n    {\n      \"score\": 0.5385,\n      \"index\": \"wm-brokers\",\n      \"quarter\": \"Q4\",\n      \"period\": \"Q4FY26\",\n      \"analyst_names\": [\n        \"Vibhor Singhal\",\n        \"Nikhil Choudhary\",\n        \"Yukti Khemani\"\n      ],\n      \"previous_target_price\": 350,\n      \"date_of_recommendation\": \"2026-05-06\",\n      \"ticker\": \"FSL\",\n      \"text\": \"Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: High attrition rate\",\n      \"chunk_type\": \"risk_factor\",\n      \"company_name\": \"FIRSTSOURCE SOLUTIONS\",\n      \"source_pdf\": \"0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf\",\n      \"fy\": \"FY26\",\n      \"date_of_recommendation_ts\": 1778005800,\n      \"exchange\": \"NSE\",\n      \"target_price_currency\": \"INR\",\n      \"rating\": \"Buy\",\n      \"investment_hypothesis\": \"The upgrade to BUY is based on management's FY27 revenue growth guidance of 10\\u201313% (including ~2% inorganic) and EBIT margin guidance of 12.25\\u201312.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26\\u201328. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.\",\n      \"target_price\": 320,\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"current_market_price\": 243\n    },\n    {\n      \"score\": 0.5202,\n      \"index\": \"wm-brokers\",\n      \"source_pdf\": \"0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf\",\n      \"chunk_type\": \"risk_factor\",\n      \"date_of_recommendation\": \"2026-05-06\",\n      \"current_market_price\": 243,\n      \"target_price\": 320,\n      \"company_name\": \"FIRSTSOURCE SOLUTIONS\",\n      \"rating\": \"Buy\",\n      \"period\": \"Q4FY26\",\n      \"text\": \"Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Cost pressure affecting growth\",\n      \"fy\": \"FY26\",\n      \"ticker\": \"FSL\",\n      \"previous_target_price\": 350,\n      \"target_price_currency\": \"INR\",\n      \"analyst_names\": [\n        \"Vibhor Singhal\",\n        \"Nikhil Choudhary\",\n        \"Yukti Khemani\"\n      ],\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"quarter\": \"Q4\",\n      \"investment_hypothesis\": \"The upgrade to BUY is based on management's FY27 revenue growth guidance of 10\\u201313% (including ~2% inorganic) and EBIT margin guidance of 12.25\\u201312.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26\\u201328. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.\",\n      \"exchange\": \"NSE\",\n      \"date_of_recommendation_ts\": 1778005800\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "brokers": [
+      {
+        "score": 0.5563,
+        "index": "wm-brokers",
+        "target_price": 320,
+        "company_name": "FIRSTSOURCE SOLUTIONS",
+        "chunk_type": "recommendation",
+        "investment_hypothesis": "The upgrade to BUY is based on management's FY27 revenue growth guidance of 10–13% (including ~2% inorganic) and EBIT margin guidance of 12.25–12.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26–28. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.",
+        "previous_target_price": 350,
+        "ticker": "FSL",
+        "source_pdf": "0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf",
+        "analyst_names": [
+          "Vibhor Singhal",
+          "Nikhil Choudhary",
+          "Yukti Khemani"
+        ],
+        "target_price_currency": "INR",
+        "broker_name": "Nuvama Institutional Equities",
+        "period": "Q4FY26",
+        "rating": "Buy",
+        "text": "Nuvama Institutional Equities rates FIRSTSOURCE SOLUTIONS (FSL) as Buy — TP INR320, CMP INR243, Q4FY26, 2026-05-06\n\nThe upgrade to BUY is based on management's FY27 revenue growth guidance of 10–13% (including ~2% inorganic) and EBIT margin guidance of 12.25–12.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26–28. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.",
+        "date_of_recommendation": "2026-05-06",
+        "fy": "FY26",
+        "date_of_recommendation_ts": 1778005800,
+        "quarter": "Q4",
+        "current_market_price": 243,
+        "exchange": "NSE"
+      }
+    ],
+    "consensus": {
+      "broker_count": 1,
+      "brokers": [
+        "Nuvama Institutional Equities"
+      ],
+      "ratings": {
+        "Buy": 1
+      },
+      "avg_target_price": 320.0,
+      "tp_range": [
+        320,
+        320
+      ]
+    },
+    "catalysts": [
+      {
+        "score": 0.519,
+        "index": "wm-brokers",
+        "previous_target_price": 350,
+        "quarter": "Q4",
+        "source_pdf": "0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf",
+        "target_price_currency": "INR",
+        "broker_name": "Nuvama Institutional Equities",
+        "ticker": "FSL",
+        "exchange": "NSE",
+        "current_market_price": 243,
+        "text": "Catalyst for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Management guidance of FY27 revenue and EBIT margin bands being met",
+        "target_price": 320,
+        "company_name": "FIRSTSOURCE SOLUTIONS",
+        "fy": "FY26",
+        "rating": "Buy",
+        "chunk_type": "catalyst",
+        "analyst_names": [
+          "Vibhor Singhal",
+          "Nikhil Choudhary",
+          "Yukti Khemani"
+        ],
+        "period": "Q4FY26",
+        "date_of_recommendation_ts": 1778005800,
+        "investment_hypothesis": "The upgrade to BUY is based on management's FY27 revenue growth guidance of 10–13% (including ~2% inorganic) and EBIT margin guidance of 12.25–12.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26–28. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.",
+        "date_of_recommendation": "2026-05-06"
+      },
+      {
+        "score": 0.517,
+        "index": "wm-brokers",
+        "broker_name": "Nuvama Institutional Equities",
+        "chunk_type": "catalyst",
+        "date_of_recommendation_ts": 1778005800,
+        "fy": "FY26",
+        "period": "Q4FY26",
+        "previous_target_price": 350,
+        "rating": "Buy",
+        "date_of_recommendation": "2026-05-06",
+        "current_market_price": 243,
+        "company_name": "FIRSTSOURCE SOLUTIONS",
+        "investment_hypothesis": "The upgrade to BUY is based on management's FY27 revenue growth guidance of 10–13% (including ~2% inorganic) and EBIT margin guidance of 12.25–12.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26–28. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.",
+        "target_price": 320,
+        "ticker": "FSL",
+        "exchange": "NSE",
+        "quarter": "Q4",
+        "source_pdf": "0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf",
+        "text": "Catalyst for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: TeleMedik acquisition expanding healthcare delivery presence",
+        "target_price_currency": "INR",
+        "analyst_names": [
+          "Vibhor Singhal",
+          "Nikhil Choudhary",
+          "Yukti Khemani"
+        ]
+      },
+      {
+        "score": 0.5094,
+        "index": "wm-brokers",
+        "date_of_recommendation_ts": 1778005800,
+        "broker_name": "Nuvama Institutional Equities",
+        "quarter": "Q4",
+        "analyst_names": [
+          "Vibhor Singhal",
+          "Nikhil Choudhary",
+          "Yukti Khemani"
+        ],
+        "rating": "Buy",
+        "target_price_currency": "INR",
+        "text": "Catalyst for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: PDC acquisition strengthening UK utilities positioning",
+        "period": "Q4FY26",
+        "previous_target_price": 350,
+        "chunk_type": "catalyst",
+        "date_of_recommendation": "2026-05-06",
+        "investment_hypothesis": "The upgrade to BUY is based on management's FY27 revenue growth guidance of 10–13% (including ~2% inorganic) and EBIT margin guidance of 12.25–12.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26–28. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.",
+        "source_pdf": "0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf",
+        "current_market_price": 243,
+        "exchange": "NSE",
+        "ticker": "FSL",
+        "fy": "FY26",
+        "target_price": 320,
+        "company_name": "FIRSTSOURCE SOLUTIONS"
+      }
+    ],
+    "risk_factors": [
+      {
+        "score": 0.5658,
+        "index": "wm-brokers",
+        "period": "Q4FY26",
+        "source_pdf": "0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf",
+        "text": "Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Highly competitive market",
+        "target_price_currency": "INR",
+        "broker_name": "Nuvama Institutional Equities",
+        "date_of_recommendation": "2026-05-06",
+        "exchange": "NSE",
+        "investment_hypothesis": "The upgrade to BUY is based on management's FY27 revenue growth guidance of 10–13% (including ~2% inorganic) and EBIT margin guidance of 12.25–12.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26–28. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.",
+        "current_market_price": 243,
+        "target_price": 320,
+        "rating": "Buy",
+        "previous_target_price": 350,
+        "date_of_recommendation_ts": 1778005800,
+        "company_name": "FIRSTSOURCE SOLUTIONS",
+        "ticker": "FSL",
+        "fy": "FY26",
+        "analyst_names": [
+          "Vibhor Singhal",
+          "Nikhil Choudhary",
+          "Yukti Khemani"
+        ],
+        "quarter": "Q4",
+        "chunk_type": "risk_factor"
+      },
+      {
+        "score": 0.5553,
+        "index": "wm-brokers",
+        "company_name": "FIRSTSOURCE SOLUTIONS",
+        "ticker": "FSL",
+        "current_market_price": 243,
+        "date_of_recommendation_ts": 1778005800,
+        "chunk_type": "risk_factor",
+        "text": "Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Client concentration remains high",
+        "previous_target_price": 350,
+        "quarter": "Q4",
+        "investment_hypothesis": "The upgrade to BUY is based on management's FY27 revenue growth guidance of 10–13% (including ~2% inorganic) and EBIT margin guidance of 12.25–12.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26–28. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.",
+        "source_pdf": "0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf",
+        "fy": "FY26",
+        "broker_name": "Nuvama Institutional Equities",
+        "period": "Q4FY26",
+        "target_price_currency": "INR",
+        "date_of_recommendation": "2026-05-06",
+        "target_price": 320,
+        "exchange": "NSE",
+        "analyst_names": [
+          "Vibhor Singhal",
+          "Nikhil Choudhary",
+          "Yukti Khemani"
+        ],
+        "rating": "Buy"
+      },
+      {
+        "score": 0.5541,
+        "index": "wm-brokers",
+        "period": "Q4FY26",
+        "broker_name": "Nuvama Institutional Equities",
+        "text": "Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Currency risk",
+        "source_pdf": "0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf",
+        "target_price_currency": "INR",
+        "date_of_recommendation_ts": 1778005800,
+        "fy": "FY26",
+        "investment_hypothesis": "The upgrade to BUY is based on management's FY27 revenue growth guidance of 10–13% (including ~2% inorganic) and EBIT margin guidance of 12.25–12.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26–28. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.",
+        "quarter": "Q4",
+        "analyst_names": [
+          "Vibhor Singhal",
+          "Nikhil Choudhary",
+          "Yukti Khemani"
+        ],
+        "previous_target_price": 350,
+        "ticker": "FSL",
+        "current_market_price": 243,
+        "rating": "Buy",
+        "exchange": "NSE",
+        "target_price": 320,
+        "date_of_recommendation": "2026-05-06",
+        "company_name": "FIRSTSOURCE SOLUTIONS",
+        "chunk_type": "risk_factor"
+      },
+      {
+        "score": 0.5508,
+        "index": "wm-brokers",
+        "date_of_recommendation_ts": 1778005800,
+        "target_price_currency": "INR",
+        "chunk_type": "risk_factor",
+        "ticker": "FSL",
+        "exchange": "NSE",
+        "source_pdf": "0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf",
+        "period": "Q4FY26",
+        "fy": "FY26",
+        "current_market_price": 243,
+        "quarter": "Q4",
+        "broker_name": "Nuvama Institutional Equities",
+        "previous_target_price": 350,
+        "target_price": 320,
+        "company_name": "FIRSTSOURCE SOLUTIONS",
+        "rating": "Buy",
+        "analyst_names": [
+          "Vibhor Singhal",
+          "Nikhil Choudhary",
+          "Yukti Khemani"
+        ],
+        "investment_hypothesis": "The upgrade to BUY is based on management's FY27 revenue growth guidance of 10–13% (including ~2% inorganic) and EBIT margin guidance of 12.25–12.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26–28. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.",
+        "date_of_recommendation": "2026-05-06",
+        "text": "Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Revenue concentration risk"
+      },
+      {
+        "score": 0.5385,
+        "index": "wm-brokers",
+        "quarter": "Q4",
+        "period": "Q4FY26",
+        "analyst_names": [
+          "Vibhor Singhal",
+          "Nikhil Choudhary",
+          "Yukti Khemani"
+        ],
+        "previous_target_price": 350,
+        "date_of_recommendation": "2026-05-06",
+        "ticker": "FSL",
+        "text": "Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: High attrition rate",
+        "chunk_type": "risk_factor",
+        "company_name": "FIRSTSOURCE SOLUTIONS",
+        "source_pdf": "0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf",
+        "fy": "FY26",
+        "date_of_recommendation_ts": 1778005800,
+        "exchange": "NSE",
+        "target_price_currency": "INR",
+        "rating": "Buy",
+        "investment_hypothesis": "The upgrade to BUY is based on management's FY27 revenue growth guidance of 10–13% (including ~2% inorganic) and EBIT margin guidance of 12.25–12.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26–28. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.",
+        "target_price": 320,
+        "broker_name": "Nuvama Institutional Equities",
+        "current_market_price": 243
+      },
+      {
+        "score": 0.5202,
+        "index": "wm-brokers",
+        "source_pdf": "0000092588__Nuvama sees 31% UPSIDE in FIRSTSOURCE SOLUTIONS.pdf",
+        "chunk_type": "risk_factor",
+        "date_of_recommendation": "2026-05-06",
+        "current_market_price": 243,
+        "target_price": 320,
+        "company_name": "FIRSTSOURCE SOLUTIONS",
+        "rating": "Buy",
+        "period": "Q4FY26",
+        "text": "Risk for FIRSTSOURCE SOLUTIONS (FSL), Buy by Nuvama Institutional Equities, Q4FY26: Cost pressure affecting growth",
+        "fy": "FY26",
+        "ticker": "FSL",
+        "previous_target_price": 350,
+        "target_price_currency": "INR",
+        "analyst_names": [
+          "Vibhor Singhal",
+          "Nikhil Choudhary",
+          "Yukti Khemani"
+        ],
+        "broker_name": "Nuvama Institutional Equities",
+        "quarter": "Q4",
+        "investment_hypothesis": "The upgrade to BUY is based on management's FY27 revenue growth guidance of 10–13% (including ~2% inorganic) and EBIT margin guidance of 12.25–12.75%, which the analysts expect to drive double-digit earnings growth in FY27 and over FY26–28. The research house has raised FY27E/28E EPS and cites stronger margins and a higher USD/INR assumption (93 versus 88) as reasons for upward estimate revisions. The new target price of INR320 (from INR350) assumes a re-rating to 20x FY28 PE and reflects confidence in conversion of recent large deal wins and acquisitions. The investment case therefore relies on sustained deal conversion and margin retention; if large ACV intake does not convert to ramping revenue or margins slip, the earnings upgrade and valuation multiple will be at risk.",
+        "exchange": "NSE",
+        "date_of_recommendation_ts": 1778005800
+      }
+    ]
+  }
+}

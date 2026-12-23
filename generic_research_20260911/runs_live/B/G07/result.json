@@ -1,0 +1,11 @@
+{
+  "case_id": "G07",
+  "arm": "B",
+  "question": "Explain Tata Power's FY26 revenue and profit mix by business segment. Which segments drove the change from FY25?",
+  "requested_model": "gpt-6-astra",
+  "elapsed_seconds": 219.84,
+  "process_exit": 0,
+  "timed_out": false,
+  "answer_present": true,
+  "mode": "native Codex CLI; local MCP candidate; live read-only backends"
+}

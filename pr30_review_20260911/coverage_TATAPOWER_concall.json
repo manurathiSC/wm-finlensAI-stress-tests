@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "TATAPOWER",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "TATAPOWER_Q1FY27_6a6d6a994e7abff3c6a5a99c",
+    "mode": "raw_files",
+    "broadcast_date": "2026-07-31T20:12:16.000Z",
+    "summary": "Management described the quarter as a solid, broad-based performance, with profit rising 11% year over year to INR 1,401 crores and EBITDA up 8% to INR 4,249 crores, while stressing that the improvement reflected sustained operating strength rather than a one-quarter lift. They pointed to a 27-quarter streak of PAT and EBITDA growth, supported by both legacy businesses and new additions, and said the underlying demand backdrop remained favorable as India power demand rose 8.5% in Q1 and stayed strong through July. Management highlighted several growth engines: transmission projects are nearing commissioning and the Mumbai pipeline is under implementation, renewable capacity additions are accelerating toward 2.5 GW\u20132.7 GW this year, and rooftop solar is scaling quickly with revenue nearly doubling in the quarter. At the same time, they noted a capex-heavy year, with INR 5,300 crores spent in Q1 and INR 25,000 crores planned for the full year, while leverage remained within internal guardrails. The near-term message was that commissioning benefits, renewable additions, and rooftop growth should start feeding through in coming quarters and into FY28.",
+    "wtt": null
+  },
+  "elapsed_seconds": 3.485,
+  "checked_at": "2026-09-11T05:12:48.872527+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "TATAPOWER",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

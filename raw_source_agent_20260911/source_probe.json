@@ -1,0 +1,12 @@
+{
+  "ticker": "POLYCAB",
+  "period": "Q4FY26",
+  "source": "ppt",
+  "mode": "raw_files",
+  "document_format": "processed_json_or_text",
+  "source_bucket": "wm-sagemaker-data",
+  "source_keys": [],
+  "availability": {},
+  "status": "error",
+  "error": "An error occurred (ExpiredToken) when calling the ListObjectsV2 operation: The provided token has expired."
+}

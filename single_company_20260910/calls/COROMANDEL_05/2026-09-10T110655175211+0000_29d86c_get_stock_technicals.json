@@ -1,0 +1,35 @@
+{
+  "case_id": "COROMANDEL_05",
+  "tool": "get_stock_technicals",
+  "arguments": {
+    "ticker": "COROMANDEL"
+  },
+  "started_at": "2026-09-10T11:06:55.175211+00:00",
+  "elapsed_seconds": 0.703,
+  "exit_code": 0,
+  "raw_response": "{\n  \"count\": 1,\n  \"results\": {\n    \"COROMANDEL\": {\n      \"ticker\": \"COROMANDEL\",\n      \"ric\": \"CORF.NS\",\n      \"date\": \"2026-09-09\",\n      \"calculation_date\": \"2026-09-09T15:40:35.685185\",\n      \"dist_52wk_high\": -19.133305819232348,\n      \"dist_200d_ma\": -6.384769871318474,\n      \"dist_all_time_high\": -27.19774095266404,\n      \"rsi_14d\": 42.99552906110284,\n      \"volatility_3mo\": 26.06615366864242,\n      \"volatility_1yr\": 29.67288578251805,\n      \"cagr_1yr\": -11.602842259634338,\n      \"cagr_3yr\": 20.359837919800718,\n      \"max_drawdown_to_date\": -35.08211339823141,\n      \"rel_strength_nifty50\": null,\n      \"ma_50d\": 2020.0759999999998,\n      \"ma_200d\": 2093.0355\n    }\n  }\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "count": 1,
+    "results": {
+      "COROMANDEL": {
+        "ticker": "COROMANDEL",
+        "ric": "CORF.NS",
+        "date": "2026-09-09",
+        "calculation_date": "2026-09-09T15:40:35.685185",
+        "dist_52wk_high": -19.133305819232348,
+        "dist_200d_ma": -6.384769871318474,
+        "dist_all_time_high": -27.19774095266404,
+        "rsi_14d": 42.99552906110284,
+        "volatility_3mo": 26.06615366864242,
+        "volatility_1yr": 29.67288578251805,
+        "cagr_1yr": -11.602842259634338,
+        "cagr_3yr": 20.359837919800718,
+        "max_drawdown_to_date": -35.08211339823141,
+        "rel_strength_nifty50": null,
+        "ma_50d": 2020.0759999999998,
+        "ma_200d": 2093.0355
+      }
+    }
+  }
+}

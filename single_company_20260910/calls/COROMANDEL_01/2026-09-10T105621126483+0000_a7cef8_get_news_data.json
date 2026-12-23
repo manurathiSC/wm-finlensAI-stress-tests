@@ -1,0 +1,83 @@
+{
+  "case_id": "COROMANDEL_01",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "COROMANDEL",
+    "mode": "filter",
+    "date_from": "2026-03-10",
+    "date_to": "2026-09-10",
+    "top_k": 6
+  },
+  "started_at": "2026-09-10T10:56:21.126483+00:00",
+  "elapsed_seconds": 0.594,
+  "exit_code": 0,
+  "raw_response": "[\n  {\n    \"id\": 84195,\n    \"ticker\": \"COROMANDEL\",\n    \"ric\": \"CORF.NS\",\n    \"company_name\": \"Coromandel International Ltd\",\n    \"date\": \"2026-06-22\",\n    \"theme_name\": \"Coromandel's Strategic HR and Business Integration for Future Growth\",\n    \"theme_details\": \"This article details the strategic vision of Arun Leslie George, President and CHRO of Coromandel International, emphasizing the critical role of HR in deeply understanding and driving business outcomes. His philosophy, shaped by prior leadership roles in business units (including turning around the Super Phosphate business), advocates for treating people decisions as business decisions. Coromandel operationalizes its mission of farmer prosperity through initiatives like 'Sense of Purpose,' embedding farmer insights into goals, and fostering cross-functional collaboration. The company is also proactively embracing AI to enhance efficiency in both operations (e.g., Gromor app for digital farming solutions) and HR, while recognizing AI's limitations in human judgment. The overarching vision is to build an agile, knowledge-driven, and farmer-centric organization characterized by strong execution, continuous learning, adaptability, and a deep sense of purpose, underpinned by transparent and trust-building leadership.\",\n    \"positive\": 0.9,\n    \"negative\": 0.0,\n    \"neutral\": 0.1,\n    \"created_at\": \"2026-06-23T23:37:00.984398\"\n  },\n  {\n    \"id\": 82250,\n    \"ticker\": \"COROMANDEL\",\n    \"ric\": \"CORF.NS\",\n    \"company_name\": \"Coromandel International Ltd\",\n    \"date\": \"2026-06-10\",\n    \"theme_name\": \"Government Fertiliser Subsidy Increase\",\n    \"theme_details\": \"Coromandel International's stock, along with other fertiliser companies, surged by approximately 5% following reports that the Indian government may significantly increase fertiliser subsidies in FY27. The Ministry of Fertilisers has reportedly proposed doubling the subsidy allocation to Rs. 1.71 lakh crore to address escalating international fertiliser prices and higher import costs, which has positively impacted investor sentiment.\",\n    \"positive\": 0.9,\n    \"negative\": 0.05,\n    \"neutral\": 0.05,\n    \"created_at\": \"2026-06-11T23:37:53.002513\"\n  },\n  {\n    \"id\": 82021,\n    \"ticker\": \"COROMANDEL\",\n    \"ric\": \"CORF.NS\",\n    \"company_name\": \"Coromandel International Ltd\",\n    \"date\": \"2026-06-10\",\n    \"theme_name\": \"Government Fertiliser Subsidy Increase\",\n    \"theme_details\": \"Coromandel International's stock, along with other fertiliser companies, surged by approximately 5% following reports that the Indian government may significantly increase fertiliser subsidies in FY27. The Ministry of Fertilisers has reportedly proposed doubling the subsidy allocation to Rs. 1.71 lakh crore to address escalating international fertiliser prices and higher import costs, which has positively impacted investor sentiment.\",\n    \"positive\": 0.9,\n    \"negative\": 0.05,\n    \"neutral\": 0.05,\n    \"created_at\": \"2026-06-10T23:37:02.120322\"\n  },\n  {\n    \"id\": 72995,\n    \"ticker\": \"COROMANDEL\",\n    \"ric\": \"CORF.NS\",\n    \"company_name\": \"Coromandel International Ltd\",\n    \"date\": \"2026-05-07\",\n    \"theme_name\": \"March-Quarter Financial Results & Dividend\",\n    \"theme_details\": \"Coromandel International Ltd reported its March-quarter consolidated financial results, with revenue from operations at 60.04 billion rupees and consolidated net profit after tax (PAT) at 1.40 billion rupees. The company also announced a final dividend of 2 rupees per share. Following the release of these results, the company's shares declined by 3.74%.\",\n    \"positive\": 0.1,\n    \"negative\": 0.6,\n    \"neutral\": 0.3,\n    \"created_at\": \"2026-05-08T23:43:29.807601\"\n  },\n  {\n    \"id\": 72598,\n    \"ticker\": \"COROMANDEL\",\n    \"ric\": \"CORF.NS\",\n    \"company_name\": \"Coromandel International Ltd\",\n    \"date\": \"2026-05-07\",\n    \"theme_name\": \"March-Quarter Financial Results & Dividend\",\n    \"theme_details\": \"Coromandel International Ltd reported its March-quarter consolidated financial results, with revenue from operations at 60.04 billion rupees and consolidated net profit after tax (PAT) at 1.40 billion rupees. The company also announced a final dividend of 2 rupees per share. Following the release of these results, the company's shares declined by 3.74%.\",\n    \"positive\": 0.1,\n    \"negative\": 0.6,\n    \"neutral\": 0.3,\n    \"created_at\": \"2026-05-07T23:43:14.769447\"\n  }\n]\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": [
+    {
+      "id": 84195,
+      "ticker": "COROMANDEL",
+      "ric": "CORF.NS",
+      "company_name": "Coromandel International Ltd",
+      "date": "2026-06-22",
+      "theme_name": "Coromandel's Strategic HR and Business Integration for Future Growth",
+      "theme_details": "This article details the strategic vision of Arun Leslie George, President and CHRO of Coromandel International, emphasizing the critical role of HR in deeply understanding and driving business outcomes. His philosophy, shaped by prior leadership roles in business units (including turning around the Super Phosphate business), advocates for treating people decisions as business decisions. Coromandel operationalizes its mission of farmer prosperity through initiatives like 'Sense of Purpose,' embedding farmer insights into goals, and fostering cross-functional collaboration. The company is also proactively embracing AI to enhance efficiency in both operations (e.g., Gromor app for digital farming solutions) and HR, while recognizing AI's limitations in human judgment. The overarching vision is to build an agile, knowledge-driven, and farmer-centric organization characterized by strong execution, continuous learning, adaptability, and a deep sense of purpose, underpinned by transparent and trust-building leadership.",
+      "positive": 0.9,
+      "negative": 0.0,
+      "neutral": 0.1,
+      "created_at": "2026-06-23T23:37:00.984398"
+    },
+    {
+      "id": 82250,
+      "ticker": "COROMANDEL",
+      "ric": "CORF.NS",
+      "company_name": "Coromandel International Ltd",
+      "date": "2026-06-10",
+      "theme_name": "Government Fertiliser Subsidy Increase",
+      "theme_details": "Coromandel International's stock, along with other fertiliser companies, surged by approximately 5% following reports that the Indian government may significantly increase fertiliser subsidies in FY27. The Ministry of Fertilisers has reportedly proposed doubling the subsidy allocation to Rs. 1.71 lakh crore to address escalating international fertiliser prices and higher import costs, which has positively impacted investor sentiment.",
+      "positive": 0.9,
+      "negative": 0.05,
+      "neutral": 0.05,
+      "created_at": "2026-06-11T23:37:53.002513"
+    },
+    {
+      "id": 82021,
+      "ticker": "COROMANDEL",
+      "ric": "CORF.NS",
+      "company_name": "Coromandel International Ltd",
+      "date": "2026-06-10",
+      "theme_name": "Government Fertiliser Subsidy Increase",
+      "theme_details": "Coromandel International's stock, along with other fertiliser companies, surged by approximately 5% following reports that the Indian government may significantly increase fertiliser subsidies in FY27. The Ministry of Fertilisers has reportedly proposed doubling the subsidy allocation to Rs. 1.71 lakh crore to address escalating international fertiliser prices and higher import costs, which has positively impacted investor sentiment.",
+      "positive": 0.9,
+      "negative": 0.05,
+      "neutral": 0.05,
+      "created_at": "2026-06-10T23:37:02.120322"
+    },
+    {
+      "id": 72995,
+      "ticker": "COROMANDEL",
+      "ric": "CORF.NS",
+      "company_name": "Coromandel International Ltd",
+      "date": "2026-05-07",
+      "theme_name": "March-Quarter Financial Results & Dividend",
+      "theme_details": "Coromandel International Ltd reported its March-quarter consolidated financial results, with revenue from operations at 60.04 billion rupees and consolidated net profit after tax (PAT) at 1.40 billion rupees. The company also announced a final dividend of 2 rupees per share. Following the release of these results, the company's shares declined by 3.74%.",
+      "positive": 0.1,
+      "negative": 0.6,
+      "neutral": 0.3,
+      "created_at": "2026-05-08T23:43:29.807601"
+    },
+    {
+      "id": 72598,
+      "ticker": "COROMANDEL",
+      "ric": "CORF.NS",
+      "company_name": "Coromandel International Ltd",
+      "date": "2026-05-07",
+      "theme_name": "March-Quarter Financial Results & Dividend",
+      "theme_details": "Coromandel International Ltd reported its March-quarter consolidated financial results, with revenue from operations at 60.04 billion rupees and consolidated net profit after tax (PAT) at 1.40 billion rupees. The company also announced a final dividend of 2 rupees per share. Following the release of these results, the company's shares declined by 3.74%.",
+      "positive": 0.1,
+      "negative": 0.6,
+      "neutral": 0.3,
+      "created_at": "2026-05-07T23:43:14.769447"
+    }
+  ]
+}

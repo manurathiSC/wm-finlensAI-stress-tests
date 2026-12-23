@@ -1,0 +1,39 @@
+{
+  "case_id": "coverage_INDUSTOWER",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "INDUSTOWER",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:27:26.363769+00:00",
+  "elapsed_seconds": 2.39,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"INDUSTOWER\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.6413,\n      \"index\": \"concall-summaries\",\n      \"run_name\": \"INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3\",\n      \"ticker\": \"INDUSTOWER\",\n      \"text\": \"Management struck a largely constructive tone, highlighting solid revenue growth, healthy cash generation, and an expanding order pipeline while acknowledging some near-term margin pressure. Gross revenue rose 4.6% year on year to INR 84.3 billion, core rental revenue increased 5.2%, and free cash flow stayed robust at INR 14.4 billion, even as EBITDA and PAT improved versus last year but margins softened sequentially and year on year. Management emphasized strong tenancy gains driven by customer network expansion, migration of expired portfolios, and continued tower and colocation additions, alongside network uptime of 99.95% and field execution that kept services reliable in difficult conditions. A major priority remained digital operations and energy transition, with tools such as automation and AI improving efficiency, while solar access was added to roughly 3,700 sites and diesel consumption fell 13% despite higher loading. At the same time, energy margins were pressured by monsoons and some prior-year settlement items, though management expects the second half to be stronger. The order book remains very strong, supporting visibility for the next three to four quarters, with quarterly deliveries expected to track the pipeline.\",\n      \"sid\": \"BHRI\",\n      \"doc_type\": \"overall_summary\",\n      \"doc_id\": \"6a715f144e7abff3c6ea48f3\",\n      \"period\": \"Q1FY27\",\n      \"fy\": \"FY27\",\n      \"broadcast_date_ts\": 1785695400,\n      \"quarter\": \"Q1\",\n      \"broadcast_date\": \"2026-08-03\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "INDUSTOWER",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.6413,
+        "index": "concall-summaries",
+        "run_name": "INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3",
+        "ticker": "INDUSTOWER",
+        "text": "Management struck a largely constructive tone, highlighting solid revenue growth, healthy cash generation, and an expanding order pipeline while acknowledging some near-term margin pressure. Gross revenue rose 4.6% year on year to INR 84.3 billion, core rental revenue increased 5.2%, and free cash flow stayed robust at INR 14.4 billion, even as EBITDA and PAT improved versus last year but margins softened sequentially and year on year. Management emphasized strong tenancy gains driven by customer network expansion, migration of expired portfolios, and continued tower and colocation additions, alongside network uptime of 99.95% and field execution that kept services reliable in difficult conditions. A major priority remained digital operations and energy transition, with tools such as automation and AI improving efficiency, while solar access was added to roughly 3,700 sites and diesel consumption fell 13% despite higher loading. At the same time, energy margins were pressured by monsoons and some prior-year settlement items, though management expects the second half to be stronger. The order book remains very strong, supporting visibility for the next three to four quarters, with quarterly deliveries expected to track the pipeline.",
+        "sid": "BHRI",
+        "doc_type": "overall_summary",
+        "doc_id": "6a715f144e7abff3c6ea48f3",
+        "period": "Q1FY27",
+        "fy": "FY27",
+        "broadcast_date_ts": 1785695400,
+        "quarter": "Q1",
+        "broadcast_date": "2026-08-03"
+      }
+    ]
+  }
+}

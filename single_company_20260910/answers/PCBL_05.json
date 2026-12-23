@@ -1,0 +1,27 @@
+{
+  "case_id": "PCBL_05",
+  "question": "PCBL: How did the stock react to its latest Q1FY27 results versus NIFTY 50 over the next five trading sessions? Establish the actual announcement date and distinguish observed relative returns from causal explanations. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+  "parse": {
+    "ticker": "PCBL",
+    "period": "Q1FY27 / recent six-month publication window",
+    "as_of": "2026-09-10",
+    "depth": "detailed",
+    "focus": "price_reaction"
+  },
+  "selected_skills": [
+    "earnings-reaction"
+  ],
+  "answer_markdown": "## PCBL ? Q1FY27 earnings reaction\n\nI cannot produce a defensible five-session stock-versus-NIFTY reaction from this run.\n\nThe earnings tool supplies **5 August 2026 as the concall broadcast date**. It does not establish the original results-announcement timestamp or whether the announcement occurred before or after market close. Those distinctions determine the correct reaction window. [PCBL | Q1FY27 | overall_summary | doc 6a74021a4e7abff3c63b837b]\n\nThe PCBL price request for 3?13 August timed out. NIFTY 50 prices were returned for that window, but an index series alone cannot establish PCBL's daily return, cumulative relative performance or whether a move sustained/faded/reversed. [PCBL / NIFTY 50 | 2026-08-03 to 2026-08-13 | PostgreSQL price tools]\n\nThe requested output therefore remains unavailable: actual results date is unverified; PCBL session prices are unavailable in this run; five-session relative return is not calculated; no causal inference is made. A completed analysis needs the actual announcement timestamp, the first tradable session after that event, and matched stock/index closing prices across the next five sessions.\n\n---\nSkill: earnings-reaction\nWhy: price reaction intent.\n\nFlow:\n\n1. `health_check` `{}` — indexes: not exposed in response; buckets: not exposed in response; returned: not exposed as a single count; ~62 response tokens; 1.2s.\n2. `get_skill_playbook` `{\"skill_name\": \"earnings-reaction\"}` — indexes: not exposed in response; buckets: not exposed in response; returned: playbook text; ~678 response tokens; 0.6s.\n3. `get_earnings_data` `{\"ticker\": \"PCBL\", \"quarter\": \"Q1\", \"fy\": \"FY27\", \"content\": [\"summary\"]}` — indexes: concall-summaries; buckets: not exposed in response; returned: not exposed as a single count; ~427 response tokens; 6.6s.\n4. `get_stock_prices` `{\"mode\": \"by_ticker\", \"ticker\": \"PCBL\", \"start_date\": \"2026-08-03\", \"end_date\": \"2026-08-13\"}` — indexes: not exposed in response; buckets: not exposed in response; returned: not exposed as a single count; ~10 response tokens; 60.7s.\n5. `get_index_prices` `{\"mode\": \"by_ticker\", \"ticker\": \"NIFTY 50\", \"start_date\": \"2026-08-03\", \"end_date\": \"2026-08-13\"}` — indexes: not exposed in response; buckets: not exposed in response; returned: 9 top-level items; ~481 response tokens; 10.6s.\n\nTotal calls: 5. Response-text input proxy: ~1.8k tokens; answer ~0.3k. Command-rate cost proxy: ~$0.010 (±50%; $3/M input, $15/M output; excludes repeated conversation context and tool-service charges; not measured billing).",
+  "status": "partial",
+  "trace_files": [
+    "calls\\PCBL_05\\2026-09-10T103018269306+0000_464c7a_health_check.json",
+    "calls\\PCBL_05\\2026-09-10T103019446180+0000_b39492_get_skill_playbook.json",
+    "calls\\PCBL_05\\2026-09-10T103224143220+0000_7dc198_get_earnings_data.json",
+    "calls\\PCBL_05\\2026-09-10T103437069216+0000_76ce91_get_stock_prices.json",
+    "calls\\PCBL_05\\2026-09-10T103537738997+0000_5882af_get_index_prices.json"
+  ],
+  "notes": [
+    "Kept 3 domain calls; expanded window to accommodate user request for trading sessions; no retry beyond skill budget."
+  ],
+  "responder": "root agent simulation; original static review visible in context"
+}

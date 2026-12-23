@@ -1,0 +1,11 @@
+{
+  "case_id": "G03",
+  "arm": "B",
+  "question": "Help me form an investment view on Waaree Renewable Technologies. Focus on recent execution and whether the expectations look reasonable.",
+  "requested_model": "gpt-6-astra",
+  "elapsed_seconds": 157.69,
+  "process_exit": 0,
+  "timed_out": false,
+  "answer_present": true,
+  "mode": "native Codex CLI; local MCP candidate; live read-only backends"
+}

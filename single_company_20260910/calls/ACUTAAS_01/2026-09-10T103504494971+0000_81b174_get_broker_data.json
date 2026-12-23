@@ -1,0 +1,190 @@
+{
+  "case_id": "ACUTAAS_01",
+  "tool": "get_broker_data",
+  "arguments": {
+    "ticker": "ACUTAAS",
+    "since_date": "2026-03-10"
+  },
+  "started_at": "2026-09-10T10:35:04.494971+00:00",
+  "elapsed_seconds": 2.047,
+  "exit_code": 0,
+  "raw_response": "{\n  \"brokers\": [\n    {\n      \"score\": 0.5607,\n      \"index\": \"wm-brokers\",\n      \"text\": \"IDBI Capital rates Acutaas Chemicals (ACUTAAS) as Buy \\u2014 TP INR3001 (+16%), CMP INR2597, Q4FY26, 2026-05-04\\n\\nAcutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.\",\n      \"chunk_type\": \"recommendation\",\n      \"date_of_recommendation\": \"2026-05-04\",\n      \"date_of_recommendation_ts\": 1777833000,\n      \"quarter\": \"Q4\",\n      \"source_pdf\": \"0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf\",\n      \"investment_hypothesis\": \"Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.\",\n      \"current_market_price\": 2597,\n      \"ticker\": \"ACUTAAS\",\n      \"price_movement_potential\": \"+16%\",\n      \"broker_name\": \"IDBI Capital\",\n      \"fy\": \"FY26\",\n      \"company_name\": \"Acutaas Chemicals\",\n      \"target_price\": 3001,\n      \"target_price_currency\": \"INR\",\n      \"period\": \"Q4FY26\",\n      \"analyst_names\": [\n        \"Jason Soans\",\n        \"Khubaib Abdullah\"\n      ],\n      \"rating\": \"Buy\",\n      \"exchange\": \"NSE\"\n    }\n  ],\n  \"consensus\": {\n    \"broker_count\": 1,\n    \"brokers\": [\n      \"IDBI Capital\"\n    ],\n    \"ratings\": {\n      \"Buy\": 1\n    },\n    \"avg_target_price\": 3001.0,\n    \"tp_range\": [\n      3001,\n      3001\n    ]\n  },\n  \"catalysts\": [\n    {\n      \"score\": 0.5348,\n      \"index\": \"wm-brokers\",\n      \"source_pdf\": \"0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf\",\n      \"period\": \"Q4FY26\",\n      \"quarter\": \"Q4\",\n      \"company_name\": \"Acutaas Chemicals\",\n      \"date_of_recommendation\": \"2026-05-04\",\n      \"text\": \"Catalyst for Acutaas Chemicals (ACUTAAS), Buy by IDBI Capital, Q4FY26: Investment into a new large R&D centre to commercialize high-growth verticals\",\n      \"chunk_type\": \"catalyst\",\n      \"rating\": \"Buy\",\n      \"current_market_price\": 2597,\n      \"ticker\": \"ACUTAAS\",\n      \"investment_hypothesis\": \"Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.\",\n      \"target_price_currency\": \"INR\",\n      \"date_of_recommendation_ts\": 1777833000,\n      \"target_price\": 3001,\n      \"price_movement_potential\": \"+16%\",\n      \"exchange\": \"NSE\",\n      \"fy\": \"FY26\",\n      \"broker_name\": \"IDBI Capital\",\n      \"analyst_names\": [\n        \"Jason Soans\",\n        \"Khubaib Abdullah\"\n      ]\n    },\n    {\n      \"score\": 0.5202,\n      \"index\": \"wm-brokers\",\n      \"rating\": \"Buy\",\n      \"analyst_names\": [\n        \"Jason Soans\",\n        \"Khubaib Abdullah\"\n      ],\n      \"period\": \"Q4FY26\",\n      \"date_of_recommendation\": \"2026-05-04\",\n      \"exchange\": \"NSE\",\n      \"date_of_recommendation_ts\": 1777833000,\n      \"price_movement_potential\": \"+16%\",\n      \"source_pdf\": \"0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf\",\n      \"chunk_type\": \"catalyst\",\n      \"target_price_currency\": \"INR\",\n      \"broker_name\": \"IDBI Capital\",\n      \"target_price\": 3001,\n      \"fy\": \"FY26\",\n      \"investment_hypothesis\": \"Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.\",\n      \"current_market_price\": 2597,\n      \"quarter\": \"Q4\",\n      \"company_name\": \"Acutaas Chemicals\",\n      \"ticker\": \"ACUTAAS\",\n      \"text\": \"Catalyst for Acutaas Chemicals (ACUTAAS), Buy by IDBI Capital, Q4FY26: Capex-driven target to grow CDMO revenue to Rs 10 bn by FY28\"\n    },\n    {\n      \"score\": 0.5175,\n      \"index\": \"wm-brokers\",\n      \"chunk_type\": \"catalyst\",\n      \"target_price_currency\": \"INR\",\n      \"target_price\": 3001,\n      \"period\": \"Q4FY26\",\n      \"date_of_recommendation_ts\": 1777833000,\n      \"source_pdf\": \"0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf\",\n      \"quarter\": \"Q4\",\n      \"analyst_names\": [\n        \"Jason Soans\",\n        \"Khubaib Abdullah\"\n      ],\n      \"ticker\": \"ACUTAAS\",\n      \"broker_name\": \"IDBI Capital\",\n      \"price_movement_potential\": \"+16%\",\n      \"investment_hypothesis\": \"Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.\",\n      \"current_market_price\": 2597,\n      \"text\": \"Catalyst for Acutaas Chemicals (ACUTAAS), Buy by IDBI Capital, Q4FY26: Scale-up of CDMO business and related capacity additions\",\n      \"exchange\": \"NSE\",\n      \"company_name\": \"Acutaas Chemicals\",\n      \"rating\": \"Buy\",\n      \"fy\": \"FY26\",\n      \"date_of_recommendation\": \"2026-05-04\"\n    },\n    {\n      \"score\": 0.5174,\n      \"index\": \"wm-brokers\",\n      \"target_price\": 3001,\n      \"period\": \"Q4FY26\",\n      \"source_pdf\": \"0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf\",\n      \"analyst_names\": [\n        \"Jason Soans\",\n        \"Khubaib Abdullah\"\n      ],\n      \"chunk_type\": \"catalyst\",\n      \"date_of_recommendation\": \"2026-05-04\",\n      \"exchange\": \"NSE\",\n      \"text\": \"Catalyst for Acutaas Chemicals (ACUTAAS), Buy by IDBI Capital, Q4FY26: Fermion contract ramp and associated revenue growth\",\n      \"rating\": \"Buy\",\n      \"current_market_price\": 2597,\n      \"broker_name\": \"IDBI Capital\",\n      \"target_price_currency\": \"INR\",\n      \"company_name\": \"Acutaas Chemicals\",\n      \"ticker\": \"ACUTAAS\",\n      \"date_of_recommendation_ts\": 1777833000,\n      \"investment_hypothesis\": \"Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.\",\n      \"fy\": \"FY26\",\n      \"price_movement_potential\": \"+16%\",\n      \"quarter\": \"Q4\"\n    },\n    {\n      \"score\": 0.5075,\n      \"index\": \"wm-brokers\",\n      \"source_pdf\": \"0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf\",\n      \"quarter\": \"Q4\",\n      \"current_market_price\": 2597,\n      \"investment_hypothesis\": \"Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.\",\n      \"price_movement_potential\": \"+16%\",\n      \"target_price\": 3001,\n      \"period\": \"Q4FY26\",\n      \"fy\": \"FY26\",\n      \"company_name\": \"Acutaas Chemicals\",\n      \"analyst_names\": [\n        \"Jason Soans\",\n        \"Khubaib Abdullah\"\n      ],\n      \"date_of_recommendation\": \"2026-05-04\",\n      \"ticker\": \"ACUTAAS\",\n      \"exchange\": \"NSE\",\n      \"date_of_recommendation_ts\": 1777833000,\n      \"target_price_currency\": \"INR\",\n      \"broker_name\": \"IDBI Capital\",\n      \"text\": \"Catalyst for Acutaas Chemicals (ACUTAAS), Buy by IDBI Capital, Q4FY26: Increasing ramp-up of the Ankleshwar CDMO unit\",\n      \"rating\": \"Buy\",\n      \"chunk_type\": \"catalyst\"\n    }\n  ],\n  \"risk_factors\": []\n}\n",
+  "stderr": "",
+  "result": {
+    "brokers": [
+      {
+        "score": 0.5607,
+        "index": "wm-brokers",
+        "text": "IDBI Capital rates Acutaas Chemicals (ACUTAAS) as Buy — TP INR3001 (+16%), CMP INR2597, Q4FY26, 2026-05-04\n\nAcutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.",
+        "chunk_type": "recommendation",
+        "date_of_recommendation": "2026-05-04",
+        "date_of_recommendation_ts": 1777833000,
+        "quarter": "Q4",
+        "source_pdf": "0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf",
+        "investment_hypothesis": "Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.",
+        "current_market_price": 2597,
+        "ticker": "ACUTAAS",
+        "price_movement_potential": "+16%",
+        "broker_name": "IDBI Capital",
+        "fy": "FY26",
+        "company_name": "Acutaas Chemicals",
+        "target_price": 3001,
+        "target_price_currency": "INR",
+        "period": "Q4FY26",
+        "analyst_names": [
+          "Jason Soans",
+          "Khubaib Abdullah"
+        ],
+        "rating": "Buy",
+        "exchange": "NSE"
+      }
+    ],
+    "consensus": {
+      "broker_count": 1,
+      "brokers": [
+        "IDBI Capital"
+      ],
+      "ratings": {
+        "Buy": 1
+      },
+      "avg_target_price": 3001.0,
+      "tp_range": [
+        3001,
+        3001
+      ]
+    },
+    "catalysts": [
+      {
+        "score": 0.5348,
+        "index": "wm-brokers",
+        "source_pdf": "0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf",
+        "period": "Q4FY26",
+        "quarter": "Q4",
+        "company_name": "Acutaas Chemicals",
+        "date_of_recommendation": "2026-05-04",
+        "text": "Catalyst for Acutaas Chemicals (ACUTAAS), Buy by IDBI Capital, Q4FY26: Investment into a new large R&D centre to commercialize high-growth verticals",
+        "chunk_type": "catalyst",
+        "rating": "Buy",
+        "current_market_price": 2597,
+        "ticker": "ACUTAAS",
+        "investment_hypothesis": "Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.",
+        "target_price_currency": "INR",
+        "date_of_recommendation_ts": 1777833000,
+        "target_price": 3001,
+        "price_movement_potential": "+16%",
+        "exchange": "NSE",
+        "fy": "FY26",
+        "broker_name": "IDBI Capital",
+        "analyst_names": [
+          "Jason Soans",
+          "Khubaib Abdullah"
+        ]
+      },
+      {
+        "score": 0.5202,
+        "index": "wm-brokers",
+        "rating": "Buy",
+        "analyst_names": [
+          "Jason Soans",
+          "Khubaib Abdullah"
+        ],
+        "period": "Q4FY26",
+        "date_of_recommendation": "2026-05-04",
+        "exchange": "NSE",
+        "date_of_recommendation_ts": 1777833000,
+        "price_movement_potential": "+16%",
+        "source_pdf": "0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf",
+        "chunk_type": "catalyst",
+        "target_price_currency": "INR",
+        "broker_name": "IDBI Capital",
+        "target_price": 3001,
+        "fy": "FY26",
+        "investment_hypothesis": "Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.",
+        "current_market_price": 2597,
+        "quarter": "Q4",
+        "company_name": "Acutaas Chemicals",
+        "ticker": "ACUTAAS",
+        "text": "Catalyst for Acutaas Chemicals (ACUTAAS), Buy by IDBI Capital, Q4FY26: Capex-driven target to grow CDMO revenue to Rs 10 bn by FY28"
+      },
+      {
+        "score": 0.5175,
+        "index": "wm-brokers",
+        "chunk_type": "catalyst",
+        "target_price_currency": "INR",
+        "target_price": 3001,
+        "period": "Q4FY26",
+        "date_of_recommendation_ts": 1777833000,
+        "source_pdf": "0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf",
+        "quarter": "Q4",
+        "analyst_names": [
+          "Jason Soans",
+          "Khubaib Abdullah"
+        ],
+        "ticker": "ACUTAAS",
+        "broker_name": "IDBI Capital",
+        "price_movement_potential": "+16%",
+        "investment_hypothesis": "Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.",
+        "current_market_price": 2597,
+        "text": "Catalyst for Acutaas Chemicals (ACUTAAS), Buy by IDBI Capital, Q4FY26: Scale-up of CDMO business and related capacity additions",
+        "exchange": "NSE",
+        "company_name": "Acutaas Chemicals",
+        "rating": "Buy",
+        "fy": "FY26",
+        "date_of_recommendation": "2026-05-04"
+      },
+      {
+        "score": 0.5174,
+        "index": "wm-brokers",
+        "target_price": 3001,
+        "period": "Q4FY26",
+        "source_pdf": "0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf",
+        "analyst_names": [
+          "Jason Soans",
+          "Khubaib Abdullah"
+        ],
+        "chunk_type": "catalyst",
+        "date_of_recommendation": "2026-05-04",
+        "exchange": "NSE",
+        "text": "Catalyst for Acutaas Chemicals (ACUTAAS), Buy by IDBI Capital, Q4FY26: Fermion contract ramp and associated revenue growth",
+        "rating": "Buy",
+        "current_market_price": 2597,
+        "broker_name": "IDBI Capital",
+        "target_price_currency": "INR",
+        "company_name": "Acutaas Chemicals",
+        "ticker": "ACUTAAS",
+        "date_of_recommendation_ts": 1777833000,
+        "investment_hypothesis": "Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.",
+        "fy": "FY26",
+        "price_movement_potential": "+16%",
+        "quarter": "Q4"
+      },
+      {
+        "score": 0.5075,
+        "index": "wm-brokers",
+        "source_pdf": "0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf",
+        "quarter": "Q4",
+        "current_market_price": 2597,
+        "investment_hypothesis": "Acutaas reported a robust quarter with sharp growth in revenue, EBITDA and PAT driven by strong demand in its API franchise and traction in CDMO contracts, particularly the Fermion engagement. The company is scaling CDMO capacity (Ankleshwar ramp) and investing in new R&D capabilities, which management expects will drive higher-margin product mix and sustained earnings growth over the medium term. Upward estimate revisions reflect improving margins from better product mix and cost optimisation, supporting a materially higher valuation multiple. The investment case hinges on execution of the CDMO ramp and sustained commercialization of new high-margin molecules.",
+        "price_movement_potential": "+16%",
+        "target_price": 3001,
+        "period": "Q4FY26",
+        "fy": "FY26",
+        "company_name": "Acutaas Chemicals",
+        "analyst_names": [
+          "Jason Soans",
+          "Khubaib Abdullah"
+        ],
+        "date_of_recommendation": "2026-05-04",
+        "ticker": "ACUTAAS",
+        "exchange": "NSE",
+        "date_of_recommendation_ts": 1777833000,
+        "target_price_currency": "INR",
+        "broker_name": "IDBI Capital",
+        "text": "Catalyst for Acutaas Chemicals (ACUTAAS), Buy by IDBI Capital, Q4FY26: Increasing ramp-up of the Ankleshwar CDMO unit",
+        "rating": "Buy",
+        "chunk_type": "catalyst"
+      }
+    ],
+    "risk_factors": []
+  }
+}

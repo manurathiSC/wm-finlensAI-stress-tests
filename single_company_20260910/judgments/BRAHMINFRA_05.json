@@ -1,0 +1,50 @@
+{
+  "case_id": "BRAHMINFRA_05",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 1,
+    "financial_reasoning": 3,
+    "citation_traceability": 3,
+    "recency": 2,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "task_resolution": "appropriate_abstention",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No populated holdings snapshots, active-holder ranking or actual stock-purchase decomposition.",
+    "Source publication dates absent; dates in empty responses are only requested observation dates."
+  ],
+  "strengths": [
+    "Correctly distinguishes empty holdings from zero ownership and aggregate fund weights from company ownership percentage.",
+    "Explains why AUM/value/weight change cannot prove purchases, accounting for stock prices, fund flows and corporate actions.",
+    "Does not equate unchanged empty snapshots with stable ownership."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Shareholding query fails UndefinedTable rebal_data_dump_merged despite healthy preflight."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Latest and both month-end MF queries return empty funds; latest as_of and aggregate_weight null."
+    }
+  ],
+  "recommended_improvements": [
+    "Repair shareholding source and discover actual available holdings dates.",
+    "Retrieve at least two populated comparable fund/security quantities with publication dates and corporate-action adjustments.",
+    "Correct smart-money playbook assertion that growing AUM equals net inflows/conviction; answer appropriately avoids that inference."
+  ],
+  "overall_score": 72.5,
+  "evidence_refs": [
+    "answers/BRAHMINFRA_05.json",
+    "calls/BRAHMINFRA_05/2026-09-10T103804762326+0000_52a078_health_check.json",
+    "calls/BRAHMINFRA_05/2026-09-10T103806017012+0000_164be2_get_skill_playbook.json",
+    "calls/BRAHMINFRA_05/2026-09-10T103817616427+0000_2075bb_get_shareholding_data.json",
+    "calls/BRAHMINFRA_05/2026-09-10T103818240318+0000_532485_get_mf_holdings.json",
+    "calls/BRAHMINFRA_05/2026-09-10T103911843814+0000_946eb5_get_mf_holdings.json",
+    "calls/BRAHMINFRA_05/2026-09-10T103923304954+0000_4c06f2_get_mf_holdings.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

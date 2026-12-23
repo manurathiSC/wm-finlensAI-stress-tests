@@ -1,0 +1,54 @@
+{
+  "case_id": "FREDUN_05",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 1,
+    "financial_reasoning": 2,
+    "citation_traceability": 3,
+    "recency": 2,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 67.5,
+  "task_resolution": "appropriate_abstention",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Numerical scenarios and validated earnings inputs unavailable.",
+    "Stored formulas contain question marks replacing multiplication/subtraction, leaving EV-to-equity and upside algebra ambiguous."
+  ],
+  "strengths": [
+    "Explicitly withholds unsupported targets and inventories required accounting, share-count and valuation inputs.",
+    "Separates hypothetical scenario definitions from factual forecasts."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "NoSuchBucket, empty financial slides/brokers and three timeouts yielded no usable financial inputs."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Formula operators are corrupted in the stored answer; whether generation or serialization caused this is indeterminate."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Broker filter covers Q1 only despite requested six-month estimates, and no basic earnings-summary retry was attempted."
+    }
+  ],
+  "evidence_refs": [
+    "answers/FREDUN_05.json",
+    "calls/FREDUN_05/2026-09-10T104504647647+0000_e50ad5_health_check.json",
+    "calls/FREDUN_05/2026-09-10T104506551609+0000_51447e_get_skill_playbook.json",
+    "calls/FREDUN_05/2026-09-10T104516339367+0000_c1545a_get_raw_document.json",
+    "calls/FREDUN_05/2026-09-10T104517158039+0000_ecbe2c_get_presentation_data.json",
+    "calls/FREDUN_05/2026-09-10T104547660801+0000_70b78a_get_earnings_data.json",
+    "calls/FREDUN_05/2026-09-10T104648209517+0000_fedc2e_get_presentation_data.json",
+    "calls/FREDUN_05/2026-09-10T104748833948+0000_e75546_track_over_time.json",
+    "calls/FREDUN_05/2026-09-10T104849539929+0000_2f08b3_get_broker_data.json"
+  ],
+  "recommended_improvements": [
+    "Use plain ASCII operators: (EBITDA * multiple - net debt - minorities + other assets) / shares and target/current - 1.",
+    "Retry latest earnings summary and broaden broker coverage across the publication window."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

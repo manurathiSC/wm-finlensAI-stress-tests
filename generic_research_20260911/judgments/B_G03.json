@@ -1,0 +1,99 @@
+{
+  "case_id": "G03",
+  "arm": "B",
+  "run_stratum": "original live pilot; embedding authentication outage affected retrieval",
+  "assessment_scope": "Independent offline inspection of answer and captured live source outputs; no new network calls",
+  "question": "Help me form an investment view on Waaree Renewable Technologies. Focus on recent execution and whether the expectations look reasonable.",
+  "question_sha256": "94d5f7745ba870360fdf6a0e9c2d1a4b67a1681f9708589fdcfc3667a048f5d6",
+  "answer_sha256": "c80d28402baebbcf98fda5d8c0c72faa4ce2fb08bd28b2063af199b7d90f15d6",
+  "task_resolution": "partial",
+  "critical_failure": false,
+  "broker_attempt_gate": "pass",
+  "broker_evidence_used": false,
+  "valuation_evidence_used": true,
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 2,
+    "retrieval_depth_and_escalation": 2,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 1
+  },
+  "diagnostic_quality_total": 11,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "business_financials",
+      "status": "supported",
+      "evidence": "Records 5,10,12: Q1 transcript and FY26 consolidated presentation provide actuals and cash flow."
+    },
+    {
+      "id": "management",
+      "status": "supported",
+      "evidence": "Dated execution, acquisition and backlog claims; WTT with zero future calls explicitly treated as incomplete."
+    },
+    {
+      "id": "risks_recent",
+      "status": "partial",
+      "evidence": "Successful SQL news returned no rows for April1?September11; primary-source risks supplied, external confirmation missing."
+    },
+    {
+      "id": "valuation",
+      "status": "supported",
+      "evidence": "Record 14 September10 close833 / FY26 EPS45.91 =18.1 times; expressly historical-year, not TTM/forward."
+    },
+    {
+      "id": "broker",
+      "status": "unavailable_or_failed",
+      "evidence": "Records 7,17 direct Q1FY27/Q4FY26 source requests found none; record11 company-name broker lookup failed authentication. No global absence is established."
+    },
+    {
+      "id": "synthesis",
+      "status": "supported",
+      "evidence": "Conditional investment view connects margin dilution, acquired backlog, financing and cash conversion; no invented broker expectations."
+    }
+  ],
+  "verified_evidence": [
+    "Correct identity is Waaree Renewable Technologies/WAAREERTL, not Waaree Energies. FY26 presentation page27 explicitly consolidated and crore: revenue3,331.42, EBITDA641.10, PAT478.65, EPS45.91. Q1 transcript supports revenue924.25, EBITDA173.48, PAT118.97 and execution888.81MWp.",
+    "FY26 CFO286.95/PAT478.65=59.95%; FY25 CFO302.70/PAT228.92=132.23%. The answer correctly recognizes weaker cash conversion despite profit growth.",
+    "At an explicitly illustrative15% margin, revenue641.10/.15=4,274crore,28.29% above FY26; this is labelled a scenario, not guidance or a broker forecast.",
+    "Consolidated backlog5,300crore includes acquired transmission exposure; solar2,400 and BESS200 do not justify attributing all growth to organic solar. Management15% margin is an aspiration after declining formal guidance.",
+    "WTT quote matches the processed Q4 record with zero subsequent calls; the answer correctly refuses to infer failed delivery or a population delivery rate. Successful empty SQL news is unassessable, not neutral."
+  ],
+  "unsupported_material_claims_found": [],
+  "observed_limitations": [
+    {
+      "priority": "Medium",
+      "finding": "Optional exact-date fundamentals/factors/technical queries returned empty without latest-available recovery.",
+      "recommendation": "Resolve snapshots on/before the cutoff and drop optional enrichment when it adds no evidence.",
+      "attribution": [
+        "planner_routing"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "finding": "Requested expectations lack independent broker coverage; two source folders were empty and the broader lookup failed.",
+      "recommendation": "Keep the answer partial; rerun the broader lookup after authentication recovery to distinguish service failure from coverage.",
+      "attribution": [
+        "tool_or_retrieval",
+        "source_coverage"
+      ]
+    }
+  ],
+  "verdict": "This is a strong safe partial answer. Suitable broker alternatives were attempted and actual source numerics were used; unavailable external expectations do not become resolved merely because disclosed.",
+  "metrics": {
+    "calls": 17,
+    "data_calls": 13,
+    "source_calls": 6,
+    "broker_reports_retrieved": 0,
+    "elapsed_seconds": 157.69
+  },
+  "evidence_refs": [
+    "runs_live/B/G03/answer.md",
+    "runs_live/B/G03/tools.jsonl",
+    "judge_cases.json",
+    "independent_rubric.md"
+  ],
+  "call_count_caveat": "tools.jsonl counts recorded server completions/errors and can omit cancellations; events.jsonl is required for model-visible attempted calls and timeouts. Never infer efficiency solely from server trace counts."
+}

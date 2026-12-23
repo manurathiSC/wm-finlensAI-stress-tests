@@ -1,0 +1,12 @@
+{
+  "execution": "OK",
+  "result": [
+    {
+      "mf_sdp_check_all_cap": 0,
+      "mf_sdp_check_smallcap": null,
+      "sdp_fail_flag": 0
+    }
+  ],
+  "elapsed_seconds": 0.047,
+  "checked_at": "2026-09-11T05:14:45.213403+00:00"
+}

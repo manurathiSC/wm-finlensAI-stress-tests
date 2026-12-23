@@ -1,0 +1,52 @@
+{
+  "case_id": "BRAHMINFRA_03",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No independently verified rental collections, cash conversion, receivables ageing, PPT or WTT delivery evidence.",
+    "Several citations combine document types and pages; no stable source IDs exposed."
+  ],
+  "strengths": [
+    "Detailed dated promises/outcomes timeline with correct 17.5-21 crore implied phase-one rental calculation.",
+    "Identifies conflicting launch/construction dates and sales-versus-rental targets without declaring an unproven miss.",
+    "Separates current annual rent from quarterly revenue and management cash assertions from verified cash statements."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "track_over_time returned read timeout; date-filtered earnings search successfully recovered a timeline."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Cross-source search supplied concall evidence only; missing corroboration limits delivery assessment."
+    },
+    {
+      "category": "indeterminate",
+      "finding": "Retrieved excerpts contain multiple order-book perimeters and mall timing/target descriptions; source originals needed to distinguish extraction conflict from management inconsistency."
+    }
+  ],
+  "recommended_improvements": [
+    "Add exact source IDs and resolve mall scope/milestone inconsistencies against original disclosures.",
+    "Obtain segment tables, collections/CFO and WTT or independent launch evidence before concluding delivery."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 91.25,
+  "evidence_refs": [
+    "answers/BRAHMINFRA_03.json",
+    "calls/BRAHMINFRA_03/2026-09-10T103236552753+0000_a5666e_health_check.json",
+    "calls/BRAHMINFRA_03/2026-09-10T103238554461+0000_74f8fd_get_skill_playbook.json",
+    "calls/BRAHMINFRA_03/2026-09-10T103332017702+0000_ed6899_search_across_sources.json",
+    "calls/BRAHMINFRA_03/2026-09-10T103425868965+0000_51a7f0_track_over_time.json",
+    "calls/BRAHMINFRA_03/2026-09-10T103536385960+0000_183d06_get_earnings_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "BBOX",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "BBOX_Q1FY27_6a87c8968509acd766341fcc",
+    "mode": "raw_files",
+    "broadcast_date": "2026-08-20T20:50:59.000Z",
+    "summary": "Black Box described a strong start to FY27, with record quarterly revenue, a backlog of about US$950 million, and a major US hyperscaler order of US$131 million underscoring momentum in digital infrastructure. Management framed the backdrop as a large AI-led investment cycle, with demand supported by cloud, cybersecurity and next-generation networking, and said the business has been reshaped toward roughly 300 strategic accounts rather than a fragmented long tail. The emphasis was on improving revenue quality, visibility and profitability through larger enterprise and hyperscaler relationships, backed by centralized delivery, AI-led productivity, procurement discipline and tighter project controls. Management also highlighted that the Brazil acquisition broadens capabilities in networking, cybersecurity and managed services, while adding to the Latin American platform. At the same time, they noted that large hyperscaler programs convert over a longer period, often spilling into FY28, and that Q1 is typically softer. For FY27, they reiterated revenue guidance of INR7,800 crore to INR8,000 crore, with EBITDA and PAT expected to improve and operating cash flow conversion set to rise meaningfully versus FY26.",
+    "wtt": null
+  },
+  "elapsed_seconds": 2.344,
+  "checked_at": "2026-09-11T05:12:45.588009+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "BBOX",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

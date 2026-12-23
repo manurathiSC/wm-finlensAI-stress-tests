@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "DLF",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "DLF_Q1FY27_6a7771014f55f139794073d5",
+    "mode": "raw_files",
+    "broadcast_date": "2026-08-07T15:20:20.000Z",
+    "summary": "Management struck a constructive but measured tone, pointing to resilient cash generation, strong rental performance, and a deep long-term development pipeline even as booking timing and accounting delayed near-term recognition. Collections in Q1 FY27 were INR 2,406 crores, operating cash flow stayed above INR 1,300 crores, and the company ended with a net cash position of INR 15,200 crores, underscoring disciplined capital allocation. At the same time, new sales bookings of INR 657 crores were muted because Aureva\u2019s launch was deferred pending approvals and RERA escrow requirements affected timing, although management said this remained within annual guidance. Revenue, EBITDA, and profit were described as healthy under completed-contract accounting, which pushes recognition toward project completion and makes FY28 a likely inflection point. On the operating side, the rental portfolio continued to show industry-leading occupancy, while DCCDL revenue rose 10% year over year to INR 1,917 crores and net profit increased more than 20% to INR 717 crores. Management said Goa mall should ramp to 85%\u201390% occupancy in 6 to 8 weeks and expects stronger leasing momentum, with all three malls operational this financial year.",
+    "wtt": null
+  },
+  "elapsed_seconds": 3.766,
+  "checked_at": "2026-09-11T05:12:52.734373+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "DLF",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

@@ -1,0 +1,11 @@
+{
+  "case_id": "G09",
+  "arm": "B",
+  "question": "Is Waaree Renewable Technologies delivering on its stated execution targets? Compare dated promises with subsequent outcomes and tell me what remains unverified.",
+  "requested_model": "gpt-6-astra",
+  "elapsed_seconds": 223.06,
+  "process_exit": 0,
+  "timed_out": false,
+  "answer_present": true,
+  "mode": "native Codex CLI; local MCP candidate; live read-only backends"
+}

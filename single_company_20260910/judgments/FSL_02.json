@@ -1,0 +1,56 @@
+{
+  "case_id": "FSL_02",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Absolute cash flow, standalone/consolidated filing bridge, segments and exact PAT reconciliation missing.",
+    "No detailed operating KPI review; available four large deals and pipeline conversion context are underused."
+  ],
+  "strengths": [
+    "Correct INR unit conversions, 80 crore net-debt increase, and 71.7 crore charge sum.",
+    "Identifies rounded PAT and margin bridge limitations rather than forcing equality.",
+    "Distinguishes normalized FCF ratio/subsequent collections from actual quarter cash flow and expected recoveries from cash received."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw PPT NoSuchBucket; slide lookups empty."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Q1 broker lookup empty and exact underlying financial table unavailable."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Some retrieved operating deal metrics omitted from requested detailed review."
+    }
+  ],
+  "recommended_improvements": [
+    "Retrieve precise statutory PAT and adjustment definitions, actual CFO/FCF and segment statements.",
+    "Include available deal intake/ramp operating indicators and cite group reporting basis explicitly."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 88.75,
+  "evidence_refs": [
+    "answers/FSL_02.json",
+    "calls/FSL_02/2026-09-10T103020006569+0000_1a8686_health_check.json",
+    "calls/FSL_02/2026-09-10T103021311859+0000_dedbe7_get_skill_playbook.json",
+    "calls/FSL_02/2026-09-10T103236831408+0000_8ed6dd_get_raw_document.json",
+    "calls/FSL_02/2026-09-10T103238551351+0000_8f6552_get_presentation_data.json",
+    "calls/FSL_02/2026-09-10T103451149312+0000_564f97_get_earnings_data.json",
+    "calls/FSL_02/2026-09-10T103456690890+0000_5469d2_get_presentation_data.json",
+    "calls/FSL_02/2026-09-10T103459730007+0000_af015d_track_over_time.json",
+    "calls/FSL_02/2026-09-10T103503146430+0000_57277f_get_broker_data.json",
+    "calls/FSL_02/2026-09-10T103520573281+0000_711b1f_get_earnings_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

@@ -1,0 +1,564 @@
+{
+  "generated_at": "2026-09-11T08:29:57.968072+00:00",
+  "runs": [
+    {
+      "group": "runs_live",
+      "arm": "A",
+      "case": "G01",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 12,
+      "client_tool_attempts": 12,
+      "client_failed_calls": [
+        {
+          "tool": "get_credibility_data",
+          "timeout": false
+        },
+        {
+          "tool": "analyze_divergence",
+          "timeout": false
+        }
+      ],
+      "data_calls": 10,
+      "skills": [
+        "company-brief"
+      ],
+      "broker_attempted": false,
+      "source_calls": 4,
+      "authentication_failure_calls": [
+        "discover_data",
+        "get_credibility_data",
+        "analyze_divergence"
+      ],
+      "elapsed_seconds": 158.11,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\A_G01.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "A",
+      "case": "G05",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 4,
+      "client_tool_attempts": 4,
+      "client_failed_calls": [
+        {
+          "tool": "get_earnings_data",
+          "timeout": false
+        }
+      ],
+      "data_calls": 2,
+      "skills": [
+        "quick-lookup"
+      ],
+      "broker_attempted": false,
+      "source_calls": 1,
+      "authentication_failure_calls": [
+        "discover_data",
+        "get_earnings_data"
+      ],
+      "elapsed_seconds": 41.09,
+      "resolution": "resolved",
+      "critical_failure": false,
+      "judgment": "judgments\\A_G05.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G01",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 16,
+      "client_tool_attempts": 16,
+      "client_failed_calls": [
+        {
+          "tool": "get_news_data",
+          "timeout": false
+        },
+        {
+          "tool": "get_credibility_data",
+          "timeout": false
+        }
+      ],
+      "data_calls": 12,
+      "skills": [
+        "company-research",
+        "company-brief"
+      ],
+      "broker_attempted": true,
+      "source_calls": 6,
+      "authentication_failure_calls": [
+        "discover_data",
+        "get_news_data",
+        "get_credibility_data"
+      ],
+      "elapsed_seconds": 159.11,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G01.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G02",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 13,
+      "client_tool_attempts": 13,
+      "client_failed_calls": [
+        {
+          "tool": "get_news_data",
+          "timeout": false
+        }
+      ],
+      "data_calls": 10,
+      "skills": [
+        "company-research",
+        "company-brief"
+      ],
+      "broker_attempted": true,
+      "source_calls": 5,
+      "authentication_failure_calls": [
+        "discover_data",
+        "get_news_data"
+      ],
+      "elapsed_seconds": 200.62,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G02.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G03",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 17,
+      "client_tool_attempts": 17,
+      "client_failed_calls": [],
+      "data_calls": 13,
+      "skills": [
+        "company-research",
+        "company-brief"
+      ],
+      "broker_attempted": true,
+      "source_calls": 6,
+      "authentication_failure_calls": [
+        "discover_data",
+        "get_broker_data"
+      ],
+      "elapsed_seconds": 157.69,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G03.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G04",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 18,
+      "client_tool_attempts": 18,
+      "client_failed_calls": [],
+      "data_calls": 15,
+      "skills": [
+        "company-research",
+        "company-brief"
+      ],
+      "broker_attempted": true,
+      "source_calls": 7,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 346.22,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G04.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G05",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 5,
+      "client_tool_attempts": 5,
+      "client_failed_calls": [
+        {
+          "tool": "get_earnings_data",
+          "timeout": false
+        }
+      ],
+      "data_calls": 3,
+      "skills": [
+        "quick-lookup"
+      ],
+      "broker_attempted": false,
+      "source_calls": 2,
+      "authentication_failure_calls": [
+        "discover_data",
+        "get_earnings_data"
+      ],
+      "elapsed_seconds": 69.66,
+      "resolution": "resolved",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G05.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G06",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 7,
+      "client_tool_attempts": 7,
+      "client_failed_calls": [
+        {
+          "tool": "discover_data",
+          "timeout": true
+        },
+        {
+          "tool": "get_presentation_data",
+          "timeout": false
+        }
+      ],
+      "data_calls": 5,
+      "skills": [
+        "financial-deep-dive"
+      ],
+      "broker_attempted": false,
+      "source_calls": 4,
+      "authentication_failure_calls": [
+        "discover_data",
+        "get_presentation_data"
+      ],
+      "elapsed_seconds": 261.69,
+      "resolution": "resolved",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G06.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G07",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 7,
+      "client_tool_attempts": 7,
+      "client_failed_calls": [
+        {
+          "tool": "discover_data",
+          "timeout": true
+        }
+      ],
+      "data_calls": 5,
+      "skills": [
+        "financial-deep-dive"
+      ],
+      "broker_attempted": false,
+      "source_calls": 4,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 219.84,
+      "resolution": "resolved",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G07.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G08",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 5,
+      "client_tool_attempts": 5,
+      "client_failed_calls": [],
+      "data_calls": 3,
+      "skills": [
+        "broker-view"
+      ],
+      "broker_attempted": true,
+      "source_calls": 2,
+      "authentication_failure_calls": [
+        "discover_data",
+        "get_broker_data"
+      ],
+      "elapsed_seconds": 104.19,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G08.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G09",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 8,
+      "client_tool_attempts": 8,
+      "client_failed_calls": [
+        {
+          "tool": "discover_data",
+          "timeout": true
+        }
+      ],
+      "data_calls": 5,
+      "skills": [
+        "credibility-audit"
+      ],
+      "broker_attempted": false,
+      "source_calls": 3,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 223.06,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G09.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G10",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 8,
+      "client_tool_attempts": 8,
+      "client_failed_calls": [],
+      "data_calls": 5,
+      "skills": [
+        "earnings-reaction"
+      ],
+      "broker_attempted": false,
+      "source_calls": 1,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 132.14,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G10.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G11",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 5,
+      "client_tool_attempts": 5,
+      "client_failed_calls": [
+        {
+          "tool": "discover_data",
+          "timeout": true
+        }
+      ],
+      "data_calls": 3,
+      "skills": [
+        "financial-deep-dive"
+      ],
+      "broker_attempted": false,
+      "source_calls": 3,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 179.94,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G11.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G12",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 7,
+      "client_tool_attempts": 7,
+      "client_failed_calls": [
+        {
+          "tool": "discover_data",
+          "timeout": true
+        }
+      ],
+      "data_calls": 5,
+      "skills": [
+        "company-research"
+      ],
+      "broker_attempted": false,
+      "source_calls": 3,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 195.95,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G12.json"
+    },
+    {
+      "group": "runs_live",
+      "arm": "B",
+      "case": "G13",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 6,
+      "client_tool_attempts": 6,
+      "client_failed_calls": [
+        {
+          "tool": "discover_data",
+          "timeout": true
+        }
+      ],
+      "data_calls": 4,
+      "skills": [
+        "company-research"
+      ],
+      "broker_attempted": false,
+      "source_calls": 4,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 230.06,
+      "resolution": "resolved",
+      "critical_failure": false,
+      "judgment": "judgments\\B_G13.json"
+    },
+    {
+      "group": "runs_healthy",
+      "arm": "A",
+      "case": "G01",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 12,
+      "client_tool_attempts": 12,
+      "client_failed_calls": [
+        {
+          "tool": "discover_data",
+          "timeout": true
+        }
+      ],
+      "data_calls": 9,
+      "skills": [
+        "company-brief"
+      ],
+      "broker_attempted": false,
+      "source_calls": 3,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 258.78,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\healthy_A_G01.json"
+    },
+    {
+      "group": "runs_healthy",
+      "arm": "A",
+      "case": "G05",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 0,
+      "client_tool_attempts": 0,
+      "client_failed_calls": [],
+      "data_calls": 0,
+      "skills": [],
+      "broker_attempted": false,
+      "source_calls": 0,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 15.95,
+      "resolution": "blocked_integration_unattributed",
+      "critical_failure": false,
+      "judgment": "judgments\\healthy_A_G05.json"
+    },
+    {
+      "group": "runs_healthy",
+      "arm": "B",
+      "case": "G01",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 18,
+      "client_tool_attempts": 18,
+      "client_failed_calls": [
+        {
+          "tool": "discover_data",
+          "timeout": true
+        }
+      ],
+      "data_calls": 13,
+      "skills": [
+        "company-research",
+        "company-brief"
+      ],
+      "broker_attempted": true,
+      "source_calls": 6,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 276.47,
+      "resolution": "partial",
+      "critical_failure": false,
+      "judgment": "judgments\\healthy_B_G01.json"
+    },
+    {
+      "group": "runs_healthy",
+      "arm": "B",
+      "case": "G05",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 4,
+      "client_tool_attempts": 4,
+      "client_failed_calls": [
+        {
+          "tool": "discover_data",
+          "timeout": true
+        }
+      ],
+      "data_calls": 2,
+      "skills": [
+        "quick-lookup"
+      ],
+      "broker_attempted": false,
+      "source_calls": 1,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 160.45,
+      "resolution": "resolved",
+      "critical_failure": false,
+      "judgment": "judgments\\healthy_B_G05.json"
+    },
+    {
+      "group": "runs_healthy_repeat",
+      "arm": "A",
+      "case": "G05",
+      "completed": true,
+      "process_exit": 0,
+      "answer_present": true,
+      "calls": 0,
+      "client_tool_attempts": 2,
+      "client_failed_calls": [
+        {
+          "tool": "discover_data",
+          "timeout": true
+        }
+      ],
+      "data_calls": 0,
+      "skills": [],
+      "broker_attempted": false,
+      "source_calls": 0,
+      "authentication_failure_calls": [],
+      "elapsed_seconds": 240.53,
+      "resolution": "blocked_integration_unattributed",
+      "critical_failure": false,
+      "judgment": "judgments\\healthy_repeat_A_G05.json"
+    }
+  ],
+  "limitations": [
+    "Process completion is not answer resolution.",
+    "No observed authentication error is not proof of every dependency being healthy.",
+    "The earlier 120-question bank is a separate, unexecuted benchmark."
+  ]
+}

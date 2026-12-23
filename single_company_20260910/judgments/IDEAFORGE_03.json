@@ -1,0 +1,50 @@
+{
+  "case_id": "IDEAFORGE_03",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 95.0,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No contract-level units, backlog inflow/cancellation bridge, post-June deliveries or exact QIP issue/use schedule.",
+    "Independent original-source verification remains unavailable."
+  ],
+  "strengths": [
+    "Distinguishes net backlog reduction from gross conversion and properly labels the INR15.4 crore residual.",
+    "Quantifies the conditional INR128.4 crore quarterly delivery hurdle without presenting it as guidance.",
+    "Retains the Q3 promise as pending; separates supply pressure from a proven delivery breach.",
+    "Complies with source-gated entity workflow when discovery returns only concall."
+  ],
+  "failure_attribution": [
+    {
+      "category": "source_coverage",
+      "finding": "Discovery returns concall only, with no PPT/WTT; QIP issue date and contract-level quantities are absent from retrieved passages."
+    },
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Timeline labels the topic new despite explicit two-quarter continuity; answer correctly overrides label from underlying evidence."
+    }
+  ],
+  "evidence_refs": [
+    "answers/IDEAFORGE_03.json",
+    "calls/IDEAFORGE_03/2026-09-10T110516643722+0000_219c1e_health_check.json",
+    "calls/IDEAFORGE_03/2026-09-10T110517510559+0000_91a9af_get_skill_playbook.json",
+    "calls/IDEAFORGE_03/2026-09-10T110518152806+0000_bae7b4_discover_data.json",
+    "calls/IDEAFORGE_03/2026-09-10T110552968252+0000_5ce3c2_search_across_sources.json",
+    "calls/IDEAFORGE_03/2026-09-10T110618703721+0000_bb1790_track_over_time.json",
+    "calls/IDEAFORGE_03/2026-09-10T110623074395+0000_2ae89b_get_earnings_data.json"
+  ],
+  "recommended_improvements": [
+    "Retrieve order-level bridge and QIP allotment/use evidence when accessible.",
+    "Label quoted plan/child text explicitly as retrieved processed extracts rather than implying authenticated transcript wording."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

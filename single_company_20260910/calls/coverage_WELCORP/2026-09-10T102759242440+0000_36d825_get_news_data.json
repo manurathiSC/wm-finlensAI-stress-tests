@@ -1,0 +1,44 @@
+{
+  "case_id": "coverage_WELCORP",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "WELCORP",
+    "mode": "filter",
+    "date_from": "2026-03-10",
+    "date_to": "2026-09-10",
+    "top_k": 2
+  },
+  "started_at": "2026-09-10T10:27:59.242440+00:00",
+  "elapsed_seconds": 0.609,
+  "exit_code": 0,
+  "raw_response": "[\n  {\n    \"id\": 98178,\n    \"ticker\": \"WELCORP\",\n    \"ric\": \"WGSR.NS\",\n    \"company_name\": \"Welspun Corp Ltd\",\n    \"date\": \"2026-09-03\",\n    \"theme_name\": \"Jefferies Initiates 'Buy' & Robust Stock Performance\",\n    \"theme_details\": \"Jefferies initiated coverage on Welspun Corp with a 'Buy' rating and a Street-high target price of \\u20b93,250, leading to a significant jump in the company's shares. The stock has shown exceptional performance, rallying 6% on the news, zooming 68% in the past seven weeks, 227% in six months, and 277% from its 52-week low. Analysts expect further upside, projecting a 33% EPS Compound Annual Growth Rate (CAGR) over FY26-29E. The stock is rated 'Strong Buy' on average by 7 analysts with a median target price of \\u20b92,437.\",\n    \"positive\": 1.0,\n    \"negative\": 0.0,\n    \"neutral\": 0.0,\n    \"created_at\": \"2026-09-04T00:14:56.329511\"\n  },\n  {\n    \"id\": 98179,\n    \"ticker\": \"WELCORP\",\n    \"ric\": \"WGSR.NS\",\n    \"company_name\": \"Welspun Corp Ltd\",\n    \"date\": \"2026-09-03\",\n    \"theme_name\": \"Dominant Market Position & Strategic Growth in US/Middle East\",\n    \"theme_details\": \"Welspun Corp is a dominant player in the welded pipes manufacturing industry, particularly large diameter line pipes, holding a 30% market share in the US. The company is strategically positioned to capitalize on a multi-year upcycle in oil & gas infrastructure spending in the US and Middle East. Key drivers include significant investments in US LNG export infrastructure, increased power demand from AI data centers, and global energy security initiatives. In the US, Welspun benefits from local manufacturing and ongoing capacity expansion. In the Middle East, Saudi Arabia is a key attractive market due to its Vision 2030 plan (focusing on gas transmission, water infrastructure, and localization), where Welspun has a 22% stake in Saudi-based pipe maker EPIC and is establishing an upcoming 600ktpa capacity in a 100% subsidiary. However, slow execution and accelerating competition have weighed on near-term demand and resulted in lower margins in India.\",\n    \"positive\": 0.9,\n    \"negative\": 0.0,\n    \"neutral\": 0.1,\n    \"created_at\": \"2026-09-04T00:14:56.329511\"\n  }\n]\n",
+  "stderr": "",
+  "result": [
+    {
+      "id": 98178,
+      "ticker": "WELCORP",
+      "ric": "WGSR.NS",
+      "company_name": "Welspun Corp Ltd",
+      "date": "2026-09-03",
+      "theme_name": "Jefferies Initiates 'Buy' & Robust Stock Performance",
+      "theme_details": "Jefferies initiated coverage on Welspun Corp with a 'Buy' rating and a Street-high target price of ₹3,250, leading to a significant jump in the company's shares. The stock has shown exceptional performance, rallying 6% on the news, zooming 68% in the past seven weeks, 227% in six months, and 277% from its 52-week low. Analysts expect further upside, projecting a 33% EPS Compound Annual Growth Rate (CAGR) over FY26-29E. The stock is rated 'Strong Buy' on average by 7 analysts with a median target price of ₹2,437.",
+      "positive": 1.0,
+      "negative": 0.0,
+      "neutral": 0.0,
+      "created_at": "2026-09-04T00:14:56.329511"
+    },
+    {
+      "id": 98179,
+      "ticker": "WELCORP",
+      "ric": "WGSR.NS",
+      "company_name": "Welspun Corp Ltd",
+      "date": "2026-09-03",
+      "theme_name": "Dominant Market Position & Strategic Growth in US/Middle East",
+      "theme_details": "Welspun Corp is a dominant player in the welded pipes manufacturing industry, particularly large diameter line pipes, holding a 30% market share in the US. The company is strategically positioned to capitalize on a multi-year upcycle in oil & gas infrastructure spending in the US and Middle East. Key drivers include significant investments in US LNG export infrastructure, increased power demand from AI data centers, and global energy security initiatives. In the US, Welspun benefits from local manufacturing and ongoing capacity expansion. In the Middle East, Saudi Arabia is a key attractive market due to its Vision 2030 plan (focusing on gas transmission, water infrastructure, and localization), where Welspun has a 22% stake in Saudi-based pipe maker EPIC and is establishing an upcoming 600ktpa capacity in a 100% subsidiary. However, slow execution and accelerating competition have weighed on near-term demand and resulted in lower margins in India.",
+      "positive": 0.9,
+      "negative": 0.0,
+      "neutral": 0.1,
+      "created_at": "2026-09-04T00:14:56.329511"
+    }
+  ]
+}

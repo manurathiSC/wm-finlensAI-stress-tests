@@ -1,0 +1,113 @@
+{
+  "case_id": "coverage_SHILPAMED",
+  "tool": "get_broker_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "since_date": "2026-03-10",
+    "top_k": 1
+  },
+  "started_at": "2026-09-10T10:28:02.008032+00:00",
+  "elapsed_seconds": 4.125,
+  "exit_code": 0,
+  "raw_response": "{\n  \"brokers\": [\n    {\n      \"score\": 0.6477,\n      \"index\": \"wm-brokers\",\n      \"date_of_recommendation_ts\": 1775413800,\n      \"company_name\": \"SHILPA MEDICARE\",\n      \"rating\": \"Buy\",\n      \"fy\": \"FY26\",\n      \"date_of_recommendation\": \"2026-04-06\",\n      \"source_pdf\": \"0000090137__Incred Equities sees 75% UPSIDE in Shilpa Medicare Ltd.pdf\",\n      \"target_price\": 665,\n      \"current_market_price\": 380,\n      \"price_movement_potential\": \"+75%\",\n      \"target_price_currency\": \"INR\",\n      \"quarter\": \"Q4\",\n      \"analyst_names\": [\n        \"Gaurav Bissa\",\n        \"Kunal Mehta\"\n      ],\n      \"exchange\": \"NSE\",\n      \"broker_name\": \"InCred Equities\",\n      \"text\": \"InCred Equities rates SHILPA MEDICARE (SHILPAMED) as Buy \\u2014 TP INR665 (+75%), CMP INR380, Q4FY26, 2026-04-06\\n\\nShilpa Medicare is a capital-intensive specialty pharma business transitioning from a multi-year capex phase to asset utilization and operational execution across API, FDF and Biologics, which should drive margin expansion. Improved utilization and operating leverage are driving an earnings inflection and stronger ROCE as fixed costs are absorbed. Ongoing EU momentum in FDF, a ramp in CDMO programs and near-term API strength, together with planned biologics launches, provide multiple growth levers and long-dated optionality.\",\n      \"investment_hypothesis\": \"Shilpa Medicare is a capital-intensive specialty pharma business transitioning from a multi-year capex phase to asset utilization and operational execution across API, FDF and Biologics, which should drive margin expansion. Improved utilization and operating leverage are driving an earnings inflection and stronger ROCE as fixed costs are absorbed. Ongoing EU momentum in FDF, a ramp in CDMO programs and near-term API strength, together with planned biologics launches, provide multiple growth levers and long-dated optionality.\",\n      \"chunk_type\": \"recommendation\",\n      \"period\": \"Q4FY26\",\n      \"ticker\": \"SHILPAMED\"\n    }\n  ],\n  \"consensus\": {\n    \"broker_count\": 1,\n    \"brokers\": [\n      \"InCred Equities\"\n    ],\n    \"ratings\": {\n      \"Buy\": 1\n    },\n    \"avg_target_price\": 665.0,\n    \"tp_range\": [\n      665,\n      665\n    ]\n  },\n  \"catalysts\": [\n    {\n      \"score\": 0.6099,\n      \"index\": \"wm-brokers\",\n      \"chunk_type\": \"catalyst\",\n      \"analyst_names\": [\n        \"Gaurav Bissa\",\n        \"Kunal Mehta\"\n      ],\n      \"exchange\": \"NSE\",\n      \"text\": \"Catalyst for SHILPA MEDICARE (SHILPAMED), Buy by InCred Equities, Q4FY26: FDF EU market momentum\",\n      \"date_of_recommendation_ts\": 1775413800,\n      \"target_price_currency\": \"INR\",\n      \"target_price\": 665,\n      \"date_of_recommendation\": \"2026-04-06\",\n      \"fy\": \"FY26\",\n      \"price_movement_potential\": \"+75%\",\n      \"period\": \"Q4FY26\",\n      \"current_market_price\": 380,\n      \"company_name\": \"SHILPA MEDICARE\",\n      \"quarter\": \"Q4\",\n      \"source_pdf\": \"0000090137__Incred Equities sees 75% UPSIDE in Shilpa Medicare Ltd.pdf\",\n      \"rating\": \"Buy\",\n      \"investment_hypothesis\": \"Shilpa Medicare is a capital-intensive specialty pharma business transitioning from a multi-year capex phase to asset utilization and operational execution across API, FDF and Biologics, which should drive margin expansion. Improved utilization and operating leverage are driving an earnings inflection and stronger ROCE as fixed costs are absorbed. Ongoing EU momentum in FDF, a ramp in CDMO programs and near-term API strength, together with planned biologics launches, provide multiple growth levers and long-dated optionality.\",\n      \"broker_name\": \"InCred Equities\",\n      \"ticker\": \"SHILPAMED\"\n    }\n  ],\n  \"risk_factors\": [\n    {\n      \"score\": 0.6437,\n      \"index\": \"wm-brokers\",\n      \"quarter\": \"Q1\",\n      \"exchange\": \"NSE\",\n      \"investment_hypothesis\": \"Shilpa Medicare's near-term growth is being driven by strong formulation demand in the US and progress across its biologics and CDMO pipeline, with quarterly revenue growth and a notable expansion in gross profit underpinned by a richer product mix led by specialty formulations and biologics. EBITDA expanded materially year-on-year as higher-margin product mix and improving utilization partially offset elevated raw material costs, while reported PAT was boosted by a deferred tax reversal that materially aided earnings in the quarter. Management is shifting the company toward a differentiated specialty pharma platform with planned commissioning of peptide manufacturing and further commercialization of late-stage CDMO molecules, and the investment case rests on successful execution of these launches and sustained ramp in utilization across biologics, CDMO and specialty formulation assets.\",\n      \"period\": \"Q1FY27\",\n      \"ticker\": \"SHILPAMED\",\n      \"fy\": \"FY27\",\n      \"rating\": \"Buy\",\n      \"source_pdf\": \"0000100672__Systematix sees 12% DOWNSIDE in Shilpa Medicare Ltd-.pdf\",\n      \"analyst_names\": [\n        \"Vishal Manchanda\",\n        \"Loveleen Bagga, CA\"\n      ],\n      \"text\": \"Risk for Shilpa Medicare Ltd (SHILPAMED), Buy by Systematix Shares and Stocks (India) Limited, Q1FY27: Regulatory and commercial execution risk around complex generics and 505(b)(2) pathways that underpin future sales.\",\n      \"current_market_price\": 722,\n      \"company_name\": \"Shilpa Medicare Ltd\",\n      \"broker_name\": \"Systematix Shares and Stocks (India) Limited\",\n      \"date_of_recommendation\": \"2026-08-05\",\n      \"target_price\": 635,\n      \"target_price_currency\": \"INR\",\n      \"date_of_recommendation_ts\": 1785868200,\n      \"chunk_type\": \"risk_factor\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "brokers": [
+      {
+        "score": 0.6477,
+        "index": "wm-brokers",
+        "date_of_recommendation_ts": 1775413800,
+        "company_name": "SHILPA MEDICARE",
+        "rating": "Buy",
+        "fy": "FY26",
+        "date_of_recommendation": "2026-04-06",
+        "source_pdf": "0000090137__Incred Equities sees 75% UPSIDE in Shilpa Medicare Ltd.pdf",
+        "target_price": 665,
+        "current_market_price": 380,
+        "price_movement_potential": "+75%",
+        "target_price_currency": "INR",
+        "quarter": "Q4",
+        "analyst_names": [
+          "Gaurav Bissa",
+          "Kunal Mehta"
+        ],
+        "exchange": "NSE",
+        "broker_name": "InCred Equities",
+        "text": "InCred Equities rates SHILPA MEDICARE (SHILPAMED) as Buy — TP INR665 (+75%), CMP INR380, Q4FY26, 2026-04-06\n\nShilpa Medicare is a capital-intensive specialty pharma business transitioning from a multi-year capex phase to asset utilization and operational execution across API, FDF and Biologics, which should drive margin expansion. Improved utilization and operating leverage are driving an earnings inflection and stronger ROCE as fixed costs are absorbed. Ongoing EU momentum in FDF, a ramp in CDMO programs and near-term API strength, together with planned biologics launches, provide multiple growth levers and long-dated optionality.",
+        "investment_hypothesis": "Shilpa Medicare is a capital-intensive specialty pharma business transitioning from a multi-year capex phase to asset utilization and operational execution across API, FDF and Biologics, which should drive margin expansion. Improved utilization and operating leverage are driving an earnings inflection and stronger ROCE as fixed costs are absorbed. Ongoing EU momentum in FDF, a ramp in CDMO programs and near-term API strength, together with planned biologics launches, provide multiple growth levers and long-dated optionality.",
+        "chunk_type": "recommendation",
+        "period": "Q4FY26",
+        "ticker": "SHILPAMED"
+      }
+    ],
+    "consensus": {
+      "broker_count": 1,
+      "brokers": [
+        "InCred Equities"
+      ],
+      "ratings": {
+        "Buy": 1
+      },
+      "avg_target_price": 665.0,
+      "tp_range": [
+        665,
+        665
+      ]
+    },
+    "catalysts": [
+      {
+        "score": 0.6099,
+        "index": "wm-brokers",
+        "chunk_type": "catalyst",
+        "analyst_names": [
+          "Gaurav Bissa",
+          "Kunal Mehta"
+        ],
+        "exchange": "NSE",
+        "text": "Catalyst for SHILPA MEDICARE (SHILPAMED), Buy by InCred Equities, Q4FY26: FDF EU market momentum",
+        "date_of_recommendation_ts": 1775413800,
+        "target_price_currency": "INR",
+        "target_price": 665,
+        "date_of_recommendation": "2026-04-06",
+        "fy": "FY26",
+        "price_movement_potential": "+75%",
+        "period": "Q4FY26",
+        "current_market_price": 380,
+        "company_name": "SHILPA MEDICARE",
+        "quarter": "Q4",
+        "source_pdf": "0000090137__Incred Equities sees 75% UPSIDE in Shilpa Medicare Ltd.pdf",
+        "rating": "Buy",
+        "investment_hypothesis": "Shilpa Medicare is a capital-intensive specialty pharma business transitioning from a multi-year capex phase to asset utilization and operational execution across API, FDF and Biologics, which should drive margin expansion. Improved utilization and operating leverage are driving an earnings inflection and stronger ROCE as fixed costs are absorbed. Ongoing EU momentum in FDF, a ramp in CDMO programs and near-term API strength, together with planned biologics launches, provide multiple growth levers and long-dated optionality.",
+        "broker_name": "InCred Equities",
+        "ticker": "SHILPAMED"
+      }
+    ],
+    "risk_factors": [
+      {
+        "score": 0.6437,
+        "index": "wm-brokers",
+        "quarter": "Q1",
+        "exchange": "NSE",
+        "investment_hypothesis": "Shilpa Medicare's near-term growth is being driven by strong formulation demand in the US and progress across its biologics and CDMO pipeline, with quarterly revenue growth and a notable expansion in gross profit underpinned by a richer product mix led by specialty formulations and biologics. EBITDA expanded materially year-on-year as higher-margin product mix and improving utilization partially offset elevated raw material costs, while reported PAT was boosted by a deferred tax reversal that materially aided earnings in the quarter. Management is shifting the company toward a differentiated specialty pharma platform with planned commissioning of peptide manufacturing and further commercialization of late-stage CDMO molecules, and the investment case rests on successful execution of these launches and sustained ramp in utilization across biologics, CDMO and specialty formulation assets.",
+        "period": "Q1FY27",
+        "ticker": "SHILPAMED",
+        "fy": "FY27",
+        "rating": "Buy",
+        "source_pdf": "0000100672__Systematix sees 12% DOWNSIDE in Shilpa Medicare Ltd-.pdf",
+        "analyst_names": [
+          "Vishal Manchanda",
+          "Loveleen Bagga, CA"
+        ],
+        "text": "Risk for Shilpa Medicare Ltd (SHILPAMED), Buy by Systematix Shares and Stocks (India) Limited, Q1FY27: Regulatory and commercial execution risk around complex generics and 505(b)(2) pathways that underpin future sales.",
+        "current_market_price": 722,
+        "company_name": "Shilpa Medicare Ltd",
+        "broker_name": "Systematix Shares and Stocks (India) Limited",
+        "date_of_recommendation": "2026-08-05",
+        "target_price": 635,
+        "target_price_currency": "INR",
+        "date_of_recommendation_ts": 1785868200,
+        "chunk_type": "risk_factor"
+      }
+    ]
+  }
+}

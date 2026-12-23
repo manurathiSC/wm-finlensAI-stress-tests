@@ -1,0 +1,40 @@
+{
+  "case_id": "SHILPAMED_05",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ],
+    "top_k": 3
+  },
+  "started_at": "2026-09-10T10:43:06.820596+00:00",
+  "elapsed_seconds": 5.766,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"SHILPAMED\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.592,\n      \"index\": \"concall-summaries\",\n      \"sid\": \"SHME\",\n      \"fy\": \"FY27\",\n      \"ticker\": \"SHILPAMED\",\n      \"broadcast_date\": \"2026-08-10\",\n      \"quarter\": \"Q1\",\n      \"doc_id\": \"6a7a999b4f55f139790e3a3c\",\n      \"text\": \"Management described a quarter of exceptional momentum, with record revenue and EBITDA for the fourth straight period, as revenue rose 43% year on year to INR469 crores and margins remained strong at 71% gross margin and 30% EBITDA margin. The business saw broad-based strength across APIs, formulations, biologics and CDMO, while management also emphasized that prior investments are beginning to monetize and improve operating leverage. API revenue increased 15% to INR260 crores, supported by higher utilization and specialty CDMO demand, while formulation revenue more than doubled to INR198 crores on the back of Nor-UDCA and a pipeline of commercial and near-term launches. Biologics also grew 42% to INR52 crores, and the company highlighted more than 25 NCE programs and several milestone opportunities across biosimilars, NBEs and ADCs. At the same time, management noted some margin pressure from higher raw material costs, partly offset by a richer product mix. Capex was about INR114 crores, funded mainly from internal accruals, and management said no major new spending cycle is expected for at least three years in biologics or albumin, with ROCE and the credit profile both improving.\",\n      \"run_name\": \"SHILPAMED_Q1FY27_6a7a999b4f55f139790e3a3c\",\n      \"doc_type\": \"overall_summary\",\n      \"broadcast_date_ts\": 1786300200,\n      \"period\": \"Q1FY27\"\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "SHILPAMED",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.592,
+        "index": "concall-summaries",
+        "sid": "SHME",
+        "fy": "FY27",
+        "ticker": "SHILPAMED",
+        "broadcast_date": "2026-08-10",
+        "quarter": "Q1",
+        "doc_id": "6a7a999b4f55f139790e3a3c",
+        "text": "Management described a quarter of exceptional momentum, with record revenue and EBITDA for the fourth straight period, as revenue rose 43% year on year to INR469 crores and margins remained strong at 71% gross margin and 30% EBITDA margin. The business saw broad-based strength across APIs, formulations, biologics and CDMO, while management also emphasized that prior investments are beginning to monetize and improve operating leverage. API revenue increased 15% to INR260 crores, supported by higher utilization and specialty CDMO demand, while formulation revenue more than doubled to INR198 crores on the back of Nor-UDCA and a pipeline of commercial and near-term launches. Biologics also grew 42% to INR52 crores, and the company highlighted more than 25 NCE programs and several milestone opportunities across biosimilars, NBEs and ADCs. At the same time, management noted some margin pressure from higher raw material costs, partly offset by a richer product mix. Capex was about INR114 crores, funded mainly from internal accruals, and management said no major new spending cycle is expected for at least three years in biologics or albumin, with ROCE and the credit profile both improving.",
+        "run_name": "SHILPAMED_Q1FY27_6a7a999b4f55f139790e3a3c",
+        "doc_type": "overall_summary",
+        "broadcast_date_ts": 1786300200,
+        "period": "Q1FY27"
+      }
+    ]
+  }
+}

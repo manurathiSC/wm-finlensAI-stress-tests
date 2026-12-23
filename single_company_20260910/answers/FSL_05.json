@@ -1,0 +1,28 @@
+{
+  "case_id": "FSL_05",
+  "question": "FSL: Give a current quant profile covering quality, momentum, valuation, technicals, surveillance and liquidity. Show each observation date and explain any conflicting signals. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+  "parse": {
+    "ticker": "FSL",
+    "period": "Q1FY27 / recent six-month publication window",
+    "as_of": "2026-09-10",
+    "depth": "detailed",
+    "focus": "quant"
+  },
+  "selected_skills": [
+    "quant-profile"
+  ],
+  "answer_markdown": "## Firstsource Solutions ? quant profile\n\n**Signals are mixed: value/quality scores are relatively strong, but relative strength and the price trend are weak. Liquidity could not be assessed.**\n\nFactor snapshot: **4 September 2026**; reported market capitalization ?18,290.83 crore. Percentiles below convert the returned fractional ranks to percentages. [FSL | 2026-09-04 | factor scores]\n\n| Factor | Score | Percentile | Returned bucket |\n|---|---:|---:|---:|\n| Quality | 1.3365 | 74.95% | 4 |\n| Momentum | 0.6990 | 35.45% | 2 |\n| Relative strength | 0.4904 | 10.30% | 1 |\n| Value | 1.9115 | 90.98% | 5 |\n| STG | 1.8508 | 80.00% | 4 |\n\nThe value bucket is **5**, although the playbook describes a 0?4 scale. I preserve the returned number rather than relabeling it as 4/4; the scale needs confirmation before applying bucket thresholds. Each factor uses only 1?4 available metrics, as reported.\n\nTechnical observations dated **9 September 2026** show the stock 32.17% below its 52-week high and 6.25% below its 200-day moving average. RSI is 32.62: weak, but above the playbook's below-30 oversold threshold. One-year CAGR is ?27.49%, one-year volatility 46.59%, and maximum drawdown to date ?49.84%. The numerical NIFTY-relative-strength field is null. [FSL | 2026-09-09 | stock technicals]\n\nSurveillance returns ?clean?, with currently_on_asm=false and currently_on_gsm=false. The response does not supply an observation date, so this is the status retrieved on 10 September rather than an independently dated regulatory confirmation. [FSL | surveillance status retrieved 2026-09-10]\n\nThe liquidity tool failed because the database column `raw_turnover_mean_scaled_in_cr` does not exist. No average turnover or liquidity grade can be stated. [FSL | liquidity tool error]\n\n**Interpretation:** relatively attractive value and quality scores coexist with weak market confirmation. The data does not demonstrate a price reversal, and the missing liquidity assessment prevents a complete institutional investability conclusion. Factor and technical dates differ by five days; their values should not be treated as one synchronized snapshot.\n\n---\nSkill: quant-profile\nWhy: quant intent.\n\nFlow:\n\n1. `health_check` `{}` — indexes: not exposed in response; buckets: not exposed in response; returned: not exposed as a single count; ~62 response tokens; 1.2s.\n2. `get_skill_playbook` `{\"skill_name\": \"quant-profile\"}` — indexes: not exposed in response; buckets: not exposed in response; returned: playbook text; ~950 response tokens; 0.9s.\n3. `get_factor_scores` `{\"ticker\": \"FSL\"}` — indexes: not exposed in response; buckets: 1, 2, 4, 5; returned: not exposed as a single count; ~320 response tokens; 1.5s.\n4. `get_stock_technicals` `{\"ticker\": \"FSL\"}` — indexes: not exposed in response; buckets: not exposed in response; returned: 1; ~164 response tokens; 0.8s.\n5. `get_surveillance_status` `{\"ticker\": \"FSL\", \"check\": \"both\"}` — indexes: not exposed in response; buckets: not exposed in response; returned: 1; ~95 response tokens; 0.7s.\n6. `get_liquidity_profile` `{\"ticker\": \"FSL\"}` — indexes: not exposed in response; buckets: not exposed in response; returned: not exposed as a single count; ~142 response tokens; 0.6s.\n\nTotal calls: 6. Response-text input proxy: ~1.8k tokens; answer ~0.5k. Command-rate cost proxy: ~$0.014 (±50%; $3/M input, $15/M output; excludes repeated conversation context and tool-service charges; not measured billing).",
+  "status": "partial",
+  "trace_files": [
+    "calls\\FSL_05\\2026-09-10T103025830833+0000_0ebfc7_health_check.json",
+    "calls\\FSL_05\\2026-09-10T103027083562+0000_6066b6_get_skill_playbook.json",
+    "calls\\FSL_05\\2026-09-10T103250877114+0000_29101a_get_factor_scores.json",
+    "calls\\FSL_05\\2026-09-10T103252415484+0000_887d25_get_stock_technicals.json",
+    "calls\\FSL_05\\2026-09-10T103253163129+0000_31f080_get_surveillance_status.json",
+    "calls\\FSL_05\\2026-09-10T103253858933+0000_8ce27d_get_liquidity_profile.json"
+  ],
+  "notes": [
+    "Observed bucket outside documented scale; liquidity SQL error retained."
+  ],
+  "responder": "root agent simulation; original static review visible in context"
+}

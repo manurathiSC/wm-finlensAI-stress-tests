@@ -1,0 +1,19 @@
+{
+  "case_id": "IDEAFORGE_02",
+  "tool": "get_raw_document",
+  "arguments": {
+    "ticker": "IDEAFORGE",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "source": "ppt",
+    "section": "tables"
+  },
+  "started_at": "2026-09-10T11:02:11.582932+00:00",
+  "elapsed_seconds": 1.125,
+  "exit_code": 0,
+  "raw_response": "{\n  \"error\": \"Failed to list PPT bucket: An error occurred (NoSuchBucket) when calling the ListObjectsV2 operation: The specified bucket does not exist\"\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "error": "Failed to list PPT bucket: An error occurred (NoSuchBucket) when calling the ListObjectsV2 operation: The specified bucket does not exist"
+  }
+}

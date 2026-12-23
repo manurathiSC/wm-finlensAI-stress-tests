@@ -1,0 +1,35 @@
+{
+  "case_id": "FSL_05",
+  "tool": "get_stock_technicals",
+  "arguments": {
+    "ticker": "FSL"
+  },
+  "started_at": "2026-09-10T10:32:52.415484+00:00",
+  "elapsed_seconds": 0.75,
+  "exit_code": 0,
+  "raw_response": "{\n  \"count\": 1,\n  \"results\": {\n    \"FSL\": {\n      \"ticker\": \"FSL\",\n      \"ric\": \"FISO.NS\",\n      \"date\": \"2026-09-09\",\n      \"calculation_date\": \"2026-09-09T15:40:35.685185\",\n      \"dist_52wk_high\": -32.17136774880256,\n      \"dist_200d_ma\": -6.251178066674202,\n      \"dist_all_time_high\": -37.332513829133376,\n      \"rsi_14d\": 32.62411347517731,\n      \"volatility_3mo\": 48.30084947060208,\n      \"volatility_1yr\": 46.593828838042,\n      \"cagr_1yr\": -27.48785635467288,\n      \"cagr_3yr\": 14.6472894099273,\n      \"max_drawdown_to_date\": -49.843884449907804,\n      \"rel_strength_nifty50\": null,\n      \"ma_50d\": 270.2412,\n      \"ma_200d\": 271.89675\n    }\n  }\n}\n",
+  "stderr": "",
+  "result": {
+    "count": 1,
+    "results": {
+      "FSL": {
+        "ticker": "FSL",
+        "ric": "FISO.NS",
+        "date": "2026-09-09",
+        "calculation_date": "2026-09-09T15:40:35.685185",
+        "dist_52wk_high": -32.17136774880256,
+        "dist_200d_ma": -6.251178066674202,
+        "dist_all_time_high": -37.332513829133376,
+        "rsi_14d": 32.62411347517731,
+        "volatility_3mo": 48.30084947060208,
+        "volatility_1yr": 46.593828838042,
+        "cagr_1yr": -27.48785635467288,
+        "cagr_3yr": 14.6472894099273,
+        "max_drawdown_to_date": -49.843884449907804,
+        "rel_strength_nifty50": null,
+        "ma_50d": 270.2412,
+        "ma_200d": 271.89675
+      }
+    }
+  }
+}

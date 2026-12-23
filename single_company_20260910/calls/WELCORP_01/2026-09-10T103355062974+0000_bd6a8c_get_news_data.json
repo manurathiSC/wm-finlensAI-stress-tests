@@ -1,0 +1,19 @@
+{
+  "case_id": "WELCORP_01",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "WELCORP",
+    "query": "WELCORP latest developments business update",
+    "date_from": "2026-03-10",
+    "date_to": "2026-09-10",
+    "top_k": 6
+  },
+  "started_at": "2026-09-10T10:33:55.062974+00:00",
+  "elapsed_seconds": 60.891,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

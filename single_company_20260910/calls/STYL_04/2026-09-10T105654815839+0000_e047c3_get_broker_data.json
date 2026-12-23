@@ -1,0 +1,19 @@
+{
+  "case_id": "STYL_04",
+  "tool": "get_broker_data",
+  "arguments": {
+    "company_name": "Seshaasai Technologies",
+    "since_date": "2026-03-10"
+  },
+  "started_at": "2026-09-10T10:56:54.815839+00:00",
+  "elapsed_seconds": 6.328,
+  "exit_code": 0,
+  "raw_response": "{\n  \"brokers\": [],\n  \"consensus\": {},\n  \"catalysts\": [],\n  \"risk_factors\": []\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "brokers": [],
+    "consensus": {},
+    "catalysts": [],
+    "risk_factors": []
+  }
+}

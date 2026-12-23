@@ -1,0 +1,5 @@
+2026-09-11T08:11:49.377379Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell
+2026-09-11T08:11:51.006224Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: prompt must be at most 128 characters path=file:///C:/Users/manur/.codex/plugins/cache/openai-curated-remote/workspace-agents/0.1.13/.codex-plugin/plugin.json
+2026-09-11T08:11:51.010235Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: prompt must be at most 128 characters path=file:///C:/Users/manur/.codex/plugins/cache/openai-curated-remote/workspace-agents/0.1.13/.codex-plugin/plugin.json
+2026-09-11T08:14:04.255573Z  WARN codex_core::mcp_tool_call: MCP tool call error: "tool call error: tool call failed for `finlens_eval/discover_data`\n\nCaused by:\n    timed out awaiting tools/call after 120s"
+2026-09-11T08:14:11.286227Z  WARN rmcp::service: Error sending response id=3

@@ -1,0 +1,17 @@
+{
+  "execution": "OK",
+  "result": {
+    "error": "No PPT found for SAIL Q4FY26",
+    "note": "PPT not available for this ticker-quarter"
+  },
+  "elapsed_seconds": 1.078,
+  "checked_at": "2026-09-11T05:13:52.742268+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "ppt",
+    "ticker": "SAIL",
+    "quarter": "Q4",
+    "fy": "FY26"
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

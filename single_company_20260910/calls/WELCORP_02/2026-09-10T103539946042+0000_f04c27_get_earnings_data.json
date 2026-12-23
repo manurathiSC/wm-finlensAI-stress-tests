@@ -1,0 +1,20 @@
+{
+  "case_id": "WELCORP_02",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "WELCORP",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:35:39.946042+00:00",
+  "elapsed_seconds": 62.047,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

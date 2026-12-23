@@ -1,0 +1,53 @@
+{
+  "case_id": "SHILPAMED_05",
+  "tool": "get_factor_scores",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "factors": [
+      "quality",
+      "momentum",
+      "value"
+    ]
+  },
+  "started_at": "2026-09-10T10:42:26.133739+00:00",
+  "elapsed_seconds": 9.719,
+  "exit_code": 0,
+  "raw_response": "{\n  \"SHILPAMED\": {\n    \"ticker\": \"SHILPAMED\",\n    \"ric\": \"SHME.NS\",\n    \"full_name\": \"Shilpa Medicare Ltd\",\n    \"isin\": \"INE790G01031\",\n    \"gics_sector_name\": \"Health Care\",\n    \"gics_industry_group_name\": \"Pharmaceuticals, Biotechnology & Life Sciences\",\n    \"broad_sector\": \"non_financials\",\n    \"mcap_scaled_in_cr\": 18857.0208,\n    \"rebal_date\": \"2026-09-04\",\n    \"factors\": {\n      \"quality\": {\n        \"score\": 0.6028,\n        \"score_rank\": 434.0,\n        \"score_percentile_rank\": 0.1323,\n        \"bucket\": 1,\n        \"number_of_metrics_available\": 4\n      },\n      \"momentum\": {\n        \"score\": 3.1768,\n        \"score_rank\": 1.0,\n        \"score_percentile_rank\": 0.9908,\n        \"bucket\": 5,\n        \"number_of_metrics_available\": 4\n      },\n      \"value\": {\n        \"score\": 0.7367,\n        \"score_rank\": 344.0,\n        \"score_percentile_rank\": 0.3126,\n        \"bucket\": 2,\n        \"number_of_metrics_available\": 4\n      }\n    }\n  }\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "SHILPAMED": {
+      "ticker": "SHILPAMED",
+      "ric": "SHME.NS",
+      "full_name": "Shilpa Medicare Ltd",
+      "isin": "INE790G01031",
+      "gics_sector_name": "Health Care",
+      "gics_industry_group_name": "Pharmaceuticals, Biotechnology & Life Sciences",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 18857.0208,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 0.6028,
+          "score_rank": 434.0,
+          "score_percentile_rank": 0.1323,
+          "bucket": 1,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 3.1768,
+          "score_rank": 1.0,
+          "score_percentile_rank": 0.9908,
+          "bucket": 5,
+          "number_of_metrics_available": 4
+        },
+        "value": {
+          "score": 0.7367,
+          "score_rank": 344.0,
+          "score_percentile_rank": 0.3126,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "FSL_02",
+  "tool": "get_presentation_data",
+  "arguments": {
+    "ticker": "FSL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "query": "volumes utilization capacity operational KPIs",
+    "slide_type": "operating_metrics"
+  },
+  "started_at": "2026-09-10T10:34:56.690890+00:00",
+  "elapsed_seconds": 3.031,
+  "exit_code": 0,
+  "raw_response": "[]\n",
+  "stderr": "",
+  "result": []
+}

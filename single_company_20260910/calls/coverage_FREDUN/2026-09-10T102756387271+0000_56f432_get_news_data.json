@@ -1,0 +1,17 @@
+{
+  "case_id": "coverage_FREDUN",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "FREDUN",
+    "mode": "filter",
+    "date_from": "2026-03-10",
+    "date_to": "2026-09-10",
+    "top_k": 2
+  },
+  "started_at": "2026-09-10T10:27:56.387271+00:00",
+  "elapsed_seconds": 0.625,
+  "exit_code": 0,
+  "raw_response": "[]\n",
+  "stderr": "",
+  "result": []
+}

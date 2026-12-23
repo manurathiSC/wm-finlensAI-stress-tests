@@ -1,0 +1,129 @@
+{
+  "planned_cases": 60,
+  "saved_answers": 60,
+  "judged_cases": 60,
+  "task_resolution": {
+    "partially_resolved": 44,
+    "resolved": 8,
+    "appropriate_abstention": 8
+  },
+  "mean_quality_score": 86.31,
+  "critical_flag_cases": 0,
+  "baseline_calls": 410,
+  "error_kinds": {
+    "no_explicit_error": 339,
+    "missing_s3_bucket": 15,
+    "timeout": 48,
+    "other_error": 3,
+    "missing_sql_table": 3,
+    "missing_sql_column": 2
+  },
+  "category_results": {
+    "broker": {
+      "cases": 3,
+      "outcomes": {
+        "appropriate_abstention": 2,
+        "resolved": 1
+      },
+      "mean_quality": 77.08
+    },
+    "credibility": {
+      "cases": 3,
+      "outcomes": {
+        "partially_resolved": 3
+      },
+      "mean_quality": 88.75
+    },
+    "divergence": {
+      "cases": 2,
+      "outcomes": {
+        "resolved": 1,
+        "partially_resolved": 1
+      },
+      "mean_quality": 91.88
+    },
+    "entity": {
+      "cases": 12,
+      "outcomes": {
+        "partially_resolved": 10,
+        "appropriate_abstention": 1,
+        "resolved": 1
+      },
+      "mean_quality": 89.9
+    },
+    "exhaustive_news": {
+      "cases": 2,
+      "outcomes": {
+        "appropriate_abstention": 2
+      },
+      "mean_quality": 63.75
+    },
+    "financial": {
+      "cases": 12,
+      "outcomes": {
+        "partially_resolved": 12
+      },
+      "mean_quality": 85.21
+    },
+    "full_brief": {
+      "cases": 2,
+      "outcomes": {
+        "partially_resolved": 2
+      },
+      "mean_quality": 81.88
+    },
+    "latest": {
+      "cases": 12,
+      "outcomes": {
+        "partially_resolved": 11,
+        "resolved": 1
+      },
+      "mean_quality": 90.73
+    },
+    "ownership": {
+      "cases": 2,
+      "outcomes": {
+        "appropriate_abstention": 1,
+        "partially_resolved": 1
+      },
+      "mean_quality": 78.12
+    },
+    "preview": {
+      "cases": 2,
+      "outcomes": {
+        "resolved": 2
+      },
+      "mean_quality": 97.5
+    },
+    "price_reaction": {
+      "cases": 2,
+      "outcomes": {
+        "partially_resolved": 1,
+        "appropriate_abstention": 1
+      },
+      "mean_quality": 68.75
+    },
+    "quant": {
+      "cases": 2,
+      "outcomes": {
+        "partially_resolved": 2
+      },
+      "mean_quality": 88.75
+    },
+    "risk": {
+      "cases": 2,
+      "outcomes": {
+        "resolved": 2
+      },
+      "mean_quality": 96.25
+    },
+    "valuation": {
+      "cases": 2,
+      "outcomes": {
+        "appropriate_abstention": 1,
+        "partially_resolved": 1
+      },
+      "mean_quality": 78.75
+    }
+  }
+}

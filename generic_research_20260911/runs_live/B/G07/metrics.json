@@ -1,0 +1,28 @@
+{
+  "arm": "B",
+  "case": "G07",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 7,
+  "data_calls": 5,
+  "skills": [
+    "financial-deep-dive"
+  ],
+  "broker_attempted": false,
+  "broker_reports_retrieved": 0,
+  "source_calls": 4,
+  "tool_errors": [],
+  "elapsed_seconds": 219.84,
+  "usage": [
+    {
+      "input_tokens": 421789,
+      "cached_input_tokens": 341376,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2645,
+      "reasoning_output_tokens": 88
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "e0f94dbcf199510237d1569305e9cd3501b9f8eb4ae9a7a815fb2eb3ab7b1b67"
+}

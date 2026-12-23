@@ -1,0 +1,57 @@
+{
+  "case_id": "diagnostic_contract",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "FSL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "actions_planned",
+      "actions_executed",
+      "themes_analyst"
+    ],
+    "top_k": 2
+  },
+  "started_at": "2026-09-10T10:51:53.203980+00:00",
+  "elapsed_seconds": 7.078,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"FSL\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"themes_analyst\": [],\n  \"actions_planned\": [],\n  \"actions_executed\": [\n    {\n      \"score\": 0.44,\n      \"index\": \"concall-chunks\",\n      \"ticker\": \"FSL\",\n      \"sid\": \"FISO\",\n      \"text\": \"Q1 FY27 marked the ninth straight quarter of double-digit year-on-year revenue growth and the eleventh straight quarter of sequential revenue growth, with revenue increasing 22.9% year on year and 5.5% quarter on quarter to INR27.2 billion, or $288 million; constant-currency revenue grew 12.3% year on year and 2.2% quarter on quarter, EBIT margin improved to 12.4% (up 110 basis points year on year and 20 basis points quarter on quarter), and adjusted net profit was INR2.2 billion.\",\n      \"quarter\": \"Q1\",\n      \"broadcast_date_ts\": 1786386600,\n      \"doc_id\": \"6a7beb164f55f13979882d6f\",\n      \"doc_type\": \"exec\",\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"fy\": \"FY27\",\n      \"broadcast_date\": \"2026-08-11\"\n    },\n    {\n      \"score\": 0.3672,\n      \"index\": \"concall-chunks\",\n      \"broadcast_date_ts\": 1786386600,\n      \"text\": \"The quarter included a one-time exceptional charge of INR717 million, or INR563 million net of taxes, comprising an INR357 million customer program termination charge, an INR284 million indemnification charge linked to a regulatory penalty, and an INR76 million fair value adjustment on contingent consideration payable for the Ascensos acquisition.\",\n      \"ticker\": \"FSL\",\n      \"broadcast_date\": \"2026-08-11\",\n      \"doc_id\": \"6a7beb164f55f13979882d6f\",\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"doc_type\": \"exec\",\n      \"sid\": \"FISO\",\n      \"fy\": \"FY27\",\n      \"quarter\": \"Q1\"\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "FSL",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "themes_analyst": [],
+    "actions_planned": [],
+    "actions_executed": [
+      {
+        "score": 0.44,
+        "index": "concall-chunks",
+        "ticker": "FSL",
+        "sid": "FISO",
+        "text": "Q1 FY27 marked the ninth straight quarter of double-digit year-on-year revenue growth and the eleventh straight quarter of sequential revenue growth, with revenue increasing 22.9% year on year and 5.5% quarter on quarter to INR27.2 billion, or $288 million; constant-currency revenue grew 12.3% year on year and 2.2% quarter on quarter, EBIT margin improved to 12.4% (up 110 basis points year on year and 20 basis points quarter on quarter), and adjusted net profit was INR2.2 billion.",
+        "quarter": "Q1",
+        "broadcast_date_ts": 1786386600,
+        "doc_id": "6a7beb164f55f13979882d6f",
+        "doc_type": "exec",
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "fy": "FY27",
+        "broadcast_date": "2026-08-11"
+      },
+      {
+        "score": 0.3672,
+        "index": "concall-chunks",
+        "broadcast_date_ts": 1786386600,
+        "text": "The quarter included a one-time exceptional charge of INR717 million, or INR563 million net of taxes, comprising an INR357 million customer program termination charge, an INR284 million indemnification charge linked to a regulatory penalty, and an INR76 million fair value adjustment on contingent consideration payable for the Ascensos acquisition.",
+        "ticker": "FSL",
+        "broadcast_date": "2026-08-11",
+        "doc_id": "6a7beb164f55f13979882d6f",
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "doc_type": "exec",
+        "sid": "FISO",
+        "fy": "FY27",
+        "quarter": "Q1"
+      }
+    ]
+  }
+}

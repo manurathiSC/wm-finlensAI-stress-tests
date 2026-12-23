@@ -1,0 +1,32 @@
+{
+  "hash_checks": {
+    "backend\\app\\mcp_server\\server.py": {
+      "matches_frozen": true,
+      "current_sha256": "8c44d41458e86cb1826c402382151737651df29783e4531ba39a8b404748c793"
+    },
+    "scripts\\eval\\results\\generic_research_20260911\\company-research.md": {
+      "matches_frozen": true,
+      "current_sha256": "f42d5d7216a32ab1f4b83fcfe88ca8980c321d39c82552adb161d8f261951129"
+    },
+    "scripts\\eval\\results\\generic_research_20260911\\questions.json": {
+      "matches_frozen": true,
+      "current_sha256": "0ab01709f6ca436fa732dcbd37ac9606e11b566109b9abed57e04c13e5d0440c"
+    },
+    "scripts\\eval\\results\\generic_research_20260911\\judge_cases.json": {
+      "matches_frozen": true,
+      "current_sha256": "0b7e3fbe555ae6cd64bd9630d208ef9d76222e4745a392f0f766d7536aa45640"
+    },
+    "scripts\\eval\\results\\generic_research_20260911\\candidate_stdio.py": {
+      "matches_frozen": true,
+      "current_sha256": "72675a59fcc1fb3f4c614e8a9bee4979623584cd427c43fa55f9284da69c6407"
+    },
+    "scripts\\eval\\results\\generic_research_20260911\\run_codex.py": {
+      "matches_frozen": false,
+      "current_sha256": "1ee86a4e719e1d88462b90640449f207f7dc789e6cafaf1415700f7b4175dc4a"
+    }
+  },
+  "instrumentation_change": "run_codex.py now supports separate result groups and records start/end timestamps; responder prompt, model settings, production tools and experimental playbook unchanged.",
+  "credential_refresh_verified_at": "2026-09-11T08:08:24.272925+00:00",
+  "stratification": "Retain original runs_live outputs; runs_healthy means post-refresh reruns, not a guarantee every dependency is healthy. Original pilot later cases also started after refresh.",
+  "zero_tool_case": "runs_healthy/A/G05 retained as unresolved integration/availability anomaly; runs_healthy_repeat/A/G05 is a separate repeat, not a replacement."
+}

@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "CENTURYPLY",
+    "period": "Q4FY26",
+    "source": "concall",
+    "run_name": "CENTURYPLY_Q4FY26_6a17b9178c01eb6595168a57",
+    "mode": "raw_files",
+    "broadcast_date": "2026-05-27T13:17:22.000Z",
+    "summary": "Management framed the quarter as a landmark year of strong growth and improving returns, highlighted by a company\u2011record Q4 revenue of INR 1,492 crore and FY'26 consolidated EBITDA (ex\u2011forex) rising to INR 702 crore. They struck an assertive but cautious tone, emphasizing higher capacity utilization, a healthier product mix and disciplined cost optimisation as drivers of margin expansion while prioritising profitable, ROCE\u2011focused growth and staged capital deployment. That strategy includes roughly INR 2,000 crore of capex over 4\u20135 years funded mainly from internal cash flow, accelerating plywood brownfield and a Hoshiarpur line to lift capacity ~30%, debottlenecking MDF to ~600k CBM and moving plywood production fully in\u2011house to protect quality. Management also stressed near\u2011term tensions: chemical input inflation (phenol/melamine), selective competitor price rollbacks, and about INR 600 crore of forex exposure that produced mark\u2011to\u2011market losses, even as pricing actions have largely been passed through. They declined segment\u2011level FY'27 numeric guidance, will reassess after Q1, expect some segments to face 1\u20132 quarters of volume stagnation, and flagged the port business to be cash\u2011positive in Q1 FY'27.",
+    "wtt": null
+  },
+  "elapsed_seconds": 3.453,
+  "checked_at": "2026-09-11T05:14:01.492414+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "CENTURYPLY",
+    "quarter": "Q4",
+    "fy": "FY26",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

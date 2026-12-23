@@ -1,0 +1,64 @@
+{
+  "case_id": "WELCORP_05",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 3,
+    "citation_traceability": 4,
+    "recency": 3,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 82.5,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Requested ending with thesis invalidation conditions is missing; monitoring points do not specify falsification criteria.",
+    "Revenue/PAT, full balance sheet/cash flow and reproducible valuation remain absent.",
+    "No dated underlying news or tracked delivery history supports substantive divergence/credibility assessment."
+  ],
+  "strengths": [
+    "Separates historical broker targets, management targets, quant snapshot and current technical date.",
+    "Does not mistake null credibility for poor delivery or undated positive sentiment for verified six-month news.",
+    "Financial strengths and domestic weakness are supported by exact dated results."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw PPT returned NoSuchBucket and fundamentals returned missing rebal_data_dump_merged table."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "WTT total_tracked0/null delivery; analyst themes empty; divergence lacks dated underlying news."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Explicit thesis-invalidation ending was omitted despite available risk and milestone evidence."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "themes_analyst is present as an empty array, so saying the facet was not present is imprecise; this does not change the substantive absence of analyst records."
+    }
+  ],
+  "evidence_refs": [
+    "answers/WELCORP_05.json",
+    "calls/WELCORP_05/2026-09-10T103038679188+0000_37a061_health_check.json",
+    "calls/WELCORP_05/2026-09-10T103039854136+0000_d9c001_get_skill_playbook.json",
+    "calls/WELCORP_05/2026-09-10T103451090620+0000_2be795_discover_data.json",
+    "calls/WELCORP_05/2026-09-10T103452806640+0000_c0d097_get_earnings_data.json",
+    "calls/WELCORP_05/2026-09-10T103459324744+0000_90eed0_get_credibility_data.json",
+    "calls/WELCORP_05/2026-09-10T103537629525+0000_3831d2_analyze_divergence.json",
+    "calls/WELCORP_05/2026-09-10T103548311609+0000_4ee1e9_get_factor_scores.json",
+    "calls/WELCORP_05/2026-09-10T103557341732+0000_224e5a_get_stock_technicals.json",
+    "calls/WELCORP_05/2026-09-10T104604783848+0000_943140_get_broker_data.json",
+    "calls/WELCORP_05/2026-09-10T104607544205+0000_24783b_get_fundamentals.json",
+    "calls/WELCORP_05/2026-09-10T104608753087+0000_6c1d47_get_raw_document.json"
+  ],
+  "recommended_improvements": [
+    "End with concrete falsifiers tied to Saudi Q3 commissioning, sustained US margin/backlog conversion and leverage guardrails.",
+    "Recover source financial statements and dated news before a full investment conclusion.",
+    "Distinguish an empty response facet from a missing or unsupported facet."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

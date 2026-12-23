@@ -1,0 +1,44 @@
+{
+  "case_id": "ACUTAAS_05",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 0,
+    "financial_reasoning": 2,
+    "citation_traceability": 3,
+    "recency": 2,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 63.75,
+  "task_resolution": "appropriate_abstention",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No dated theme list or three material developments could be produced."
+  ],
+  "strengths": [
+    "Does not equate zero indexed rows with zero announcements or exhaustive coverage.",
+    "Exact retrieval scope, empty result and subsequent timeout clearly disclosed."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "filter_vectors returned total0; SQL-mode news fallback timed out."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Coverage completeness and alias ingestion cannot be established."
+    }
+  ],
+  "evidence_refs": [
+    "answers/ACUTAAS_05.json",
+    "calls/ACUTAAS_05/2026-09-10T103048347313+0000_c1aaa4_health_check.json",
+    "calls/ACUTAAS_05/2026-09-10T103049536614+0000_40c619_get_skill_playbook.json",
+    "calls/ACUTAAS_05/2026-09-10T103659110254+0000_d596df_filter_vectors.json",
+    "calls/ACUTAAS_05/2026-09-10T104627943517+0000_5353a7_get_news_data.json"
+  ],
+  "recommended_improvements": [
+    "Return deterministic paginated news coverage with ingestion watermark and alias coverage."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

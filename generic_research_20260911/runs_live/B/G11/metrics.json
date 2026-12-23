@@ -1,0 +1,39 @@
+{
+  "arm": "B",
+  "case": "G11",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 5,
+  "data_calls": 3,
+  "skills": [
+    "financial-deep-dive"
+  ],
+  "broker_attempted": false,
+  "broker_reports_retrieved": 0,
+  "source_calls": 3,
+  "tool_errors": [
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "source": "ppt",
+        "ticker": "DLF",
+        "quarter": "Q1",
+        "fy": "FY27"
+      },
+      "error": "No PPT found for DLF Q1FY27"
+    }
+  ],
+  "elapsed_seconds": 179.94,
+  "usage": [
+    {
+      "input_tokens": 236713,
+      "cached_input_tokens": 193664,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1419,
+      "reasoning_output_tokens": 41
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "ac2fa7f2b1360ee3c557582aef68f129c90e8e44f60f15c679b637be9bec4238"
+}

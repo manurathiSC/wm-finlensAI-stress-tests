@@ -1,0 +1,21 @@
+{
+  "case_id": "INDUSTOWER_02",
+  "tool": "get_mf_holdings",
+  "arguments": {
+    "mode": "by_stock",
+    "ticker": "INDUSTOWER",
+    "as_of": "2026-09-10"
+  },
+  "started_at": "2026-09-10T10:49:23.941393+00:00",
+  "elapsed_seconds": 13.203,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"INDUSTOWER\",\n  \"as_of\": \"2026-09-10\",\n  \"fund_count\": 0,\n  \"aggregate_weight\": 0,\n  \"funds\": []\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "INDUSTOWER",
+    "as_of": "2026-09-10",
+    "fund_count": 0,
+    "aggregate_weight": 0,
+    "funds": []
+  }
+}

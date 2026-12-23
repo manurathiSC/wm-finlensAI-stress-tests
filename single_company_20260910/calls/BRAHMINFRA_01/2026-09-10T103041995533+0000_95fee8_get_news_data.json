@@ -1,0 +1,17 @@
+{
+  "case_id": "BRAHMINFRA_01",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "BRAHMINFRA",
+    "mode": "filter",
+    "date_from": "2026-03-10",
+    "date_to": "2026-09-10",
+    "top_k": 6
+  },
+  "started_at": "2026-09-10T10:30:41.995533+00:00",
+  "elapsed_seconds": 0.859,
+  "exit_code": 0,
+  "raw_response": "[]\n",
+  "stderr": "",
+  "result": []
+}

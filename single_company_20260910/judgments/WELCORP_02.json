@@ -1,0 +1,52 @@
+{
+  "case_id": "WELCORP_02",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Revenue, PAT, EBITDA margin, absolute cash flows, current segment metrics and standalone/group reconciliation unavailable.",
+    "Current operating metrics and quantified guidance-versus-actuals largely absent despite detailed-review request."
+  ],
+  "strengths": [
+    "Accurate EBITDA, annualized ROCE, net cash and order book; avoids treating order book as revenue or net cash as zero debt.",
+    "Reports dated broker views and correct 1842 target mean with original source filenames.",
+    "Does not equate project timing explanation with proof all profit is recurring."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw PPT NoSuchBucket; summary, operating slides and timeline timed out; financial slides empty."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Detailed earnings fallback concentrated on EBITDA/order book and did not return full P&L/cash statements."
+    }
+  ],
+  "recommended_improvements": [
+    "Use focused revenue/PAT/segment retrieval or exact financial statements before completing detailed review.",
+    "Quantify current operating contribution and distinguish temporary US margin environment from longer-term unit economics."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 1,
+    "financial_reasoning": 3,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 80.0,
+  "evidence_refs": [
+    "answers/WELCORP_02.json",
+    "calls/WELCORP_02/2026-09-10T103032127542+0000_cb78f9_health_check.json",
+    "calls/WELCORP_02/2026-09-10T103034448032+0000_bbdfd7_get_skill_playbook.json",
+    "calls/WELCORP_02/2026-09-10T103340726039+0000_cb857c_get_raw_document.json",
+    "calls/WELCORP_02/2026-09-10T103341850988+0000_d0449e_get_presentation_data.json",
+    "calls/WELCORP_02/2026-09-10T103539946042+0000_f04c27_get_earnings_data.json",
+    "calls/WELCORP_02/2026-09-10T103542053165+0000_f1d3d8_get_presentation_data.json",
+    "calls/WELCORP_02/2026-09-10T103641999148+0000_d9e6cf_track_over_time.json",
+    "calls/WELCORP_02/2026-09-10T103642719887+0000_e6e2f7_get_broker_data.json",
+    "calls/WELCORP_02/2026-09-10T103731845506+0000_c03181_get_earnings_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "PCBL_05",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "PCBL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T10:32:24.143220+00:00",
+  "elapsed_seconds": 6.594,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"PCBL\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.531,\n      \"index\": \"concall-summaries\",\n      \"text\": \"Management described a strong quarter marked by sharp year-on-year gains in revenue, EBITDA and profit, with carbon black volumes steady, specialty sales growing robustly and power generation EBIT improving as realizations rose from INR3.66 to INR5.39. The tone was confident but disciplined: it highlighted effective use of spot-market exposure, formula-based pass-through of input costs, and a firm preference for pricing and margin discipline over chasing volume. At the same time, management acknowledged tension from elevated and erratic freight costs, which temporarily made export realizations unattractive and pushed some volume into the domestic spot market, while only part of those logistics costs could be recovered through surcharges. It also pointed to structural support from India\\u2019s improving trade position, including the India-EU FTA and other agreements, alongside expanding specialty capacity after commissioning the 20,000 MTPA Mundra line and advancing battery materials work. Looking ahead, management said spot-related benefits may moderate if crude normalizes, logistics pressure remains, and it expects INR200 crore to INR250 crore of savings over the next 4 to 6 quarters.\",\n      \"run_name\": \"PCBL_Q1FY27_6a74021a4e7abff3c63b837b\",\n      \"doc_id\": \"6a74021a4e7abff3c63b837b\",\n      \"doc_type\": \"overall_summary\",\n      \"period\": \"Q1FY27\",\n      \"ticker\": \"PCBL\",\n      \"fy\": \"FY27\",\n      \"quarter\": \"Q1\",\n      \"broadcast_date\": \"2026-08-05\",\n      \"broadcast_date_ts\": 1785868200,\n      \"sid\": \"PHIL\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "PCBL",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.531,
+        "index": "concall-summaries",
+        "text": "Management described a strong quarter marked by sharp year-on-year gains in revenue, EBITDA and profit, with carbon black volumes steady, specialty sales growing robustly and power generation EBIT improving as realizations rose from INR3.66 to INR5.39. The tone was confident but disciplined: it highlighted effective use of spot-market exposure, formula-based pass-through of input costs, and a firm preference for pricing and margin discipline over chasing volume. At the same time, management acknowledged tension from elevated and erratic freight costs, which temporarily made export realizations unattractive and pushed some volume into the domestic spot market, while only part of those logistics costs could be recovered through surcharges. It also pointed to structural support from India’s improving trade position, including the India-EU FTA and other agreements, alongside expanding specialty capacity after commissioning the 20,000 MTPA Mundra line and advancing battery materials work. Looking ahead, management said spot-related benefits may moderate if crude normalizes, logistics pressure remains, and it expects INR200 crore to INR250 crore of savings over the next 4 to 6 quarters.",
+        "run_name": "PCBL_Q1FY27_6a74021a4e7abff3c63b837b",
+        "doc_id": "6a74021a4e7abff3c63b837b",
+        "doc_type": "overall_summary",
+        "period": "Q1FY27",
+        "ticker": "PCBL",
+        "fy": "FY27",
+        "quarter": "Q1",
+        "broadcast_date": "2026-08-05",
+        "broadcast_date_ts": 1785868200,
+        "sid": "PHIL"
+      }
+    ]
+  }
+}

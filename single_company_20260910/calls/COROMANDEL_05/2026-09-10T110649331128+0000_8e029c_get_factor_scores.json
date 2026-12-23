@@ -1,0 +1,62 @@
+{
+  "case_id": "COROMANDEL_05",
+  "tool": "get_factor_scores",
+  "arguments": {
+    "ticker": "COROMANDEL"
+  },
+  "started_at": "2026-09-10T11:06:49.331128+00:00",
+  "elapsed_seconds": 0.89,
+  "exit_code": 0,
+  "raw_response": "{\n  \"COROMANDEL\": {\n    \"ticker\": \"COROMANDEL\",\n    \"ric\": \"CORF.NS\",\n    \"full_name\": \"Coromandel International Ltd\",\n    \"isin\": \"INE169A01031\",\n    \"gics_sector_name\": \"Materials\",\n    \"gics_industry_group_name\": \"Materials\",\n    \"broad_sector\": \"non_financials\",\n    \"mcap_scaled_in_cr\": 57097.0084,\n    \"rebal_date\": \"2026-09-04\",\n    \"factors\": {\n      \"quality\": {\n        \"score\": 0.9908,\n        \"score_rank\": 283.0,\n        \"score_percentile_rank\": 0.4349,\n        \"bucket\": 3,\n        \"number_of_metrics_available\": 4\n      },\n      \"momentum\": {\n        \"score\": 0.5911,\n        \"score_rank\": 372.0,\n        \"score_percentile_rank\": 0.2398,\n        \"bucket\": 2,\n        \"number_of_metrics_available\": 4\n      },\n      \"rs\": {\n        \"score\": 0.5355,\n        \"score_rank\": 388.0,\n        \"score_percentile_rank\": 0.1695,\n        \"bucket\": 1,\n        \"number_of_metrics_available\": 1\n      },\n      \"value\": {\n        \"score\": 1.5725,\n        \"score_rank\": 129.0,\n        \"score_percentile_rank\": 0.7435,\n        \"bucket\": 4,\n        \"number_of_metrics_available\": 4\n      },\n      \"stg\": {\n        \"score\": 1.2113,\n        \"score_rank\": 249.0,\n        \"score_percentile_rank\": 0.4667,\n        \"bucket\": 3,\n        \"number_of_metrics_available\": 1\n      }\n    }\n  }\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "COROMANDEL": {
+      "ticker": "COROMANDEL",
+      "ric": "CORF.NS",
+      "full_name": "Coromandel International Ltd",
+      "isin": "INE169A01031",
+      "gics_sector_name": "Materials",
+      "gics_industry_group_name": "Materials",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 57097.0084,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 0.9908,
+          "score_rank": 283.0,
+          "score_percentile_rank": 0.4349,
+          "bucket": 3,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 0.5911,
+          "score_rank": 372.0,
+          "score_percentile_rank": 0.2398,
+          "bucket": 2,
+          "number_of_metrics_available": 4
+        },
+        "rs": {
+          "score": 0.5355,
+          "score_rank": 388.0,
+          "score_percentile_rank": 0.1695,
+          "bucket": 1,
+          "number_of_metrics_available": 1
+        },
+        "value": {
+          "score": 1.5725,
+          "score_rank": 129.0,
+          "score_percentile_rank": 0.7435,
+          "bucket": 4,
+          "number_of_metrics_available": 4
+        },
+        "stg": {
+          "score": 1.2113,
+          "score_rank": 249.0,
+          "score_percentile_rank": 0.4667,
+          "bucket": 3,
+          "number_of_metrics_available": 1
+        }
+      }
+    }
+  }
+}

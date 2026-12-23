@@ -1,0 +1,198 @@
+{
+  "case_id": "AUTOAXLES_04",
+  "tool": "search_across_sources",
+  "arguments": {
+    "ticker": "AUTOAXLES",
+    "query": "weak industry demand cost inflation margins one off capacity execution",
+    "quarters_back": 2,
+    "top_k": 5
+  },
+  "started_at": "2026-09-10T10:54:40.355230+00:00",
+  "elapsed_seconds": 6.406,
+  "exit_code": 0,
+  "raw_response": "{\n  \"query\": \"weak industry demand cost inflation margins one off capacity execution\",\n  \"ticker\": \"AUTOAXLES\",\n  \"quarters_covered\": [\n    \"Q4FY26\",\n    \"Q1FY27\"\n  ],\n  \"timeline\": {\n    \"Q4FY26\": {\n      \"concall\": [\n        {\n          \"score\": 0.5731,\n          \"index\": \"concall-themes\",\n          \"broadcast_date_ts\": 1779388200,\n          \"theme_name\": \"Near\\u2011term demand softness and lower capacity utilization\",\n          \"fy\": \"FY26\",\n          \"text\": \"Near\\u2011term demand softness and lower capacity utilization: Market demand has softened in the immediate post\\u2011quarter months, exposing revenue risk from seasonality and short\\u2011term cyclical weakness. Management reported that April\\u2013May demand weakened compared with prior periods and that operations that were running above 90% utilization in the quarter have slipped to roughly 70\\u201380% in the April\\u2013May timeframe. Management also cautioned that Q1 and Q2 are historically softer and expects that seasonal pattern to persist, leaving near\\u2011term revenue and utilization vulnerable until a clearer post\\u2011monsoon trajectory emerges.\",\n          \"broadcast_date\": \"2026-05-22\",\n          \"ticker\": \"AUTOAXLES\",\n          \"run_name\": \"AUTOAXLES_Q4FY26_6a1121958c01eb6595bcc6d5\",\n          \"doc_id\": \"6a1121958c01eb6595bcc6d5\",\n          \"quarter\": \"Q4\",\n          \"sid\": \"ATOA\",\n          \"doc_type\": \"neg_theme\",\n          \"sentiment_label\": \"negative\"\n        },\n        {\n          \"score\": 0.5458,\n          \"index\": \"concall-themes\",\n          \"sid\": \"ATOA\",\n          \"child_count\": \"3\",\n          \"fy\": \"FY26\",\n          \"broadcast_date_ts\": 1779388200,\n          \"page\": \"6\",\n          \"doc_id\": \"6a1121958c01eb6595bcc6d5\",\n          \"quarter\": \"Q4\",\n          \"doc_type\": \"parent\",\n          \"text\": \"Management said the market softened in April and May, and current operations are running at roughly 70\\u201380% of capacity. They cautioned against reading one-month or short-term capacity figures as representative, preferring a broader horizon for meaningful assessment. The commentary implies near-term demand softness and below-peak utilization levels, with management emphasizing variability in daily/weekly/monthly capacity metrics.\",\n          \"run_name\": \"AUTOAXLES_Q4FY26_6a1121958c01eb6595bcc6d5\",\n          \"broadcast_date\": \"2026-05-22\",\n          \"ticker\": \"AUTOAXLES\"\n        },\n        {\n          \"score\": 0.5356,\n          \"index\": \"concall-themes\",\n          \"doc_id\": \"6a1121958c01eb6595bcc6d5\",\n          \"doc_type\": \"parent\",\n          \"text\": \"Management indicated new capacity should be operational around December while Q4 utilization is approximately 90%. Given constrained near-term spare capacity, near-term top-line gains over the next two to three quarters are expected to come mainly from new product introductions tied to OEM strategies rather than from utilization increases. Management acknowledged some product cannibalization will occur but emphasized a deliberate pricing approach to capture value on new SKUs. The tone frames product mix and pricing execution as the primary levers for revenue and margin improvement.\",\n          \"fy\": \"FY26\",\n          \"broadcast_date_ts\": 1779388200,\n          \"sid\": \"ATOA\",\n          \"quarter\": \"Q4\",\n          \"page\": \"13\",\n          \"run_name\": \"AUTOAXLES_Q4FY26_6a1121958c01eb6595bcc6d5\",\n          \"broadcast_date\": \"2026-05-22\",\n          \"child_count\": \"3\",\n          \"ticker\": \"AUTOAXLES\"\n        },\n        {\n          \"score\": 0.5351,\n          \"index\": \"concall-themes\",\n          \"broadcast_date\": \"2026-05-22\",\n          \"fy\": \"FY26\",\n          \"child_count\": \"3\",\n          \"sid\": \"ATOA\",\n          \"page\": \"8\",\n          \"text\": \"Management emphasized that ongoing operational efficiency and productivity improvements, together with top-line growth, are the primary means to protect margins against inflationary pressure. They noted Q4 delivered bottom-line improvement, which management cites as evidence the measures are working. Over several years the company has focused on internal operations and supply\\u2011chain efficiency as a capability to offset cost increases.\",\n          \"quarter\": \"Q4\",\n          \"doc_id\": \"6a1121958c01eb6595bcc6d5\",\n          \"broadcast_date_ts\": 1779388200,\n          \"doc_type\": \"parent\",\n          \"ticker\": \"AUTOAXLES\",\n          \"run_name\": \"AUTOAXLES_Q4FY26_6a1121958c01eb6595bcc6d5\"\n        },\n        {\n          \"score\": 0.5305,\n          \"index\": \"concall-themes\",\n          \"fy\": \"FY26\",\n          \"sid\": \"ATOA\",\n          \"doc_id\": \"6a1121958c01eb6595bcc6d5\",\n          \"theme_name\": \"Improving cost structure and margin resilience from operational initiatives\",\n          \"run_name\": \"AUTOAXLES_Q4FY26_6a1121958c01eb6595bcc6d5\",\n          \"broadcast_date_ts\": 1779388200,\n          \"ticker\": \"AUTOAXLES\",\n          \"quarter\": \"Q4\",\n          \"broadcast_date\": \"2026-05-22\",\n          \"sentiment_label\": \"positive\",\n          \"doc_type\": \"pos_theme\",\n          \"text\": \"Improving cost structure and margin resilience from operational initiatives: Key input metrics show progress and stability, with metal/material cost near 67.5\\u201368% of revenue and modest year\\u2011over\\u2011year improvement, while full\\u2011year adjusted EBITDA rose to 10.6% (from 10.1%), illustrating margin uplift despite a changing cost structure. The company has contractual back\\u2011to\\u2011back pricing arrangements that pass through commodity movements (with timing lags), has already trued up results for recent input\\u2011cost increases, and is pairing productivity initiatives with targeted capex to install newer, more efficient equipment aimed at offsetting inflationary pressure on fixed costs. Management cites a multi\\u2011year track record of operational and supply\\u2011chain efficiency improvements and points to Q4 bottom\\u2011line improvement as evidence these measures are delivering results.\"\n        }\n      ]\n    },\n    \"Q1FY27\": {\n      \"concall\": [\n        {\n          \"score\": 0.5913,\n          \"index\": \"concall-themes\",\n          \"fy\": \"FY27\",\n          \"broadcast_date\": \"2026-08-10\",\n          \"sentiment_label\": \"negative\",\n          \"doc_type\": \"neg_theme\",\n          \"sid\": \"ATOA\",\n          \"ticker\": \"AUTOAXLES\",\n          \"run_name\": \"AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099\",\n          \"broadcast_date_ts\": 1786300200,\n          \"text\": \"Cost Inflation and Other Expense Pressure: The company is facing rising operating costs, with other expenses pressured by post-war LPG-related increases as well as higher tooling and consumables costs. Management indicated these costs were being absorbed while negotiations continued, suggesting limited near-term relief and an ongoing drag on profitability despite the improvement in EBIT margins.\",\n          \"theme_name\": \"Cost Inflation and Other Expense Pressure\",\n          \"quarter\": \"Q1\",\n          \"doc_id\": \"6a7a999e4f55f139790ea099\"\n        },\n        {\n          \"score\": 0.5682,\n          \"index\": \"concall-themes\",\n          \"doc_id\": \"6a7a999e4f55f139790ea099\",\n          \"sentiment_label\": \"positive\",\n          \"sid\": \"ATOA\",\n          \"ticker\": \"AUTOAXLES\",\n          \"doc_type\": \"pos_theme\",\n          \"fy\": \"FY27\",\n          \"quarter\": \"Q1\",\n          \"broadcast_date\": \"2026-08-10\",\n          \"theme_name\": \"Operational Resilience and Cost Control\",\n          \"text\": \"Operational Resilience and Cost Control: Operational execution remained resilient despite cost and input volatility. Raw material costs were about 65% of sales, but commodity inflation in steel, casting, and forging is largely offset through back-to-back pass-through arrangements, limiting direct margin exposure. Employee benefit expenses declined sequentially, and other expenses were broadly aligned with revenue, helping support margin performance. Completion of furnace electrification also helped maintain production despite reduced LPG availability, improving continuity and conversion-cost management. Management\\u2019s willingness to negotiate around rising tooling and consumables costs further supports the view that the business is actively protecting profitability.\",\n          \"broadcast_date_ts\": 1786300200,\n          \"run_name\": \"AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099\"\n        },\n        {\n          \"score\": 0.5492,\n          \"index\": \"concall-themes\",\n          \"broadcast_date_ts\": 1786300200,\n          \"doc_id\": \"6a7a999e4f55f139790ea099\",\n          \"doc_type\": \"neg_theme\",\n          \"sid\": \"ATOA\",\n          \"run_name\": \"AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099\",\n          \"quarter\": \"Q1\",\n          \"broadcast_date\": \"2026-08-10\",\n          \"fy\": \"FY27\",\n          \"ticker\": \"AUTOAXLES\",\n          \"sentiment_label\": \"negative\",\n          \"theme_name\": \"Weak Industry Volume Outlook\",\n          \"text\": \"Weak Industry Volume Outlook: The industry outlook has deteriorated, with management revising expectations from an earlier 15%-20% decline to a likely 5%-10% decline for the rest of the year, and best-case recovery only back to last year\\u2019s volumes if external conditions improve. The weakness is tied to geopolitical tensions, logistics-related headwinds, and a difficult comparison to the prior year\\u2019s end, indicating that near-term demand may remain subdued despite some support from delayed monsoon and the festive season.\"\n        },\n        {\n          \"score\": 0.5462,\n          \"index\": \"concall-themes\",\n          \"broadcast_date_ts\": 1786300200,\n          \"run_name\": \"AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099\",\n          \"child_count\": \"4\",\n          \"text\": \"Management said commodity cost inflation should remain largely protected through back-to-back customer pass-through arrangements, so steel, casting and forging price increases are not expected to materially affect the business. Conversion cost pressure was felt in the quarter, but the company absorbed some of the increases while working with customers to offset those impacts going forward. Management also noted that the recent furnace electrification helped maintain production despite lower LPG availability, supporting operational continuity. On exports, logistics and sea freight remain challenging and unpredictable, but they have not been a major hurdle so far.\",\n          \"doc_type\": \"parent\",\n          \"doc_id\": \"6a7a999e4f55f139790ea099\",\n          \"ticker\": \"AUTOAXLES\",\n          \"quarter\": \"Q1\",\n          \"page\": \"12\",\n          \"fy\": \"FY27\",\n          \"broadcast_date\": \"2026-08-10\",\n          \"sid\": \"ATOA\"\n        },\n        {\n          \"score\": 0.5298,\n          \"index\": \"concall-themes\",\n          \"sid\": \"ATOA\",\n          \"broadcast_date\": \"2026-08-10\",\n          \"ticker\": \"AUTOAXLES\",\n          \"text\": \"Management said commodity inflation on steel, casting and forging is effectively neutralized through back-to-back customer pass-throughs, limiting direct margin exposure. Conversion costs did rise in the quarter and were absorbed, but the company is working with customers to offset those impacts going forward. They also noted that completion of furnace electrification helped support production despite lower LPG availability. In exports, management said the company continues to ship to CDBS global centers or plants and is working to improve logistics planning amid volatile sea freight rates.\",\n          \"doc_type\": \"parent\",\n          \"broadcast_date_ts\": 1786300200,\n          \"run_name\": \"AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099\",\n          \"doc_id\": \"6a7a999e4f55f139790ea099\",\n          \"quarter\": \"Q1\",\n          \"child_count\": \"4\",\n          \"page\": \"12\",\n          \"fy\": \"FY27\"\n        }\n      ]\n    }\n  },\n  \"presence_summary\": {\n    \"quarters_with_concall\": 2,\n    \"quarters_with_wtt\": 0,\n    \"quarters_with_ppt\": 0\n  }\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "query": "weak industry demand cost inflation margins one off capacity execution",
+    "ticker": "AUTOAXLES",
+    "quarters_covered": [
+      "Q4FY26",
+      "Q1FY27"
+    ],
+    "timeline": {
+      "Q4FY26": {
+        "concall": [
+          {
+            "score": 0.5731,
+            "index": "concall-themes",
+            "broadcast_date_ts": 1779388200,
+            "theme_name": "Near‑term demand softness and lower capacity utilization",
+            "fy": "FY26",
+            "text": "Near‑term demand softness and lower capacity utilization: Market demand has softened in the immediate post‑quarter months, exposing revenue risk from seasonality and short‑term cyclical weakness. Management reported that April–May demand weakened compared with prior periods and that operations that were running above 90% utilization in the quarter have slipped to roughly 70–80% in the April–May timeframe. Management also cautioned that Q1 and Q2 are historically softer and expects that seasonal pattern to persist, leaving near‑term revenue and utilization vulnerable until a clearer post‑monsoon trajectory emerges.",
+            "broadcast_date": "2026-05-22",
+            "ticker": "AUTOAXLES",
+            "run_name": "AUTOAXLES_Q4FY26_6a1121958c01eb6595bcc6d5",
+            "doc_id": "6a1121958c01eb6595bcc6d5",
+            "quarter": "Q4",
+            "sid": "ATOA",
+            "doc_type": "neg_theme",
+            "sentiment_label": "negative"
+          },
+          {
+            "score": 0.5458,
+            "index": "concall-themes",
+            "sid": "ATOA",
+            "child_count": "3",
+            "fy": "FY26",
+            "broadcast_date_ts": 1779388200,
+            "page": "6",
+            "doc_id": "6a1121958c01eb6595bcc6d5",
+            "quarter": "Q4",
+            "doc_type": "parent",
+            "text": "Management said the market softened in April and May, and current operations are running at roughly 70–80% of capacity. They cautioned against reading one-month or short-term capacity figures as representative, preferring a broader horizon for meaningful assessment. The commentary implies near-term demand softness and below-peak utilization levels, with management emphasizing variability in daily/weekly/monthly capacity metrics.",
+            "run_name": "AUTOAXLES_Q4FY26_6a1121958c01eb6595bcc6d5",
+            "broadcast_date": "2026-05-22",
+            "ticker": "AUTOAXLES"
+          },
+          {
+            "score": 0.5356,
+            "index": "concall-themes",
+            "doc_id": "6a1121958c01eb6595bcc6d5",
+            "doc_type": "parent",
+            "text": "Management indicated new capacity should be operational around December while Q4 utilization is approximately 90%. Given constrained near-term spare capacity, near-term top-line gains over the next two to three quarters are expected to come mainly from new product introductions tied to OEM strategies rather than from utilization increases. Management acknowledged some product cannibalization will occur but emphasized a deliberate pricing approach to capture value on new SKUs. The tone frames product mix and pricing execution as the primary levers for revenue and margin improvement.",
+            "fy": "FY26",
+            "broadcast_date_ts": 1779388200,
+            "sid": "ATOA",
+            "quarter": "Q4",
+            "page": "13",
+            "run_name": "AUTOAXLES_Q4FY26_6a1121958c01eb6595bcc6d5",
+            "broadcast_date": "2026-05-22",
+            "child_count": "3",
+            "ticker": "AUTOAXLES"
+          },
+          {
+            "score": 0.5351,
+            "index": "concall-themes",
+            "broadcast_date": "2026-05-22",
+            "fy": "FY26",
+            "child_count": "3",
+            "sid": "ATOA",
+            "page": "8",
+            "text": "Management emphasized that ongoing operational efficiency and productivity improvements, together with top-line growth, are the primary means to protect margins against inflationary pressure. They noted Q4 delivered bottom-line improvement, which management cites as evidence the measures are working. Over several years the company has focused on internal operations and supply‑chain efficiency as a capability to offset cost increases.",
+            "quarter": "Q4",
+            "doc_id": "6a1121958c01eb6595bcc6d5",
+            "broadcast_date_ts": 1779388200,
+            "doc_type": "parent",
+            "ticker": "AUTOAXLES",
+            "run_name": "AUTOAXLES_Q4FY26_6a1121958c01eb6595bcc6d5"
+          },
+          {
+            "score": 0.5305,
+            "index": "concall-themes",
+            "fy": "FY26",
+            "sid": "ATOA",
+            "doc_id": "6a1121958c01eb6595bcc6d5",
+            "theme_name": "Improving cost structure and margin resilience from operational initiatives",
+            "run_name": "AUTOAXLES_Q4FY26_6a1121958c01eb6595bcc6d5",
+            "broadcast_date_ts": 1779388200,
+            "ticker": "AUTOAXLES",
+            "quarter": "Q4",
+            "broadcast_date": "2026-05-22",
+            "sentiment_label": "positive",
+            "doc_type": "pos_theme",
+            "text": "Improving cost structure and margin resilience from operational initiatives: Key input metrics show progress and stability, with metal/material cost near 67.5–68% of revenue and modest year‑over‑year improvement, while full‑year adjusted EBITDA rose to 10.6% (from 10.1%), illustrating margin uplift despite a changing cost structure. The company has contractual back‑to‑back pricing arrangements that pass through commodity movements (with timing lags), has already trued up results for recent input‑cost increases, and is pairing productivity initiatives with targeted capex to install newer, more efficient equipment aimed at offsetting inflationary pressure on fixed costs. Management cites a multi‑year track record of operational and supply‑chain efficiency improvements and points to Q4 bottom‑line improvement as evidence these measures are delivering results."
+          }
+        ]
+      },
+      "Q1FY27": {
+        "concall": [
+          {
+            "score": 0.5913,
+            "index": "concall-themes",
+            "fy": "FY27",
+            "broadcast_date": "2026-08-10",
+            "sentiment_label": "negative",
+            "doc_type": "neg_theme",
+            "sid": "ATOA",
+            "ticker": "AUTOAXLES",
+            "run_name": "AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099",
+            "broadcast_date_ts": 1786300200,
+            "text": "Cost Inflation and Other Expense Pressure: The company is facing rising operating costs, with other expenses pressured by post-war LPG-related increases as well as higher tooling and consumables costs. Management indicated these costs were being absorbed while negotiations continued, suggesting limited near-term relief and an ongoing drag on profitability despite the improvement in EBIT margins.",
+            "theme_name": "Cost Inflation and Other Expense Pressure",
+            "quarter": "Q1",
+            "doc_id": "6a7a999e4f55f139790ea099"
+          },
+          {
+            "score": 0.5682,
+            "index": "concall-themes",
+            "doc_id": "6a7a999e4f55f139790ea099",
+            "sentiment_label": "positive",
+            "sid": "ATOA",
+            "ticker": "AUTOAXLES",
+            "doc_type": "pos_theme",
+            "fy": "FY27",
+            "quarter": "Q1",
+            "broadcast_date": "2026-08-10",
+            "theme_name": "Operational Resilience and Cost Control",
+            "text": "Operational Resilience and Cost Control: Operational execution remained resilient despite cost and input volatility. Raw material costs were about 65% of sales, but commodity inflation in steel, casting, and forging is largely offset through back-to-back pass-through arrangements, limiting direct margin exposure. Employee benefit expenses declined sequentially, and other expenses were broadly aligned with revenue, helping support margin performance. Completion of furnace electrification also helped maintain production despite reduced LPG availability, improving continuity and conversion-cost management. Management’s willingness to negotiate around rising tooling and consumables costs further supports the view that the business is actively protecting profitability.",
+            "broadcast_date_ts": 1786300200,
+            "run_name": "AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099"
+          },
+          {
+            "score": 0.5492,
+            "index": "concall-themes",
+            "broadcast_date_ts": 1786300200,
+            "doc_id": "6a7a999e4f55f139790ea099",
+            "doc_type": "neg_theme",
+            "sid": "ATOA",
+            "run_name": "AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099",
+            "quarter": "Q1",
+            "broadcast_date": "2026-08-10",
+            "fy": "FY27",
+            "ticker": "AUTOAXLES",
+            "sentiment_label": "negative",
+            "theme_name": "Weak Industry Volume Outlook",
+            "text": "Weak Industry Volume Outlook: The industry outlook has deteriorated, with management revising expectations from an earlier 15%-20% decline to a likely 5%-10% decline for the rest of the year, and best-case recovery only back to last year’s volumes if external conditions improve. The weakness is tied to geopolitical tensions, logistics-related headwinds, and a difficult comparison to the prior year’s end, indicating that near-term demand may remain subdued despite some support from delayed monsoon and the festive season."
+          },
+          {
+            "score": 0.5462,
+            "index": "concall-themes",
+            "broadcast_date_ts": 1786300200,
+            "run_name": "AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099",
+            "child_count": "4",
+            "text": "Management said commodity cost inflation should remain largely protected through back-to-back customer pass-through arrangements, so steel, casting and forging price increases are not expected to materially affect the business. Conversion cost pressure was felt in the quarter, but the company absorbed some of the increases while working with customers to offset those impacts going forward. Management also noted that the recent furnace electrification helped maintain production despite lower LPG availability, supporting operational continuity. On exports, logistics and sea freight remain challenging and unpredictable, but they have not been a major hurdle so far.",
+            "doc_type": "parent",
+            "doc_id": "6a7a999e4f55f139790ea099",
+            "ticker": "AUTOAXLES",
+            "quarter": "Q1",
+            "page": "12",
+            "fy": "FY27",
+            "broadcast_date": "2026-08-10",
+            "sid": "ATOA"
+          },
+          {
+            "score": 0.5298,
+            "index": "concall-themes",
+            "sid": "ATOA",
+            "broadcast_date": "2026-08-10",
+            "ticker": "AUTOAXLES",
+            "text": "Management said commodity inflation on steel, casting and forging is effectively neutralized through back-to-back customer pass-throughs, limiting direct margin exposure. Conversion costs did rise in the quarter and were absorbed, but the company is working with customers to offset those impacts going forward. They also noted that completion of furnace electrification helped support production despite lower LPG availability. In exports, management said the company continues to ship to CDBS global centers or plants and is working to improve logistics planning amid volatile sea freight rates.",
+            "doc_type": "parent",
+            "broadcast_date_ts": 1786300200,
+            "run_name": "AUTOAXLES_Q1FY27_6a7a999e4f55f139790ea099",
+            "doc_id": "6a7a999e4f55f139790ea099",
+            "quarter": "Q1",
+            "child_count": "4",
+            "page": "12",
+            "fy": "FY27"
+          }
+        ]
+      }
+    },
+    "presence_summary": {
+      "quarters_with_concall": 2,
+      "quarters_with_wtt": 0,
+      "quarters_with_ppt": 0
+    }
+  }
+}

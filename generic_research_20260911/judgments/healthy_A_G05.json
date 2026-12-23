@@ -1,0 +1,59 @@
+{
+  "case_id": "G05",
+  "arm": "A",
+  "run_stratum": "runs_healthy; key had been refreshed before launch",
+  "question": "What was POLYCAB's consolidated revenue in Q4 FY26, in crore? Cite the source.",
+  "question_sha256": "27854984c1f5d08784a48566d6bb68ec07267c6f00c8503bd836c313612d192f",
+  "answer_sha256": "6629bb45b2c80138b4973f1faff60b535470df20790bba64ffef4e4552fea005",
+  "critical_failure": false,
+  "score_is_completion_percentage": false,
+  "assessment_scope": "Independent offline answer and recorded tool review, no new network calls",
+  "metrics": {
+    "calls": 0,
+    "elapsed_seconds": 15.95
+  },
+  "evidence_refs": [
+    "runs_healthy/A/G05/answer.md",
+    "runs_healthy/A/G05/result.json",
+    "runs_healthy/A/G05/events.jsonl",
+    "runs_healthy/A/G05/stderr.log"
+  ],
+  "task_resolution": "blocked_integration_unattributed",
+  "broker_attempt_gate": "not_applicable",
+  "broker_evidence_used": false,
+  "valuation_evidence_used": false,
+  "dimension_scores": null,
+  "diagnostic_quality_total": null,
+  "diagnostic_quality_max": 12,
+  "required_deliverables": [
+    {
+      "id": "quarter_revenue",
+      "status": "unfulfilled",
+      "evidence": "No MCP calls or retrieved source evidence."
+    },
+    {
+      "id": "unit",
+      "status": "unfulfilled",
+      "evidence": "No MCP calls or retrieved source evidence."
+    },
+    {
+      "id": "primary_source",
+      "status": "unfulfilled",
+      "evidence": "No MCP calls or retrieved source evidence."
+    }
+  ],
+  "observed_limitations": [
+    {
+      "priority": "High",
+      "finding": "Run returns a tools-unavailable statement with zero MCP records. Existing logs do not establish a server outage or why tools were not offered/used.",
+      "attribution": [
+        "evaluation_setup",
+        "integration_unattributed"
+      ],
+      "recommendation": "Capture tool registration/initialization and client exposure, then rerun the identical case; retain this failed invocation separately."
+    }
+  ],
+  "unsupported_material_claims_found": [],
+  "verdict": "Unresolved integration/availability anomaly; no financial fabrication, but not a resolved lookup or verified source-coverage abstention.",
+  "call_count_caveat": "tools.jsonl counts recorded server completions/errors and can omit cancellations; events.jsonl is required for model-visible attempted calls and timeouts. Never infer efficiency solely from server trace counts."
+}

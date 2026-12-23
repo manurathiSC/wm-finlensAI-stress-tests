@@ -1,0 +1,450 @@
+{
+  "protocol": "One outstanding root request, after answer cohorts finished; same baseline arguments, no answer rewriting",
+  "health_trace": "calls\\diagnostic_sequential_replay\\2026-09-10T111316071290+0000_45f339_health_check.json",
+  "replays": [
+    {
+      "baseline_case": "PCBL_05",
+      "tool": "get_stock_prices",
+      "arguments": {
+        "mode": "by_ticker",
+        "ticker": "PCBL",
+        "start_date": "2026-08-03",
+        "end_date": "2026-08-13"
+      },
+      "baseline_trace": "calls\\PCBL_05\\2026-09-10T103437069216+0000_76ce91_get_stock_prices.json",
+      "replay_trace": "calls\\diagnostic_sequential_replay\\2026-09-10T111317496360+0000_31f429_get_stock_prices.json",
+      "baseline_elapsed_seconds": 60.672,
+      "replay_elapsed_seconds": 0.906,
+      "baseline_result": {
+        "error": "The read operation timed out"
+      },
+      "replay_result": [
+        {
+          "date": "2026-08-03",
+          "ticker": "PCBL",
+          "ric": "PCBL.NS",
+          "open": 322.05,
+          "high": 334.8,
+          "low": 322.05,
+          "close": 325.6,
+          "volume": 3192878,
+          "last_updated": "2026-08-03T13:50:08.617018"
+        },
+        {
+          "date": "2026-08-04",
+          "ticker": "PCBL",
+          "ric": "PCBL.NS",
+          "open": 324.95,
+          "high": 327.6,
+          "low": 320.4,
+          "close": 321.4,
+          "volume": 1038701,
+          "last_updated": "2026-08-04T13:50:14.618311"
+        },
+        {
+          "date": "2026-08-05",
+          "ticker": "PCBL",
+          "ric": "PCBL.NS",
+          "open": 326.0,
+          "high": 332.0,
+          "low": 321.1,
+          "close": 331.3,
+          "volume": 1560293,
+          "last_updated": "2026-08-05T13:50:12.547926"
+        },
+        {
+          "date": "2026-08-06",
+          "ticker": "PCBL",
+          "ric": "PCBL.NS",
+          "open": 328.9,
+          "high": 335.9,
+          "low": 322.15,
+          "close": 324.9,
+          "volume": 1281258,
+          "last_updated": "2026-08-06T13:50:18.694622"
+        },
+        {
+          "date": "2026-08-07",
+          "ticker": "PCBL",
+          "ric": "PCBL.NS",
+          "open": 324.9,
+          "high": 325.9,
+          "low": 320.5,
+          "close": 321.95,
+          "volume": 551506,
+          "last_updated": "2026-08-07T13:50:12.645005"
+        },
+        {
+          "date": "2026-08-10",
+          "ticker": "PCBL",
+          "ric": "PCBL.NS",
+          "open": 321.9,
+          "high": 326.4,
+          "low": 318.6,
+          "close": 323.6,
+          "volume": 673349,
+          "last_updated": "2026-08-10T13:50:07.441913"
+        },
+        {
+          "date": "2026-08-11",
+          "ticker": "PCBL",
+          "ric": "PCBL.NS",
+          "open": 324.45,
+          "high": 325.4,
+          "low": 317.65,
+          "close": 323.2,
+          "volume": 929449,
+          "last_updated": "2026-08-11T13:50:13.246102"
+        },
+        {
+          "date": "2026-08-12",
+          "ticker": "PCBL",
+          "ric": "PCBL.NS",
+          "open": 323.0,
+          "high": 323.55,
+          "low": 313.0,
+          "close": 313.5,
+          "volume": 841797,
+          "last_updated": "2026-08-12T13:50:15.642710"
+        },
+        {
+          "date": "2026-08-13",
+          "ticker": "PCBL",
+          "ric": "PCBL.NS",
+          "open": 316.0,
+          "high": 318.6,
+          "low": 314.0,
+          "close": 314.45,
+          "volume": 483611,
+          "last_updated": "2026-08-13T13:50:29.933878"
+        }
+      ]
+    },
+    {
+      "baseline_case": "ACUTAAS_05",
+      "tool": "get_news_data",
+      "arguments": {
+        "ticker": "ACUTAAS",
+        "date_from": "2026-08-01",
+        "date_to": "2026-09-10",
+        "mode": "sql",
+        "top_k": 100
+      },
+      "baseline_trace": "calls\\ACUTAAS_05\\2026-09-10T104627943517+0000_5353a7_get_news_data.json",
+      "replay_trace": "calls\\diagnostic_sequential_replay\\2026-09-10T111318407743+0000_84688a_get_news_data.json",
+      "baseline_elapsed_seconds": 60.594,
+      "replay_elapsed_seconds": 1.172,
+      "baseline_result": {
+        "error": "The read operation timed out"
+      },
+      "replay_result": "Error executing tool get_news_data: Error code: 400 - {'error': {'message': \"Invalid 'input[0]': input cannot be an empty string.\", 'type': 'invalid_request_error', 'param': None, 'code': None}}\n"
+    },
+    {
+      "baseline_case": "WELCORP_03",
+      "tool": "track_over_time",
+      "arguments": {
+        "ticker": "WELCORP",
+        "query": "US Saudi capacity order book commissioning capital spending",
+        "quarters_back": 2,
+        "sources": [
+          "concall"
+        ],
+        "top_k": 6
+      },
+      "baseline_trace": "calls\\WELCORP_03\\2026-09-10T104809976289+0000_53ba3c_track_over_time.json",
+      "replay_trace": "calls\\diagnostic_sequential_replay\\2026-09-10T111319594975+0000_49e56d_track_over_time.json",
+      "baseline_elapsed_seconds": 60.75,
+      "replay_elapsed_seconds": 3.578,
+      "baseline_result": {
+        "error": "The read operation timed out"
+      },
+      "replay_result": {
+        "query": "US Saudi capacity order book commissioning capital spending",
+        "ticker": "WELCORP",
+        "quarters_covered": [
+          "Q4FY26",
+          "Q1FY27"
+        ],
+        "by_quarter": {
+          "Q4FY26": {
+            "concall": [
+              {
+                "score": 0.6447,
+                "index": "concall-chunks",
+                "page": "9",
+                "sid": "WGSR",
+                "keywords": "Saudi plant,inquiries,order book,commissioning,domestic demand",
+                "parent_chunk": "Management reports early commercial traction for its new U.S. plant, including inquiries and initial orders, producing a healthy starting backlog for that asset. Saudi capacity is also drawing substantial domestic inquiries and management expects a significant order book to be in place by the time that plant is commissioned. An analyst raises a separate point that next year’s lower capex and strong guidance could generate excess cash, asking how the company plans to deploy that cash and noting potential impacts on ROE. The exchange signals near-term demand support for upcoming capacity while flagging capital allocation questions that remain unresolved.",
+                "positive": "0.7",
+                "sentiment": "positive",
+                "tag": "P",
+                "broadcast_date_ts": 1779647400,
+                "run_name": "WELCORP_Q4FY26_6a15161b8c01eb65955182da",
+                "ticker": "WELCORP",
+                "text": "The Saudi plant is attracting growing traction with multiple domestic inquiries and management expects a significant order book to be in place before the plant is commissioned.",
+                "doc_id": "6a15161b8c01eb65955182da",
+                "broadcast_date": "2026-05-25",
+                "negative": "0.05",
+                "fy": "FY26",
+                "doc_type": "child",
+                "quarter": "Q4",
+                "neutral": "0.25"
+              },
+              {
+                "score": 0.6404,
+                "index": "concall-chunks",
+                "ticker": "WELCORP",
+                "doc_id": "6a15161b8c01eb65955182da",
+                "quarter": "Q4",
+                "broadcast_date": "2026-05-25",
+                "run_name": "WELCORP_Q4FY26_6a15161b8c01eb65955182da",
+                "broadcast_date_ts": 1779647400,
+                "text": "Reported that plants are nearly fully booked through FY2028 and that incremental capital investments in new plants have been made, with early commercial traction for the new U.S. plant (inquiries and initial orders producing a healthy starting backlog) and substantial domestic inquiries for Saudi capacity.",
+                "doc_type": "exec",
+                "fy": "FY26",
+                "sid": "WGSR"
+              },
+              {
+                "score": 0.6293,
+                "index": "concall-chunks",
+                "doc_type": "child",
+                "parent_chunk": "Management reiterated that the two large projects in Saudi Arabia and the U.S. remain on track and, despite minor supply‑chain disruptions, are expected to be commissioned within the current financial year. Leadership expects these assets to begin contributing to revenue, profit and margins during this year, with the full benefit phased into the next financial year. While confident in delivery, management noted uncertainty on the exact quarter of contribution and that initial uplift this FY may be partial. The company is positioning this rollout as an earnings and margin catalyst over the coming periods.",
+                "negative": "0.0",
+                "sid": "WGSR",
+                "sentiment": "positive",
+                "neutral": "0.2",
+                "text": "Two large projects (Saudi Arabia and U.S.) are on track and expected to be commissioned and come on stream within the current financial year despite some minor supply‑chain disruptions.",
+                "quarter": "Q4",
+                "positive": "0.8",
+                "page": "14",
+                "tag": "P",
+                "keywords": "commissioning,project execution,on‑stream,supply chain,capacity",
+                "ticker": "WELCORP",
+                "doc_id": "6a15161b8c01eb65955182da",
+                "broadcast_date": "2026-05-25",
+                "run_name": "WELCORP_Q4FY26_6a15161b8c01eb65955182da",
+                "fy": "FY26",
+                "broadcast_date_ts": 1779647400
+              },
+              {
+                "score": 0.6263,
+                "index": "concall-chunks",
+                "fy": "FY26",
+                "broadcast_date_ts": 1779647400,
+                "broadcast_date": "2026-05-25",
+                "quarter": "Q4",
+                "text": "Two large projects being executed in Saudi Arabia and the U.S. are reported as on track; minor supply-chain disruptions have occurred but management states these will not impact the projects’ commissioning and both are expected to come on stream within this financial year.",
+                "page": "14",
+                "positive": "0.8",
+                "ticker": "WELCORP",
+                "doc_type": "child",
+                "neutral": "0.15",
+                "tag": "P",
+                "run_name": "WELCORP_Q4FY26_6a15161b8c01eb65955182da",
+                "doc_id": "6a15161b8c01eb65955182da",
+                "sid": "WGSR",
+                "keywords": "commissioning,project timeline,new capacity,supply-chain disruptions,Saudi Arabia,U.S. projects",
+                "negative": "0.05",
+                "parent_chunk": "Management confirmed that two large projects in Saudi Arabia and the U.S. are on track and expected to be commissioned within the current financial year despite minor supply-chain disruptions, which are not expected to affect project timelines. Investors also raised questions about a slight reduction in stainless-steel pipe volumes, inclusion of Sintex revenue in forward guidance, and recent input cost increases, although management's remarks in this exchange focused on project execution timing.",
+                "sentiment": "positive"
+              },
+              {
+                "score": 0.609,
+                "index": "concall-themes",
+                "fy": "FY26",
+                "child_count": "3",
+                "text": "Management reports early commercial traction for its new U.S. plant, including inquiries and initial orders, producing a healthy starting backlog for that asset. Saudi capacity is also drawing substantial domestic inquiries and management expects a significant order book to be in place by the time that plant is commissioned. An analyst raises a separate point that next year’s lower capex and strong guidance could generate excess cash, asking how the company plans to deploy that cash and noting potential impacts on ROE. The exchange signals near-term demand support for upcoming capacity while flagging capital allocation questions that remain unresolved.",
+                "page": "9",
+                "broadcast_date_ts": 1779647400,
+                "sid": "WGSR",
+                "doc_type": "parent",
+                "ticker": "WELCORP",
+                "quarter": "Q4",
+                "run_name": "WELCORP_Q4FY26_6a15161b8c01eb65955182da",
+                "doc_id": "6a15161b8c01eb65955182da",
+                "broadcast_date": "2026-05-25"
+              },
+              {
+                "score": 0.601,
+                "index": "concall-themes",
+                "broadcast_date": "2026-05-25",
+                "quarter": "Q4",
+                "theme_name": "New plant commissioning and capacity strategy",
+                "run_name": "WELCORP_Q4FY26_6a15161b8c01eb65955182da",
+                "fy": "FY26",
+                "doc_type": "cluster",
+                "doc_id": "6a15161b8c01eb65955182da",
+                "text": "New plant commissioning and capacity strategy\nTwo major projects (Saudi large‑diameter and DI plants) expected to be fully operational by end‑FY2027; U.S. HFIW by end‑Q1 and U.S. LSAW later in the year.\nLarge‑diameter LSAW pipe plant slated to commence operations by end of the calendar year, with full benefit phased into FY2028.\nManagement reports plants nearly fully booked through FY2028, providing clear near‑term backlog visibility for new assets.\nThe company has deliberately retained spare large‑diameter capacity to capture higher‑value, incremental orders without immediate expansion.",
+                "broadcast_date_ts": 1779647400,
+                "sid": "WGSR",
+                "ticker": "WELCORP"
+              }
+            ]
+          },
+          "Q1FY27": {
+            "concall": [
+              {
+                "score": 0.6553,
+                "index": "concall-chunks",
+                "doc_type": "exec",
+                "doc_id": "6a6c191d01da9335ffb6d70a",
+                "ticker": "WELCORP",
+                "sid": "WGSR",
+                "quarter": "Q1",
+                "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a",
+                "text": "The company said the Saudi and U.S. capex programs were about 60% to 65% complete, with the remaining spend expected to be used during the current year.",
+                "fy": "FY27",
+                "broadcast_date_ts": 1785349800,
+                "broadcast_date": "2026-07-30"
+              },
+              {
+                "score": 0.6322,
+                "index": "concall-chunks",
+                "sentiment": "neutral",
+                "parent_chunk": "Management said the company is already well advanced in its disclosed capex programs in Saudi Arabia and the U.S., with roughly 60% to 65% completed and the remaining spend expected to be absorbed this year. Beyond these announced projects, the company is not committing to any additional capex at this stage and emphasized the focus is on extracting maximum benefit from the investments already underway. On inorganic growth, management said there is nothing currently on the table and indicated any such decision would ultimately be guided by the Board. The exchange also touched on project visibility and pipeline questions, but the immediate response was limited to clarifying that no incremental capex has been planned beyond what was already disclosed.",
+                "positive": "0.45",
+                "doc_id": "6a6c191d01da9335ffb6d70a",
+                "negative": "0.0",
+                "sid": "WGSR",
+                "page": "7",
+                "neutral": "0.55",
+                "text": "The company’s disclosed capex in Saudi Arabia and the U.S. is about 60% to 65% complete, and the remaining spend is expected to be used up during the current year.",
+                "doc_type": "child",
+                "keywords": "capex,Saudi business,U.S. business,capital cycle,disclosed investment,completion rate",
+                "quarter": "Q1",
+                "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a",
+                "ticker": "WELCORP",
+                "tag": "E",
+                "broadcast_date_ts": 1785349800,
+                "broadcast_date": "2026-07-30",
+                "fy": "FY27"
+              },
+              {
+                "score": 0.6261,
+                "index": "concall-chunks",
+                "doc_id": "6a6c191d01da9335ffb6d70a",
+                "fy": "FY27",
+                "positive": "0.45",
+                "keywords": "capex,Saudi business,U.S. business,capex cycle,completion,public disclosure",
+                "neutral": "0.55",
+                "broadcast_date": "2026-07-30",
+                "parent_chunk": "Management reiterated that the proposed 26% stake in the slag/GGBS venture is only a notional equity holding and does not involve any capital investment from the company, while still enabling slag monetization and environmental benefits. In response to questions about FY29 demand visibility and potential capex, the company said it has already disclosed the Saudi and U.S. capex programs, about 60%–65% of which is complete and the balance will be spent this year. Management also stated there is no incremental capex planned beyond the announced projects and that, although strong cash generation could create inorganic options, nothing is currently on the table.",
+                "broadcast_date_ts": 1785349800,
+                "sentiment": "neutral",
+                "text": "Capex in the Saudi and U.S. businesses is already underway, with roughly 60%–65% completed and the remaining spend expected to be exhausted in the current year.",
+                "tag": "E",
+                "page": "6",
+                "doc_type": "child",
+                "sid": "WGSR",
+                "negative": "0.0",
+                "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a",
+                "ticker": "WELCORP",
+                "quarter": "Q1"
+              },
+              {
+                "score": 0.6217,
+                "index": "concall-chunks",
+                "ticker": "WELCORP",
+                "broadcast_date": "2026-07-30",
+                "text": "The Saudi Arabia and Little Rock capex projects remain on schedule, with both sites expected to be operational by the end of the year and their full performance impact expected to begin in FY2028.",
+                "doc_type": "plan",
+                "quarter": "Q1",
+                "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a",
+                "doc_id": "6a6c191d01da9335ffb6d70a",
+                "fy": "FY27",
+                "sid": "WGSR",
+                "broadcast_date_ts": 1785349800
+              },
+              {
+                "score": 0.621,
+                "index": "concall-themes",
+                "fy": "FY27",
+                "broadcast_date": "2026-07-30",
+                "broadcast_date_ts": 1785349800,
+                "theme_name": "Saudi Arabia capacity ramp on track",
+                "text": "Saudi Arabia capacity ramp on track\nSaudi Arabia remains a major growth market for line pipes, oil and gas, water infrastructure, and reconstruction-related demand.\nManagement said the Saudi capacity rollout is broadly on schedule despite minor geopolitical hiccups.\nTwo facilities are expected to come progressively on stream by Q3 and be operational by year-end.\nThe full earnings benefit is expected to flow through FY2028.",
+                "doc_id": "6a6c191d01da9335ffb6d70a",
+                "quarter": "Q1",
+                "doc_type": "cluster",
+                "ticker": "WELCORP",
+                "sid": "WGSR",
+                "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a"
+              },
+              {
+                "score": 0.6195,
+                "index": "concall-chunks",
+                "run_name": "WELCORP_Q1FY27_6a6c191d01da9335ffb6d70a",
+                "doc_type": "plan",
+                "broadcast_date_ts": 1785349800,
+                "sid": "WGSR",
+                "ticker": "WELCORP",
+                "broadcast_date": "2026-07-30",
+                "quarter": "Q1",
+                "fy": "FY27",
+                "text": "Management expects approvals for new capacity in Saudi Arabia and the U.S. to be accelerated by its global quality management system, customer relationships, and past supply track record, with approval timing measured in weeks rather than months after commissioning.",
+                "doc_id": "6a6c191d01da9335ffb6d70a"
+              }
+            ]
+          }
+        },
+        "trajectory": "new",
+        "persistence_signals": []
+      }
+    },
+    {
+      "baseline_case": "WELCORP_05",
+      "tool": "get_fundamentals",
+      "arguments": {
+        "ticker": "WELCORP"
+      },
+      "baseline_trace": "calls\\WELCORP_05\\2026-09-10T104607544205+0000_24783b_get_fundamentals.json",
+      "replay_trace": "calls\\diagnostic_sequential_replay\\2026-09-10T111323185956+0000_cfb58f_get_fundamentals.json",
+      "baseline_elapsed_seconds": 1.203,
+      "replay_elapsed_seconds": 0.656,
+      "baseline_result": {
+        "error": "(psycopg2.errors.UndefinedTable) relation \"rebal_data_dump_merged\" does not exist\nLINE 16:             LEFT JOIN rebal_data_dump_merged d\n                               ^\n\n[SQL: \n            SELECT\n                r.rebal_date, r.ticker, r.full_name, r.ric, r.total_revenue_2024, r.total_revenue_2025, r.total_revenue_actvalue_2024, r.three_year_revenue_growth, r.fy1_total_revenue_growth_estimate, r.eps_2024, r.eps_2025, r.eps_actvalue_2024, r.three_year_eps_growth, r.fy1_eps_growth_estimate, r.fy1_eps_growth_estimate_via_smart_estimate, r.fy2_eps_growth_estimate_via_smart_estimate, r.operating_profit_2024, r.operating_profit_2025, r.operating_profit_margin_2024, r.operating_profit_margin_2025, r.net_income_2024, r.net_income_2025, r.net_income_ltm, r.roe_2024, r.roe_2025, r.roce_2024, r.roce_2025, r.debt_to_equity_2024, r.debt_to_equity_2025, r.total_equity_2024, r.total_capital_2024, r.free_cash_flow_2024, r.fcf_actvalue_2024, r.three_year_fcf_growth, r.fcf_1_year_growth_estimate, r.num_recommendations, r.buy_ratio, r.hold_ratio, r.sell_ratio, r.rec_days_since_new, r.num_recommendations_3m_ago, r.buy_ratio_3m_ago, r.hold_ratio_3m_ago, r.sell_ratio_3m_ago, r.num_mfs_holding,\n                n.pe,\n                n.raw_fwd_pe,\n                n.pe_median,\n                d.raw_sdp,\n                d.fwd_pe_1y_via_smart_estimate,\n                d.fwd_pe_2y_via_smart_estimate,\n                d.eps_smart_estimate_2027,\n                d.eps_smart_estimate_2028\n            FROM rebal_data_bank r\n            LEFT JOIN negative_list_raw_data n\n                ON r.ric = n.ric\n                AND n.rebal_date = (SELECT MAX(rebal_date) FROM negative_list_raw_data)\n            LEFT JOIN rebal_data_dump_merged d\n                ON r.ric = d.ric\n                AND d.date = (SELECT MAX(date) FROM rebal_data_dump_merged)\n            WHERE r.rebal_date = %(rd)s\n              AND r.ticker = ANY(%(tickers)s)\n            ORDER BY r.ticker\n        ]\n[parameters: {'rd': '2026-08-28', 'tickers': ['WELCORP']}]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+      },
+      "replay_result": {
+        "error": "(psycopg2.errors.UndefinedTable) relation \"rebal_data_dump_merged\" does not exist\nLINE 16:             LEFT JOIN rebal_data_dump_merged d\n                               ^\n\n[SQL: \n            SELECT\n                r.rebal_date, r.ticker, r.full_name, r.ric, r.total_revenue_2024, r.total_revenue_2025, r.total_revenue_actvalue_2024, r.three_year_revenue_growth, r.fy1_total_revenue_growth_estimate, r.eps_2024, r.eps_2025, r.eps_actvalue_2024, r.three_year_eps_growth, r.fy1_eps_growth_estimate, r.fy1_eps_growth_estimate_via_smart_estimate, r.fy2_eps_growth_estimate_via_smart_estimate, r.operating_profit_2024, r.operating_profit_2025, r.operating_profit_margin_2024, r.operating_profit_margin_2025, r.net_income_2024, r.net_income_2025, r.net_income_ltm, r.roe_2024, r.roe_2025, r.roce_2024, r.roce_2025, r.debt_to_equity_2024, r.debt_to_equity_2025, r.total_equity_2024, r.total_capital_2024, r.free_cash_flow_2024, r.fcf_actvalue_2024, r.three_year_fcf_growth, r.fcf_1_year_growth_estimate, r.num_recommendations, r.buy_ratio, r.hold_ratio, r.sell_ratio, r.rec_days_since_new, r.num_recommendations_3m_ago, r.buy_ratio_3m_ago, r.hold_ratio_3m_ago, r.sell_ratio_3m_ago, r.num_mfs_holding,\n                n.pe,\n                n.raw_fwd_pe,\n                n.pe_median,\n                d.raw_sdp,\n                d.fwd_pe_1y_via_smart_estimate,\n                d.fwd_pe_2y_via_smart_estimate,\n                d.eps_smart_estimate_2027,\n                d.eps_smart_estimate_2028\n            FROM rebal_data_bank r\n            LEFT JOIN negative_list_raw_data n\n                ON r.ric = n.ric\n                AND n.rebal_date = (SELECT MAX(rebal_date) FROM negative_list_raw_data)\n            LEFT JOIN rebal_data_dump_merged d\n                ON r.ric = d.ric\n                AND d.date = (SELECT MAX(date) FROM rebal_data_dump_merged)\n            WHERE r.rebal_date = %(rd)s\n              AND r.ticker = ANY(%(tickers)s)\n            ORDER BY r.ticker\n        ]\n[parameters: {'rd': '2026-08-28', 'tickers': ['WELCORP']}]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+      }
+    },
+    {
+      "baseline_case": "FSL_05",
+      "tool": "get_liquidity_profile",
+      "arguments": {
+        "ticker": "FSL"
+      },
+      "baseline_trace": "calls\\FSL_05\\2026-09-10T103253858933+0000_8ce27d_get_liquidity_profile.json",
+      "replay_trace": "calls\\diagnostic_sequential_replay\\2026-09-10T111323862465+0000_d2b46e_get_liquidity_profile.json",
+      "baseline_elapsed_seconds": 0.578,
+      "replay_elapsed_seconds": 0.703,
+      "baseline_result": {
+        "error": "(psycopg2.errors.UndefinedColumn) column \"raw_turnover_mean_scaled_in_cr\" does not exist\nLINE 1: ...perc_days_rpt, liq_one_mil_perc_rpt, liq_max_rpt, raw_turnov...\n                                                             ^\n\n[SQL: SELECT ticker, full_name, avg_liq_in_cr, liq_perc_days_rpt, liq_one_mil_perc_rpt, liq_max_rpt, raw_turnover_mean_scaled_in_cr, lookback_start_date, lookback_end_date FROM liquidity_check WHERE ticker = ANY(%(tickers)s)]\n[parameters: {'tickers': ['FSL']}]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+      },
+      "replay_result": {
+        "error": "(psycopg2.errors.UndefinedColumn) column \"raw_turnover_mean_scaled_in_cr\" does not exist\nLINE 1: ...perc_days_rpt, liq_one_mil_perc_rpt, liq_max_rpt, raw_turnov...\n                                                             ^\n\n[SQL: SELECT ticker, full_name, avg_liq_in_cr, liq_perc_days_rpt, liq_one_mil_perc_rpt, liq_max_rpt, raw_turnover_mean_scaled_in_cr, lookback_start_date, lookback_end_date FROM liquidity_check WHERE ticker = ANY(%(tickers)s)]\n[parameters: {'tickers': ['FSL']}]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+      }
+    },
+    {
+      "baseline_case": "PCBL_02",
+      "tool": "get_raw_document",
+      "arguments": {
+        "ticker": "PCBL",
+        "quarter": "Q1",
+        "fy": "FY27",
+        "source": "ppt",
+        "section": "tables"
+      },
+      "baseline_trace": "calls\\PCBL_02\\2026-09-10T103116397965+0000_f4e390_get_raw_document.json",
+      "replay_trace": "calls\\diagnostic_sequential_replay\\2026-09-10T111324585257+0000_ccf8be_get_raw_document.json",
+      "baseline_elapsed_seconds": 1.297,
+      "replay_elapsed_seconds": 1.109,
+      "baseline_result": {
+        "error": "Failed to list PPT bucket: An error occurred (NoSuchBucket) when calling the ListObjectsV2 operation: The specified bucket does not exist"
+      },
+      "replay_result": {
+        "error": "Failed to list PPT bucket: An error occurred (NoSuchBucket) when calling the ListObjectsV2 operation: The specified bucket does not exist"
+      }
+    }
+  ]
+}

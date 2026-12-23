@@ -1,0 +1,96 @@
+{
+  "case_id": "SHILPAMED_01",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "mode": "filter",
+    "date_from": "2026-03-10",
+    "date_to": "2026-09-10",
+    "top_k": 6
+  },
+  "started_at": "2026-09-10T10:30:31.161469+00:00",
+  "elapsed_seconds": 0.656,
+  "exit_code": 0,
+  "raw_response": "[\n  {\n    \"id\": 95454,\n    \"ticker\": \"SHILPAMED\",\n    \"ric\": \"SHME.NS\",\n    \"company_name\": \"Shilpa Medicare Ltd\",\n    \"date\": \"2026-08-18\",\n    \"theme_name\": \"Product Recall and Financial Impact Assessment\",\n    \"theme_details\": \"Shilpa Medicare Ltd initiated a voluntary recall of 27,923 Pemetrexed Injection Vials in the US on July 29, 2026. This recall, classified as Class II (Hospital Level) by the US FDA, affects four batches due to atypical discoloration of the drug product. The company has clarified that the recall is limited to these specific batches and does not impact other products or overall supply. Importantly, no adverse events have been reported for the affected batches. Shilpa Medicare Ltd anticipates that this recall will not have a material impact on its financial position or operations.\",\n    \"positive\": 0.1,\n    \"negative\": 0.4,\n    \"neutral\": 0.5,\n    \"created_at\": \"2026-08-20T00:04:17.189971\"\n  },\n  {\n    \"id\": 95173,\n    \"ticker\": \"SHILPAMED\",\n    \"ric\": \"SHME.NS\",\n    \"company_name\": \"Shilpa Medicare Ltd\",\n    \"date\": \"2026-08-18\",\n    \"theme_name\": \"Product Recall and Financial Impact Assessment\",\n    \"theme_details\": \"Shilpa Medicare Ltd initiated a voluntary recall of 27,923 Pemetrexed Injection Vials in the US on July 29, 2026. This recall, classified as Class II (Hospital Level) by the US FDA, affects four batches due to atypical discoloration of the drug product. The company has clarified that the recall is limited to these specific batches and does not impact other products or overall supply. Importantly, no adverse events have been reported for the affected batches. Shilpa Medicare Ltd anticipates that this recall will not have a material impact on its financial position or operations.\",\n    \"positive\": 0.1,\n    \"negative\": 0.4,\n    \"neutral\": 0.5,\n    \"created_at\": \"2026-08-19T00:04:02.123113\"\n  },\n  {\n    \"id\": 92368,\n    \"ticker\": \"SHILPAMED\",\n    \"ric\": \"SHME.NS\",\n    \"company_name\": \"Shilpa Medicare Ltd\",\n    \"date\": \"2026-08-08\",\n    \"theme_name\": \"Leadership Appointment at Shilpa Biologicals\",\n    \"theme_details\": \"Shilpa Medicare Ltd. has appointed Dr. Uday N. Harle as the Chief Executive Officer (CEO) of its wholly-owned subsidiary, Shilpa Biologicals Private Limited, effective August 3, 2026. Dr. Harle brings approximately 24 years of extensive experience in the global biopharmaceutical industry, with a strong focus on biologics and biosimilars, and over 14 years in leadership roles spanning R&D, clinical development, regulatory affairs, manufacturing, commercialization, and business management. His expertise covers the entire biologics value chain, including portfolio strategy, regulatory approvals (USFDA, EMA, MHRA, Health Canada, CDSCO), and P&L management, having contributed to the development of over 10 biosimilars and 5 novel biologics.\",\n    \"positive\": 0.8,\n    \"negative\": 0.1,\n    \"neutral\": 0.1,\n    \"created_at\": \"2026-08-09T23:33:27.935954\"\n  },\n  {\n    \"id\": 91605,\n    \"ticker\": \"SHILPAMED\",\n    \"ric\": \"SHME.NS\",\n    \"company_name\": \"Shilpa Medicare Ltd\",\n    \"date\": \"2026-08-06\",\n    \"theme_name\": \"Share Price Movement\",\n    \"theme_details\": \"Shilpa Medicare Ltd's shares experienced a significant positive movement, increasing by 5.5%.\",\n    \"positive\": 1.0,\n    \"negative\": 0.0,\n    \"neutral\": 0.0,\n    \"created_at\": \"2026-08-07T00:21:41.217622\"\n  },\n  {\n    \"id\": 91604,\n    \"ticker\": \"SHILPAMED\",\n    \"ric\": \"SHME.NS\",\n    \"company_name\": \"Shilpa Medicare Ltd\",\n    \"date\": \"2026-08-05\",\n    \"theme_name\": \"June Quarter Financial Results\",\n    \"theme_details\": \"Shilpa Medicare Ltd reported its consolidated financial results for the June quarter. The company achieved consolidated net sales of 3.9 billion rupees and a consolidated net profit after tax (PAT) of 1.01 billion rupees.\",\n    \"positive\": 0.1,\n    \"negative\": 0.1,\n    \"neutral\": 0.8,\n    \"created_at\": \"2026-08-07T00:21:34.494089\"\n  },\n  {\n    \"id\": 86240,\n    \"ticker\": \"SHILPAMED\",\n    \"ric\": \"SHME.NS\",\n    \"company_name\": \"Shilpa Medicare Ltd\",\n    \"date\": \"2026-07-06\",\n    \"theme_name\": \"Expanded Partnership for Nivolumab Biosimilar in Europe\",\n    \"theme_details\": \"Shilpa Medicare Ltd., through its wholly owned subsidiary Shilpa Biologicals Private Limited, has expanded its strategic partnership with Orion Corporation. This new co-development and supply agreement focuses on an intravenous nivolumab biosimilar, a widely used cancer immunotherapy, for the European market. Shilpa Biologicals will lead the product development and serve as the exclusive long-term commercial manufacturer and supplier for Europe, while Orion will manage registration, marketing, distribution, and sales. This partnership is expected to generate development and regulatory milestone payments, as well as supply revenue for Shilpa Medicare throughout the life of the agreement, significantly strengthening its presence in the immuno-oncology segment and leveraging its EU-GMP biologics manufacturing capabilities.\",\n    \"positive\": 0.95,\n    \"negative\": 0.0,\n    \"neutral\": 0.05,\n    \"created_at\": \"2026-07-08T00:02:13.962067\"\n  }\n]\n",
+  "stderr": "",
+  "result": [
+    {
+      "id": 95454,
+      "ticker": "SHILPAMED",
+      "ric": "SHME.NS",
+      "company_name": "Shilpa Medicare Ltd",
+      "date": "2026-08-18",
+      "theme_name": "Product Recall and Financial Impact Assessment",
+      "theme_details": "Shilpa Medicare Ltd initiated a voluntary recall of 27,923 Pemetrexed Injection Vials in the US on July 29, 2026. This recall, classified as Class II (Hospital Level) by the US FDA, affects four batches due to atypical discoloration of the drug product. The company has clarified that the recall is limited to these specific batches and does not impact other products or overall supply. Importantly, no adverse events have been reported for the affected batches. Shilpa Medicare Ltd anticipates that this recall will not have a material impact on its financial position or operations.",
+      "positive": 0.1,
+      "negative": 0.4,
+      "neutral": 0.5,
+      "created_at": "2026-08-20T00:04:17.189971"
+    },
+    {
+      "id": 95173,
+      "ticker": "SHILPAMED",
+      "ric": "SHME.NS",
+      "company_name": "Shilpa Medicare Ltd",
+      "date": "2026-08-18",
+      "theme_name": "Product Recall and Financial Impact Assessment",
+      "theme_details": "Shilpa Medicare Ltd initiated a voluntary recall of 27,923 Pemetrexed Injection Vials in the US on July 29, 2026. This recall, classified as Class II (Hospital Level) by the US FDA, affects four batches due to atypical discoloration of the drug product. The company has clarified that the recall is limited to these specific batches and does not impact other products or overall supply. Importantly, no adverse events have been reported for the affected batches. Shilpa Medicare Ltd anticipates that this recall will not have a material impact on its financial position or operations.",
+      "positive": 0.1,
+      "negative": 0.4,
+      "neutral": 0.5,
+      "created_at": "2026-08-19T00:04:02.123113"
+    },
+    {
+      "id": 92368,
+      "ticker": "SHILPAMED",
+      "ric": "SHME.NS",
+      "company_name": "Shilpa Medicare Ltd",
+      "date": "2026-08-08",
+      "theme_name": "Leadership Appointment at Shilpa Biologicals",
+      "theme_details": "Shilpa Medicare Ltd. has appointed Dr. Uday N. Harle as the Chief Executive Officer (CEO) of its wholly-owned subsidiary, Shilpa Biologicals Private Limited, effective August 3, 2026. Dr. Harle brings approximately 24 years of extensive experience in the global biopharmaceutical industry, with a strong focus on biologics and biosimilars, and over 14 years in leadership roles spanning R&D, clinical development, regulatory affairs, manufacturing, commercialization, and business management. His expertise covers the entire biologics value chain, including portfolio strategy, regulatory approvals (USFDA, EMA, MHRA, Health Canada, CDSCO), and P&L management, having contributed to the development of over 10 biosimilars and 5 novel biologics.",
+      "positive": 0.8,
+      "negative": 0.1,
+      "neutral": 0.1,
+      "created_at": "2026-08-09T23:33:27.935954"
+    },
+    {
+      "id": 91605,
+      "ticker": "SHILPAMED",
+      "ric": "SHME.NS",
+      "company_name": "Shilpa Medicare Ltd",
+      "date": "2026-08-06",
+      "theme_name": "Share Price Movement",
+      "theme_details": "Shilpa Medicare Ltd's shares experienced a significant positive movement, increasing by 5.5%.",
+      "positive": 1.0,
+      "negative": 0.0,
+      "neutral": 0.0,
+      "created_at": "2026-08-07T00:21:41.217622"
+    },
+    {
+      "id": 91604,
+      "ticker": "SHILPAMED",
+      "ric": "SHME.NS",
+      "company_name": "Shilpa Medicare Ltd",
+      "date": "2026-08-05",
+      "theme_name": "June Quarter Financial Results",
+      "theme_details": "Shilpa Medicare Ltd reported its consolidated financial results for the June quarter. The company achieved consolidated net sales of 3.9 billion rupees and a consolidated net profit after tax (PAT) of 1.01 billion rupees.",
+      "positive": 0.1,
+      "negative": 0.1,
+      "neutral": 0.8,
+      "created_at": "2026-08-07T00:21:34.494089"
+    },
+    {
+      "id": 86240,
+      "ticker": "SHILPAMED",
+      "ric": "SHME.NS",
+      "company_name": "Shilpa Medicare Ltd",
+      "date": "2026-07-06",
+      "theme_name": "Expanded Partnership for Nivolumab Biosimilar in Europe",
+      "theme_details": "Shilpa Medicare Ltd., through its wholly owned subsidiary Shilpa Biologicals Private Limited, has expanded its strategic partnership with Orion Corporation. This new co-development and supply agreement focuses on an intravenous nivolumab biosimilar, a widely used cancer immunotherapy, for the European market. Shilpa Biologicals will lead the product development and serve as the exclusive long-term commercial manufacturer and supplier for Europe, while Orion will manage registration, marketing, distribution, and sales. This partnership is expected to generate development and regulatory milestone payments, as well as supply revenue for Shilpa Medicare throughout the life of the agreement, significantly strengthening its presence in the immuno-oncology segment and leveraging its EU-GMP biologics manufacturing capabilities.",
+      "positive": 0.95,
+      "negative": 0.0,
+      "neutral": 0.05,
+      "created_at": "2026-07-08T00:02:13.962067"
+    }
+  ]
+}

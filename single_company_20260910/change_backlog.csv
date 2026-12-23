@@ -1,0 +1,16 @@
+﻿id,priority,title,plan
+IMP-01,P0,Repair the deployed source and SQL contracts,improvement_plan.md
+IMP-02,P0,"Create a shared, versioned metadata contract",improvement_plan.md
+IMP-03,P0,Stop presenting sampled WTT examples as a delivery rate,improvement_plan.md
+IMP-04,P0,Correct analytical semantics before retaining verdicts,improvement_plan.md
+IMP-05,P0,"Distinguish service failure, source absence and unsupported query",improvement_plan.md
+IMP-06,P1,Add a document/coverage catalog and deterministic listing,improvement_plan.md
+IMP-07,P1,Enforce publication time and financial period separately,improvement_plan.md
+IMP-08,P1,Add a normalized financial fact layer with source drill-down,improvement_plan.md
+IMP-09,P1,Deduplicate events and rebuild broker consensus,improvement_plan.md
+IMP-10,P1,Make entity tracking measure transitions,improvement_plan.md
+IMP-11,P1,Use true event time for price reaction,improvement_plan.md
+IMP-12,P2,Generate one tool/skill registry and test the deployed contract,improvement_plan.md
+IMP-13,P2,Replace rigid call-count recipes with evidence requirements,improvement_plan.md
+IMP-14,P2,Strengthen final-answer validation and analyst usability,improvement_plan.md
+IMP-15,P2,Add analyst workflows only where data contracts support them,improvement_plan.md

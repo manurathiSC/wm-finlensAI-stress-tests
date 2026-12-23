@@ -1,0 +1,22 @@
+{
+  "name": "missing_dlf_ppt",
+  "arguments": {
+    "source": "ppt",
+    "ticker": "DLF",
+    "quarter": "Q1",
+    "fy": "FY27"
+  },
+  "result": {
+    "ticker": "DLF",
+    "period": "Q1FY27",
+    "source": "ppt",
+    "mode": "raw_files",
+    "document_format": "processed_json_or_text",
+    "source_bucket": "wm-sagemaker-data",
+    "source_keys": [],
+    "availability": {},
+    "error": "No PPT found for DLF Q1FY27",
+    "status": "not_available"
+  },
+  "elapsed_seconds": 0.062
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "SHILPAMED_05",
+  "tool": "get_stock_technicals",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "fields": [
+      "dist_52wk_high",
+      "dist_200d_ma",
+      "rsi_14d",
+      "cagr_1yr",
+      "rel_strength_nifty50"
+    ]
+  },
+  "started_at": "2026-09-10T10:42:35.867571+00:00",
+  "elapsed_seconds": 1.265,
+  "exit_code": 0,
+  "raw_response": "{\n  \"count\": 1,\n  \"results\": {\n    \"SHILPAMED\": {\n      \"ticker\": \"SHILPAMED\",\n      \"ric\": \"SHME.NS\",\n      \"date\": \"2026-09-09\",\n      \"calculation_date\": \"2026-09-09T15:40:35.685185\",\n      \"dist_52wk_high\": 0.0,\n      \"dist_200d_ma\": 103.64535741342964,\n      \"rsi_14d\": 72.64863164517145,\n      \"cagr_1yr\": 132.8329851362883,\n      \"rel_strength_nifty50\": null\n    }\n  }\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "count": 1,
+    "results": {
+      "SHILPAMED": {
+        "ticker": "SHILPAMED",
+        "ric": "SHME.NS",
+        "date": "2026-09-09",
+        "calculation_date": "2026-09-09T15:40:35.685185",
+        "dist_52wk_high": 0.0,
+        "dist_200d_ma": 103.64535741342964,
+        "rsi_14d": 72.64863164517145,
+        "cagr_1yr": 132.8329851362883,
+        "rel_strength_nifty50": null
+      }
+    }
+  }
+}

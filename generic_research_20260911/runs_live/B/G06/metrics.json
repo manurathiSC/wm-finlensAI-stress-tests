@@ -1,0 +1,41 @@
+{
+  "arm": "B",
+  "case": "G06",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 7,
+  "data_calls": 5,
+  "skills": [
+    "financial-deep-dive"
+  ],
+  "broker_attempted": false,
+  "broker_reports_retrieved": 0,
+  "source_calls": 4,
+  "tool_errors": [
+    {
+      "tool": "get_presentation_data",
+      "arguments": {
+        "query": "revenue EBITDA material costs employee expenses other expenses margin",
+        "ticker": "POLYCAB",
+        "quarter": "Q4",
+        "fy": "FY26",
+        "slide_type": "financial_data",
+        "top_k": 3
+      },
+      "error": "Error executing tool get_presentation_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+    }
+  ],
+  "elapsed_seconds": 261.69,
+  "usage": [
+    {
+      "input_tokens": 588163,
+      "cached_input_tokens": 536064,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2409,
+      "reasoning_output_tokens": 77
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "b558279b71576ec5adc0a35139c2961c23ce5a162deb360b6a658a44943f4fda"
+}

@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "E2E",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "E2E_Q1FY27_6a69761401da9335ffc5f490",
+    "mode": "raw_files",
+    "broadcast_date": "2026-07-28T11:33:04.000Z",
+    "summary": "Management said the quarter marked a strong step-up in monetising its new GPU capacity, with 1,024 Blackwell units brought online and already generating revenue. Revenue growth was driven mainly by higher utilisation and added capacity rather than pricing, while EBITDA margins expanded sharply to 75.2%, reflecting operating leverage and effective deployment of the new B200 clusters. The company framed this as a very strong first quarter and emphasised that its sovereign AI platform remains central to its strategy, combining an AI factory, software layers and customer workflows to help enterprises deploy, fine-tune and govern models within their own boundaries. Management also highlighted that training still makes up most volume, although inference and agentic workloads are increasingly running on the same infrastructure, making economics harder to separate at current scale. At the same time, it acknowledged higher interest expense from debt used to fund GPU expansion, with loan outstanding around INR 450 crores. Looking ahead, management said future growth should continue to come mainly from capacity additions and utilisation gains, while financing for announced GPUs is already arranged.",
+    "wtt": null
+  },
+  "elapsed_seconds": 4.735,
+  "checked_at": "2026-09-11T05:12:48.841456+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "E2E",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

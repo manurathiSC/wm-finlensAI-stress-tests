@@ -1,0 +1,44 @@
+{
+  "case_id": "coverage_FSL",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "FSL",
+    "mode": "filter",
+    "date_from": "2026-03-10",
+    "date_to": "2026-09-10",
+    "top_k": 2
+  },
+  "started_at": "2026-09-10T10:27:58.953538+00:00",
+  "elapsed_seconds": 0.656,
+  "exit_code": 0,
+  "raw_response": "[\n  {\n    \"id\": 94779,\n    \"ticker\": \"FSL\",\n    \"ric\": \"FISO.NS\",\n    \"company_name\": \"Firstsource Solutions Ltd\",\n    \"date\": \"2026-08-15\",\n    \"theme_name\": \"Firstsource-Cresta AI Partnership for CX Transformation\",\n    \"theme_details\": \"Firstsource Solutions Ltd. has announced a strategic partnership with Cresta, a leading customer experience AI platform, to deliver an integrated AI technology solution for enterprise customer experience transformation. This collaboration combines Cresta's AI platform with Firstsource's domain-driven systems integration, outcome measurement frameworks, and operational AI expertise. Firstsource has established a dedicated AI Center of Excellence to operationalize this partnership, aiming to enable enterprises to deploy, scale, and continuously optimize AI at production speed and accountability. The partnership will focus on elevating customer experience for clients in the US, UK, Australia, and the Middle East.\",\n    \"positive\": 0.85,\n    \"negative\": 0.0,\n    \"neutral\": 0.15,\n    \"created_at\": \"2026-08-16T23:30:16.206282\"\n  },\n  {\n    \"id\": 94626,\n    \"ticker\": \"FSL\",\n    \"ric\": \"FISO.NS\",\n    \"company_name\": \"Firstsource Solutions Ltd\",\n    \"date\": \"2026-08-15\",\n    \"theme_name\": \"Partnership with Cresta for AI Customer Experience Transformation\",\n    \"theme_details\": \"Firstsource Solutions Ltd. has partnered with Cresta to accelerate the transformation of customer experience through the application of Artificial Intelligence (AI). This collaboration aims to leverage AI to enhance service delivery and efficiency, indicating a strategic move towards advanced technology adoption in customer service.\",\n    \"positive\": 0.8,\n    \"negative\": 0.1,\n    \"neutral\": 0.1,\n    \"created_at\": \"2026-08-15T23:40:38.474024\"\n  }\n]\n",
+  "stderr": "",
+  "result": [
+    {
+      "id": 94779,
+      "ticker": "FSL",
+      "ric": "FISO.NS",
+      "company_name": "Firstsource Solutions Ltd",
+      "date": "2026-08-15",
+      "theme_name": "Firstsource-Cresta AI Partnership for CX Transformation",
+      "theme_details": "Firstsource Solutions Ltd. has announced a strategic partnership with Cresta, a leading customer experience AI platform, to deliver an integrated AI technology solution for enterprise customer experience transformation. This collaboration combines Cresta's AI platform with Firstsource's domain-driven systems integration, outcome measurement frameworks, and operational AI expertise. Firstsource has established a dedicated AI Center of Excellence to operationalize this partnership, aiming to enable enterprises to deploy, scale, and continuously optimize AI at production speed and accountability. The partnership will focus on elevating customer experience for clients in the US, UK, Australia, and the Middle East.",
+      "positive": 0.85,
+      "negative": 0.0,
+      "neutral": 0.15,
+      "created_at": "2026-08-16T23:30:16.206282"
+    },
+    {
+      "id": 94626,
+      "ticker": "FSL",
+      "ric": "FISO.NS",
+      "company_name": "Firstsource Solutions Ltd",
+      "date": "2026-08-15",
+      "theme_name": "Partnership with Cresta for AI Customer Experience Transformation",
+      "theme_details": "Firstsource Solutions Ltd. has partnered with Cresta to accelerate the transformation of customer experience through the application of Artificial Intelligence (AI). This collaboration aims to leverage AI to enhance service delivery and efficiency, indicating a strategic move towards advanced technology adoption in customer service.",
+      "positive": 0.8,
+      "negative": 0.1,
+      "neutral": 0.1,
+      "created_at": "2026-08-15T23:40:38.474024"
+    }
+  ]
+}

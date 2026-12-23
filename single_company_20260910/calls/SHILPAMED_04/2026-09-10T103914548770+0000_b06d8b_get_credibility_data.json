@@ -1,0 +1,30 @@
+{
+  "case_id": "SHILPAMED_04",
+  "tool": "get_credibility_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "content": [
+      "scorecard",
+      "patterns"
+    ],
+    "top_k": 30
+  },
+  "started_at": "2026-09-10T10:39:14.548770+00:00",
+  "elapsed_seconds": 2.938,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"SHILPAMED\",\n  \"mode\": \"full_report\",\n  \"scorecard\": {\n    \"total_tracked\": 0,\n    \"met_count\": 0,\n    \"missed_count\": 0,\n    \"delivery_rate\": null\n  },\n  \"commitments_met\": [],\n  \"commitments_missed\": [],\n  \"behavioral_patterns\": []\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "SHILPAMED",
+    "mode": "full_report",
+    "scorecard": {
+      "total_tracked": 0,
+      "met_count": 0,
+      "missed_count": 0,
+      "delivery_rate": null
+    },
+    "commitments_met": [],
+    "commitments_missed": [],
+    "behavioral_patterns": []
+  }
+}

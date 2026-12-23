@@ -1,0 +1,13 @@
+{
+  "execution": "OK",
+  "result": {
+    "historical_stock_indicators": null,
+    "merged_historical_data_with_rics": null,
+    "nse_asm_list": null,
+    "nse_gsm_list": null,
+    "liquidity_check": null,
+    "index_constituents_monthly": null
+  },
+  "elapsed_seconds": 1.063,
+  "checked_at": "2026-09-11T05:07:42.440248+00:00"
+}

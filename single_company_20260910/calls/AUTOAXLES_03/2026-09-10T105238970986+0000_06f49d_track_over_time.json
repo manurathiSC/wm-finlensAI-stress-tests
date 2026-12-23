@@ -1,0 +1,21 @@
+{
+  "case_id": "AUTOAXLES_03",
+  "tool": "track_over_time",
+  "arguments": {
+    "ticker": "AUTOAXLES",
+    "query": "phase 1 phase 1a completed December commissioning capacity 25 30 percent",
+    "quarters_back": 2,
+    "sources": [
+      "concall"
+    ],
+    "top_k": 8
+  },
+  "started_at": "2026-09-10T10:52:38.970986+00:00",
+  "elapsed_seconds": 60.688,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

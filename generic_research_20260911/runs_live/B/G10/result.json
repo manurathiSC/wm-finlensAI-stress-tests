@@ -1,0 +1,11 @@
+{
+  "case_id": "G10",
+  "arm": "B",
+  "question": "How did POLYCAB shares react to its Q4 FY26 results announcement, compared with NIFTY 50? Show the event date and the trading window used.",
+  "requested_model": "gpt-6-astra",
+  "elapsed_seconds": 132.14,
+  "process_exit": 0,
+  "timed_out": false,
+  "answer_present": true,
+  "mode": "native Codex CLI; local MCP candidate; live read-only backends"
+}

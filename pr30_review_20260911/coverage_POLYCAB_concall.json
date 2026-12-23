@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "POLYCAB",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "POLYCAB_Q1FY27_6a5fb5f9da5345b8d90bb8e5",
+    "mode": "raw_files",
+    "broadcast_date": "2026-07-20T12:08:04.000Z",
+    "summary": "Management struck an upbeat tone, saying the quarter extended last year\u2019s momentum as demand remained strong across the portfolio. Consolidated revenue rose 39% year on year, EBITDA increased 32% with margin expanding to 13.8%, and profit after tax hit a quarterly record of INR 7,967 million. The balance sheet also strengthened, with the company ending the quarter in a net cash position of INR 39.9 billion and working capital improving to 15 days, though management said that level was helped by temporary payable days from letters of credit and should normalize toward the long-term 45 to 50 day range. In wires and cables, domestic revenue climbed 43%, but volume growth was only low to mid-single digits because of a tough base and June destocking as copper and aluminium prices fell. FMEG was a major growth engine, with revenue up 71% and premium mix rising, while EPC was softer on timing but still delivered an 11% margin. Management said near-term copper price moves would be passed through and expects healthy execution from Bharat Net, RDSS and exports.",
+    "wtt": null
+  },
+  "elapsed_seconds": 3.25,
+  "checked_at": "2026-09-11T05:12:41.173231+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "POLYCAB",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

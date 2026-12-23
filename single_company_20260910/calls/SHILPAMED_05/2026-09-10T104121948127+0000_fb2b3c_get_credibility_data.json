@@ -1,0 +1,29 @@
+{
+  "case_id": "SHILPAMED_05",
+  "tool": "get_credibility_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "content": [
+      "scorecard",
+      "patterns"
+    ]
+  },
+  "started_at": "2026-09-10T10:41:21.948127+00:00",
+  "elapsed_seconds": 3.469,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"SHILPAMED\",\n  \"mode\": \"full_report\",\n  \"scorecard\": {\n    \"total_tracked\": 0,\n    \"met_count\": 0,\n    \"missed_count\": 0,\n    \"delivery_rate\": null\n  },\n  \"commitments_met\": [],\n  \"commitments_missed\": [],\n  \"behavioral_patterns\": []\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "SHILPAMED",
+    "mode": "full_report",
+    "scorecard": {
+      "total_tracked": 0,
+      "met_count": 0,
+      "missed_count": 0,
+      "delivery_rate": null
+    },
+    "commitments_met": [],
+    "commitments_missed": [],
+    "behavioral_patterns": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "case_id": "WELCORP_01",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 93.75,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Independent dated news developments remain unavailable after timeout."
+  ],
+  "strengths": [
+    "Five material developments with dates, operational implications and pending milestones.",
+    "Correct latest-per-house average1842 and distinction between rating downgrade and target increase."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Earnings and news requests timed out; earnings retry recovered evidence, news did not."
+    },
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw consensus1765 includes superseded Systematix report; answer correctly recomputes1842."
+    }
+  ],
+  "evidence_refs": [
+    "answers/WELCORP_01.json",
+    "calls/WELCORP_01/2026-09-10T103027995763+0000_d1d280_health_check.json",
+    "calls/WELCORP_01/2026-09-10T103031557659+0000_7c810b_get_skill_playbook.json",
+    "calls/WELCORP_01/2026-09-10T103254451862+0000_a1018a_get_earnings_data.json",
+    "calls/WELCORP_01/2026-09-10T103355062974+0000_bd6a8c_get_news_data.json",
+    "calls/WELCORP_01/2026-09-10T103455963520+0000_8f8c9a_get_broker_data.json",
+    "calls/WELCORP_01/2026-09-10T104450924459+0000_f38e9e_get_earnings_data.json"
+  ],
+  "recommended_improvements": [
+    "Recover a dated news result and verify five-event completeness beyond management and brokers."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

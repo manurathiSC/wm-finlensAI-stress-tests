@@ -1,0 +1,54 @@
+{
+  "execution": "OK",
+  "result": {
+    "source": "concall",
+    "total": 2,
+    "results": [
+      {
+        "index": "concall-wtt",
+        "ticker": "POLYCAB",
+        "planned_action": "The board will appoint Niyant Maru as interim Chief Financial Officer effective October 28, 2025 for a nine\u2011month term; management expects him, with four decades of financial leadership, to strengthen the company's financial strategy and support continued growth and value creation.",
+        "fy": "FY26",
+        "future_calls_used": "POLYCAB_Q3FY26_6972ed969b520bb09f9d7bd3",
+        "doc_id": "69018c94d61f2f29dd3761ca",
+        "broadcast_date": "2025-10-28",
+        "deviation_assessment": "Quantitative evidence: the parentChunk(s) show CFO Niyant Maru opened the Q3 FY26 earnings call on January 16, 2026 and are explicit that he is serving as CFO and that the Board approved the Q3 FY26 results; they do not state the October 28, 2025 effective date or the nine\u2011month term. Qualitative narrative: the updates are procedural (call housekeeping, leadership redesignations) and offer no commentary or evidence that Maru has strengthened financial strategy or supported growth. Missing disclosure: there is no mention of the appointment effective date, term length, specific milestones, or any metrics tied to the promised strategic impact. Overall, the updates verify role occupancy on the earnings call but do not provide verifiable progress against the appointment timeline or the substantive outcomes promised in the original commitment.",
+        "run_name": "POLYCAB_Q2FY26_69018c94d61f2f29dd3761ca",
+        "quarter": "Q2",
+        "num_future_calls": "1",
+        "doc_type": "wtt_action",
+        "broadcast_date_ts": 1761589800,
+        "content_tag": "CFO Appointment",
+        "tags": "Role Confirmation, Metric Free Update, Appointment Date Omitted"
+      },
+      {
+        "index": "concall-wtt",
+        "tags": "Industry Guidance Avoidance, Quantified Internal Metrics, Inconsistent Percentages",
+        "run_name": "POLYCAB_Q2FY26_69018c94d61f2f29dd3761ca",
+        "deviation_assessment": "Quantitative evidence: management disclosed internal metrics including reported cable volume acceleration (noted variously as rising from ~20% to ~30%), statements of 59% domestic growth and about 40% YoY volume growth, a BharatNet order delivering \u20b94.5 billion execution revenue plus \u20b93.5 billion O&M over ten years, and an EPC quarterly profit of \u20b9272 million (6.7% margin) with mid\u2011to\u2011long\u2011term high single\u2011digit margin expectations and an FMEG profit target of 8\u201310% by FY30. Qualitative narrative: management repeatedly cites distributor visibility limits, reliance on distributor feedback, government and private capex, real\u2011estate and affordable\u2011housing recovery, and channel stocking as drivers, and reaffirms a policy reluctance to provide industry/segment guidance while suggesting clearer sector commentary may be possible at annual/Q4 reporting. Missing disclosure and verifiability: management did not provide consistent, industry\u2011level quarterly or annual volume guidance or clear segment\u2011level attribution; the presence of multiple, differing percentage figures and the stated lack of end\u2011market visibility mean market\u2011level progress is not independently verifiable even though internal order and margin figures are. ",
+        "doc_type": "wtt_action",
+        "ticker": "POLYCAB",
+        "planned_action": "Demand outlook and disclosure policy: management expects the second half of the fiscal year to be materially stronger for cables & wires and EPC\u2014citing government spending and visible private\u2011sector capex traction and execution to accelerate post\u2011monsoon\u2014but declined to provide quantitative quarterly or annual volume guidance as a matter of policy.",
+        "doc_id": "69018c94d61f2f29dd3761ca",
+        "content_tag": "Cables & Wires",
+        "fy": "FY26",
+        "future_calls_used": "POLYCAB_Q3FY26_6972ed969b520bb09f9d7bd3",
+        "broadcast_date": "2025-10-28",
+        "broadcast_date_ts": 1761589800,
+        "quarter": "Q2",
+        "num_future_calls": "1"
+      }
+    ]
+  },
+  "elapsed_seconds": 0.859,
+  "checked_at": "2026-09-11T05:13:42.142804+00:00",
+  "tool": "filter_vectors",
+  "arguments": {
+    "source": "concall",
+    "ticker": "POLYCAB",
+    "fy": "FY26",
+    "doc_type": "wtt_action",
+    "top_k": 2
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

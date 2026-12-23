@@ -1,0 +1,110 @@
+{
+  "case_id": "INDUSTOWER_03",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "INDUSTOWER",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "query": "energy costs solar sites diesel reduction tower colocation additions",
+    "content": [
+      "evidence"
+    ],
+    "top_k": 5
+  },
+  "started_at": "2026-09-10T10:51:02.946915+00:00",
+  "elapsed_seconds": 2.641,
+  "exit_code": 0,
+  "raw_response": "{\n  \"mode\": \"search\",\n  \"query\": \"energy costs solar sites diesel reduction tower colocation additions\",\n  \"results\": [\n    {\n      \"score\": 0.6216,\n      \"index\": \"concall-themes\",\n      \"quarter\": \"Q1\",\n      \"text\": \"Sustainability Progress and Lower Energy Dependence: The company made further progress on its green network transformation, adding solar access to about 3,700 sites in the quarter and bringing the total to around 46,000 solar-enabled sites. Installed renewable energy capacity reached 259 MW, while diesel consumption fell 13% year on year despite higher co-locations and stronger network loading. Management expects additional runway to solarize the tower portfolio and continue scaling energy storage, which should further reduce diesel dependence, lower the carbon footprint and improve long-term energy efficiency.\",\n      \"doc_id\": \"6a715f144e7abff3c6ea48f3\",\n      \"broadcast_date_ts\": 1785695400,\n      \"doc_type\": \"pos_theme\",\n      \"sentiment_label\": \"positive\",\n      \"sid\": \"BHRI\",\n      \"fy\": \"FY27\",\n      \"theme_name\": \"Sustainability Progress and Lower Energy Dependence\",\n      \"run_name\": \"INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3\",\n      \"ticker\": \"INDUSTOWER\",\n      \"broadcast_date\": \"2026-08-03\"\n    },\n    {\n      \"score\": 0.6174,\n      \"index\": \"concall-themes\",\n      \"run_name\": \"INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3\",\n      \"ticker\": \"INDUSTOWER\",\n      \"sid\": \"BHRI\",\n      \"doc_type\": \"cluster\",\n      \"text\": \"Energy Transition Cuts Diesel Dependence\\nSolar access was added to roughly 3,700 sites during the quarter.\\nDiesel consumption fell 13% year on year despite higher co-locations and stronger network loading.\\nInstalled renewable capacity increased to 259 MW.\\nEnergy storage was scaled further to reduce diesel dependence and carbon emissions.\\nManagement said de-dieseling and green network transformation remain central to strategy, with significant runway still available.\",\n      \"theme_name\": \"Energy Transition Cuts Diesel Dependence\",\n      \"doc_id\": \"6a715f144e7abff3c6ea48f3\",\n      \"quarter\": \"Q1\",\n      \"fy\": \"FY27\",\n      \"broadcast_date\": \"2026-08-03\",\n      \"broadcast_date_ts\": 1785695400\n    },\n    {\n      \"score\": 0.5726,\n      \"index\": \"concall-themes\",\n      \"fy\": \"FY27\",\n      \"doc_id\": \"6a715f144e7abff3c6ea48f3\",\n      \"quarter\": \"Q1\",\n      \"run_name\": \"INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3\",\n      \"ticker\": \"INDUSTOWER\",\n      \"child_count\": \"3\",\n      \"text\": \"Indus Towers emphasized continued progress on network sustainability and operational reliability, with solar access added to roughly 3,700 sites and diesel consumption down 13% year on year despite higher co-locations and network loading. Management reiterated that de-dieseling and green network transformation remain central to strategy, supported by significant runway to further solarize the tower portfolio. The company also highlighted that these initiatives were delivered while maintaining strong service quality, with network uptime at 99.95%. The tone was one of execution and efficiency, balancing cost and sustainability improvements with robust customer experience.\",\n      \"broadcast_date\": \"2026-08-03\",\n      \"doc_type\": \"parent\",\n      \"broadcast_date_ts\": 1785695400,\n      \"page\": \"3\",\n      \"sid\": \"BHRI\"\n    },\n    {\n      \"score\": 0.565,\n      \"index\": \"concall-themes\",\n      \"page\": \"4\",\n      \"text\": \"Energy management was a major focus, with accelerated renewable deployment, expanded battery modernization, and stronger digital energy management contributing to a 13% year-on-year reduction in diesel consumption. The company also advanced a program to replace diesel-based operations with lithium-ion battery banks, though battery supply constraints from geopolitical disturbances slowed progress in the quarter. Management said it launched an internal platform to simplify tower design and site planning, supporting capex optimization and broader efficiency efforts. The tone was constructive, emphasizing operational improvements and expecting momentum to improve in coming quarters.\",\n      \"quarter\": \"Q1\",\n      \"fy\": \"FY27\",\n      \"run_name\": \"INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3\",\n      \"broadcast_date\": \"2026-08-03\",\n      \"sid\": \"BHRI\",\n      \"ticker\": \"INDUSTOWER\",\n      \"child_count\": \"2\",\n      \"broadcast_date_ts\": 1785695400,\n      \"doc_id\": \"6a715f144e7abff3c6ea48f3\",\n      \"doc_type\": \"parent\"\n    },\n    {\n      \"score\": 0.5616,\n      \"index\": \"concall-chunks\",\n      \"sentiment\": \"neutral\",\n      \"doc_id\": \"6a715f144e7abff3c6ea48f3\",\n      \"fy\": \"FY27\",\n      \"keywords\": \"battery capex,diesel cost,opex to capex,energy model,customer compensation,revenue,infrastructure\",\n      \"page\": \"15\",\n      \"sid\": \"BHRI\",\n      \"neutral\": \"0.5\",\n      \"run_name\": \"INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3\",\n      \"doc_type\": \"child\",\n      \"quarter\": \"Q1\",\n      \"broadcast_date\": \"2026-08-03\",\n      \"tag\": \"N\",\n      \"negative\": \"0.05\",\n      \"positive\": \"0.45\",\n      \"text\": \"Battery deployment is positioned as a replacement for diesel variable cost, shifting energy economics from opex to a longer-term capex model while still preserving revenue for Indus Towers through customer compensation for the infrastructure.\",\n      \"parent_chunk\": \"Management said battery capex is intended to replace diesel variable cost with a longer-term, capex-based energy solution rather than creating a new cost burden for the company. They emphasized that revenue from this arrangement should still accrue to Indus Towers, only in a different form, and that customers would compensate the company for the infrastructure. The discussion also reaffirmed that, despite considering other opportunities in the past, the company's current strategic focus remains on expanding its core tower business in India, including lean towers and indoor building solutions, while pursuing Africa as the key international growth opportunity. Any additional diversification opportunities would be evaluated only if they create value, but they are not the present focus.\",\n      \"ticker\": \"INDUSTOWER\",\n      \"broadcast_date_ts\": 1785695400\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "mode": "search",
+    "query": "energy costs solar sites diesel reduction tower colocation additions",
+    "results": [
+      {
+        "score": 0.6216,
+        "index": "concall-themes",
+        "quarter": "Q1",
+        "text": "Sustainability Progress and Lower Energy Dependence: The company made further progress on its green network transformation, adding solar access to about 3,700 sites in the quarter and bringing the total to around 46,000 solar-enabled sites. Installed renewable energy capacity reached 259 MW, while diesel consumption fell 13% year on year despite higher co-locations and stronger network loading. Management expects additional runway to solarize the tower portfolio and continue scaling energy storage, which should further reduce diesel dependence, lower the carbon footprint and improve long-term energy efficiency.",
+        "doc_id": "6a715f144e7abff3c6ea48f3",
+        "broadcast_date_ts": 1785695400,
+        "doc_type": "pos_theme",
+        "sentiment_label": "positive",
+        "sid": "BHRI",
+        "fy": "FY27",
+        "theme_name": "Sustainability Progress and Lower Energy Dependence",
+        "run_name": "INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3",
+        "ticker": "INDUSTOWER",
+        "broadcast_date": "2026-08-03"
+      },
+      {
+        "score": 0.6174,
+        "index": "concall-themes",
+        "run_name": "INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3",
+        "ticker": "INDUSTOWER",
+        "sid": "BHRI",
+        "doc_type": "cluster",
+        "text": "Energy Transition Cuts Diesel Dependence\nSolar access was added to roughly 3,700 sites during the quarter.\nDiesel consumption fell 13% year on year despite higher co-locations and stronger network loading.\nInstalled renewable capacity increased to 259 MW.\nEnergy storage was scaled further to reduce diesel dependence and carbon emissions.\nManagement said de-dieseling and green network transformation remain central to strategy, with significant runway still available.",
+        "theme_name": "Energy Transition Cuts Diesel Dependence",
+        "doc_id": "6a715f144e7abff3c6ea48f3",
+        "quarter": "Q1",
+        "fy": "FY27",
+        "broadcast_date": "2026-08-03",
+        "broadcast_date_ts": 1785695400
+      },
+      {
+        "score": 0.5726,
+        "index": "concall-themes",
+        "fy": "FY27",
+        "doc_id": "6a715f144e7abff3c6ea48f3",
+        "quarter": "Q1",
+        "run_name": "INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3",
+        "ticker": "INDUSTOWER",
+        "child_count": "3",
+        "text": "Indus Towers emphasized continued progress on network sustainability and operational reliability, with solar access added to roughly 3,700 sites and diesel consumption down 13% year on year despite higher co-locations and network loading. Management reiterated that de-dieseling and green network transformation remain central to strategy, supported by significant runway to further solarize the tower portfolio. The company also highlighted that these initiatives were delivered while maintaining strong service quality, with network uptime at 99.95%. The tone was one of execution and efficiency, balancing cost and sustainability improvements with robust customer experience.",
+        "broadcast_date": "2026-08-03",
+        "doc_type": "parent",
+        "broadcast_date_ts": 1785695400,
+        "page": "3",
+        "sid": "BHRI"
+      },
+      {
+        "score": 0.565,
+        "index": "concall-themes",
+        "page": "4",
+        "text": "Energy management was a major focus, with accelerated renewable deployment, expanded battery modernization, and stronger digital energy management contributing to a 13% year-on-year reduction in diesel consumption. The company also advanced a program to replace diesel-based operations with lithium-ion battery banks, though battery supply constraints from geopolitical disturbances slowed progress in the quarter. Management said it launched an internal platform to simplify tower design and site planning, supporting capex optimization and broader efficiency efforts. The tone was constructive, emphasizing operational improvements and expecting momentum to improve in coming quarters.",
+        "quarter": "Q1",
+        "fy": "FY27",
+        "run_name": "INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3",
+        "broadcast_date": "2026-08-03",
+        "sid": "BHRI",
+        "ticker": "INDUSTOWER",
+        "child_count": "2",
+        "broadcast_date_ts": 1785695400,
+        "doc_id": "6a715f144e7abff3c6ea48f3",
+        "doc_type": "parent"
+      },
+      {
+        "score": 0.5616,
+        "index": "concall-chunks",
+        "sentiment": "neutral",
+        "doc_id": "6a715f144e7abff3c6ea48f3",
+        "fy": "FY27",
+        "keywords": "battery capex,diesel cost,opex to capex,energy model,customer compensation,revenue,infrastructure",
+        "page": "15",
+        "sid": "BHRI",
+        "neutral": "0.5",
+        "run_name": "INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3",
+        "doc_type": "child",
+        "quarter": "Q1",
+        "broadcast_date": "2026-08-03",
+        "tag": "N",
+        "negative": "0.05",
+        "positive": "0.45",
+        "text": "Battery deployment is positioned as a replacement for diesel variable cost, shifting energy economics from opex to a longer-term capex model while still preserving revenue for Indus Towers through customer compensation for the infrastructure.",
+        "parent_chunk": "Management said battery capex is intended to replace diesel variable cost with a longer-term, capex-based energy solution rather than creating a new cost burden for the company. They emphasized that revenue from this arrangement should still accrue to Indus Towers, only in a different form, and that customers would compensate the company for the infrastructure. The discussion also reaffirmed that, despite considering other opportunities in the past, the company's current strategic focus remains on expanding its core tower business in India, including lean towers and indoor building solutions, while pursuing Africa as the key international growth opportunity. Any additional diversification opportunities would be evaluated only if they create value, but they are not the present focus.",
+        "ticker": "INDUSTOWER",
+        "broadcast_date_ts": 1785695400
+      }
+    ]
+  }
+}

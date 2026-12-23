@@ -1,0 +1,19 @@
+{
+  "case_id": "WELCORP_02",
+  "tool": "get_presentation_data",
+  "arguments": {
+    "ticker": "WELCORP",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "query": "volumes utilization capacity operational KPIs",
+    "slide_type": "operating_metrics"
+  },
+  "started_at": "2026-09-10T10:35:42.053165+00:00",
+  "elapsed_seconds": 60.672,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

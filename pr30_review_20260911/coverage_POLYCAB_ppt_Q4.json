@@ -1,0 +1,2848 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "POLYCAB",
+    "period": "Q4FY26",
+    "source": "ppt",
+    "presentation": {
+      "pdf_name": "POLYCAB_May_2026.pdf",
+      "ticker": "POLYCAB",
+      "period": "Q4FY26",
+      "total_pages": 30,
+      "page 1": {
+        "slide_type": "cover_admin",
+        "slide_summary": "POLYCAB Q4 FY26 presentation cover slide dated 06 May 2026."
+      },
+      "page 2": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Polycab India Limited Q4 FY26 Financial Performance title slide for the company\u2019s Q4 FY26 earnings presentation."
+      },
+      "page 3": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Key Highlights",
+            "level": "h1"
+          },
+          {
+            "text": "Top-line (Revenue)",
+            "level": "h2"
+          },
+          {
+            "text": "Operating (EBITDA)",
+            "level": "h2"
+          },
+          {
+            "text": "Profitability (PAT)",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Top-line (Revenue)",
+            "headers": [
+              "Period",
+              "Amount",
+              "YoY",
+              "QoQ"
+            ],
+            "rows": [
+              [
+                "Q4FY26:",
+                "88,645 Mn",
+                "27% YoY",
+                "16% QoQ"
+              ],
+              [
+                "FY26:",
+                "2,88,838 Mn",
+                "29% YoY",
+                ""
+              ]
+            ],
+            "unit_context": "Mn"
+          },
+          {
+            "title": "Operating (EBITDA)",
+            "headers": [
+              "Period",
+              "Amount",
+              "YoY",
+              "QoQ"
+            ],
+            "rows": [
+              [
+                "Q4FY26:",
+                "11,613 Mn",
+                "13% YoY",
+                "20% QoQ"
+              ],
+              [
+                "FY26:",
+                "40,057 Mn",
+                "35% YoY",
+                ""
+              ]
+            ],
+            "unit_context": "Mn"
+          },
+          {
+            "title": "Profitability (PAT)",
+            "headers": [
+              "Period",
+              "Amount",
+              "YoY",
+              "QoQ"
+            ],
+            "rows": [
+              [
+                "Q4FY26:",
+                "7,856 Mn",
+                "7% YoY",
+                "25% QoQ"
+              ],
+              [
+                "FY26:",
+                "27,084 Mn",
+                "32% YoY",
+                ""
+              ]
+            ],
+            "unit_context": "Mn"
+          }
+        ],
+        "pdf_text": [
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "3"
+        ],
+        "slide_summary": "Polycab India Limited delivered broad-based growth across top-line, operating profit and PAT with both annual and quarterly improvements, signalling healthy demand and execution in the period. Annual performance shows stronger expansion in operating profitability and PAT relative to revenue, suggesting margin improvement and effective cost/operational leverage through the year. In Q4 the sequential gains were most pronounced at the bottom line, indicating that recent revenue growth is translating into amplified profit conversion."
+      },
+      "page 4": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Highest Ever Quarterly & Yearly Revenue and Profitability",
+            "level": "h1"
+          },
+          {
+            "text": "Revenue (\u20b9 Mn)",
+            "level": "h2"
+          },
+          {
+            "text": "EBITDA (\u20b9 Mn)  Margin",
+            "level": "h2"
+          },
+          {
+            "text": "PAT (\u20b9 Mn)  Margin",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Revenue (\u20b9 Mn)",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Revenue (\u20b9 Mn)",
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "69,858"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "76,361"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "88,645"
+              },
+              {
+                "label": "FY25",
+                "value": "2,24,083"
+              },
+              {
+                "label": "FY26",
+                "value": "2,88,838"
+              }
+            ]
+          },
+          {
+            "title": "EBITDA (\u20b9 Mn) and Margin",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "EBITDA (\u20b9 Mn) / Margin (%)",
+            "legend": [
+              "EBITDA (\u20b9 Mn)",
+              "Margin"
+            ],
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "10,254",
+                "series": "EBITDA (\u20b9 Mn)"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "9,661",
+                "series": "EBITDA (\u20b9 Mn)"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "11,613",
+                "series": "EBITDA (\u20b9 Mn)"
+              },
+              {
+                "label": "FY25",
+                "value": "29,602",
+                "series": "EBITDA (\u20b9 Mn)"
+              },
+              {
+                "label": "FY26",
+                "value": "40,057",
+                "series": "EBITDA (\u20b9 Mn)"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "14.7%",
+                "series": "Margin"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "12.7%",
+                "series": "Margin"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "13.1%",
+                "series": "Margin"
+              },
+              {
+                "label": "FY25",
+                "value": "13.2%",
+                "series": "Margin"
+              },
+              {
+                "label": "FY26",
+                "value": "13.9%",
+                "series": "Margin"
+              }
+            ]
+          },
+          {
+            "title": "PAT (\u20b9 Mn) and Margin",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "PAT (\u20b9 Mn) / Margin (%)",
+            "legend": [
+              "PAT (\u20b9 Mn)",
+              "Margin"
+            ],
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "7,344",
+                "series": "PAT (\u20b9 Mn)"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "6,302",
+                "series": "PAT (\u20b9 Mn)"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "7,856",
+                "series": "PAT (\u20b9 Mn)"
+              },
+              {
+                "label": "FY25",
+                "value": "20,455",
+                "series": "PAT (\u20b9 Mn)"
+              },
+              {
+                "label": "FY26",
+                "value": "27,084",
+                "series": "PAT (\u20b9 Mn)"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "10.5%",
+                "series": "Margin"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "8.3%",
+                "series": "Margin"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "8.9%",
+                "series": "Margin"
+              },
+              {
+                "label": "FY25",
+                "value": "9.1%",
+                "series": "Margin"
+              },
+              {
+                "label": "FY26",
+                "value": "9.4%",
+                "series": "Margin"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "The Company delivered strong 27% YoY growth in consolidated revenue in Q4FY26, driven by robust execution across both W&C and FMEG business. FY26 revenues crossed the \u20b9 285 Bn mark, reflecting continued business momentum",
+          "EBITDA grew by 13% YoY during the quarter, and by 35% YoY for FY26",
+          "Q4FY26 PAT registered a growth of 7%, with PAT margins at 8.9%. FY26 PAT increased 32% YoY, with PAT margins at 9.4%"
+        ],
+        "slide_summary": "Polycab India Limited delivered its strongest-ever quarterly and annual performance, with consolidated revenue, EBITDA and PAT all meaningfully higher year-on-year and FY26 notably ahead of FY25, reflecting sustained business momentum across W&C and FMEG. EBITDA expansion was driven by improved operating leverage, producing double-digit YoY EBITDA growth and higher EBITDA margins for FY26 versus prior periods. PAT improved both quarterly and annually with margin progression, indicating effective conversion of higher revenues into bottom-line profitability and stronger overall financial performance for FY26."
+      },
+      "page 5": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Key Highlights for FY26",
+            "level": "h1"
+          },
+          {
+            "text": "Market Share",
+            "level": "h2"
+          },
+          {
+            "text": "Capex",
+            "level": "h2"
+          },
+          {
+            "text": "Net Cash Position",
+            "level": "h2"
+          },
+          {
+            "text": "Dividend",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Key metrics FY25 vs FY26",
+            "headers": [
+              "FY25",
+              "Change",
+              "FY26",
+              "Metric"
+            ],
+            "rows": [
+              [
+                "26\u201327%",
+                "~4%",
+                "30\u201331%",
+                "Market Share - Market share gains in domestic organized W&C industry via strategic internal initiatives"
+              ],
+              [
+                "\u20b9 9.6 Bn",
+                "54%",
+                "\u20b9 14.8 Bn",
+                "Capex - Cash flows reinvested in business to capture strong demand opportunity"
+              ],
+              [
+                "\u20b9 24.6 Bn",
+                "71%",
+                "\u20b9 41.9 Bn",
+                "Net Cash Position - Net cash on balance sheet improved via optimizing cash flow"
+              ],
+              [
+                "\u20b9 35 per share",
+                "34%",
+                "\u20b9 47 per share",
+                "Dividend - Dividend payout ratio increased to 27.2%"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "5"
+        ],
+        "slide_summary": "Polycab India Limited delivered across-market progress in FY26: it increased market share in the domestic organized wiring & cables industry, reinvested cash flows into higher capex to capture strong demand, improved net cash on the balance sheet through optimized cash flow management, and raised returns to shareholders by increasing the dividend payout. Together these moves point to stronger operational cash generation, a shift toward growth investment while maintaining balance sheet improvement, and management confidence in demand and profitability going forward."
+      },
+      "page 6": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Growth Story Since Listing",
+            "level": "h1"
+          },
+          {
+            "text": "Revenue",
+            "level": "h2"
+          },
+          {
+            "text": "EBITDA Margin",
+            "level": "h2"
+          },
+          {
+            "text": "Net Cash",
+            "level": "h2"
+          },
+          {
+            "text": "International Business",
+            "level": "h2"
+          },
+          {
+            "text": "Market Share (Domestic Organized W&C)",
+            "level": "h2"
+          },
+          {
+            "text": "Dividend",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Revenue",
+            "type": "bar",
+            "x_axis": [
+              "FY19",
+              "FY26"
+            ],
+            "y_axis": "Revenue (\u20b9 Bn)",
+            "values": [
+              {
+                "label": "FY19",
+                "value": "\u20b9 80 Bn"
+              },
+              {
+                "label": "FY26",
+                "value": "\u20b9 289 Bn"
+              },
+              {
+                "label": "CAGR",
+                "value": "CAGR: 20%"
+              }
+            ]
+          },
+          {
+            "title": "EBITDA Margin",
+            "type": "bar",
+            "x_axis": [
+              "FY19",
+              "FY26"
+            ],
+            "y_axis": "EBITDA Margin (%)",
+            "values": [
+              {
+                "label": "FY19",
+                "value": "11.9%"
+              },
+              {
+                "label": "FY26",
+                "value": "13.9%"
+              },
+              {
+                "label": "Improvement",
+                "value": "194 bps"
+              }
+            ]
+          },
+          {
+            "title": "Net Cash",
+            "type": "bar",
+            "x_axis": [
+              "FY19",
+              "FY26"
+            ],
+            "y_axis": "Net Cash (\u20b9 Bn)",
+            "values": [
+              {
+                "label": "FY19",
+                "value": "\u20b9 0.45 Bn"
+              },
+              {
+                "label": "FY26",
+                "value": "\u20b9 41.9 Bn"
+              },
+              {
+                "label": "Multiple",
+                "value": "93x"
+              }
+            ]
+          },
+          {
+            "title": "International Business",
+            "type": "bar",
+            "x_axis": [
+              "FY19",
+              "FY26"
+            ],
+            "y_axis": "Revenue (\u20b9 Bn)",
+            "values": [
+              {
+                "label": "FY19",
+                "value": "\u20b9 2.5 Bn"
+              },
+              {
+                "label": "FY26",
+                "value": "\u20b9 15.7 Bn"
+              },
+              {
+                "label": "CAGR",
+                "value": "CAGR:30%"
+              }
+            ]
+          },
+          {
+            "title": "Market Share (Domestic Organized W&C)",
+            "type": "bar",
+            "x_axis": [
+              "FY19",
+              "FY26"
+            ],
+            "y_axis": "Market Share (%)",
+            "values": [
+              {
+                "label": "FY19",
+                "value": "18%"
+              },
+              {
+                "label": "FY26",
+                "value": "30-31%"
+              },
+              {
+                "label": "Increase (pp)",
+                "value": "12-13%"
+              }
+            ]
+          },
+          {
+            "title": "Dividend",
+            "type": "bar",
+            "x_axis": [
+              "FY19",
+              "FY26"
+            ],
+            "y_axis": "Dividend (\u20b9)",
+            "values": [
+              {
+                "label": "FY19",
+                "value": "\u20b9 3"
+              },
+              {
+                "label": "FY26",
+                "value": "\u20b9 47"
+              },
+              {
+                "label": "Multiple",
+                "value": "16x"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "6"
+        ],
+        "slide_summary": "Polycab India Limited has scaled materially since listing, with strong top-line expansion and rapid international business growth driven by high CAGRs, indicating successful geographic and volume expansion. Profitability has improved as EBITDA margin expanded meaningfully, reflecting better operating leverage and mix while the balance sheet strengthened substantially as net cash swung to a large positive position, providing significantly greater financial flexibility. The company has also converted improved cash generation into shareholder returns, with dividends rising multiple-fold, and gained notable share in the domestic organized wires & cables market, signaling competitive gains and stronger market positioning."
+      },
+      "page 7": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Shareholder Returns Since Listing 7 Years Back",
+            "level": "h1"
+          },
+          {
+            "text": "Market Capitalization increased at a CAGR of 50%",
+            "level": "h2"
+          },
+          {
+            "text": "~\u20b9 13,000 Mn of dividend distributed to shareholders*",
+            "level": "h3"
+          },
+          {
+            "text": "Market Cap ~\u20b9 1.25 Tn (~USD 13.1 Bn) (as of May 2026)",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Shareholder returns vs indices since listing",
+            "type": "line",
+            "x_axis": [
+              "Apr-19",
+              "May-19",
+              "Jun-19",
+              "Jul-19",
+              "Aug-19",
+              "Sep-19",
+              "Oct-19",
+              "Nov-19",
+              "Dec-19",
+              "Jan-20",
+              "Feb-20",
+              "Mar-20",
+              "Apr-20",
+              "May-20",
+              "Jun-20",
+              "Jul-20",
+              "Aug-20",
+              "Sep-20",
+              "Oct-20",
+              "Nov-20",
+              "Dec-20",
+              "Jan-21",
+              "Feb-21",
+              "Mar-21",
+              "Apr-21",
+              "May-21",
+              "Jun-21",
+              "Jul-21",
+              "Aug-21",
+              "Sep-21",
+              "Oct-21",
+              "Nov-21",
+              "Dec-21",
+              "Jan-22",
+              "Feb-22",
+              "Mar-22",
+              "Apr-22",
+              "May-22",
+              "Jun-22",
+              "Jul-22",
+              "Aug-22",
+              "Sep-22",
+              "Oct-22",
+              "Nov-22",
+              "Dec-22",
+              "Jan-23",
+              "Feb-23",
+              "Mar-23",
+              "Apr-23",
+              "May-23",
+              "Jun-23",
+              "Jul-23",
+              "Aug-23",
+              "Sep-23",
+              "Oct-23",
+              "Nov-23",
+              "Dec-23",
+              "Jan-24",
+              "Feb-24",
+              "Mar-24",
+              "Apr-24",
+              "May-24",
+              "Jun-24",
+              "Jul-24",
+              "Aug-24",
+              "Sep-24",
+              "Oct-24",
+              "Nov-24",
+              "Dec-24",
+              "Jan-25",
+              "Feb-25",
+              "Mar-25",
+              "Apr-25",
+              "May-25",
+              "Jun-25",
+              "Jul-25",
+              "Aug-25",
+              "Sep-25",
+              "Oct-25",
+              "Nov-25",
+              "Dec-25",
+              "Jan-26",
+              "Feb-26",
+              "Mar-26",
+              "Apr-26"
+            ],
+            "y_axis": "Indexed returns (%)",
+            "legend": [
+              "POLYCAB",
+              "BSE SENSEX",
+              "NIFTY 50",
+              "NIFTY 500",
+              "MSCI India"
+            ],
+            "values": [
+              {
+                "label": "Right-hand performance label (latest)",
+                "value": "1,099%",
+                "series": "POLYCAB"
+              },
+              {
+                "label": "Right-hand performance label (latest)",
+                "value": "219%",
+                "series": "NIFTY 500"
+              },
+              {
+                "label": "Right-hand performance label (latest)",
+                "value": "206%",
+                "series": "MSCI India"
+              },
+              {
+                "label": "Right-hand performance label (latest)",
+                "value": "196%",
+                "series": "NIFTY 50"
+              },
+              {
+                "label": "Right-hand performance label (latest)",
+                "value": "190%",
+                "series": "BSE SENSEX"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Market Cap in USD calculated using USD \u20b9 spot rate of 90",
+          "*excluding \u20b9 40 per share dividend proposed for FY26"
+        ],
+        "slide_summary": "Polycab India Limited has generated substantially higher shareholder returns since listing, materially outperforming major benchmarks where the broader indices moved together as a cluster while Polycab emerged as a clear outlier. This sustained and volatile upward trajectory, combined with significant dividends and rising market capitalization, indicates strong investor confidence and meaningful shareholder value creation driven by the company\u2019s performance. Relative to peers, the stock\u2019s steep appreciation and sharper drawdowns suggest higher growth realization but also greater volatility, underscoring both the company's market leadership and elevated sensitivity to market cycles."
+      },
+      "page 8": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Polycab India Limited section title slide introducing the Wires & Cables segment in the Q4 FY26 Earnings Presentation."
+      },
+      "page 9": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Strong execution leading to consistent market share gains",
+            "level": "h1"
+          },
+          {
+            "text": "Revenue (\u20b9 Mn)",
+            "level": "h2"
+          },
+          {
+            "text": "EBIT (\u20b9 Mn)",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Revenue (\u20b9 Mn)",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Revenue (\u20b9 Mn)",
+            "legend": [
+              "Revenue",
+              "Growth annotation"
+            ],
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "59,201",
+                "series": "Revenue"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "67,413",
+                "series": "Revenue"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "76,735",
+                "series": "Revenue"
+              },
+              {
+                "label": "FY25",
+                "value": "1,88,881",
+                "series": "Revenue"
+              },
+              {
+                "label": "FY26",
+                "value": "2,51,789",
+                "series": "Revenue"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "30% YoY",
+                "series": "Growth annotation"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "14% QoQ",
+                "series": "Growth annotation"
+              },
+              {
+                "label": "FY25",
+                "value": "33% YoY",
+                "series": "Growth annotation"
+              }
+            ]
+          },
+          {
+            "title": "EBIT (\u20b9 Mn)",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "EBIT (\u20b9 Mn)",
+            "legend": [
+              "EBIT",
+              "Margin",
+              "Growth annotation"
+            ],
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "8,926",
+                "series": "EBIT"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "8,189",
+                "series": "EBIT"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "10,069",
+                "series": "EBIT"
+              },
+              {
+                "label": "FY25",
+                "value": "25,722",
+                "series": "EBIT"
+              },
+              {
+                "label": "FY26",
+                "value": "34,304",
+                "series": "EBIT"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "15.1%",
+                "series": "Margin"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "12.1%",
+                "series": "Margin"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "13.1%",
+                "series": "Margin"
+              },
+              {
+                "label": "FY25",
+                "value": "13.6%",
+                "series": "Margin"
+              },
+              {
+                "label": "FY26",
+                "value": "13.6%",
+                "series": "Margin"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "13% YoY",
+                "series": "Growth annotation"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "23% QoQ",
+                "series": "Growth annotation"
+              },
+              {
+                "label": "FY25",
+                "value": "33% YoY",
+                "series": "Growth annotation"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "The domestic W&C business delivered strong performance, registering 30% YoY growth during the quarter, despite multiple industry headwinds. This was driven by execution excellence under Project Spring, which also enabled the company to gain ~4% market share during the year.",
+          "Cables outperformed Wires during the quarter. Within the cables segment, institutional sales growth outpaced channel sales growth.",
+          "The international business recorded a 18% YoY increase, contributing 4.4% to consolidated revenues. During the year, the company expanded its global footprint by adding 10 new geographies, taking its presence to 94 countries.",
+          "The margin decline on YoY basis was primarily due to an unfavorable mix shift, led by led by lower export contribution, higher institutional sales, and operating deleverage. EBITDA margins continue to remained within the guided range of 12%\u201314%.",
+          "Polycab India Limited | Q4 FY26 Earnings Presentation"
+        ],
+        "slide_summary": "Polycab India Limited delivered robust top-line and operating-profit expansion across the period, driven by strong domestic execution under Project Spring which also helped the company gain market share. EBIT expanded alongside revenue growth but margins moderated from prior levels and were impacted by an unfavorable mix shift \u2014 notably lower export contribution, higher institutional sales and operating deleverage \u2014 though margins remained within the guided range. Cables outperformed Wires and international expansion materially diversified revenues, supporting consolidated growth trajectory."
+      },
+      "page 10": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Geographic Reach: Domestic & International",
+            "level": "h1"
+          },
+          {
+            "text": "Domestic Zone-Wise W&C Distributors Split",
+            "level": "h2"
+          },
+          {
+            "text": "International Business Spread",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Domestic Zone-Wise W&C Distributors Split",
+            "type": "pie",
+            "x_axis": [
+              "East",
+              "North",
+              "South",
+              "West"
+            ],
+            "y_axis": "Percentage (%)",
+            "values": [
+              {
+                "label": "East",
+                "value": "22%"
+              },
+              {
+                "label": "North",
+                "value": "31%"
+              },
+              {
+                "label": "South",
+                "value": "28%"
+              },
+              {
+                "label": "West",
+                "value": "19%"
+              }
+            ]
+          },
+          {
+            "title": "International Business Spread",
+            "type": "bar",
+            "x_axis": [
+              "FY19",
+              "FY20",
+              "FY21",
+              "FY22",
+              "FY23",
+              "FY24",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "*No. of Countries",
+            "values": [
+              {
+                "label": "FY19",
+                "value": "48"
+              },
+              {
+                "label": "FY20",
+                "value": "53"
+              },
+              {
+                "label": "FY21",
+                "value": "58"
+              },
+              {
+                "label": "FY22",
+                "value": "63"
+              },
+              {
+                "label": "FY23",
+                "value": "70"
+              },
+              {
+                "label": "FY24",
+                "value": "79"
+              },
+              {
+                "label": "FY25",
+                "value": "84"
+              },
+              {
+                "label": "FY26",
+                "value": "94"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "*By Count",
+          "*No. of Countries",
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "10"
+        ],
+        "slide_summary": "Polycab India Limited's domestic distribution is concentrated primarily in the North and South zones, with the North being the single largest zone and the West the smallest, indicating a regional skew in its W&C distributor network that may require targeted expansion or support in underrepresented zones. Internationally the company's geographic footprint has expanded steadily across fiscal years, showing consistent year-on-year increases in the number of countries served and suggesting a deliberate push to broaden global presence and diversify markets. The combination of a concentrated domestic network and steadily widening international reach implies the company is balancing strong regional domestic penetration with an accelerating focus on geographic diversification abroad."
+      },
+      "page 11": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Powering India's Development",
+            "level": "h1"
+          },
+          {
+            "text": "Konkan Railway Corporation",
+            "level": "h3"
+          },
+          {
+            "text": "Infrastructure",
+            "level": "h2"
+          },
+          {
+            "text": "Jagannath Gupta Institute of Medical Sciences & Hospital",
+            "level": "h3"
+          },
+          {
+            "text": "Unity Mall",
+            "level": "h3"
+          },
+          {
+            "text": "Commercial and Urban Development",
+            "level": "h2"
+          },
+          {
+            "text": "Agartala Smart City",
+            "level": "h3"
+          },
+          {
+            "text": "Specialized Projects",
+            "level": "h2"
+          },
+          {
+            "text": "Gujarat Transmission Projects",
+            "level": "h3"
+          },
+          {
+            "text": "Energy and Power",
+            "level": "h2"
+          },
+          {
+            "text": "Data Center - Vodafone",
+            "level": "h3"
+          },
+          {
+            "text": "Education and Data Centers",
+            "level": "h2"
+          },
+          {
+            "text": "Coal Washery Project",
+            "level": "h3"
+          },
+          {
+            "text": "Utility",
+            "level": "h2"
+          },
+          {
+            "text": "Building Nation",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Infrastructure",
+            "headers": [
+              "Item"
+            ],
+            "rows": [
+              [
+                "Railway (Konkan Railway Corporation, Vande Bharat, West Central Railway, Rail Vikas Nigam)"
+              ],
+              [
+                "Airport (Navi Mumbai Airport)"
+              ],
+              [
+                "Road and Highway (Afcons infrastructure, Larser & Turbo, NHAI)"
+              ]
+            ]
+          },
+          {
+            "title": "Commercial and Urban Development",
+            "headers": [
+              "Item"
+            ],
+            "rows": [
+              [
+                "Hospital (Sum Hospital, BASE Hospital, Medical College, Jagannath Gupta Institute of Medical Sciences & Hospital)"
+              ],
+              [
+                "Residential Building (Pearl The Central Park, Utalika)"
+              ],
+              [
+                "Commercial Building (Unity Mall)"
+              ],
+              [
+                "Manufacturing units (BKT Tyres, Arcelormittal Nippon Steel, Sam(India) Builtwell)"
+              ]
+            ]
+          },
+          {
+            "title": "Specialized Projects",
+            "headers": [
+              "Item"
+            ],
+            "rows": [
+              [
+                "Smart City Project(Agartala Smart City)"
+              ],
+              [
+                "EV Charging Stations (Westone Infrastructure Pvt. Ltd, Bihar)"
+              ],
+              [
+                "Smart Sports Stadium (Jajpur Sports Stadium)"
+              ],
+              [
+                "Institute of Public Administration (Shri Krishna Institute of Public Administration (ATI))"
+              ]
+            ]
+          },
+          {
+            "title": "Energy and Power",
+            "headers": [
+              "Item"
+            ],
+            "rows": [
+              [
+                "Transmission and Distribution (Gujarat Transmission Projects, (Southern Power Distribution Co.Of Telengana, Maharastra State Electricity))"
+              ],
+              [
+                "Renewable Project (Damodar Valley Corporation Project, Everrenew, Waaree Renewable, Kirloskar Ferrous Industries)"
+              ]
+            ]
+          },
+          {
+            "title": "Education and Data Centers",
+            "headers": [
+              "Item"
+            ],
+            "rows": [
+              [
+                "Educational Institutes (Jagannath Gupta Institute of Medical Sciences & Hospital, Ram Janki Medical College)"
+              ],
+              [
+                "Data centers (Vodafone Idea)"
+              ]
+            ]
+          },
+          {
+            "title": "Utility",
+            "headers": [
+              "Item"
+            ],
+            "rows": [
+              [
+                "Coal Washery Project (Aryan Ispat & Steel Pvt Ltd, Global Coal Mining Pvt Ltd)"
+              ],
+              [
+                "Oil & Gas (ONGC Project)"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "11"
+        ],
+        "slide_summary": "Polycab India Limited presents a diversified project portfolio spanning infrastructure, commercial and urban development, specialized projects, energy and power, education and data centers, and utilities, indicating broad end-market exposure across both public and private sectors. The combination of large public infrastructure works (railways, airports, roads), urban development projects (hospitals, residential and commercial buildings), and growing nodes like EV charging, data centers and renewable projects implies the company is positioned to benefit from India's long-term urbanization, electrification and digitalization trends while generating stable, large-scale contract flows. This breadth reduces reliance on any single sector but also implies operational complexity and exposure to multiple regulatory and execution risks across geographies and government-led programmes."
+      },
+      "page 12": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "FMEG",
+            "level": "h1"
+          }
+        ],
+        "pdf_text": [
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "12"
+        ],
+        "slide_summary": "Polycab India Limited's FMEG segment is being positioned as a distinct consumer-facing growth pillar, with clear emphasis on a broad product portfolio spanning fans, lighting, switches, solar/renewable offerings and related electrical accessories. The visual emphasis on diverse product categories implies a strategic focus on brand-building, cross\u2011sell opportunities and expanding end\u2011consumer reach within the FMEG vertical. This slide signals management prioritisation of FMEG as a complementary growth engine alongside its core business, highlighting diversification into energy-efficient and renewable product lines."
+      },
+      "page 13": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "FMEG Momentum Accelerates; Profitability continues to Improve",
+            "level": "h1"
+          },
+          {
+            "text": "Revenue (\u20b9 Mn)",
+            "level": "h2"
+          },
+          {
+            "text": "EBIT (\u20b9 Mn)",
+            "level": "h2"
+          },
+          {
+            "text": "Margin",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Revenue (\u20b9 Mn)",
+            "headers": [
+              "Period",
+              "Revenue (\u20b9 Mn)",
+              "Growth"
+            ],
+            "rows": [
+              [
+                "Q4FY25",
+                "4,692",
+                "47% YoY"
+              ],
+              [
+                "Q3FY26",
+                "4,878",
+                "42% QoQ"
+              ],
+              [
+                "Q4FY26",
+                "6,918"
+              ],
+              [
+                "FY25",
+                "16,535",
+                "25% YoY"
+              ],
+              [
+                "FY26",
+                "20,693"
+              ]
+            ],
+            "unit_context": "\u20b9 Mn"
+          },
+          {
+            "title": "EBIT (\u20b9 Mn) and Margin",
+            "headers": [
+              "Period",
+              "EBIT (\u20b9 Mn)",
+              "Margin"
+            ],
+            "rows": [
+              [
+                "Q4FY25",
+                "23",
+                "0.5%"
+              ],
+              [
+                "Q3FY26",
+                "142",
+                "2.9%"
+              ],
+              [
+                "Q4FY26",
+                "286",
+                "4.1%"
+              ],
+              [
+                "FY25",
+                "-382",
+                "-2.3%"
+              ],
+              [
+                "FY26",
+                "548",
+                "2.7%"
+              ]
+            ],
+            "unit_context": "\u20b9 Mn"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Revenue (\u20b9 Mn)",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Revenue (\u20b9 Mn)",
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "4,692"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "4,878"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "6,918"
+              },
+              {
+                "label": "FY25",
+                "value": "16,535"
+              },
+              {
+                "label": "FY26",
+                "value": "20,693"
+              }
+            ]
+          },
+          {
+            "title": "EBIT (\u20b9 Mn)",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "EBIT (\u20b9 Mn) / Margin",
+            "legend": [
+              "EBIT",
+              "Margin"
+            ],
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "23",
+                "series": "EBIT"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "0.5%",
+                "series": "Margin"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "142",
+                "series": "EBIT"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "2.9%",
+                "series": "Margin"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "286",
+                "series": "EBIT"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "4.1%",
+                "series": "Margin"
+              },
+              {
+                "label": "FY25",
+                "value": "-382",
+                "series": "EBIT"
+              },
+              {
+                "label": "FY25",
+                "value": "-2.3%",
+                "series": "Margin"
+              },
+              {
+                "label": "FY26",
+                "value": "548",
+                "series": "EBIT"
+              },
+              {
+                "label": "FY26",
+                "value": "2.7%",
+                "series": "Margin"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "The FMEG business concluded a strong year with a solid Q4 performance, delivering 47% YoY growth for the quarter. Full-year revenues reached an all-time high of \n20,693 Mn, reflecting a 25% YoY increase.",
+          "All product categories sustained their growth momentum. Solar products emerged as a standout performer, delivering nearly 2x growth YoY and becoming the largest category within the FMEG portfolio.",
+          "Segment profitability continued to improve, despite higher investments in brand-building initiatives. This was supported by operating leverage and a favorable product mix shift, in line with Project Spring guidance of achieving EBITDA margins of 8\t6% by FY30",
+          "Polycab India Limited | Q4 FY26 Earnings Presentation"
+        ],
+        "slide_summary": "Polycab India Limited's FMEG business accelerated revenue growth and delivered a strong quarter, lifting full-year revenues to an all-time high and showing clear sequential and year-on-year improvement. Profitability materially improved as the segment moved from a full-year loss to a positive EBIT outcome in the latest year and margins expanded across recent quarters, indicating improving operating leverage and effective product mix shift. The growth was broad-based across categories with solar emerging as a standout, and management highlights suggest continued focus on brand investment while driving toward mid-term margin targets."
+      },
+      "page 14": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Polycab India Limited section slide introducing the EPC segment of the Q4 FY26 earnings presentation."
+      },
+      "page 15": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "EPC Segment",
+            "level": "h1"
+          },
+          {
+            "text": "Revenue (\u20b9 Mn)",
+            "level": "h2"
+          },
+          {
+            "text": "EBIT (\u20b9 Mn)",
+            "level": "h2"
+          },
+          {
+            "text": "Margin",
+            "level": "h3"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Revenue (\u20b9 Mn)",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Revenue (\u20b9 Mn)",
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "6,028 (-15% YoY)"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "4,069 (25% QoQ)"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "5,098"
+              },
+              {
+                "label": "FY25",
+                "value": "19,192 (-13% YoY)"
+              },
+              {
+                "label": "FY26",
+                "value": "16,665"
+              }
+            ]
+          },
+          {
+            "title": "EBIT (\u20b9 Mn)",
+            "type": "combo",
+            "x_axis": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "EBIT (\u20b9 Mn) and Margin",
+            "legend": [
+              "EBIT",
+              "Margin"
+            ],
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "564 (-31% YoY)",
+                "series": "EBIT"
+              },
+              {
+                "label": "Q4FY25",
+                "value": "9.4%",
+                "series": "Margin"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "272 (42% QoQ)",
+                "series": "EBIT"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "6.7%",
+                "series": "Margin"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "386",
+                "series": "EBIT"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "7.6%",
+                "series": "Margin"
+              },
+              {
+                "label": "FY25",
+                "value": "1,806 (-8% YoY)",
+                "series": "EBIT"
+              },
+              {
+                "label": "FY25",
+                "value": "9.4%",
+                "series": "Margin"
+              },
+              {
+                "label": "FY26",
+                "value": "1,655",
+                "series": "EBIT"
+              },
+              {
+                "label": "FY26",
+                "value": "9.9%",
+                "series": "Margin"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Revenue for the quarter and FY26 was impacted by the timing of the project execution cycle, resulting in a 15% YoY decrease for the quarter and a 13% YoY decrease for the full year",
+          "EBIT decreased by 31% YoY for the quarter, while FY26 EBIT declined by 8% YoY compared to the previous year.",
+          "The company continues to maintain a healthy order book supporting upcoming execution.",
+          "Annual sustainable operating margin expected to be in high single digit over mid-to-long term"
+        ],
+        "slide_summary": "EPC Segment experienced lower revenue driven by project execution timing, resulting in both the quarter and the full year showing year-on-year declines, which indicates uneven project delivery rather than a structural demand shortfall. EBIT contracted sharply on a year-on-year basis for the quarter while the annual EBIT decline was more modest, and margins remain in the high single-digit range with some quarter-to-quarter variability; this suggests pressure on near-term profitability but relative stability at the annual level. The business retains a healthy order book and management expects sustainable operating margins in the high single digits over the mid-to-long term, supporting near-term execution visibility despite timing-related revenue fluctuations."
+      },
+      "page 16": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Polycab India Limited section title slide introducing \"Project Spring\" within the Q4 FY26 Earnings Presentation."
+      },
+      "page 17": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Project Spring Update: Execution Momentum Building Up",
+            "level": "h1"
+          },
+          {
+            "text": "WW&C Business",
+            "level": "h2"
+          },
+          {
+            "text": "FMEG Business",
+            "level": "h2"
+          },
+          {
+            "text": "Cash Flow",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "WW&C Business - Guidance and FY25/FY26 performance",
+            "headers": [
+              "FY30 Guidance",
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "~1.5x\nof Market Growth in Core segments",
+                "~1.5x",
+                "1.5x\u20132x"
+              ],
+              [
+                "11 \u2013 13%\nWires & Cables EBITDA",
+                "Ahead of Guidance",
+                "Ahead of Guidance"
+              ],
+              [
+                ">10%\nContribution from Exports",
+                "6.0%",
+                "5.4%"
+              ]
+            ]
+          },
+          {
+            "title": "FMEG Business - Guidance and FY25/FY26 performance",
+            "headers": [
+              "FY30 Guidance",
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "1.5x \u2013 2x\nof Market Growth in FMEG",
+                "~3x",
+                "~3x\u20134x"
+              ],
+              [
+                "8 \u2013 10%\nFMEG EBITDA",
+                "-2.3%",
+                "In-line with Guidance"
+              ]
+            ]
+          },
+          {
+            "title": "Cash Flow - Capex and Dividend Payout",
+            "headers": [
+              "FY30 Guidance",
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "\u20b9 12\u2013 16 Bn\nAnnual Capex",
+                "\u20b9 9.6 Bn",
+                "\u20b9 14.8 Bn"
+              ],
+              [
+                ">30%\nDividend Payout",
+                "26.3%\nIncreased from 25.5% in FY24",
+                "~27.2%"
+              ]
+            ],
+            "unit_context": "\u20b9 Bn (for Annual Capex row)"
+          }
+        ],
+        "pdf_text": [
+          "Increased from 25.5% in FY24",
+          "Forward Looking Statements"
+        ],
+        "slide_summary": "Polycab India Limited shows improving execution momentum across its Wires & Cables and FMEG businesses with FY25 and FY26 performance described as ahead of or in-line with guidance while FY30 targets remain more ambitious. The Wires & Cables segment is highlighted as ahead of guidance in the near term and targets a materially higher market outperformance and double\u2011digit EBITDA by the medium term, with export contribution expected to be significantly higher by FY30 than current-year levels. The FMEG business targets elevated market outperformance by FY30 after a weak FY25 EBITDA showing and a recovery to in\u2011line performance in FY26. The company plans higher annual capex over time and maintains a healthy dividend-payout policy, with the FY25 payout noted as increased relative to FY24 and remaining around the mid-to-high twenties in FY26."
+      },
+      "page 18": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "ESG",
+            "level": "h1"
+          }
+        ],
+        "pdf_text": [
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "18"
+        ],
+        "slide_summary": "Polycab India Limited is introducing its ESG (Environmental, Social, Governance) section, indicating that sustainability and related initiatives are a designated strategic focus for the company. The slide functions as a section divider rather than presenting metrics, so no operational or financial ESG data is provided here and it signals an upcoming set of slides that will detail policies, targets, or performance. The visual emphasis on environmental imagery suggests the company intends to highlight environmental sustainability as a key theme in the following content."
+      },
+      "page 19": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Polycab ESG: Journey so far",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "ESG Journey timeline",
+            "headers": [
+              "Year",
+              "Activities"
+            ],
+            "rows": [
+              [
+                "2020",
+                "Annual Report + Business Responsibility Report (BRR)"
+              ],
+              [
+                "2021",
+                "1st Integrated Report (Including BRR)"
+              ],
+              [
+                "2022",
+                "\u2022 Materiality Assessment\n\u2022 GRI Limited Assurance"
+              ],
+              [
+                "2023",
+                "\u2022 1st BRSR Report\n\u2022 Set Near-Term Internal ESG Targets\n\u2022 ESG Committee"
+              ],
+              [
+                "2024",
+                "\u2022 GHG Inventorization\n\u2022 BRSR Core- Reasonable Assurance"
+              ],
+              [
+                "2025",
+                "\u2022 Appointed Chief Sustainability Officer\n\u2022 5 Year ESG Goals (FY30)"
+              ],
+              [
+                "2026",
+                "\u2022 Climate Risk Assessment\n\u2022 Double Materiality Assessment\n\u2022 Review of Policies aligned to CDP, DJSI, EcoVadis\n\u2022 Scope 3 - Hybrid (9 categories)"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "ESG: Environmental, Social & Governance; BRSR: Business Responsibility and Sustainability Reporting; GHG: Greenhouse Gases",
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "19"
+        ],
+        "slide_summary": "Polycab India Limited has progressively matured its ESG programme from basic reporting toward formal assurance, governance and strategic target-setting, demonstrating a shift from disclosure to accountability. The company has introduced materiality assessments and third-party assurance, established governance structures and near-term internal targets, developed GHG inventory capabilities and sought reasonable assurance on BRSR disclosures, and appointed senior sustainability leadership with multi-year ESG goals. The current focus on climate risk assessment, double materiality, policy alignment with CDP/DJSI/EcoVadis and expanded Scope 3 coverage indicates strengthening data quality and external benchmarking orientation, positioning the company to meet medium-term ESG commitments and investor/regulatory expectations."
+      },
+      "page 20": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Polycab ESG: Double Materiality Matrix & Governance Mechanism",
+            "level": "h1"
+          },
+          {
+            "text": "Polycab\u2019s Purpose \u2013 \u201cConnecting All to a Brighter Future\u201d",
+            "level": "h2"
+          },
+          {
+            "text": "Double Materiality Matrix",
+            "level": "h2"
+          },
+          {
+            "text": "ESG Governance Mechanism",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Double Materiality Matrix",
+            "type": "other",
+            "x_axis": "Impact Materiality (Minimal, Informative, Important, Significant, Critical)",
+            "y_axis": "Financial Materiality (Minimal, Informative, Important, Significant, Critical)",
+            "legend": [
+              "High",
+              "Medium",
+              "Low",
+              "Governance",
+              "Social",
+              "Environmental"
+            ],
+            "values": [
+              {
+                "label": "Energy and Emissions",
+                "value": "Impact Materiality: Critical; Financial Materiality: Critical",
+                "series": "High"
+              },
+              {
+                "label": "Climate Change",
+                "value": "Impact Materiality: Critical; Financial Materiality: Critical",
+                "series": "High"
+              },
+              {
+                "label": "Occupational Health & Safety",
+                "value": "Impact Materiality: Significant\u2013Critical; Financial Materiality: Significant\u2013Critical",
+                "series": "High"
+              },
+              {
+                "label": "Responsible Value Chain Management",
+                "value": "Impact Materiality: Significant\u2013Critical; Financial Materiality: Significant\u2013Critical",
+                "series": "High"
+              },
+              {
+                "label": "Product Safety and Quality",
+                "value": "Impact Materiality: Informative\u2013Important; Financial Materiality: Significant",
+                "series": "Medium"
+              },
+              {
+                "label": "Product Innovation & Stewardship",
+                "value": "Impact Materiality: Informative\u2013Important; Financial Materiality: Important\u2013Significant",
+                "series": "Medium"
+              },
+              {
+                "label": "Data Privacy & Cyber Security",
+                "value": "Impact Materiality: Important; Financial Materiality: Significant",
+                "series": "Medium"
+              },
+              {
+                "label": "Human Rights & Inclusive Workplace",
+                "value": "Impact Materiality: Important; Financial Materiality: Important\u2013Significant",
+                "series": "Medium"
+              },
+              {
+                "label": "Customer Trust & Integrity",
+                "value": "Impact Materiality: Informative\u2013Important; Financial Materiality: Important",
+                "series": "Medium"
+              },
+              {
+                "label": "Human Capital Management",
+                "value": "Impact Materiality: Informative\u2013Important; Financial Materiality: Informative\u2013Important",
+                "series": "Low"
+              },
+              {
+                "label": "Community Development",
+                "value": "Impact Materiality: Important; Financial Materiality: Informative\u2013Important",
+                "series": "Low"
+              },
+              {
+                "label": "Biodiversity & Nature Protection",
+                "value": "Impact Materiality: Important; Financial Materiality: Informative",
+                "series": "Low"
+              },
+              {
+                "label": "Water Stewardship",
+                "value": "Impact Materiality: Informative\u2013Important; Financial Materiality: Informative",
+                "series": "Low"
+              },
+              {
+                "label": "Corporate Governance & Ethical Conduct",
+                "value": "Impact Materiality: Minimal\u2013Informative; Financial Materiality: Informative\u2013Important",
+                "series": "Low"
+              },
+              {
+                "label": "Economic Growth & Risk Management",
+                "value": "Impact Materiality: Minimal\u2013Informative; Financial Materiality: Informative\u2013Important",
+                "series": "Low"
+              }
+            ]
+          }
+        ],
+        "trees": [
+          {
+            "title": "ESG Governance Mechanism",
+            "nodes": [
+              {
+                "label": "The Board",
+                "parent": null
+              },
+              {
+                "label": "CSR & ESG Committee",
+                "parent": "The Board"
+              },
+              {
+                "label": "ESG Council",
+                "parent": "CSR & ESG Committee"
+              },
+              {
+                "label": "ESG Working Groups",
+                "parent": "ESG Council"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "20"
+        ],
+        "slide_summary": "Polycab India Limited positions environmental issues\u2014notably energy & emissions and climate change\u2014as the most material topics with the highest impact on both impact and financial materiality, while occupational health & safety and responsible supply-chain practices are also prioritized among high-material items. A cluster of social and governance topics such as data privacy, product safety, product innovation and human rights sit in the medium materiality band, indicating notable but lower immediate financial risk compared with environmental issues, and a broader set of community, biodiversity, water and human-capital topics are lower on the materiality scale. Governance is structured top-down with the Board overseeing a CSR & ESG Committee, supported by an ESG Council and operational ESG Working Groups, implying formal oversight and delegated implementation to translate materiality priorities into action across the organisation."
+      },
+      "page 21": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Polycab ESG Goals for 2030",
+            "level": "h1"
+          },
+          {
+            "text": "Environment",
+            "level": "h2"
+          },
+          {
+            "text": "Social",
+            "level": "h2"
+          },
+          {
+            "text": "Governance",
+            "level": "h2"
+          },
+          {
+            "text": "ESG Goals - FY30",
+            "level": "h3"
+          },
+          {
+            "text": "FY25 Performance",
+            "level": "h3"
+          },
+          {
+            "text": "FY26 Performance",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Polycab ESG Goals and FY Performance (Environment / Social / Governance)",
+            "headers": [
+              "Row",
+              "Renewable electricity consumption",
+              "Waste to Landfill / E-waste Recycling",
+              "Net Zero Product / LCA",
+              "Recycle Water Usage",
+              "Permanent Women Employees",
+              "Training per Employee per Year",
+              "Lost Time Injury Frequency Rate / Aim For Zero Harm",
+              "Lives Positively Impacted through Social Responsibility Initiatives",
+              "Strategic Suppliers to be assessed / Identified",
+              "Women's Representation in Senior Leadership Role"
+            ],
+            "rows": [
+              [
+                "ESG Goals - FY30",
+                "50% Renewable electricity consumption",
+                "Zero Waste to Landfill",
+                "At least 1 Net Zero Product",
+                "30% Recycle Water Usage",
+                "11% Permanent Women Employees",
+                "30 Hrs* Training per Employee per Year",
+                "Aim For Zero Harm",
+                "1 Mn Lives Positively Impacted through Social Responsibility Initiatives",
+                "100% Strategic Suppliers to be assessed on ESG Criteria",
+                "15%\u00b9 Women's Representation in Senior Leadership Role"
+              ],
+              [
+                "FY25 Performance",
+                "17% Renewable electricity consumption",
+                "752 Tonnes Waste to Landfill",
+                "6 LCA Completed (Cradle to Gate)",
+                "-",
+                "5.84% Permanent Women Employees",
+                "13.7 Hrs* Training per Employee per Year",
+                "0 for Employees 0.11 for Workers Lost Time Injury Frequency Rate",
+                "~0.24 Mn Lives Positively Impacted through Social Responsibility Initiatives",
+                "-",
+                "6%\u00b9 Women's Representation in Senior Leadership Role"
+              ],
+              [
+                "FY26 Performance",
+                "18.3% Renewable electricity consumption",
+                "100% Recycling of E-waste Generated 340 Tonnes Waste to Landfill",
+                "Additional 8 LCA Completed (Cradle to Grave)",
+                "Completed PAN India Feasibility Study and Initiated Smart Water System at one Manufacturing Unit",
+                "5.82% Permanent Women Employees",
+                "15.8 Hrs* Training per Employee per Year",
+                "0 for Employees 0.067 for Workers Lost Time Injury Frequency Rate",
+                "0.51 Mn Lives Positively Impacted through Social Responsibility Initiatives",
+                "Strategic Suppliers Identified Capacity Building Sessions have been commenced",
+                "5.3%\u00b9 Women's Representation in Senior Leadership Role"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "* Training Hrs include permanent employees and workers",
+          "\u00b9 Senior Leadership - Employee (permanent and fixed contract) at AVP or above roles",
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "Forward Looking Statements"
+        ],
+        "slide_summary": "Polycab India Limited is setting ambitious FY30 ESG targets across environment, social and governance, including a major increase in renewable electricity, eliminating landfill waste, developing net-zero products, boosting water recycling, increasing women in senior roles, raising training hours, driving toward zero harm and mandating supplier ESG assessments. Current performance shows progress in several areas\u2014renewable electricity share is increasing and training hours have risen, lifecycle assessments and supplier engagement have advanced, safety performance for workers improved and social impact initiatives scaled up\u2014but these operational gains remain materially short of the FY30 ambitions. Gender diversity in senior leadership remains low with minimal change year-on-year, water recycling is at the feasibility/pilot stage, and waste/e-waste metrics show activity (recycling initiatives and reductions) but indicate continued work is required to meet the zero-landfill and larger recycling targets."
+      },
+      "page 22": {
+        "slide_type": "corporate_structure",
+        "headings": [
+          {
+            "text": "Shareholding Pattern",
+            "level": "h1"
+          }
+        ],
+        "pdf_text": [
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "22"
+        ],
+        "slide_summary": "Polycab India Limited signals that ownership composition and investor mix are a focus of this section, implying management intends to disclose details relevant to control and governance. Emphasizing the shareholding pattern suggests relevance for assessing promoter control, investor liquidity and the potential influence of institutional and retail holders on strategic decisions."
+      },
+      "page 23": {
+        "slide_type": "corporate_structure",
+        "headings": [
+          {
+            "text": "Shareholding Pattern",
+            "level": "h1"
+          },
+          {
+            "text": "Listing",
+            "level": "h2"
+          },
+          {
+            "text": "Current",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "FY19 (Listing)",
+            "type": "pie",
+            "x_axis": [
+              "Promoter",
+              "FII",
+              "DII",
+              "QIB + AIF",
+              "IFC",
+              "Others"
+            ],
+            "y_axis": "Percentage (%)",
+            "legend": [
+              "Promoter",
+              "FII",
+              "DII",
+              "QIB + AIF",
+              "IFC",
+              "Others"
+            ],
+            "values": [
+              {
+                "label": "Promoter",
+                "value": "69%"
+              },
+              {
+                "label": "FII",
+                "value": "2%"
+              },
+              {
+                "label": "DII",
+                "value": "3%"
+              },
+              {
+                "label": "QIB + AIF",
+                "value": "1%"
+              },
+              {
+                "label": "IFC",
+                "value": "10%"
+              },
+              {
+                "label": "Others",
+                "value": "15%"
+              }
+            ]
+          },
+          {
+            "title": "FY26 (Current)",
+            "type": "pie",
+            "x_axis": [
+              "Promoter",
+              "FII",
+              "DII",
+              "QIB + AIF",
+              "Others"
+            ],
+            "y_axis": "Percentage (%)",
+            "legend": [
+              "Promoter",
+              "FII",
+              "DII",
+              "QIB + AIF",
+              "Others"
+            ],
+            "values": [
+              {
+                "label": "Promoter",
+                "value": "61%"
+              },
+              {
+                "label": "FII",
+                "value": "18%"
+              },
+              {
+                "label": "DII",
+                "value": "5%"
+              },
+              {
+                "label": "QIB + AIF",
+                "value": "3%"
+              },
+              {
+                "label": "Others",
+                "value": "12%"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Note: As on 31st March 2026. DII (Domestic Institutional Investors) includes \"Mutual Funds\". FII (Foreign Institutional Investors) includes \"Foreign Portfolio - Corp\" and \"Foreign Corporate Bodies\". QIB/ AIF stands for \"Qualified Institutional Buyer\"/ \"Alternative Investment Fund\". IFC: International Finance Corporation"
+        ],
+        "slide_summary": "Polycab India Limited has reduced promoter concentration between the listing period and FY26 while attracting materially higher foreign institutional ownership, indicating a shift toward broader institutional participation and reduced founder/ promoter dominance. Domestic institutional investors and QIB/AIF participation have increased modestly, suggesting growing domestic investor interest alongside the larger FII inflow. The International Finance Corporation's visible stake from the listing period is no longer shown distinctly in FY26 and the residual 'Others' bucket has trended slightly lower, implying some reallocation of ownership from specific strategic investors into more diversified institutional holders."
+      },
+      "page 24": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Polycab India Limited Q4 FY26 earnings presentation section header introducing Financial Statements."
+      },
+      "page 25": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Consolidated Profit and Loss Statement",
+            "level": "h1"
+          },
+          {
+            "text": "Particulars (\u20b9 Mn)",
+            "level": "h2"
+          },
+          {
+            "text": "Quarter",
+            "level": "h3"
+          },
+          {
+            "text": "Year To Date",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Consolidated Profit and Loss Statement",
+            "headers": [
+              "Particulars (\u20b9 Mn)",
+              "Q4FY26",
+              "%",
+              "Q3FY26",
+              "%",
+              "Q4FY25",
+              "%",
+              "FY26",
+              "%",
+              "FY25",
+              "%"
+            ],
+            "rows": [
+              [
+                "Revenue from Operations",
+                "88,645",
+                "100.0%",
+                "76,361",
+                "100.0%",
+                "69,858",
+                "100.0%",
+                "2,88,838",
+                "100.0%",
+                "2,24,083",
+                "100.0%"
+              ],
+              [
+                "Cost of Goods sold",
+                "67,867",
+                "76.6%",
+                "57,552",
+                "75.4%",
+                "52,053",
+                "74.5%",
+                "2,15,816",
+                "74.7%",
+                "1,68,300",
+                "75.1%"
+              ],
+              [
+                "Contribution (A)",
+                "20,777",
+                "23.4%",
+                "18,809",
+                "24.6%",
+                "17,805",
+                "25.5%",
+                "73,022",
+                "25.3%",
+                "55,783",
+                "24.9%"
+              ],
+              [
+                "Employee Cost",
+                "1,931",
+                "2.2%",
+                "2,370",
+                "3.1%",
+                "2,036",
+                "2.9%",
+                "8,794",
+                "3.0%",
+                "7,367",
+                "3.3%"
+              ],
+              [
+                "Other Operating Expenses",
+                "7,233",
+                "8.2%",
+                "6,779",
+                "8.9%",
+                "5,515",
+                "7.9%",
+                "24,170",
+                "8.4%",
+                "18,813",
+                "8.4%"
+              ],
+              [
+                "Total Operating Expenses (B)",
+                "9,164",
+                "10.3%",
+                "9,149",
+                "12.0%",
+                "7,551",
+                "10.8%",
+                "32,965",
+                "11.4%",
+                "26,180",
+                "11.7%"
+              ],
+              [
+                "EBITDA (A)-(B)",
+                "11,613",
+                "13.1%",
+                "9,661",
+                "12.7%",
+                "10,254",
+                "14.7%",
+                "40,057",
+                "13.9%",
+                "29,602",
+                "13.2%"
+              ],
+              [
+                "Other Income",
+                "604",
+                "0.7%",
+                "505",
+                "0.7%",
+                "481",
+                "0.7%",
+                "2,363",
+                "0.8%",
+                "2,076",
+                "0.9%"
+              ],
+              [
+                "Depreciation",
+                "978",
+                "1.1%",
+                "1,056",
+                "1.4%",
+                "804",
+                "1.2%",
+                "3,859",
+                "1.3%",
+                "2,981",
+                "1.3%"
+              ],
+              [
+                "Finance Cost",
+                "746",
+                "0.8%",
+                "687",
+                "0.9%",
+                "325",
+                "0.5%",
+                "2,430",
+                "0.8%",
+                "1,689",
+                "0.8%"
+              ],
+              [
+                "PBT",
+                "10,493",
+                "11.8%",
+                "8,422",
+                "11.0%",
+                "9,606",
+                "13.8%",
+                "36,131",
+                "12.5%",
+                "27,008",
+                "12.1%"
+              ],
+              [
+                "Income Tax",
+                "2,637",
+                "3.0%",
+                "2,120",
+                "2.8%",
+                "2,262",
+                "3.2%",
+                "9,046",
+                "3.1%",
+                "6,553",
+                "2.9%"
+              ],
+              [
+                "PAT",
+                "7,856",
+                "8.9%",
+                "6,302",
+                "8.3%",
+                "7,344",
+                "10.5%",
+                "27,084",
+                "9.4%",
+                "20,455",
+                "9.1%"
+              ]
+            ],
+            "unit_context": "\u20b9 Mn"
+          }
+        ],
+        "pdf_text": [
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "25"
+        ],
+        "slide_summary": "Polycab India Limited delivered sequential and year-on-year revenue growth, driven by higher top-line volume or realization, but gross profitability per unit has compressed as cost of goods sold rose as a percentage of sales. Operating expense control reduced operating cost ratios versus the prior quarter, which supported a sequential improvement in EBITDA and PAT margins despite the weaker contribution margin; on a full-year basis margins are modestly improved year-on-year. The income and finance line movements modestly moderated PBT volatility, resulting in full-year PAT margin improving slightly versus the prior year, indicating improved overall profitability after operating leverage and cost management."
+      },
+      "page 26": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Consolidated Balance Sheet",
+            "level": "h1"
+          },
+          {
+            "text": "Assets",
+            "level": "h2"
+          },
+          {
+            "text": "Non-current Assets",
+            "level": "h3"
+          },
+          {
+            "text": "Current Assets",
+            "level": "h3"
+          },
+          {
+            "text": "Total Assets",
+            "level": "h2"
+          },
+          {
+            "text": "Equity and Liabilities",
+            "level": "h2"
+          },
+          {
+            "text": "Shareholder\u2019s Funds",
+            "level": "h3"
+          },
+          {
+            "text": "Non-current Liabilities",
+            "level": "h3"
+          },
+          {
+            "text": "Current Liabilities",
+            "level": "h3"
+          },
+          {
+            "text": "Total Equity and Liabilities",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Assets (\u20b9 Mn)",
+            "headers": [
+              "Particulars (\u20b9 Mn)",
+              "Mar-26",
+              "Dec-25",
+              "Mar-25"
+            ],
+            "rows": [
+              [
+                "Fixed Assets",
+                "48,794",
+                "45,683",
+                "37,193"
+              ],
+              [
+                "Non-current Deposits",
+                "392",
+                "450",
+                "465"
+              ],
+              [
+                "Other Non-current Assets",
+                "8,971",
+                "8,671",
+                "6,910"
+              ],
+              [
+                "Total Non-current Assets",
+                "58,157",
+                "54,803",
+                "44,568"
+              ],
+              [
+                "Inventories",
+                "55,596",
+                "60,078",
+                "36,613"
+              ],
+              [
+                "Trade Receivables",
+                "37,585",
+                "33,086",
+                "25,963"
+              ],
+              [
+                "Investments",
+                "34,048",
+                "23,190",
+                "17,490"
+              ],
+              [
+                "Cash and Bank Balances",
+                "8,825",
+                "8,121",
+                "7,706"
+              ],
+              [
+                "Others - Current Assets",
+                "10,551",
+                "10,692",
+                "5,418"
+              ],
+              [
+                "Total Current Assets",
+                "1,46,605",
+                "1,35,167",
+                "93,190"
+              ],
+              [
+                "Total Assets",
+                "2,04,762",
+                "1,89,970",
+                "1,37,758"
+              ]
+            ],
+            "unit_context": "\u20b9 Mn"
+          },
+          {
+            "title": "Equity and Liabilities (\u20b9 Mn)",
+            "headers": [
+              "Particulars (\u20b9 Mn)",
+              "Mar-26",
+              "Dec-25",
+              "Mar-25"
+            ],
+            "rows": [
+              [
+                "Share Capital",
+                "1,506",
+                "1,505",
+                "1,504"
+              ],
+              [
+                "Reserves and Surplus",
+                "1,18,580",
+                "1,10,699",
+                "96,776"
+              ],
+              [
+                "Total Shareholder\u2019s Funds",
+                "1,20,086",
+                "1,12,204",
+                "98,281"
+              ],
+              [
+                "Minority Interest",
+                "1,182",
+                "1,053",
+                "818"
+              ],
+              [
+                "Borrowings",
+                "393",
+                "399",
+                "419"
+              ],
+              [
+                "Others - Non-current Liabilities",
+                "3,449",
+                "3,662",
+                "3,139"
+              ],
+              [
+                "Total Non-current Liabilities",
+                "3,842",
+                "4,061",
+                "3,558"
+              ],
+              [
+                "Short-term Borrowings",
+                "932",
+                "1,046",
+                "671"
+              ],
+              [
+                "Acceptances",
+                "42,656",
+                "36,133",
+                "13,062"
+              ],
+              [
+                "Trade Payables",
+                "17,988",
+                "17,171",
+                "14,295"
+              ],
+              [
+                "Others - Current Liabilities",
+                "18,076",
+                "18,301",
+                "7,073"
+              ],
+              [
+                "Total Current Liabilities",
+                "79,652",
+                "72,651",
+                "35,101"
+              ],
+              [
+                "Total Equity and Liabilities",
+                "2,04,762",
+                "1,89,970",
+                "1,37,758"
+              ]
+            ],
+            "unit_context": "\u20b9 Mn"
+          }
+        ],
+        "pdf_text": [
+          "Polycab India Limited | Q4 FY26 Earnings Presentation",
+          "26"
+        ],
+        "slide_summary": "Polycab India Limited's consolidated balance sheet shows a marked expansion in the balance sheet over the period, driven by increases in both non\u2011current and current assets which points to higher capex/investment and elevated operating scale. The equity base has strengthened with a rise in reserves, reducing reliance on long\u2011term borrowings, while current liabilities have increased materially driven by higher acceptances and other short\u2011term trade-related liabilities, indicating working capital has been funded more through trade credit and similar facilities. The profile suggests growth-led balance sheet expansion with operating assets (inventories, receivables, investments) rising faster than long\u2011term debt, increasing the company's short\u2011term funding requirements and supplier/creditor exposure."
+      },
+      "page 27": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Consolidated Cash Flow Statement",
+            "level": "h1"
+          },
+          {
+            "text": "Other Key Data Points",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Consolidated Cash Flow Statement",
+            "headers": [
+              "Particulars (\u20b9 Mn)",
+              "Q4FY26",
+              "Q3FY26",
+              "Q4FY25",
+              "FY26",
+              "FY25"
+            ],
+            "rows": [
+              [
+                "Net Cash Flow from Operating Activities",
+                "15,982",
+                "4,219",
+                "9,315",
+                "38,107",
+                "18,085"
+              ],
+              [
+                "Net cash flow from/ (used in) investing activities",
+                "-14,203",
+                "-4,861",
+                "-7,176",
+                "-28,497",
+                "-12,393"
+              ],
+              [
+                "Net cash flow from/ (used in) financing activities",
+                "-1,261",
+                "-553",
+                "-773",
+                "-7,990",
+                "-6,283"
+              ],
+              [
+                "Net Increase / (Decrease) in cash and cash equivalents",
+                "519",
+                "-1,195",
+                "1,366",
+                "1,619",
+                "-591"
+              ]
+            ],
+            "unit_context": "\u20b9 Mn"
+          },
+          {
+            "title": "Other Key Data Points",
+            "headers": [
+              "Particulars (\u20b9 Mn)",
+              "Q4FY26",
+              "Q3FY26",
+              "Q4FY25",
+              "FY26",
+              "FY25"
+            ],
+            "rows": [
+              [
+                "Advertisement and Sales Promotion Expense",
+                "520",
+                "910",
+                "287",
+                "1,902",
+                "1,209"
+              ],
+              [
+                "Capex Spends",
+                "3,906",
+                "3,407",
+                "1,329",
+                "14,799",
+                "9,583"
+              ],
+              [
+                "Net Cash Position*",
+                "41,940",
+                "30,316",
+                "24,572",
+                "41,940",
+                "24,572"
+              ],
+              [
+                "Goods in Transit*",
+                "2,703",
+                "2,493",
+                "2,885",
+                "2,703",
+                "2,885"
+              ],
+              [
+                "Exports Revenue",
+                "3,859",
+                "4,345",
+                "3,276",
+                "15,695",
+                "13,452"
+              ],
+              [
+                "Exports Contribution (%)",
+                "4.4%",
+                "5.7%",
+                "4.7%",
+                "5.4%",
+                "6.0%"
+              ]
+            ],
+            "unit_context": "\u20b9 Mn"
+          }
+        ],
+        "pdf_text": [
+          "* as at period end",
+          "Polycab India Limited | Q4 FY26 Earnings Presentation"
+        ],
+        "slide_summary": "Polycab India Limited's operating cash generation strengthened in the quarter and on a year\u2011to\u2011date basis compared with prior periods, but higher investing outflows drove larger negative investing cash flows and limited the net cash build in the quarter; overall the company ended the period with a positive YTD change in cash. Financing outflows remain a source of cash reduction year\u2011to\u2011date, while capex spends increased materially versus the prior year and the company's net cash position improved significantly. Export revenues grew year\u2011on\u2011year but export contribution percentages softened both quarter\u2011on\u2011quarter and year\u2011on\u2011year, indicating domestic revenue growth outpaced exports, while A&P was lower versus the prior quarter but higher on a full\u2011year basis and goods in transit were broadly stable."
+      },
+      "page 28": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Other Financial Metrics",
+            "level": "h1"
+          },
+          {
+            "text": "Working Capital Days",
+            "level": "h2"
+          },
+          {
+            "text": "Other Income (\u20b9 Mn)",
+            "level": "h2"
+          },
+          {
+            "text": "Finance Cost (\u20b9 Mn)",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Working Capital Days",
+            "headers": [
+              "Working Capital Days",
+              "Average Q4FY26",
+              "Average Q3FY26",
+              "Average Q4FY24",
+              "Average FY26",
+              "Average FY25",
+              "Closing Q4FY26",
+              "Closing Q3FY26",
+              "Closing Q4FY24",
+              "Closing FY26",
+              "Closing FY25"
+            ],
+            "rows": [
+              [
+                "Receivable Days",
+                "40",
+                "34",
+                "33",
+                "40",
+                "33",
+                "47",
+                "41",
+                "41",
+                "47",
+                "41"
+              ],
+              [
+                "Inventory Days",
+                "78",
+                "94",
+                "91",
+                "78",
+                "91",
+                "94",
+                "101",
+                "101",
+                "94",
+                "101"
+              ],
+              [
+                "Payable Days*",
+                "93",
+                "77",
+                "81",
+                "93",
+                "81",
+                "130",
+                "89",
+                "94",
+                "130",
+                "94"
+              ],
+              [
+                "Net Working Capital",
+                "25",
+                "51",
+                "44",
+                "25",
+                "44",
+                "11",
+                "53",
+                "48",
+                "11",
+                "48"
+              ]
+            ],
+            "unit_context": "days"
+          },
+          {
+            "title": "Other Income (\u20b9 Mn)",
+            "headers": [
+              "Other Income (\u20b9 Mn)",
+              "Q4FY26",
+              "Q3FY26",
+              "Q4FY25",
+              "FY26",
+              "FY25"
+            ],
+            "rows": [
+              [
+                "Interest Income",
+                "134",
+                "199",
+                "158",
+                "727",
+                "329"
+              ],
+              [
+                "Gain/ (Loss) on Redemption of Investment",
+                "363",
+                "307",
+                "259",
+                "1,326",
+                "1,222"
+              ],
+              [
+                "Fair Value of Financial Assets (MTM)",
+                "1",
+                "-",
+                "-5",
+                "1",
+                "44"
+              ],
+              [
+                "Exchange Differences (net)",
+                "-",
+                "-89",
+                "21",
+                "-",
+                "272"
+              ],
+              [
+                "Miscellaneous Income",
+                "105",
+                "87",
+                "47",
+                "308",
+                "209"
+              ],
+              [
+                "Total",
+                "604",
+                "505",
+                "481",
+                "2,363",
+                "2,076"
+              ]
+            ],
+            "unit_context": "\u20b9 Mn"
+          },
+          {
+            "title": "Finance Cost (\u20b9 Mn)",
+            "headers": [
+              "Finance Cost (\u20b9 Mn)",
+              "Q4FY26",
+              "Q3FY26",
+              "Q4FY25",
+              "FY26",
+              "FY25"
+            ],
+            "rows": [
+              [
+                "Interest on Bank Borrowings",
+                "20",
+                "20",
+                "22",
+                "69",
+                "65"
+              ],
+              [
+                "Interest on LC, VBD and Leases",
+                "646",
+                "558",
+                "244",
+                "1,886",
+                "1,332"
+              ],
+              [
+                "Other Borrowing Costs",
+                "80",
+                "110",
+                "59",
+                "475",
+                "292"
+              ],
+              [
+                "Total",
+                "746",
+                "687",
+                "325",
+                "2,430",
+                "1,689"
+              ]
+            ],
+            "unit_context": "\u20b9 Mn"
+          }
+        ],
+        "pdf_text": [
+          "* Including Acceptances",
+          "Polycab India Limited | Q4 FY26 Earnings Presentation"
+        ],
+        "slide_summary": "Polycab India Limited's working capital performance shows a materially lower net working capital days on a closing and average basis, driven by higher payables and lower inventory/receivable averages, indicating an improved cash conversion cycle and greater reliance on supplier financing (including acceptances). Other income remained a meaningful offset to costs with gains on investment redemptions and miscellaneous items supporting total other income, although foreign exchange results were volatile. Finance costs increased noticeably, dominated by LC/VBD and lease interest, which suggests financing expense pressure that could offset some of the benefit from improved working capital and other income."
+      },
+      "page 29": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Polycab India Limited's Safe Harbour warns that the presentation contains forward-looking statements subject to risks and uncertainties, and the Notes and General Definitions specify reporting basis (numbers on consolidated basis in \u20b9 million) and define key metrics such as Revenue, Segment Revenue, EBITDA, EBITDA Margin, Segment EBIT, Segment EBIT margin, PAT, PAT Margin, Net Cash, Working Capital and ROCE."
+      },
+      "page 30": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Thank you slide for Polycab India Limited Q4 FY26 Earnings Presentation providing contact details, investor relations and shares grievance emails, website and a QR/download link for financial results."
+      },
+      "doc_id": "998a542b99f944d29d6b3c97"
+    }
+  },
+  "elapsed_seconds": 1.656,
+  "checked_at": "2026-09-11T05:13:41.268720+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "ppt",
+    "ticker": "POLYCAB",
+    "quarter": "Q4",
+    "fy": "FY26"
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

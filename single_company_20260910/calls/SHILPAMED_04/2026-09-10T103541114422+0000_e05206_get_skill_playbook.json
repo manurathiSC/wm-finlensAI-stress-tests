@@ -1,0 +1,15 @@
+{
+  "case_id": "SHILPAMED_04",
+  "tool": "get_skill_playbook",
+  "arguments": {
+    "skill_name": "earnings-preview"
+  },
+  "started_at": "2026-09-10T10:35:41.114422+00:00",
+  "elapsed_seconds": 61.109,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

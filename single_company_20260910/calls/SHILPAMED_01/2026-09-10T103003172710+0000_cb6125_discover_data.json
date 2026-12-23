@@ -1,0 +1,48 @@
+{
+  "case_id": "SHILPAMED_01",
+  "tool": "discover_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "source": "all"
+  },
+  "started_at": "2026-09-10T10:30:03.172710+00:00",
+  "elapsed_seconds": 3.0,
+  "exit_code": 0,
+  "raw_response": "{\n  \"concall_runs\": [\n    {\n      \"run_name\": \"SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662\",\n      \"ticker\": \"SHILPAMED\",\n      \"quarter\": \"Q4\",\n      \"fy\": \"FY26\",\n      \"ann_id\": \"6a16679d8c01eb6595e29662\"\n    },\n    {\n      \"run_name\": \"SHILPAMED_Q1FY27_6a7a999b4f55f139790e3a3c\",\n      \"ticker\": \"SHILPAMED\",\n      \"quarter\": \"Q1\",\n      \"fy\": \"FY27\",\n      \"ann_id\": \"6a7a999b4f55f139790e3a3c\"\n    }\n  ],\n  \"ppt_available\": [],\n  \"broker_coverage\": {\n    \"SHILPAMED\": {\n      \"periods\": [\n        \"Q1FY27\",\n        \"Q4FY26\"\n      ],\n      \"brokers\": [\n        \"InCred Equities\",\n        \"Systematix Shares and Stocks (India) Limited\"\n      ]\n    }\n  },\n  \"news_tickers_with_concall_data\": [\n    \"SHILPAMED\"\n  ],\n  \"news_note\": \"News data indexed for all tickers; use get_news_data to query\"\n}\n",
+  "stderr": "",
+  "result": {
+    "concall_runs": [
+      {
+        "run_name": "SHILPAMED_Q4FY26_6a16679d8c01eb6595e29662",
+        "ticker": "SHILPAMED",
+        "quarter": "Q4",
+        "fy": "FY26",
+        "ann_id": "6a16679d8c01eb6595e29662"
+      },
+      {
+        "run_name": "SHILPAMED_Q1FY27_6a7a999b4f55f139790e3a3c",
+        "ticker": "SHILPAMED",
+        "quarter": "Q1",
+        "fy": "FY27",
+        "ann_id": "6a7a999b4f55f139790e3a3c"
+      }
+    ],
+    "ppt_available": [],
+    "broker_coverage": {
+      "SHILPAMED": {
+        "periods": [
+          "Q1FY27",
+          "Q4FY26"
+        ],
+        "brokers": [
+          "InCred Equities",
+          "Systematix Shares and Stocks (India) Limited"
+        ]
+      }
+    },
+    "news_tickers_with_concall_data": [
+      "SHILPAMED"
+    ],
+    "news_note": "News data indexed for all tickers; use get_news_data to query"
+  }
+}

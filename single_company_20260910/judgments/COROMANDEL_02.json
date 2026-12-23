@@ -1,0 +1,50 @@
+{
+  "case_id": "COROMANDEL_02",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 91.25,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Standalone accounts, revenue-from-operations, cash-flow/net-debt and complete EBITDA-PAT/adjustment bridge absent.",
+    "No broker forecast table or original source comparison."
+  ],
+  "strengths": [
+    "Correct ratios with total-income denominator explicitly identified.",
+    "Separates subsidiary consolidation base effects, recurring acquisition/mining amortization and current-quarter segment mix from durable target delivery.",
+    "Does not treat subsidy collection as CFO or noncash charge as automatic one-off add-back."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "PPT bucket missing, slides empty, guidance timeline timed out; processed BMCC bridge wording ambiguous."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Returned broker recommendation lacks forecast financial table."
+    }
+  ],
+  "evidence_refs": [
+    "answers/COROMANDEL_02.json",
+    "calls/COROMANDEL_02/2026-09-10T105702618139+0000_3eed42_health_check.json",
+    "calls/COROMANDEL_02/2026-09-10T105703713554+0000_e395e1_get_skill_playbook.json",
+    "calls/COROMANDEL_02/2026-09-10T105711572247+0000_0d3118_get_raw_document.json",
+    "calls/COROMANDEL_02/2026-09-10T105712595067+0000_c27eec_get_presentation_data.json",
+    "calls/COROMANDEL_02/2026-09-10T105754570332+0000_c0b639_get_earnings_data.json",
+    "calls/COROMANDEL_02/2026-09-10T105756589247+0000_060608_get_presentation_data.json",
+    "calls/COROMANDEL_02/2026-09-10T105758039130+0000_e8e5fd_track_over_time.json",
+    "calls/COROMANDEL_02/2026-09-10T105858667900+0000_aa866d_get_broker_data.json"
+  ],
+  "recommended_improvements": [
+    "Recover original financial statements, cash-flow and segment/perimeter bridges; use clean signed arithmetic and exact document IDs."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

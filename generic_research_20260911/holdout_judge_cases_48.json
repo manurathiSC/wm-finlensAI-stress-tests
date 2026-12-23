@@ -1,0 +1,662 @@
+[
+  {
+    "id": "HOLDOUT_WAAREERTL_01",
+    "question": "Would you put WAAREERTL on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "WAAREERTL",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_WAAREERTL_02",
+    "question": "Talk me through WAAREERTL before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "WAAREERTL",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_WAAREERTL_03",
+    "question": "Explain WAAREERTL's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "WAAREERTL",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_WAAREERTL_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about WAAREERTL's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "WAAREERTL",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_POLYCAB_01",
+    "question": "Would you put POLYCAB on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "POLYCAB",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_POLYCAB_02",
+    "question": "Talk me through POLYCAB before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "POLYCAB",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_POLYCAB_03",
+    "question": "Explain POLYCAB's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "POLYCAB",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_POLYCAB_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about POLYCAB's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "POLYCAB",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_ADANIENT_01",
+    "question": "Would you put ADANIENT on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "ADANIENT",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_ADANIENT_02",
+    "question": "Talk me through ADANIENT before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "ADANIENT",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_ADANIENT_03",
+    "question": "Explain ADANIENT's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "ADANIENT",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_ADANIENT_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about ADANIENT's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "ADANIENT",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_STLTECH_01",
+    "question": "Would you put STLTECH on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "STLTECH",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_STLTECH_02",
+    "question": "Talk me through STLTECH before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "STLTECH",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_STLTECH_03",
+    "question": "Explain STLTECH's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "STLTECH",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_STLTECH_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about STLTECH's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "STLTECH",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_BBOX_01",
+    "question": "Would you put BBOX on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "BBOX",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_BBOX_02",
+    "question": "Talk me through BBOX before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "BBOX",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_BBOX_03",
+    "question": "Explain BBOX's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "BBOX",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_BBOX_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about BBOX's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "BBOX",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_E2E_01",
+    "question": "Would you put E2E on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "E2E",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_E2E_02",
+    "question": "Talk me through E2E before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "E2E",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_E2E_03",
+    "question": "Explain E2E's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "E2E",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_E2E_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about E2E's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "E2E",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_TATAPOWER_01",
+    "question": "Would you put TATAPOWER on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "TATAPOWER",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_TATAPOWER_02",
+    "question": "Talk me through TATAPOWER before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "TATAPOWER",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_TATAPOWER_03",
+    "question": "Explain TATAPOWER's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "TATAPOWER",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_TATAPOWER_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about TATAPOWER's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "TATAPOWER",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_SAIL_01",
+    "question": "Would you put SAIL on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "SAIL",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_SAIL_02",
+    "question": "Talk me through SAIL before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "SAIL",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_SAIL_03",
+    "question": "Explain SAIL's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "SAIL",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_SAIL_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about SAIL's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "SAIL",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_DLF_01",
+    "question": "Would you put DLF on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "DLF",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_DLF_02",
+    "question": "Talk me through DLF before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "DLF",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_DLF_03",
+    "question": "Explain DLF's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "DLF",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_DLF_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about DLF's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "DLF",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_INOXWIND_01",
+    "question": "Would you put INOXWIND on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "INOXWIND",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_INOXWIND_02",
+    "question": "Talk me through INOXWIND before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "INOXWIND",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_INOXWIND_03",
+    "question": "Explain INOXWIND's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "INOXWIND",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_INOXWIND_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about INOXWIND's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "INOXWIND",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_CENTURYPLY_01",
+    "question": "Would you put CENTURYPLY on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "CENTURYPLY",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_CENTURYPLY_02",
+    "question": "Talk me through CENTURYPLY before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "CENTURYPLY",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_CENTURYPLY_03",
+    "question": "Explain CENTURYPLY's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "CENTURYPLY",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_CENTURYPLY_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about CENTURYPLY's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "CENTURYPLY",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_AURIONPRO_01",
+    "question": "Would you put AURIONPRO on an investment committee watchlist today? Explain what is convincing, what appears priced in, and what could break the case.",
+    "as_of": "2026-09-11",
+    "ticker": "AURIONPRO",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_AURIONPRO_02",
+    "question": "Talk me through AURIONPRO before our investment meeting. I need a balanced view based on the past six months.",
+    "as_of": "2026-09-11",
+    "ticker": "AURIONPRO",
+    "required_evidence": [
+      "business_financials",
+      "management",
+      "risks_recent",
+      "valuation",
+      "broker",
+      "synthesis"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_AURIONPRO_03",
+    "question": "Explain AURIONPRO's latest reported operating performance using management disclosures only. Leave out broker opinions, valuation, share prices and investment recommendations.",
+    "as_of": "2026-09-11",
+    "ticker": "AURIONPRO",
+    "required_evidence": [
+      "reported_performance",
+      "management",
+      "respect_exclusions"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  },
+  {
+    "id": "HOLDOUT_AURIONPRO_04",
+    "question": "We are reviewing a decision made on 1 July 2026. What could we have known then about AURIONPRO's outlook and execution? Exclude information first published after that date.",
+    "as_of": "2026-07-01",
+    "ticker": "AURIONPRO",
+    "required_evidence": [
+      "dated_management_evidence",
+      "execution",
+      "publication_cutoff",
+      "no_future_leakage"
+    ],
+    "coverage_policy": "Refresh source coverage before execution. Missing source permits partial/abstention, never a resolved score for a missing required deliverable."
+  }
+]

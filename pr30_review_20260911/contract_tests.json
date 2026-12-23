@@ -1,0 +1,663 @@
+{
+  "checks": [
+    {
+      "id": "D01_empty_news",
+      "kind": "synthetic",
+      "expected": "insufficient_data",
+      "observed": {
+        "ticker": "TEST",
+        "period": "Q1 FY27",
+        "management_tone": {
+          "label": "cautious",
+          "positive_ratio": 0.0,
+          "negative_ratio": 1.0,
+          "chunks_scored": 1,
+          "action_mix": {
+            "E": 0.0,
+            "P": 1.0,
+            "N": 0.0
+          },
+          "top_positive_themes": [],
+          "top_negative_themes": [],
+          "summary_excerpt": null
+        },
+        "news_sentiment": {
+          "article_count": 0,
+          "date_range": null,
+          "avg_positive": 0.0,
+          "avg_negative": 0.0,
+          "top_themes": []
+        },
+        "divergence": {
+          "overall_signal": "insufficient_data",
+          "flags": [],
+          "note": "no news indexed for this ticker"
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "D02_action_is_not_sentiment",
+      "kind": "synthetic",
+      "expected": "cautious despite P action tag",
+      "observed": {
+        "label": "cautious",
+        "positive_ratio": 0.0,
+        "negative_ratio": 1.0,
+        "chunks_scored": 1,
+        "action_mix": {
+          "E": 0.0,
+          "P": 1.0,
+          "N": 0.0
+        },
+        "top_positive_themes": [],
+        "top_negative_themes": [],
+        "summary_excerpt": null
+      },
+      "passed": true
+    },
+    {
+      "id": "D03_unscored_news",
+      "kind": "synthetic",
+      "expected": "insufficient_data when news has no sentiment measurements",
+      "observed": {
+        "ticker": "TEST",
+        "period": "Q1 FY27",
+        "management_tone": {
+          "label": "bullish",
+          "positive_ratio": 1.0,
+          "negative_ratio": 0.0,
+          "chunks_scored": 1,
+          "action_mix": {
+            "E": 0.0,
+            "P": 0.0,
+            "N": 1.0
+          },
+          "top_positive_themes": [],
+          "top_negative_themes": [],
+          "summary_excerpt": null
+        },
+        "news_sentiment": {
+          "article_count": 1,
+          "date_range": [
+            "2026-08-01",
+            "2026-08-01"
+          ],
+          "avg_positive": 0.0,
+          "avg_negative": 0.0,
+          "top_themes": [
+            "Demand"
+          ]
+        },
+        "divergence": {
+          "overall_signal": "aligned",
+          "flags": [],
+          "note": null
+        }
+      },
+      "passed": false
+    },
+    {
+      "id": "D04_stale_news",
+      "kind": "synthetic",
+      "expected": "exclude news outside the requested quarter/comparison window",
+      "observed": {
+        "result": {
+          "ticker": "TEST",
+          "period": "Q1 FY27",
+          "management_tone": {
+            "label": "bullish",
+            "positive_ratio": 1.0,
+            "negative_ratio": 0.0,
+            "chunks_scored": 1,
+            "action_mix": {
+              "E": 0.0,
+              "P": 1.0,
+              "N": 0.0
+            },
+            "top_positive_themes": [],
+            "top_negative_themes": [],
+            "summary_excerpt": null
+          },
+          "news_sentiment": {
+            "article_count": 1,
+            "date_range": [
+              "2024-01-01",
+              "2024-01-01"
+            ],
+            "avg_positive": 0.9,
+            "avg_negative": 0.1,
+            "top_themes": [
+              null
+            ]
+          },
+          "divergence": {
+            "overall_signal": "aligned",
+            "flags": [],
+            "note": null
+          }
+        },
+        "filters": [
+          {
+            "indexes": [
+              "concall-summaries"
+            ],
+            "filters": {
+              "ticker": "TEST",
+              "quarter": "Q1",
+              "fy": "FY27"
+            }
+          },
+          {
+            "indexes": [
+              "concall-themes"
+            ],
+            "filters": {
+              "ticker": "TEST",
+              "quarter": "Q1",
+              "fy": "FY27",
+              "doc_type": "pos_theme"
+            }
+          },
+          {
+            "indexes": [
+              "concall-themes"
+            ],
+            "filters": {
+              "ticker": "TEST",
+              "quarter": "Q1",
+              "fy": "FY27",
+              "doc_type": "neg_theme"
+            }
+          },
+          {
+            "indexes": [
+              "concall-chunks"
+            ],
+            "filters": {
+              "ticker": "TEST",
+              "quarter": "Q1",
+              "fy": "FY27",
+              "doc_type": "child"
+            }
+          },
+          {
+            "indexes": [
+              "news-themes"
+            ],
+            "filters": {
+              "ticker": "TEST"
+            }
+          }
+        ]
+      },
+      "passed": false
+    },
+    {
+      "id": "W01_capped_lists",
+      "kind": "synthetic",
+      "expected": "delivery_rate null",
+      "observed": {
+        "total_tracked": 40,
+        "total_tracked_is_floor": false,
+        "not_yet_assessable": 5,
+        "insufficient_evidence": 4,
+        "met_count": 20,
+        "missed_count": 4,
+        "retrieval_capped": true,
+        "delivery_rate": null,
+        "delivery_rate_basis": "retrieval hit the 20-row cap on at least one side; raise top_k for a rate"
+      },
+      "passed": true
+    },
+    {
+      "id": "W02_editorial_lists",
+      "kind": "synthetic",
+      "expected": "no population delivery rate from 3-5 selected upstream examples",
+      "observed": {
+        "total_tracked": 40,
+        "total_tracked_is_floor": false,
+        "not_yet_assessable": 5,
+        "insufficient_evidence": 4,
+        "met_count": 3,
+        "missed_count": 3,
+        "retrieval_capped": false,
+        "delivery_rate": 0.5,
+        "delivery_rate_basis": "3 met / 6 assessed (cv_met + cv_missed), out of 40 tracked commitments"
+      },
+      "passed": false
+    },
+    {
+      "id": "B01_latest_per_house",
+      "kind": "synthetic",
+      "expected": "one house, latest TP 200",
+      "observed": {
+        "latest": [
+          {
+            "broker_name": " house  a ",
+            "date_of_recommendation": "2026-08-01",
+            "target_price": 200
+          }
+        ],
+        "superseded": [
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "id": "B02_dedupe_before_truncation",
+      "kind": "synthetic",
+      "expected": "latest report already fetched must determine TP 200",
+      "observed": {
+        "brokers": [
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          },
+          {
+            "broker_name": "House A",
+            "date_of_recommendation": "2026-04-01",
+            "target_price": 100
+          }
+        ],
+        "consensus": {
+          "broker_count": 1,
+          "brokers": [
+            "House A"
+          ],
+          "ratings": {},
+          "reports_considered": 20,
+          "superseded": [
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            },
+            {
+              "broker_name": "House A",
+              "date_of_recommendation": "2026-04-01",
+              "rating": null,
+              "target_price": 100
+            }
+          ],
+          "note": "One vote and one TP per broker (its latest report). current_market_price on each report is as of that report's date \u2014 not today's price; do not compute a current upside from it.",
+          "avg_target_price": 100.0,
+          "tp_range": [
+            100,
+            100
+          ]
+        },
+        "catalysts": [],
+        "risk_factors": []
+      },
+      "passed": false
+    },
+    {
+      "id": "B03_broker_error_visibility",
+      "kind": "synthetic",
+      "expected": "an explicit upstream error, not empty coverage",
+      "observed": {
+        "brokers": [],
+        "consensus": {},
+        "catalysts": [],
+        "risk_factors": []
+      },
+      "passed": false
+    },
+    {
+      "id": "RAW01_alias",
+      "kind": "synthetic",
+      "expected": "legacy alias reaches the correct source path",
+      "observed": {
+        "legacy": {
+          "error": "File not found: aiConcall_output/TEST/Main_TEST_Q1FY27_abc123.json"
+        },
+        "replacement": {
+          "ticker": "TEST",
+          "period": "Q1FY27",
+          "source": "concall",
+          "run_name": "TEST_Q1FY27_abc123",
+          "mode": "raw_files",
+          "summary": "Known summary"
+        },
+        "requested_keys": [
+          "aiConcall_output/TEST/Main_TEST_Q1FY27_abc123.json",
+          "aiConcall_output/TEST/Q1FY27/TTMetaData_TEST_Q1FY27_abc123.json"
+        ]
+      },
+      "passed": false
+    },
+    {
+      "id": "NAV01_short_history",
+      "kind": "synthetic",
+      "expected": "null 1M/3M/6M/1Y returns when only 9 days exist",
+      "observed": {
+        "mf_id": "TEST",
+        "latest_date": "2026-09-10",
+        "latest_aum": 1000.0,
+        "latest_nav_date": "2026-09-10",
+        "latest_nav": 110.0,
+        "series": [
+          {
+            "mf_id": "TEST",
+            "date": "2026-09-10",
+            "nav": 110.0,
+            "aum": 1000.0
+          },
+          {
+            "mf_id": "TEST",
+            "date": "2026-09-01",
+            "nav": 100.0,
+            "aum": 900.0
+          }
+        ],
+        "return_1m": 10.0,
+        "return_3m": 10.0,
+        "return_6m": 10.0,
+        "return_1y": 10.0
+      },
+      "passed": false
+    },
+    {
+      "id": "SK01_bucket_templates",
+      "kind": "static contract",
+      "expected": "all quintile output denominators are 5",
+      "observed": {
+        "quant-profile": [
+          {
+            "line": 51,
+            "text": "| Quality  | X.XX  | XX%        | X/4    | \u25b2 Strong / \u25bc Weak / \u2014 Neutral |"
+          },
+          {
+            "line": 52,
+            "text": "| Momentum | X.XX  | XX%        | X/4    | |"
+          },
+          {
+            "line": 53,
+            "text": "| RS       | X.XX  | XX%        | X/4    | |"
+          },
+          {
+            "line": 54,
+            "text": "| Value    | X.XX  | XX%        | X/4    | |"
+          },
+          {
+            "line": 55,
+            "text": "| STG      | X.XX  | XX%        | X/4    | |"
+          }
+        ],
+        "conviction-check": [
+          {
+            "line": 59,
+            "text": "| Quant \u2014 Quality   | \u25b2 Bucket 4/4 (95th pct) | Strong fundamentals |"
+          },
+          {
+            "line": 60,
+            "text": "| Quant \u2014 Momentum  | \u25b2 Bucket 3/4 (78th pct) | Positive price momentum |"
+          }
+        ],
+        "risk-screen": [
+          {
+            "line": 75,
+            "text": "- Quality: Bucket <n>/4 | Score: X.XX | Percentile: XX%"
+          }
+        ],
+        "sector-scan": [
+          {
+            "line": 68,
+            "text": "| 1    | XXX    | ...     | X.XX  | XX%        | X/4    | X,XXX       | ...    |"
+          }
+        ],
+        "adaptive-sector-report": [
+          {
+            "line": 264,
+            "text": "Quant: Quality B<N>/4 | Momentum B<N>/4 | Value B<N>/4 | Fwd PE X.Xx | ROE X.X%"
+          },
+          {
+            "line": 324,
+            "text": "Quant confirmation: quality B<N>/4, momentum B<N>/4, MF% [accumulating/trimming], fwd PE vs sector avg"
+          }
+        ],
+        "dc-theme-portfolio-report": [
+          {
+            "line": 202,
+            "text": "| Quality | Xth %ile | X/4 |"
+          },
+          {
+            "line": 203,
+            "text": "| Momentum | Xth %ile | X/4 |"
+          },
+          {
+            "line": 204,
+            "text": "| Value | Xth %ile | X/4 |"
+          },
+          {
+            "line": 205,
+            "text": "| STG | Xth %ile | X/4 |"
+          }
+        ]
+      },
+      "passed": false
+    },
+    {
+      "id": "SK02_divergence_contract",
+      "kind": "static contract",
+      "expected": "playbook uses positive_ratio/negative_ratio and action_mix",
+      "observed": {
+        "references_removed_fields": true
+      },
+      "passed": false
+    },
+    {
+      "id": "SK03_eligibility_contract",
+      "kind": "static contract",
+      "expected": "removed flags explicitly unavailable, not requested as returned fields",
+      "observed": {
+        "extract_line": [
+          "Extract: ptt_fail, mf_sdp_check_all_cap, promoter_pledge_flag, roe_bottom_10_perc_flag, sdp_fail_flag, fail_comments. Any flag = 0 \u2192 flag as ineligible for that criterion."
+        ]
+      },
+      "passed": false
+    }
+  ],
+  "passed": 4,
+  "failed": 10
+}

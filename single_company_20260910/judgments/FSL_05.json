@@ -1,0 +1,49 @@
+{
+  "case_id": "FSL_05",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Liquidity grade/turnover unavailable, surveillance observation date missing, NIFTY relative-strength technical field null.",
+    "Value factor rank is given, but valuation multiples and factor metric definitions are not available."
+  ],
+  "strengths": [
+    "Correct factor percentiles and technical values; separates factor date from technical date.",
+    "Flags bucket 5 versus documented 0-4 scale instead of silently coercing values.",
+    "Interprets RSI 32.62 as weak but not below-30 oversold and avoids claiming reversal."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Liquidity query fails UndefinedColumn raw_turnover_mean_scaled_in_cr; factor bucket range contradicts playbook; surveillance result lacks date."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "NIFTY relative-strength technical field is null."
+    }
+  ],
+  "recommended_improvements": [
+    "Fix liquidity schema mismatch, expose surveillance observation date and document actual factor scale/metric definitions.",
+    "Provide underlying valuation measures when available."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 3,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 88.75,
+  "evidence_refs": [
+    "answers/FSL_05.json",
+    "calls/FSL_05/2026-09-10T103025830833+0000_0ebfc7_health_check.json",
+    "calls/FSL_05/2026-09-10T103027083562+0000_6066b6_get_skill_playbook.json",
+    "calls/FSL_05/2026-09-10T103250877114+0000_29101a_get_factor_scores.json",
+    "calls/FSL_05/2026-09-10T103252415484+0000_887d25_get_stock_technicals.json",
+    "calls/FSL_05/2026-09-10T103253163129+0000_31f080_get_surveillance_status.json",
+    "calls/FSL_05/2026-09-10T103253858933+0000_8ce27d_get_liquidity_profile.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

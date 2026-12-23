@@ -1,0 +1,63 @@
+{
+  "arm": "A",
+  "case": "G01",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 12,
+  "data_calls": 10,
+  "skills": [
+    "company-brief"
+  ],
+  "broker_attempted": false,
+  "broker_reports_retrieved": 0,
+  "source_calls": 4,
+  "tool_errors": [
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "source": "ppt",
+        "ticker": "POLYCAB",
+        "quarter": "Q1",
+        "fy": "FY27"
+      },
+      "error": "No PPT found for POLYCAB Q1FY27"
+    },
+    {
+      "tool": "get_credibility_data",
+      "arguments": {
+        "ticker": "POLYCAB",
+        "content": [
+          "scorecard",
+          "patterns"
+        ],
+        "top_k": 20
+      },
+      "error": "Error executing tool get_credibility_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+    },
+    {
+      "tool": "analyze_divergence",
+      "arguments": {
+        "ticker": "POLYCAB",
+        "quarter": "Q1",
+        "fy": "FY27",
+        "date_from": "2026-03-11",
+        "date_to": "2026-09-11",
+        "as_of": "2026-09-11"
+      },
+      "error": "Error executing tool analyze_divergence: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+    }
+  ],
+  "elapsed_seconds": 158.11,
+  "usage": [
+    {
+      "input_tokens": 393055,
+      "cached_input_tokens": 336128,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 3936,
+      "reasoning_output_tokens": 61
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "40569ac340aae537bfcec13144c7cafd322c8bf5641a2643d4d1c715ab596aa5"
+}

@@ -1,0 +1,44 @@
+{
+  "case_id": "coverage_INDUSTOWER",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "INDUSTOWER",
+    "mode": "filter",
+    "date_from": "2026-03-10",
+    "date_to": "2026-09-10",
+    "top_k": 2
+  },
+  "started_at": "2026-09-10T10:27:57.718874+00:00",
+  "elapsed_seconds": 0.625,
+  "exit_code": 0,
+  "raw_response": "[\n  {\n    \"id\": 88848,\n    \"ticker\": \"INDUSTOWER\",\n    \"ric\": \"INUS.NS\",\n    \"company_name\": \"Indus Towers Ltd\",\n    \"date\": \"2026-07-27\",\n    \"theme_name\": \"June Quarter Financial Results\",\n    \"theme_details\": \"Indus Towers Ltd announced its consolidated financial performance for the June quarter. The company reported a consolidated revenue from operations of 84.31 billion rupees and a consolidated profit of 17.46 billion rupees for the period.\",\n    \"positive\": 0.0,\n    \"negative\": 0.0,\n    \"neutral\": 1.0,\n    \"created_at\": \"2026-07-28T23:58:25.417923\"\n  },\n  {\n    \"id\": 87116,\n    \"ticker\": \"INDUSTOWER\",\n    \"ric\": \"INUS.NS\",\n    \"company_name\": \"Indus Towers Ltd\",\n    \"date\": \"2026-07-10\",\n    \"theme_name\": \"CFO Appointment\",\n    \"theme_details\": \"Indus Towers Ltd. has announced the appointment of Abhishek Maheshwari as its Chief Financial Officer.\",\n    \"positive\": 0.1,\n    \"negative\": 0.1,\n    \"neutral\": 0.8,\n    \"created_at\": \"2026-07-11T23:42:47.120101\"\n  }\n]\n",
+  "stderr": "",
+  "result": [
+    {
+      "id": 88848,
+      "ticker": "INDUSTOWER",
+      "ric": "INUS.NS",
+      "company_name": "Indus Towers Ltd",
+      "date": "2026-07-27",
+      "theme_name": "June Quarter Financial Results",
+      "theme_details": "Indus Towers Ltd announced its consolidated financial performance for the June quarter. The company reported a consolidated revenue from operations of 84.31 billion rupees and a consolidated profit of 17.46 billion rupees for the period.",
+      "positive": 0.0,
+      "negative": 0.0,
+      "neutral": 1.0,
+      "created_at": "2026-07-28T23:58:25.417923"
+    },
+    {
+      "id": 87116,
+      "ticker": "INDUSTOWER",
+      "ric": "INUS.NS",
+      "company_name": "Indus Towers Ltd",
+      "date": "2026-07-10",
+      "theme_name": "CFO Appointment",
+      "theme_details": "Indus Towers Ltd. has announced the appointment of Abhishek Maheshwari as its Chief Financial Officer.",
+      "positive": 0.1,
+      "negative": 0.1,
+      "neutral": 0.8,
+      "created_at": "2026-07-11T23:42:47.120101"
+    }
+  ]
+}

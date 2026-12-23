@@ -1,0 +1,47 @@
+{
+  "case_id": "STYL_03",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 91.25,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Nagpur deadline, site-specific capacity/revenue and reconciled capex amounts remain unverified."
+  ],
+  "strengths": [
+    "Separates existing IoT growth and certification from unfinished plant commercial delivery.",
+    "Identifies140 million versus140-160 crore inconsistency and Q4/calendar-year ambiguity without silently correcting units.",
+    "Treats investor20% mix question as question rather than guidance; correct source-gated skips."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Processed capex unit/scope and commissioning-calendar conflicts; generic new trajectory despite two-quarter evidence."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Concall-only source discovery; no PPT/WTT support."
+    }
+  ],
+  "evidence_refs": [
+    "answers/STYL_03.json",
+    "calls/STYL_03/2026-09-10T105522325384+0000_6e81e0_health_check.json",
+    "calls/STYL_03/2026-09-10T105524094033+0000_a28bca_get_skill_playbook.json",
+    "calls/STYL_03/2026-09-10T105524789803+0000_ad5dd6_discover_data.json",
+    "calls/STYL_03/2026-09-10T105527966206+0000_8346f0_search_across_sources.json",
+    "calls/STYL_03/2026-09-10T105616855975+0000_597d93_track_over_time.json",
+    "calls/STYL_03/2026-09-10T105623144516+0000_371290_get_earnings_data.json"
+  ],
+  "recommended_improvements": [
+    "Obtain original capex/funding schedule and separate SIM/eSIM and metal-card facility milestones; cite exact document IDs."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

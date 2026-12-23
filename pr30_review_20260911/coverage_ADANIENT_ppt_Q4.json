@@ -1,0 +1,5619 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "ADANIENT",
+    "period": "Q4FY26",
+    "source": "ppt",
+    "presentation": {
+      "pdf_name": "ADANIENT_Apr_2026.pdf",
+      "ticker": "ADANIENT",
+      "period": "Q4FY26",
+      "total_pages": 49,
+      "page 1": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani Enterprises Limited letter dated 30th April 2026 to BSE Limited and National Stock Exchange of India submitting the media release and investor presentation on the audited standalone and consolidated financial results for the quarter and year ended 31st March 2026."
+      },
+      "page 2": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Annexure - A",
+            "level": "h3"
+          },
+          {
+            "text": "Media Release",
+            "level": "h2"
+          },
+          {
+            "text": "Adani Enterprises Ltd announces Q4 and FY26 results",
+            "level": "h1"
+          },
+          {
+            "text": "Consolidated EBITDA at Rs. 16,464 cr",
+            "level": "h2"
+          },
+          {
+            "text": "80% of EBITDA now generated from Core Infra-Utility portfolio",
+            "level": "h2"
+          },
+          {
+            "text": "Synopsis",
+            "level": "h2"
+          },
+          {
+            "text": "Consolidated financial highlights FY26 (YoY)",
+            "level": "h3"
+          },
+          {
+            "text": "Business highlights Q4 FY26",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Consolidated financial highlights FY26 (YoY)",
+            "headers": [
+              "Metric",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Total Income",
+                "Total Income increased by 3% to Rs. 1,02,943 cr"
+              ],
+              [
+                "EBITDA",
+                "EBITDA maintained at Rs. 16,464 cr"
+              ],
+              [
+                "PBT (ex-exceptional)",
+                "PBT at Rs. 4,309 cr excluding exceptional gain of Rs. 9,215 cr on sale of AWL stake and of cement units to Ambuja Cements Ltd"
+              ],
+              [
+                "Exceptional gain",
+                "Exceptional gain of Rs. 9,215 cr on sale of AWL stake and of cement units to Ambuja Cements Ltd"
+              ],
+              [
+                "EBITDA mix",
+                "Core infra incubating businesses and mining services contribute 80% of EBITDA"
+              ]
+            ],
+            "unit_context": "Rs. cr"
+          },
+          {
+            "title": "Business highlights Q4 FY26",
+            "headers": [
+              "Highlight"
+            ],
+            "rows": [
+              [
+                "India\u2019s largest greenfield Ganga Expressway inaugurated on 29th April 2026, was completed in a record time of less than 3.5 years"
+              ],
+              [
+                "Three new projects added in Road business including one HAM and two TOT projects"
+              ],
+              [
+                "Adani Wind (ANIL) only Indian company in Top 15 global wind turbine manufacturers"
+              ],
+              [
+                "AdaniConex handed over phase-II capacity of 4.8 MW data center at Hyderabad to customer, taking operational capacity to 55+ MW"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "HAM: Hybrid Annuity Model | TOT: Toll-Operate-Transfer",
+          "Ahmedabad, April 30, 2026: Adani Enterprises Ltd (AEL), the flagship company of the Adani Group, announced its results today for the quarter and year ended March 31, 2026."
+        ],
+        "slide_summary": "Adani Enterprises Ltd (AEL) reported stable EBITDA and modest year-on-year revenue growth while materially shifting the earnings mix toward core infrastructure and utility businesses, which now generate the majority of EBITDA and improve earnings visibility. Adjusted profitability (excluding a large one-off gain) is substantially lower than the headline figure, indicating that a significant portion of reported profit this period was driven by exceptional disposals rather than recurring operations. Operationally, the company is scaling its infrastructure footprint\u2014delivering a major expressway ahead of schedule, adding new road projects under HAM and TOT, expanding its wind manufacturing standing internationally, and growing data center capacity\u2014signalling a transition from capex-heavy incubation to more mature, contracted, and cash-generative businesses."
+      },
+      "page 3": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Consolidated Financial Highlights",
+            "level": "h1"
+          },
+          {
+            "text": "Incubating Businesses Financial Highlights",
+            "level": "h2"
+          },
+          {
+            "text": "Operational Highlights",
+            "level": "h2"
+          },
+          {
+            "text": "Business Updates",
+            "level": "h2"
+          },
+          {
+            "text": "Adani New Industries (ANIL - Green Hydrogen Ecosystem)",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Consolidated Financial Highlights",
+            "headers": [
+              "Particulars",
+              "Q4 FY25",
+              "Q4 FY26",
+              "% change Y-o-Y",
+              "FY25",
+              "FY26",
+              "% change Y-o-Y"
+            ],
+            "rows": [
+              [
+                "Total Income",
+                "27,602",
+                "33,187",
+                "20%",
+                "1,00,365",
+                "1,02,943",
+                "3%"
+              ],
+              [
+                "EBITDA",
+                "4,346",
+                "4,479",
+                "3%",
+                "16,722",
+                "16,464",
+                "(2%)"
+              ],
+              [
+                "Exceptional Gain",
+                "3,946",
+                "-",
+                "-",
+                "3,946",
+                "9,215",
+                "-"
+              ],
+              [
+                "Profit Before Tax",
+                "5,259",
+                "729",
+                "(86%)",
+                "10,479",
+                "13,525",
+                "29%"
+              ],
+              [
+                "Profit After Tax1",
+                "3,845",
+                "(221)2",
+                "-",
+                "7,112",
+                "9,339",
+                "31%"
+              ]
+            ],
+            "unit_context": "Rs. in Crore"
+          },
+          {
+            "title": "Incubating Businesses Financial Highlights",
+            "headers": [
+              "Particulars",
+              "Q4 FY25",
+              "Q4 FY26",
+              "% change Y-o-Y",
+              "FY25",
+              "FY26",
+              "% change Y-o-Y"
+            ],
+            "rows": [
+              [
+                "ANIL Ecosystem - Total Income",
+                "3,661",
+                "5,168",
+                "41%",
+                "14,236",
+                "15,563",
+                "9%"
+              ],
+              [
+                "ANIL Ecosystem - EBITDA",
+                "1,110",
+                "1,173",
+                "6%",
+                "4,776",
+                "4,532",
+                "(5%)"
+              ],
+              [
+                "ANIL Ecosystem - PBT",
+                "925",
+                "924",
+                "-",
+                "3,958",
+                "3,452",
+                "(13%)"
+              ],
+              [
+                "Airports - Total Income",
+                "2,831",
+                "3,429",
+                "21%",
+                "10,224",
+                "13,081",
+                "28%"
+              ],
+              [
+                "Airports - EBITDA",
+                "953",
+                "1,670",
+                "75%",
+                "3,480",
+                "5,394",
+                "55%"
+              ],
+              [
+                "Airports - PBT",
+                "(5)",
+                "448",
+                "-",
+                "(5)",
+                "1,427",
+                "-"
+              ]
+            ],
+            "unit_context": "Rs. in Crore"
+          },
+          {
+            "title": "Operational Highlights - Volume",
+            "headers": [
+              "Particulars",
+              "Q4 FY25",
+              "Q4 FY26",
+              "% change Y-o-Y",
+              "FY25",
+              "FY26",
+              "% change Y-o-Y"
+            ],
+            "rows": [
+              [
+                "ANIL Ecosystem - Module Sales (MW)",
+                "990",
+                "1464",
+                "48%",
+                "4263",
+                "4904",
+                "15%"
+              ],
+              [
+                "ANIL Ecosystem - WTG (sets)",
+                "60",
+                "102",
+                "70%",
+                "164",
+                "231",
+                "41%"
+              ],
+              [
+                "Airports - Pax movement (Mn)",
+                "24.7",
+                "24.7",
+                "-",
+                "94.4",
+                "95.3",
+                "1%"
+              ],
+              [
+                "Airports - ATMs ('000)",
+                "157.8",
+                "158.3",
+                "-",
+                "623.8",
+                "619.0",
+                "(1%)"
+              ],
+              [
+                "Airports - Cargo (Lacs MT)",
+                "2.7",
+                "3.0",
+                "11%",
+                "10.9",
+                "11.7",
+                "7%"
+              ],
+              [
+                "Roads - Construction (L-KM)",
+                "694.6",
+                "110.7",
+                "(84%)",
+                "2410.1",
+                "1451.7",
+                "(40%)"
+              ],
+              [
+                "Mining Services - Dispatch (MMT)",
+                "14.0",
+                "16.1",
+                "15%",
+                "43.3",
+                "49.4",
+                "14%"
+              ],
+              [
+                "IRM - Volume (MMT)",
+                "15.3",
+                "9.3",
+                "(40%)",
+                "56.5",
+                "44.6",
+                "(21%)"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Note: 1. PAT attributable to owners | 2. Q4 FY26 results were affected by depreciation on recently commissioned assets of Navi Mumbai and Copper plant",
+          "Adani Enterprises Ltd (CIN No : L51100GJ1993PLC019067) Registered Office : \"Adani Corporate House\", Shantigram, Near Vaishno Devi Circle, S.G. Highway, Khodiyar, Ahmedabad 382 421, Phone : 079-26565555 ; Fax : 079-26565500 ; Email : info@adani.com ; Website : www.adanienterprises.com"
+        ],
+        "slide_summary": "Adani Enterprises Ltd consolidated delivered higher total income on both a quarterly and full\u2011year basis while full\u2011year profitability improved, but the quarter showed pronounced volatility with Q4 profit before tax and profit after tax falling sharply largely due to depreciation and other quarter\u2011specific effects. Group EBITDA was broadly stable in the quarter and slightly lower for the year, indicating margin pressure despite revenue growth. Among incubating businesses, the ANIL ecosystem exhibited strong top\u2011line and volume expansion and airports showed robust recovery in income, EBITDA and a return to PBT positivity, whereas operational metrics highlight strong growth in solar module sales and wind turbine sets, stable passenger traffic, a sharp contraction in roads construction activity and a notable decline in IRM volumes, implying mixed operational momentum across segments."
+      },
+      "page 4": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "AdaniConnex Pvt Ltd (ACX - Data Center)",
+            "level": "h2"
+          },
+          {
+            "text": "Adani Airports Holdings Ltd (AAHL - Airports)",
+            "level": "h2"
+          },
+          {
+            "text": "Adani Road Transport Ltd (ARTL - Roads)",
+            "level": "h2"
+          },
+          {
+            "text": "ESG Highlights",
+            "level": "h2"
+          },
+          {
+            "text": "About Adani Enterprises Ltd",
+            "level": "h2"
+          },
+          {
+            "text": "For more information, please visit www.adanienterprises.com",
+            "level": "h3"
+          },
+          {
+            "text": "For more information please contact:",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "AdaniConnex Pvt Ltd (ACX - Data Center)",
+            "headers": [
+              "Details"
+            ],
+            "rows": [
+              [
+                "Received new hyperscale order for 358 MW in Hyderabad, taking cumulative tied-up capacity to 560+ MW"
+              ],
+              [
+                "Hyderabad data center phase II 4.8 MW capacity is now operational, and total operational capacity is 55+ MW from four data centers"
+              ]
+            ]
+          },
+          {
+            "title": "Adani Airports Holdings Ltd (AAHL - Airports)",
+            "headers": [
+              "Details"
+            ],
+            "rows": [
+              [
+                "Aero and non-aero revenue delivered robust YoY growth of 26% and 31% respectively in FY26"
+              ],
+              [
+                "During the quarter 3 new routes and 20 new flights added"
+              ]
+            ]
+          },
+          {
+            "title": "Adani Road Transport Ltd (ARTL - Roads)",
+            "headers": [
+              "Details"
+            ],
+            "rows": [
+              [
+                "Added three new road projects, taking total projects tally to 20 projects"
+              ],
+              [
+                "Chennai Outer Ring Road, TOT project in the state of Tamil Nadu"
+              ],
+              [
+                "Palanpur-Radhanpur-Samkhayili NH-27, operational TOT project in the state of Gujarat"
+              ],
+              [
+                "Ganga Path extension Digha-Koilwar, HAM project in the state of Bihar"
+              ]
+            ]
+          },
+          {
+            "title": "ESG Highlights",
+            "headers": [
+              "Details"
+            ],
+            "rows": [
+              [
+                "AEL is assigned ESG rating score of 83 by CareEdge ESG Ratings which denotes a \"Leadership\" category in managing ESG risk through best-in-class disclosures, policies and performance"
+              ]
+            ]
+          },
+          {
+            "title": "Contact - Roy Paul",
+            "headers": [
+              "Details"
+            ],
+            "rows": [
+              [
+                "Adani Group, Corporate Communication"
+              ],
+              [
+                "Tel: +91-9825985338"
+              ],
+              [
+                "roy.paul@adani.com"
+              ]
+            ]
+          },
+          {
+            "title": "Contact - Manan Vakharia",
+            "headers": [
+              "Details"
+            ],
+            "rows": [
+              [
+                "Adani Enterprises Ltd Investor Relations"
+              ],
+              [
+                "Tel: +91-79-25556140"
+              ],
+              [
+                "mananj.vakharia@adani.com"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "For more information, please visit www.adanienterprises.com",
+          "Adani Enterprises Ltd (CIN No : L51100GJ1993PLC019067) Registered Office : \"Adani Corporate House\", Shantigram, Near Vaishno Devi Circle, S.G. Highway, Khodiyar, Ahmedabad 382 421, Phone : 079-26565555 ; Fax : 079-26565500 ; Email : info@adani.com ; Website : www.adanienterprises.com"
+        ],
+        "slide_summary": "Adani Enterprises Ltd's infrastructure subsidiaries show clear operational expansion and momentum. AdaniConnex is accelerating its data center footprint by securing a large hyperscale order and bringing additional capacity online, signalling rapid scale-up in tied-up and operational data center capacity. Adani Airports delivered robust aero and non-aero revenue growth while expanding route and flight counts, indicating a strong recovery and network expansion. Adani Road Transport continued to grow its project portfolio with multiple new road projects across different states, increasing project breadth and geographic diversification. The group-level ESG rating positions Adani as a leader in ESG disclosures and risk management, supporting its governance and sustainability credentials."
+      },
+      "page 5": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani Enterprises Limited earnings presentation cover slide for Q4 FY26 titled 'Annexure - B'."
+      },
+      "page 6": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Adani Enterprises Limited : How does AEL make its EBITDA ?",
+            "level": "h1"
+          },
+          {
+            "text": "AEL FY26 EBITDA",
+            "level": "h2"
+          },
+          {
+            "text": "Core Infra Platform",
+            "level": "h3"
+          },
+          {
+            "text": "Contracted Services",
+            "level": "h3"
+          },
+          {
+            "text": "Mining, Metal & Others",
+            "level": "h3"
+          },
+          {
+            "text": "FY 23",
+            "level": "h3"
+          },
+          {
+            "text": "FY 26",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "AEL FY26 EBITDA composition",
+            "headers": [
+              "Core Infra Platform (68%)",
+              "Contracted Services (12%)",
+              "Mining, Metal & Others (20%)"
+            ],
+            "rows": [
+              [
+                "Transport & Logistics\n\u2022 Airports\n\u2022 Roads\n\nEnergy & Utility\n\u2022 ANIL New Energy Ecosystem\n\u2022 Data Centers",
+                "Primary Industry\n\u2022 Mining Services\n[Long term, contracted, predictable business segment]",
+                "Primary Industry\n\u2022 Commercial Mining\n\u2022 Copper\n\u2022 PVC\n\u2022 Specialty Segments"
+              ]
+            ],
+            "unit_context": "percentage of EBITDA"
+          }
+        ],
+        "charts": [
+          {
+            "title": "FY 23",
+            "type": "pie",
+            "x_axis": [
+              "Core Infra Platform + Services",
+              "Mining, Metal & Others"
+            ],
+            "y_axis": "Share of EBITDA (%)",
+            "legend": [
+              "Core Infra Platform + Services",
+              "Mining, Metal & Others"
+            ],
+            "values": [
+              {
+                "label": "Core Infra Platform + Services",
+                "value": "50%"
+              },
+              {
+                "label": "Mining, Metal & Others",
+                "value": "50%"
+              }
+            ]
+          },
+          {
+            "title": "FY 26",
+            "type": "pie",
+            "x_axis": [
+              "Core Infra Platform + Services",
+              "Mining, Metal & Others"
+            ],
+            "y_axis": "Share of EBITDA (%)",
+            "legend": [
+              "Core Infra Platform + Services",
+              "Mining, Metal & Others"
+            ],
+            "values": [
+              {
+                "label": "Core Infra Platform + Services",
+                "value": "80%"
+              },
+              {
+                "label": "Mining, Metal & Others",
+                "value": "20%"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Note: Since Data Center business is equity accounted in consolidation, its numbers are not included here in core infra platform"
+        ],
+        "slide_summary": "Adani Enterprises Limited is shifting its EBITDA mix decisively toward its Core Infrastructure platform, making the business mix more weighted to stable, long\u2011term infrastructure and utility earnings while the relative contribution from mining and metals has materially declined. Contracted services remain a smaller but predictable component providing steady contracted EBITDA. The change in mix implies a move to a more predictable, contracted and utility-like EBITDA profile driven by transport, energy & utility initiatives (including ANIL New Energy ecosystem and data centers, noting data centers are equity accounted and excluded from core infra numbers) and reduces reliance on the historically larger mining cycle, improving earnings stability and predictability."
+      },
+      "page 7": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "AEL: Core Infra platform driving strong asset base supporting stable income - FY26",
+            "level": "h1"
+          },
+          {
+            "text": "Core Infra Platform",
+            "level": "h2"
+          },
+          {
+            "text": "Primary Industry",
+            "level": "h2"
+          },
+          {
+            "text": "TOTAL",
+            "level": "h2"
+          },
+          {
+            "text": "Net Fixed Assets",
+            "level": "h3"
+          },
+          {
+            "text": "Net External Debt",
+            "level": "h3"
+          },
+          {
+            "text": "Equity deployed",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Core Infra Platform",
+            "headers": [
+              "Net Fixed Assets",
+              "Net External Debt",
+              "Equity deployed"
+            ],
+            "rows": [
+              [
+                "91,397",
+                "45,640",
+                "45,756"
+              ]
+            ],
+            "unit_context": "\u0010 crore"
+          },
+          {
+            "title": "Primary Industry",
+            "headers": [
+              "Net Fixed Assets",
+              "Net External Debt",
+              "Equity deployed"
+            ],
+            "rows": [
+              [
+                "55,660",
+                "18,411",
+                "37,249"
+              ]
+            ],
+            "unit_context": "\u0010 crore"
+          },
+          {
+            "title": "TOTAL",
+            "headers": [
+              "Net Fixed Assets",
+              "Net External Debt",
+              "Equity deployed"
+            ],
+            "rows": [
+              [
+                "1,47,056",
+                "64,051",
+                "83,006"
+              ]
+            ],
+            "unit_context": "\u0010 crore"
+          },
+          {
+            "title": "Asset composition - Core Infra Platform (FY26)",
+            "headers": [
+              "Regulatory Asset Base",
+              "Non-Regulatory Asset Base",
+              "CWIP and Intangible Assets Under Development"
+            ],
+            "rows": [
+              [
+                "36%",
+                "30%",
+                "34%"
+              ]
+            ]
+          },
+          {
+            "title": "Asset composition - Primary Industry (FY26)",
+            "headers": [
+              "Regulatory Asset Base",
+              "Non-Regulatory Asset Base",
+              "CWIP and Intangible Assets Under Development"
+            ],
+            "rows": [
+              [
+                "",
+                "62%",
+                "38%"
+              ]
+            ]
+          }
+        ],
+        "charts": [
+          {
+            "title": "Core Infra Platform - Asset mix FY26",
+            "type": "pie",
+            "x_axis": [
+              "Regulatory Asset Base",
+              "Non-Regulatory Asset Base",
+              "CWIP and Intangible Assets Under Development"
+            ],
+            "values": [
+              {
+                "label": "Regulatory Asset Base",
+                "value": "36%"
+              },
+              {
+                "label": "Non-Regulatory Asset Base",
+                "value": "30%"
+              },
+              {
+                "label": "CWIP and Intangible Assets Under Development",
+                "value": "34%"
+              }
+            ]
+          },
+          {
+            "title": "Primary Industry - Asset mix FY26",
+            "type": "pie",
+            "x_axis": [
+              "Regulatory Asset Base",
+              "Non-Regulatory Asset Base",
+              "CWIP and Intangible Assets Under Development"
+            ],
+            "values": [
+              {
+                "label": "Non-Regulatory Asset Base",
+                "value": "62%"
+              },
+              {
+                "label": "CWIP and Intangible Assets Under Development",
+                "value": "38%"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "RAB: Regulatory Asset Base | Since Data Center business is equity accounted in consolidation, its numbers are not included here in core infra platform | Net Fixed Assets include Property ,Plant and Equipment, Other Intangible assets, Capital Work In Progress and Intangible assets under development.",
+          "RAB of Rs.32,726 cr (representing 71% of net external debt of all core infra businesses) assures stable returns over time",
+          "34% assets are under development and yet to unlock EBITDA, with its debit fully accounted for.",
+          "38% of primary industry assets are under development and yet to unlock EBITDA, with its debt fully accounted for."
+        ],
+        "slide_summary": "AEL's core infra platform comprises a large net fixed asset base financed roughly equally by external debt and equity, with a material portion of assets under development implying future EBITDA potential once projects are commissioned. The primary industry portfolio is more weighted to non-regulatory assets and has a higher share of assets still under development, indicating a longer horizon to unlock cash generation relative to the core infra platform. Overall consolidated assets show a strong balance-sheet posture with equity representing the majority of deployed capital, underpinned by a significant Regulatory Asset Base that supports stable returns over time."
+      },
+      "page 8": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Adani Enterprises Limited (\"AEL\"): Consolidated Financial Highlights FY26",
+            "level": "h1"
+          },
+          {
+            "text": "Results at glance",
+            "level": "h2"
+          },
+          {
+            "text": "Total Income",
+            "level": "h3"
+          },
+          {
+            "text": "EBITDA",
+            "level": "h3"
+          },
+          {
+            "text": "PBT",
+            "level": "h3"
+          },
+          {
+            "text": "\u20b9 crore",
+            "level": "h3"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Total Income",
+            "type": "stacked_bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "\u20b9 crore",
+            "legend": [
+              "Established Businesses",
+              "Incubating Businesses (core infra)"
+            ],
+            "values": [
+              {
+                "label": "FY25 - Established Businesses",
+                "value": "65,819",
+                "series": "Established Businesses"
+              },
+              {
+                "label": "FY25 - Incubating Businesses (core infra)",
+                "value": "34,546",
+                "series": "Incubating Businesses (core infra)"
+              },
+              {
+                "label": "FY25 - Total",
+                "value": "1,00,365",
+                "series": "Total"
+              },
+              {
+                "label": "FY26 - Established Businesses",
+                "value": "67,448",
+                "series": "Established Businesses"
+              },
+              {
+                "label": "FY26 - Incubating Businesses (core infra)",
+                "value": "35,495",
+                "series": "Incubating Businesses (core infra)"
+              },
+              {
+                "label": "FY26 - Total",
+                "value": "1,02,943",
+                "series": "Total"
+              }
+            ]
+          },
+          {
+            "title": "EBITDA",
+            "type": "stacked_bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "\u20b9 crore",
+            "legend": [
+              "Established Businesses",
+              "Incubating Businesses (core infra)"
+            ],
+            "values": [
+              {
+                "label": "FY25 - Established Businesses",
+                "value": "6,697",
+                "series": "Established Businesses"
+              },
+              {
+                "label": "FY25 - Incubating Businesses (core infra)",
+                "value": "10,025",
+                "series": "Incubating Businesses (core infra)"
+              },
+              {
+                "label": "FY25 - Total",
+                "value": "16,722",
+                "series": "Total"
+              },
+              {
+                "label": "FY26 - Established Businesses",
+                "value": "5,176",
+                "series": "Established Businesses"
+              },
+              {
+                "label": "FY26 - Incubating Businesses (core infra)",
+                "value": "11,288",
+                "series": "Incubating Businesses (core infra)"
+              },
+              {
+                "label": "FY26 - Total",
+                "value": "16,464",
+                "series": "Total"
+              }
+            ]
+          },
+          {
+            "title": "PBT",
+            "type": "stacked_bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "\u20b9 crore",
+            "legend": [
+              "Established Businesses",
+              "Incubating Businesses (core infra)"
+            ],
+            "values": [
+              {
+                "label": "FY25 - Established Businesses",
+                "value": "1,537",
+                "series": "Established Businesses"
+              },
+              {
+                "label": "FY25 - Incubating Businesses (core infra)",
+                "value": "4,996",
+                "series": "Incubating Businesses (core infra)"
+              },
+              {
+                "label": "FY25 - Total",
+                "value": "6,533#",
+                "series": "Total"
+              },
+              {
+                "label": "FY26 - Established Businesses",
+                "value": "(1,031)",
+                "series": "Established Businesses"
+              },
+              {
+                "label": "FY26 - Incubating Businesses (core infra)",
+                "value": "5,340",
+                "series": "Incubating Businesses (core infra)"
+              },
+              {
+                "label": "FY26 - Total",
+                "value": "4,309#",
+                "series": "Total"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "# Excluding exceptional pre-tax gain of Rs. 9,215 cr for FY26 and Rs. 3,946 cr for FY25",
+          "Established businesses EBITDA & PBT impacted primarily on account of decrease in trade volume and price volatility in IRM and Commercial Mining",
+          "Incubating businesses EBITDA continues growth momentum led by Airports",
+          "Incubating Business \u2013 [ Energy & Utility \u2013 ANIL Ecosystem, Adani Connex Data Center, Transport & Logistics \u2013 Adani Airports Holdings Ltd, Adani Road Transport Ltd]",
+          "Established Business \u2013 [Primary Industries \u2013 Mining services, IRM, Mining, Metals and Industrials]"
+        ],
+        "slide_summary": "Adani Enterprises Limited (AEL) reported a slight increase in consolidated total income year-on-year while consolidated EBITDA marginally decreased and consolidated PBT declined when comparing FY26 to FY25. The underlying pattern shows incubating businesses continued to drive EBITDA growth (notably Airports and core infra), offsetting weaker performance in established businesses where EBITDA and PBT were materially impacted by lower trade volumes and price volatility in IRM and Commercial Mining. Reported PBT figures are also shown with a note excluding large exceptional pre-tax gains for both years, indicating that underlying profitability was weaker in FY26 despite continued revenue growth."
+      },
+      "page 9": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Adani Enterprises Limited (\"AEL\"): Incubating Businesses at glance",
+            "level": "h1"
+          },
+          {
+            "text": "\u20b9 crore",
+            "level": "h2"
+          },
+          {
+            "text": "ANIL\nGreen H2 Ecosystem",
+            "level": "h2"
+          },
+          {
+            "text": "AAHL\nAirports",
+            "level": "h2"
+          },
+          {
+            "text": "ARTL\nRoads",
+            "level": "h2"
+          },
+          {
+            "text": "Total Income",
+            "level": "h3"
+          },
+          {
+            "text": "EBITDA",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "ANIL - Green H2 Ecosystem",
+            "headers": [
+              "FY25",
+              "FY26 (YoY change)"
+            ],
+            "rows": [
+              [
+                "14,236",
+                "15,563\n9% \u25b2"
+              ],
+              [
+                "4,776",
+                "4,532\n(5%) \u25bc"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "AAHL - Airports",
+            "headers": [
+              "FY25",
+              "FY26 (YoY change)"
+            ],
+            "rows": [
+              [
+                "10,224",
+                "13,081\n28% \u25b2"
+              ],
+              [
+                "3,480",
+                "5,394\n55% \u25b2"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "ARTL - Roads",
+            "headers": [
+              "FY25",
+              "FY26 (YoY change)"
+            ],
+            "rows": [
+              [
+                "10,086",
+                "6,852\n(32%) \u25bc"
+              ],
+              [
+                "1,769",
+                "1,362\n(23%) \u25bc"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          }
+        ],
+        "pdf_text": [
+          "Recognized globally\nAdani Wind only Indian Company to feature in BloombergNEF\u2019s global Top 15 turbine manufacturers list",
+          "Navi Mumbai Airport\nAAHL\u2019s first greenfield airport started its operations in less than 5 years of acquisition",
+          "Ganga Expressway\nARTL\u2019s largest BOT project with 2,785 lane kms inaugurated on 29th April 2026",
+          "Incubating Business \u2013 [Energy & Utility \u2013 ANIL Ecosystem, Adani Connex Data Center, Transport & Logistics \u2013 Adani Airports Holdings Ltd, Adani Road Transport Ltd.]"
+        ],
+        "slide_summary": "Adani Enterprises Limited (\"AEL\") shows divergent performance across its incubating businesses: ANIL recorded modest revenue growth but a slight decline in EBITDA, indicating revenue expansion accompanied by margin pressure. AAHL (airports) delivered strong top-line and significant EBITDA growth, signalling improving operational scale and profitability in the airport business. ARTL (roads) experienced substantial declines in both total income and EBITDA, reflecting a marked operational and profitability slowdown in the roads segment."
+      },
+      "page 10": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani table of contents listing sections including Adani Portfolio Overview; AEL \u2013 Largest Listed Incubator; Business & Operational Highlights; Financial Highlights; Debt Profile; ESG Highlights; and Appendix."
+      },
+      "page 11": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani Portfolio Overview \u2014 section title slide labeled \"01\" introducing the portfolio overview."
+      },
+      "page 12": {
+        "slide_type": "corporate_structure",
+        "headings": [
+          {
+            "text": "Adani Portfolio: A World Class Infrastructure & Utility Portfolio",
+            "level": "h1"
+          },
+          {
+            "text": "Flagship",
+            "level": "h2"
+          },
+          {
+            "text": "Infrastructure & Utility Core Portfolio",
+            "level": "h2"
+          },
+          {
+            "text": "Energy & Utility",
+            "level": "h3"
+          },
+          {
+            "text": "Transport & Logistics",
+            "level": "h3"
+          },
+          {
+            "text": "Primary Industry",
+            "level": "h2"
+          },
+          {
+            "text": "Materials, Metal & Mining",
+            "level": "h3"
+          },
+          {
+            "text": "Other",
+            "level": "h2"
+          },
+          {
+            "text": "Specialty",
+            "level": "h3"
+          }
+        ],
+        "trees": [
+          {
+            "title": "Adani Portfolio",
+            "nodes": [
+              {
+                "label": "adani",
+                "parent": null
+              },
+              {
+                "label": "Flagship",
+                "parent": "adani"
+              },
+              {
+                "label": "Incubator",
+                "parent": "Flagship"
+              },
+              {
+                "label": "AEL (74.67%)",
+                "parent": "Incubator"
+              },
+              {
+                "label": "ANIL New Industries (100%)",
+                "parent": "AEL (74.67%)"
+              },
+              {
+                "label": "Infrastructure & Utility Core Portfolio",
+                "parent": "adani"
+              },
+              {
+                "label": "Energy & Utility",
+                "parent": "Infrastructure & Utility Core Portfolio"
+              },
+              {
+                "label": "AGEL Renewables (62.43%)",
+                "parent": "Energy & Utility"
+              },
+              {
+                "label": "APL IPP (74.96%)",
+                "parent": "Energy & Utility"
+              },
+              {
+                "label": "AESL T&D (72.73%)",
+                "parent": "Energy & Utility"
+              },
+              {
+                "label": "ATGL1 Gas Discom (37.40%)",
+                "parent": "Energy & Utility"
+              },
+              {
+                "label": "AdaniConneX4 Data Centre (50.00%)",
+                "parent": "Energy & Utility"
+              },
+              {
+                "label": "Transport & Logistics",
+                "parent": "Infrastructure & Utility Core Portfolio"
+              },
+              {
+                "label": "APSEZ Ports & Logistics (68.02%)",
+                "parent": "Transport & Logistics"
+              },
+              {
+                "label": "AAHL Airports (100%)",
+                "parent": "APSEZ Ports & Logistics (68.02%)"
+              },
+              {
+                "label": "ARTL Roads (100%)",
+                "parent": "APSEZ Ports & Logistics (68.02%)"
+              },
+              {
+                "label": "Primary Industry",
+                "parent": "adani"
+              },
+              {
+                "label": "Materials, Metal & Mining (67.64%)2",
+                "parent": "Primary Industry"
+              },
+              {
+                "label": "Ambuja Cements3",
+                "parent": "Materials, Metal & Mining (67.64%)2"
+              },
+              {
+                "label": "ACC3 (50.05%)",
+                "parent": "Ambuja Cements3"
+              },
+              {
+                "label": "Orient3 (72.66%)",
+                "parent": "Ambuja Cements3"
+              },
+              {
+                "label": "Copper, Aluminum (100%)",
+                "parent": "Materials, Metal & Mining (67.64%)2"
+              },
+              {
+                "label": "PVC (100%)",
+                "parent": "Materials, Metal & Mining (67.64%)2"
+              },
+              {
+                "label": "Mining Services & Com. Mining (100%)",
+                "parent": "Materials, Metal & Mining (67.64%)2"
+              },
+              {
+                "label": "Other",
+                "parent": "adani"
+              },
+              {
+                "label": "Specialty",
+                "parent": "Other"
+              },
+              {
+                "label": "NDTV (69.02%)",
+                "parent": "Specialty"
+              },
+              {
+                "label": "GCC (100%)",
+                "parent": "NDTV (69.02%)"
+              },
+              {
+                "label": "Specialist Manufacturing5 (100%)",
+                "parent": "NDTV (69.02%)"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "(%): Adani Family equity stake in Adani Portfolio companies (%) : AEL equity stake in its subsidiaries (%) : Ambuja equity stake in its subsidiaries"
+        ],
+        "slide_summary": "Adani Portfolio presents a diversified, vertically integrated group structure in which the Adani platform maintains consolidated control across flagship, energy, transport and primary industry assets, enabling integrated infrastructure and utility operations. The group demonstrates a mix of majority-owned core businesses and strategic minority/JV stakes (notably in gas distribution and data centres), indicating a deliberate blend of wholly controlled and partnered investments to expand capabilities. Ambuja Cements is shown as the vehicle for the group\u2019s cement-related holdings and channels ownership into downstream cement assets, while the portfolio also includes non-infrastructure specialty and media/consumer assets, reflecting diversification beyond core utilities and logistics."
+      },
+      "page 13": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Adani Portfolio: Best-in class growth with national footprint",
+            "level": "h1"
+          },
+          {
+            "text": "Predictable, high and rising free cash flow",
+            "level": "h2"
+          },
+          {
+            "text": "National footprint with deep coverage",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Predictable, high and rising free cash flow",
+            "type": "stacked_area",
+            "x_axis": [
+              "FY19",
+              "FY20",
+              "FY21",
+              "FY22",
+              "FY23",
+              "FY24",
+              "FY25",
+              "Sept'25 TTM"
+            ],
+            "y_axis": "Amount (INR cr)",
+            "legend": [
+              "Tax paid",
+              "Finance cost paid",
+              "CAT (FFO)"
+            ],
+            "values": [
+              {
+                "label": "FY19",
+                "value": "12,784",
+                "series": "CAT (FFO)"
+              },
+              {
+                "label": "FY19",
+                "value": "10,418",
+                "series": "Finance cost paid"
+              },
+              {
+                "label": "FY19",
+                "value": "1,668",
+                "series": "Tax paid"
+              },
+              {
+                "label": "FY19",
+                "value": "24,870",
+                "series": "EBITDA"
+              },
+              {
+                "label": "Sept'25 TTM",
+                "value": "65,016 (70%)",
+                "series": "CAT (FFO)"
+              },
+              {
+                "label": "Sept'25 TTM",
+                "value": "22,819 (25%)",
+                "series": "Finance cost paid"
+              },
+              {
+                "label": "Sept'25 TTM",
+                "value": "5,109",
+                "series": "Tax paid"
+              },
+              {
+                "label": "Sept'25 TTM",
+                "value": "92,943",
+                "series": "EBITDA"
+              }
+            ]
+          },
+          {
+            "title": "National footprint with deep coverage",
+            "type": "other",
+            "x_axis": "India (geography)",
+            "y_axis": "Locations (dots)",
+            "legend": [
+              "AEL",
+              "APSEZ",
+              "AGEL",
+              "ATGL",
+              "AESL",
+              "APL",
+              "Ambuja Cement"
+            ]
+          }
+        ],
+        "pdf_text": [
+          "All figures in INR cr",
+          "EBITDA CAGR: 22%",
+          "CAT (FFO) CAGR: 28%",
+          "EBITDA: Earning before Interest Tax Depreciation & Amortization | EBITDA: PAT + Share of profit from JV + Tax + Deferred Tax + Depreciation + Finance Cost + Forex Loss / (Gain) + Exceptional Items | FFO: Fund Flow from Operations | FFO : EBITDA \u2013 Actual Finance cost paid (excl. Capitalized Interest, incl. Int. on Lease Liabilities) \u2013 Tax Paid | AEL: Adani Enterprises Limited | APSEZ: Adani Ports and Special Economic Zone Limited | AGEL: Adani Green Energy Limited | ATGL: Adani Total Gas Limited | AESL: Adani Energy Solutions Limited | APL: Adani Power Limited",
+          "Adani\u2019s Core Infra. Platform \u2013 350 Mn Userbase"
+        ],
+        "slide_summary": "Adani Portfolio demonstrates materially stronger cash generation and rising EBITDA driven primarily by operational cash flow (CAT/FFO) which has grown faster than overall EBITDA, leading to CAT/FFO representing the majority of consolidated cash flow. Finance costs have become a smaller proportion of cash generation while taxes have increased in absolute terms but remain a modest share, implying improving profitability and cash conversion. The company's extensive national footprint across India, represented by multiple operating subsidiaries, supports scale, diversification and a large core-infra userbase that underpins future growth and platform monetization."
+      },
+      "page 14": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Adani Portfolio: Repeatable, robust & proven transformative model of investment",
+            "level": "h1"
+          },
+          {
+            "text": "DEVELOPMENT\u001e",
+            "level": "h2"
+          },
+          {
+            "text": "Adani Infra (India) Limited | Cemindia Projects Ltd. | PSP Projects Ltd.",
+            "level": "h3"
+          },
+          {
+            "text": "OPERATIONS",
+            "level": "h2"
+          },
+          {
+            "text": "Operations (AIMSL)\u001e",
+            "level": "h3"
+          },
+          {
+            "text": "CONSUMERS",
+            "level": "h2"
+          },
+          {
+            "text": "New  C.E.O.  Consumer | Employees | Other Stakeholders",
+            "level": "h3"
+          },
+          {
+            "text": "Origination",
+            "level": "h3"
+          },
+          {
+            "text": "Site Development",
+            "level": "h3"
+          },
+          {
+            "text": "Construction",
+            "level": "h3"
+          },
+          {
+            "text": "Operation",
+            "level": "h3"
+          },
+          {
+            "text": "Inspired Purpose & Value Creation",
+            "level": "h3"
+          },
+          {
+            "text": "ACTIVITY",
+            "level": "h2"
+          },
+          {
+            "text": "PERFORMANCE",
+            "level": "h2"
+          },
+          {
+            "text": "CAPITAL MANAGEMENT",
+            "level": "h2"
+          },
+          {
+            "text": "Policy, Strategy & Risk Framework",
+            "level": "h3"
+          },
+          {
+            "text": "Continued Focus & Investment",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Adani Portfolio: Development | Operations | Consumers (top-level grid)",
+            "headers": [
+              "DEVELOPMENT",
+              "OPERATIONS",
+              "CONSUMERS"
+            ],
+            "rows": [
+              [
+                "Adani Infra (India) Limited | Cemindia Projects Ltd. | PSP Projects Ltd.",
+                "Operations (AIMSL)",
+                "New  C.E.O.  Consumer | Employees | Other Stakeholders"
+              ],
+              [
+                "Origination\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+                "Operation\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\nLife cycle O&M planning\nAsset Management plan",
+                "Inspired Purpose & Value Creation\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\nDelivering exceptional products & services for elevated engagement\nDifferentiated and many P&Ls"
+              ],
+              [
+                "Site Development\n\t\t\t\t\t\t\t\t\t\t\t\t\t\nSite acquisition\nConcessions & regulatory agreements",
+                "",
+                ""
+              ],
+              [
+                "Construction\n\t\t\t\t\t\t\t\t\t\t\nEngineering & design\nSourcing & quality\nProject Management Consultancy (PMC)",
+                "",
+                ""
+              ],
+              [
+                "Performance images / assets captions:\nIndia\u0002s Largest Commercial Port (at Mundra)\nLongest Private HVDC Line in Asia (Mundra - Mohindergarh)\nWorld\u0002s largest Renewable Cluster (at Khavda)",
+                "Performance image / asset caption:\nEnergy Network Operation Center (ENOC)",
+                "Adani\u0002s Core Infra. Platform \t60 350 Mn Userbase"
+              ]
+            ]
+          }
+        ],
+        "charts": [
+          {
+            "title": "Debt mix - March 2016",
+            "type": "pie",
+            "x_axis": [
+              "March 2016 segments"
+            ],
+            "y_axis": "Percentage",
+            "legend": [
+              "PSU Banks",
+              "Pvt. Banks",
+              "USD Bonds",
+              "NBFCs & FIs",
+              "DII",
+              "Global Int. Banks",
+              "Capex LC"
+            ],
+            "values": [
+              {
+                "label": "55%",
+                "value": "55%"
+              },
+              {
+                "label": "31%",
+                "value": "31%"
+              },
+              {
+                "label": "14%",
+                "value": "14%"
+              }
+            ]
+          },
+          {
+            "title": "Debt mix - Sept' 2025",
+            "type": "pie",
+            "x_axis": [
+              "Sept' 2025 segments"
+            ],
+            "y_axis": "Percentage",
+            "legend": [
+              "PSU Banks",
+              "Pvt. Banks",
+              "USD Bonds",
+              "NBFCs & FIs",
+              "DII",
+              "Global Int. Banks",
+              "Capex LC"
+            ],
+            "values": [
+              {
+                "label": "25%",
+                "value": "25%"
+              },
+              {
+                "label": "20%",
+                "value": "20%"
+              },
+              {
+                "label": "25%",
+                "value": "25%"
+              },
+              {
+                "label": "1%",
+                "value": "1%"
+              },
+              {
+                "label": "4%",
+                "value": "4%"
+              },
+              {
+                "label": "19%",
+                "value": "19%"
+              },
+              {
+                "label": "7%",
+                "value": "7%"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Note : 1. Cemindia Projects Ltd. (formerly known as ITD Cementation India Ltd.): the total shareholding stands at 67.46%. PSP Projects Ltd.: the total shareholding stands at 34.41%. | 2. Adani Environmental Resource Management Services Ltd. (additional company is being proposed) | O&M: Operations & Maintenance I HVDC: High voltage direct current I PSU: Public Sector Undertaking (Public Banks in India) I GMTN: Global Medium-Term Notes I SLB: Sustainability Linked Bonds I AEML: Adani Electricity Mumbai Ltd. I AIMSL : Adani Infra Mgt Services Pvt Ltd I IG: Investment Grade I LC: Letter of Credit I DII: Domestic Institutional Investors I COP26: 2021 United Nations Climate Change Conference I AGEL: Adani Green Energy Ltd. I NBFC: Non-Banking Financial Company I AIL: Adani Infra (India) Ltd. I AOCC: Airport Operations Control Center"
+        ],
+        "slide_summary": "Adani Portfolio: the slide shows a three-part platform across Development, Operations and Consumers where Development focuses on origination, site development and construction and has delivered large infrastructure assets (major commercial port, long HVDC line and a large renewable cluster), indicating a project-to-asset creation capability; Operations is positioned around lifecycle O&M and asset management supported by an Energy Network Operation Center, showing a clear asset-operation handoff to capture operational value; Consumers emphasizes purpose-driven value creation and multiple P&Ls supported by a large platform reach highlighted by a 350 Mn userbase, implying scale and recurring customer engagement potential. The capital management visuals show a material shift in long-term debt composition between March 2016 and Sept 2025 toward a more segmented mix across multiple providers (PSU banks, private banks, USD bonds, NBFCs & FIs, DIIs, global banks and capex LC), implying a diversification of funding sources. The slide also underscores formal policy, strategy and risk frameworks along with duration and risk-matching governance, signalling an institutional approach to project finance and capital allocation across the portfolio."
+      },
+      "page 15": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Section header for AEL \u2013 Largest Listed Incubator, indicating the start of the AEL incubator section."
+      },
+      "page 16": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "AEL : Incubation Model",
+            "level": "h1"
+          },
+          {
+            "text": "Development",
+            "level": "h2"
+          },
+          {
+            "text": "Operations",
+            "level": "h2"
+          },
+          {
+            "text": "Sustainable value creation",
+            "level": "h2"
+          },
+          {
+            "text": "Attractive Incubation Record",
+            "level": "h3"
+          },
+          {
+            "text": "Green Hydrogen Ecosystem",
+            "level": "h3"
+          },
+          {
+            "text": "Business Model",
+            "level": "h3"
+          },
+          {
+            "text": "Global Recognition",
+            "level": "h3"
+          },
+          {
+            "text": "Technology backed operations",
+            "level": "h3"
+          },
+          {
+            "text": "Capacity Enhancement",
+            "level": "h3"
+          },
+          {
+            "text": "Value to shareholders",
+            "level": "h3"
+          },
+          {
+            "text": "Efficient Capital Management",
+            "level": "h3"
+          },
+          {
+            "text": "ESG Governance",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Attractive Incubation Record",
+            "headers": [
+              "Content"
+            ],
+            "rows": [
+              [
+                "Proven incubation success record"
+              ],
+              [
+                "Year 2015 > APSEZ, APL & AESL"
+              ],
+              [
+                "Year 2018 > AGEL & ATGL"
+              ]
+            ]
+          },
+          {
+            "title": "Green Hydrogen Ecosystem",
+            "headers": [
+              "Content"
+            ],
+            "rows": [
+              [
+                "Intend to set up integrated manufacturing for generating low-cost green hydrogen"
+              ],
+              [
+                "Ingots, wafers, cells, modules, wind turbines & electrolysers"
+              ]
+            ]
+          },
+          {
+            "title": "Business Model",
+            "headers": [
+              "Content"
+            ],
+            "rows": [
+              [
+                "B2B Model"
+              ],
+              [
+                "ANIL Ecosystem, Data Center"
+              ],
+              [
+                "B2C Model"
+              ],
+              [
+                "Airports, Roads"
+              ]
+            ]
+          },
+          {
+            "title": "Global Recognition",
+            "headers": [
+              "Content"
+            ],
+            "rows": [
+              [
+                "Testing & Certification backed operations to meet global standards"
+              ],
+              [
+                "e.g. Largest WTG of 5.2 MW received type certification from WINDGUARD"
+              ]
+            ]
+          },
+          {
+            "title": "Technology backed operations",
+            "headers": [
+              "Content"
+            ],
+            "rows": [
+              [
+                "Consistent upgradation in technology for business efficiencies"
+              ],
+              [
+                "e.g. TopCon technology in Modules"
+              ]
+            ]
+          },
+          {
+            "title": "Capacity Enhancement",
+            "headers": [
+              "Content"
+            ],
+            "rows": [
+              [
+                "Scaling size in Top Line & Asset Base"
+              ],
+              [
+                "ANIL Ecosystem Module & Cell - 4 GW"
+              ],
+              [
+                "ANIL Ecosystem Ingot & Wafer - 2 GW"
+              ],
+              [
+                "ANIL Ecosystem WTG \u2013 2.25 GW"
+              ],
+              [
+                "Roads Project @ 5500+ Lane-Kms"
+              ]
+            ]
+          },
+          {
+            "title": "Value to shareholders",
+            "headers": [
+              "Content"
+            ],
+            "rows": [
+              [
+                "Significant value creation for shareholders"
+              ],
+              [
+                "CAGR @ 30% over 30 Years"
+              ],
+              [
+                "Market Cap @ USD 24.0 Bn#"
+              ]
+            ]
+          },
+          {
+            "title": "Efficient Capital Management",
+            "headers": [
+              "Content"
+            ],
+            "rows": [
+              [
+                "Capital management plan"
+              ],
+              [
+                "in line with underlying business philosophy"
+              ],
+              [
+                "Consolidated Net Debt / Equity ratio at 0.72x in FY26"
+              ]
+            ]
+          },
+          {
+            "title": "ESG Governance",
+            "headers": [
+              "Content"
+            ],
+            "rows": [
+              [
+                "S&P DJSI assessment 2025"
+              ],
+              [
+                "Scored 63 & ranked amongst top 4 companies in its sector globally"
+              ],
+              [
+                "CDP Climate Change 2025"
+              ],
+              [
+                "Achieved A Leadership Category"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "APSEZ: Adani Ports and Special Economic Zone Ltd | APL: Adani Power Ltd | AESL: Adani Energy Solutions Ltd | AGEL: Adani Green Energy Ltd | ATGL: Adani Total Gas Ltd | B2B: Business to Business | B2C: Business to Consumer; WTG: Wind Turbine Generator | ESG: Environmental, Social, and Governance; CAGR: Compounded Annual Growth Rate; #Market Cap as on March 31, 2026"
+        ],
+        "slide_summary": "AEL's incubation model demonstrates a repeatable track record of creating new operating businesses and intends to scale into integrated green hydrogen manufacturing and component supply chains, signalling a strategic shift toward low\u2011cost, vertically integrated renewables manufacturing. The group combines B2B and B2C routes to market, emphasizes technology upgrades and third\u2011party certification to meet global standards, and is actively expanding capacity across modules, ingots/wafer, wind turbine generators and large road projects to drive topline and asset base growth. Capital allocation is being managed to support scaling while maintaining disciplined leverage and the company highlights external ESG recognition, indicating focus on sustainable, certified growth."
+      },
+      "page 17": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "AEL 2.0: Current incubation portfolio with long term growth potential",
+            "level": "h1"
+          },
+          {
+            "text": "AEL Business Portfolio",
+            "level": "h2"
+          },
+          {
+            "text": "Infrastructure & Utility Core Portfolio",
+            "level": "h3"
+          },
+          {
+            "text": "Primary Industry",
+            "level": "h3"
+          },
+          {
+            "text": "Others",
+            "level": "h3"
+          },
+          {
+            "text": "Energy & Utility",
+            "level": "h3"
+          },
+          {
+            "text": "Transport & Logistics",
+            "level": "h3"
+          },
+          {
+            "text": "Services",
+            "level": "h3"
+          },
+          {
+            "text": "Metals",
+            "level": "h3"
+          },
+          {
+            "text": "Specialty",
+            "level": "h3"
+          }
+        ],
+        "trees": [
+          {
+            "title": "AEL Business Portfolio",
+            "nodes": [
+              {
+                "label": "AEL Business Portfolio",
+                "parent": null
+              },
+              {
+                "label": "Infrastructure & Utility Core Portfolio",
+                "parent": "AEL Business Portfolio"
+              },
+              {
+                "label": "Primary Industry",
+                "parent": "AEL Business Portfolio"
+              },
+              {
+                "label": "Others",
+                "parent": "AEL Business Portfolio"
+              },
+              {
+                "label": "Energy & Utility",
+                "parent": "Infrastructure & Utility Core Portfolio"
+              },
+              {
+                "label": "Transport & Logistics",
+                "parent": "Infrastructure & Utility Core Portfolio"
+              },
+              {
+                "label": "Direct Consumer Businesses",
+                "parent": "Infrastructure & Utility Core Portfolio"
+              },
+              {
+                "label": "New Industries (End to end Green H2 chain)",
+                "parent": "Energy & Utility"
+              },
+              {
+                "label": "Data Center",
+                "parent": "Energy & Utility"
+              },
+              {
+                "label": "Water",
+                "parent": "Energy & Utility"
+              },
+              {
+                "label": "Airports",
+                "parent": "Transport & Logistics"
+              },
+              {
+                "label": "Roads",
+                "parent": "Transport & Logistics"
+              },
+              {
+                "label": "Services",
+                "parent": "Primary Industry"
+              },
+              {
+                "label": "Metals",
+                "parent": "Primary Industry"
+              },
+              {
+                "label": "Mining Services",
+                "parent": "Services"
+              },
+              {
+                "label": "Integrated Resource Management",
+                "parent": "Services"
+              },
+              {
+                "label": "Copper, Aluminium",
+                "parent": "Metals"
+              },
+              {
+                "label": "PVC",
+                "parent": "Metals"
+              },
+              {
+                "label": "Mining",
+                "parent": "Metals"
+              },
+              {
+                "label": "Commercial Mining",
+                "parent": "Metals"
+              },
+              {
+                "label": "Specialty",
+                "parent": "Others"
+              },
+              {
+                "label": "Media",
+                "parent": "Specialty"
+              },
+              {
+                "label": "Specialized Manufacturing1",
+                "parent": "Specialty"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "1.. Includes the manufacturing of Defense and Aerospace Equipment",
+          "H2: Hydrogen | PVC: Poly Vinyl Chloride"
+        ],
+        "slide_summary": "AEL's portfolio centers on an infrastructure and utility core while actively incubating adjacent high-growth opportunities: the Energy & Utility column shows explicit focus on new industries such as end-to-end green hydrogen, data centers and water, signaling a strategic push into decarbonization and digital infrastructure. The Primary Industry cluster emphasizes services and metals with integrated resource management, mining services and commercial mining exposure, indicating vertical integration across extraction and processing that can capture upstream margins. The Others bucket (Specialty) including media and specialized manufacturing (notably defense and aerospace manufacturing) alongside direct consumer businesses highlights diversification into higher-value manufacturing and consumer-facing plays, suggesting a balanced strategy of infrastructure scale plus targeted sector diversification for long-term growth."
+      },
+      "page 18": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani section divider slide titled \"Business & Operational Highlights\" (03)."
+      },
+      "page 19": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "AEL: Performance Highlights",
+            "level": "h1"
+          },
+          {
+            "text": "Airports",
+            "level": "h2"
+          },
+          {
+            "text": "ANIL Ecosystem",
+            "level": "h2"
+          },
+          {
+            "text": "Data Center",
+            "level": "h2"
+          },
+          {
+            "text": "Roads",
+            "level": "h2"
+          },
+          {
+            "text": "Mining Services",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Airports",
+            "headers": [
+              "Item",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "AAHL contribution",
+                "AAHL Airports contributed more than 30% of consolidated EBITDA"
+              ],
+              [
+                "Revenue growth",
+                "Aero and non-aero revenue delivered robust YoY growth of 26% and 31% respectively in FY26"
+              ]
+            ]
+          },
+          {
+            "title": "ANIL Ecosystem",
+            "headers": [
+              "Item",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Adani Wind recognition",
+                "Adani wind is the only Indian company to feature in BNEF Global Top 15 wind turbine manufacturers list"
+              ],
+              [
+                "Solar module sales",
+                "Domestic Solar Module sales surge 95% to 1459 MW during the quarter on Y-o-Y basis"
+              ]
+            ]
+          },
+          {
+            "title": "Data Center",
+            "headers": [
+              "Item",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Hyderabad Phase II handover",
+                "During the quarter, 4.8 MW capacity of Hyderabad Phase II was handed over to the customer"
+              ],
+              [
+                "Hyperscale order / tied-up capacity",
+                "Received new hyperscale order of 358 MW in Hyderabad , taking cumulative tied-up capacity to 560+ MW"
+              ]
+            ]
+          },
+          {
+            "title": "Roads",
+            "headers": [
+              "Item",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Ganga Expressway inauguration",
+                "Marks a major infrastructure milestone with the inauguration of India\u2019s largest greenfield Ganga Expressway project on 29 April 2026 in a record time of less than 3.5 years"
+              ],
+              [
+                "New projects added",
+                "Added three new projects including one HAM and two TOT project during the quarter"
+              ]
+            ]
+          },
+          {
+            "title": "Mining Services",
+            "headers": [
+              "Item",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Gare Pelma II operational",
+                "Gare Pelma II mine service contract made operational from 22nd March 2026"
+              ],
+              [
+                "New MDO contract",
+                "New MDO service contract added for Purunga mine in the state of Chhattisgarh"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "HAM: Hybrid Annuity Model | BNEF: Bloomberg NEF"
+        ],
+        "slide_summary": "AEL's portfolio shows clear operational momentum across multiple verticals: its airports business (AAHL) is a material EBITDA driver and both aero and non-aero revenues grew strongly year-on-year, indicating resilient traffic and commercial recovery. The ANIL ecosystem is scaling in renewables and manufacturing credibility\u2014Adani Wind's inclusion in a global turbine manufacturers list and a sharp rise in domestic solar module shipments point to strengthening market position and higher demand capture. Data centers are converting capacity into customer deliveries and securing large hyperscale orders that materially expand tied-up capacity, while roads and mining services demonstrate execution and contract wins through a major expressway inauguration, new project additions and operationalisation of mine contracts, collectively implying improved project delivery and backlog growth. "
+      },
+      "page 20": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL : Energy & Utility \u2013 Adani New Industries Limited (ANIL)",
+            "level": "h1"
+          },
+          {
+            "text": "Integrated Manufacturing Solar",
+            "level": "h2"
+          },
+          {
+            "text": "Module sales in MW",
+            "level": "h2"
+          },
+          {
+            "text": "Integrated Manufacturing Wind",
+            "level": "h2"
+          },
+          {
+            "text": "WTG sales in sets",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Integrated Manufacturing Solar",
+            "headers": [
+              "Plant",
+              "Capacity",
+              "Status"
+            ],
+            "rows": [
+              [
+                "Cell & Module (MonoPerc)",
+                "2.0 GW",
+                "\u25aa Operational"
+              ],
+              [
+                "Cell & Module (TopCon)",
+                "2.0 GW",
+                "\u25aa Operational"
+              ],
+              [
+                "Cell & Module (TopCon)",
+                "6.0 GW",
+                "\u25aa Financial Closure achieved\n\u25aa Module line commissioning expected in H1FY27"
+              ],
+              [
+                "Ingot & Wafer",
+                "2.0 GW",
+                "\u25aa Operational"
+              ]
+            ],
+            "unit_context": "GW"
+          },
+          {
+            "title": "Integrated Manufacturing Wind",
+            "headers": [
+              "Plant",
+              "Capacity",
+              "4 Models listed in RLMM"
+            ],
+            "rows": [
+              [
+                "Wind Turbine Generator",
+                "2.25 GW",
+                "\u25aa 5.2 MW 160m RD 120m HH - TT\n\u25aa 5.2 MW 160m RD 140m HH - HT\n\u25aa 3.0 MW 147m RD\n\u25aa 3.3 MW 164m RD"
+              ]
+            ],
+            "unit_context": "GW"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Module sales in MW",
+            "type": "stacked_bar",
+            "x_axis": [
+              "Q4-25",
+              "Q4-26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Module sales (MW)",
+            "legend": [
+              "Domestic",
+              "Export"
+            ],
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "747",
+                "series": "Domestic"
+              },
+              {
+                "label": "Q4-25",
+                "value": "243",
+                "series": "Export"
+              },
+              {
+                "label": "Q4-25",
+                "value": "990"
+              },
+              {
+                "label": "Q4-26",
+                "value": "1,459",
+                "series": "Domestic"
+              },
+              {
+                "label": "Q4-26",
+                "value": "5",
+                "series": "Export"
+              },
+              {
+                "label": "Q4-26",
+                "value": "1,464"
+              },
+              {
+                "label": "FY25",
+                "value": "2,540",
+                "series": "Domestic"
+              },
+              {
+                "label": "FY25",
+                "value": "1,723",
+                "series": "Export"
+              },
+              {
+                "label": "FY25",
+                "value": "4,263"
+              },
+              {
+                "label": "FY26",
+                "value": "4,007",
+                "series": "Domestic"
+              },
+              {
+                "label": "FY26",
+                "value": "897",
+                "series": "Export"
+              },
+              {
+                "label": "FY26",
+                "value": "4,904"
+              }
+            ]
+          },
+          {
+            "title": "WTG sales in sets",
+            "type": "stacked_bar",
+            "x_axis": [
+              "Q4-25",
+              "Q4-26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "WTG sales (sets)",
+            "legend": [
+              "5.2 MW",
+              "3.3 MW"
+            ],
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "60",
+                "series": "5.2 MW"
+              },
+              {
+                "label": "Q4-25",
+                "value": "0",
+                "series": "3.3 MW"
+              },
+              {
+                "label": "Q4-25",
+                "value": "60"
+              },
+              {
+                "label": "Q4-26",
+                "value": "63",
+                "series": "5.2 MW"
+              },
+              {
+                "label": "Q4-26",
+                "value": "39",
+                "series": "3.3 MW"
+              },
+              {
+                "label": "Q4-26",
+                "value": "102"
+              },
+              {
+                "label": "FY25",
+                "value": "164",
+                "series": "5.2 MW"
+              },
+              {
+                "label": "FY25",
+                "value": "0",
+                "series": "3.3 MW"
+              },
+              {
+                "label": "FY25",
+                "value": "164"
+              },
+              {
+                "label": "FY26",
+                "value": "180",
+                "series": "5.2 MW"
+              },
+              {
+                "label": "FY26",
+                "value": "51",
+                "series": "3.3 MW"
+              },
+              {
+                "label": "FY26",
+                "value": "231"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Adani Wind is the only Indian Company to feature in BNEF Global Top 15 turbine manufacturers list",
+          "Q4-26 WTG sets supply increased 70% Y-o-Y to 102 sets",
+          "RLMM: Revised List of Models & Manufacturers | RD: Rotor Diameter | HH: Hub Height | TT: Tabular Tower | HT: Hybrid Tower | BNEF: Bloomberg NEFs"
+        ],
+        "slide_summary": "Adani New Industries Limited (ANIL) is operating multiple solar manufacturing lines with existing operational cell & module and ingot & wafer capacity and a large TopCon module expansion with financial closure in place and commissioning expected in H1FY27, positioning the company to scale module output. Module shipments show strong recent growth both quarter-on-quarter and year-on-year, with FY26 shipments materially higher and a marked shift toward domestic volumes while export volumes were minimal in the most recent quarter, indicating a domestic-led demand capture. Adani's wind manufacturing (2.25 GW nameplate) and listed new turbine models support a sizable uplift in WTG set deliveries, with Q4-26 and FY26 set volumes up sharply year-on-year and the business gaining recognition in BNEF's global top manufacturers list, implying improving market traction for larger MW turbines."
+      },
+      "page 21": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL : Energy & Utility \u2013 Adani ConneX (ACX)",
+            "level": "h1"
+          },
+          {
+            "text": "Empowering Digital India with a platform of Data Center Solutions with Strong Partnership",
+            "level": "h2"
+          },
+          {
+            "text": "Total Growth",
+            "level": "h2"
+          },
+          {
+            "text": "Data Centers",
+            "level": "h2"
+          },
+          {
+            "text": "Operational Capacity",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Data Centers Status / Operational Capacity",
+            "headers": [
+              "Total Growth",
+              "Data Centers (Status)",
+              "Operational Capacity"
+            ],
+            "rows": [
+              [
+                "33\nMW",
+                "Chennai\nPhase I \u2013 17 MW completed",
+                "17\nMW"
+              ],
+              [
+                "50\nMW",
+                "Noida\n40 MW - All C&S completed, MEP under progress",
+                "10\nMW"
+              ],
+              [
+                "406\nMW",
+                "Hyderabad\nPhase I & II \u2013 9.6 MW each completed",
+                "19.2\nMW"
+              ],
+              [
+                "96\nMW",
+                "Pune (48 MW x 2)\nPune I | Phase I - 9.6 MW complete;\nPune II | Phase I - 9.6 MW \u2013 98%",
+                "9.6\nMW"
+              ],
+              [
+                "166\nMW",
+                "Navi Mumbai\nExecution started for 2 buildings - 30 & 136 MW",
+                "-"
+              ]
+            ],
+            "unit_context": "MW"
+          }
+        ],
+        "pdf_text": [
+          "During the quarter, 358 MW order signed with hyperscale customer for Hyderabad",
+          "Tied up capacity 560+ MW",
+          "Hyderabad data center phase II 4.8 MW capacity is now operational, and total operational capacity is 55+ MW from four data centers",
+          "100% uptime availability across all Data Centers.",
+          "Committed to build a sustainable 2GW data center platform by 2030",
+          "C&S: Core & Shell | MEP: Mechanical, Electrical & Plumbing | T&C: Testing and Commissioning"
+        ],
+        "slide_summary": "Adani ConneX (ACX) is progressing a multi-city data center platform with a mix of operational, near-complete and early-stage projects across Chennai, Noida, Hyderabad, Pune and Navi Mumbai. Chennai and Hyderabad have completed initial phases and contribute to the operating base, Pune\u2019s two-site program is largely commissioned with one phase nearly complete, Noida has finished core & shell with mechanical/electrical works in progress indicating near-term capacity ramp-up, and Navi Mumbai remains in execution with large planned capacity yet to become operational. The business secured a hyperscale customer order during the quarter and has tied up substantial additional capacity, while emphasising high availability across its centers and a long-term goal to build a very large sustainable platform by 2030."
+      },
+      "page 22": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL : Transport & Logistics \t6 Adani Airport Holdings Ltd (AAHL)",
+            "level": "h1"
+          },
+          {
+            "text": "Portfolio of 8 Airports",
+            "level": "h2"
+          },
+          {
+            "text": "Aero Performance",
+            "level": "h2"
+          },
+          {
+            "text": "Pax (Mn)",
+            "level": "h3"
+          },
+          {
+            "text": "ATM ('000)",
+            "level": "h3"
+          },
+          {
+            "text": "Cargo (L-MT)",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Serving pan India presence of",
+            "headers": [
+              "Metric"
+            ],
+            "rows": [
+              [
+                "~23% of total passenger base"
+              ],
+              [
+                "~21% of total air traffic movements"
+              ],
+              [
+                "~29% of total cargo volume"
+              ]
+            ]
+          },
+          {
+            "title": "Portfolio locations (visible)",
+            "headers": [
+              "City"
+            ],
+            "rows": [
+              [
+                "Ahmedabad"
+              ],
+              [
+                "Jaipur"
+              ],
+              [
+                "Lucknow"
+              ],
+              [
+                "Guwahati"
+              ],
+              [
+                "Mumbai + Navi Mumbai"
+              ],
+              [
+                "Mangaluru"
+              ],
+              [
+                "Thiruvananthapuram"
+              ]
+            ]
+          }
+        ],
+        "charts": [
+          {
+            "title": "Pax (Mn) FY25 vs FY26 (quarterly stacked)",
+            "type": "stacked_bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Pax (Mn)",
+            "legend": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "values": [
+              {
+                "label": "FY25 Q1",
+                "value": "22.8",
+                "series": "Q1"
+              },
+              {
+                "label": "FY25 Q2",
+                "value": "22.3",
+                "series": "Q2"
+              },
+              {
+                "label": "FY25 Q3",
+                "value": "24.6",
+                "series": "Q3"
+              },
+              {
+                "label": "FY25 Q4",
+                "value": "24.7",
+                "series": "Q4"
+              },
+              {
+                "label": "FY25 Total",
+                "value": "94.4"
+              },
+              {
+                "label": "FY26 Q1",
+                "value": "23.4",
+                "series": "Q1"
+              },
+              {
+                "label": "FY26 Q2",
+                "value": "22.6",
+                "series": "Q2"
+              },
+              {
+                "label": "FY26 Q3",
+                "value": "24.7",
+                "series": "Q3"
+              },
+              {
+                "label": "FY26 Q4",
+                "value": "24.7",
+                "series": "Q4"
+              },
+              {
+                "label": "FY26 Total",
+                "value": "95.3"
+              }
+            ]
+          },
+          {
+            "title": "ATM ('000) FY25 vs FY26 (quarterly stacked)",
+            "type": "stacked_bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "ATM ('000)",
+            "legend": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "values": [
+              {
+                "label": "FY25 Q1",
+                "value": "152.1",
+                "series": "Q1"
+              },
+              {
+                "label": "FY25 Q2",
+                "value": "153.3",
+                "series": "Q2"
+              },
+              {
+                "label": "FY25 Q3",
+                "value": "160.5",
+                "series": "Q3"
+              },
+              {
+                "label": "FY25 Q4",
+                "value": "157.8",
+                "series": "Q4"
+              },
+              {
+                "label": "FY25 Total",
+                "value": "623.8"
+              },
+              {
+                "label": "FY26 Q1",
+                "value": "153.6",
+                "series": "Q1"
+              },
+              {
+                "label": "FY26 Q2",
+                "value": "148.2",
+                "series": "Q2"
+              },
+              {
+                "label": "FY26 Q3",
+                "value": "159.0",
+                "series": "Q3"
+              },
+              {
+                "label": "FY26 Q4",
+                "value": "158.3",
+                "series": "Q4"
+              },
+              {
+                "label": "FY26 Total",
+                "value": "619.0"
+              }
+            ]
+          },
+          {
+            "title": "Cargo (L-MT) FY25 vs FY26 (quarterly stacked)",
+            "type": "stacked_bar",
+            "x_axis": [
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Cargo (L-MT)",
+            "legend": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "values": [
+              {
+                "label": "FY25 Q1",
+                "value": "2.7",
+                "series": "Q1"
+              },
+              {
+                "label": "FY25 Q2",
+                "value": "2.8",
+                "series": "Q2"
+              },
+              {
+                "label": "FY25 Q3",
+                "value": "2.7",
+                "series": "Q3"
+              },
+              {
+                "label": "FY25 Q4",
+                "value": "2.7",
+                "series": "Q4"
+              },
+              {
+                "label": "FY25 Total",
+                "value": "10.9"
+              },
+              {
+                "label": "FY26 Q1",
+                "value": "2.8",
+                "series": "Q1"
+              },
+              {
+                "label": "FY26 Q2",
+                "value": "2.9",
+                "series": "Q2"
+              },
+              {
+                "label": "FY26 Q3",
+                "value": "3.1",
+                "series": "Q3"
+              },
+              {
+                "label": "FY26 Q4",
+                "value": "3.0",
+                "series": "Q4"
+              },
+              {
+                "label": "FY26 Total",
+                "value": "11.7"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "3 New Routes and 20 New Flights added during the quarter",
+          "AAHL powered with 300 Mn+ consumer base leveraging network effect and consumer mindset",
+          "Pax change: 1%",
+          "ATM change: 1%",
+          "Cargo change: 7%"
+        ],
+        "slide_summary": "Adani Airport Holdings Ltd (AAHL) operates a portfolio of eight airports across India and has maintained broadly stable passenger throughput while growing cargo volumes. Passenger volumes were effectively flat year-on-year with a small uptick, indicating steady demand across the network, whereas air traffic movements were marginally lower, implying slight improvements in load per movement or scheduling efficiency. Cargo showed meaningful growth year-on-year, highlighting stronger freight performance and contribution to volumes. The distribution across quarters is balanced rather than concentrated in a single quarter, and the business added new routes and flights during the quarter, supporting modest network expansion and utilization gains."
+      },
+      "page 23": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "AEL : Transport & Logistics \u2013 Adani Airport Holdings Ltd (AAHL)",
+            "level": "h1"
+          },
+          {
+            "text": "Revenue Mix FY26",
+            "level": "h2"
+          },
+          {
+            "text": "Revenue Growth",
+            "level": "h2"
+          },
+          {
+            "text": "Revenue Build-up FY26",
+            "level": "h2"
+          },
+          {
+            "text": "Aero",
+            "level": "h3"
+          },
+          {
+            "text": "Non-Aero",
+            "level": "h3"
+          },
+          {
+            "text": "Others",
+            "level": "h3"
+          },
+          {
+            "text": "Cargo",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Revenue Growth",
+            "headers": [
+              "Total Income",
+              "Q4-25",
+              "Q4-26",
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "Aero",
+                "1,053",
+                "1,453",
+                "3,915",
+                "4,948"
+              ],
+              [
+                "Non-Aero",
+                "1,299",
+                "1,657",
+                "4,867",
+                "6,401"
+              ],
+              [
+                "Cargo",
+                "167",
+                "205",
+                "675",
+                "795"
+              ],
+              [
+                "Others",
+                "313",
+                "114",
+                "767",
+                "937"
+              ],
+              [
+                "Total",
+                "2,831",
+                "3,429",
+                "10,224",
+                "13,081"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "Aero (notes)",
+            "headers": [
+              "text"
+            ],
+            "rows": [
+              [
+                "- Up by 26% Y-o-Y"
+              ],
+              [
+                "- Tariff order revision for 4 airports"
+              ],
+              [
+                "- Aero YPP INR 519 Up by 25% Y-o-Y"
+              ],
+              [
+                "(YPP: Yield per pax = Aero Income / Number of Passengers)"
+              ]
+            ]
+          },
+          {
+            "title": "Non-Aero (notes)",
+            "headers": [
+              "text"
+            ],
+            "rows": [
+              [
+                "- Up by 31% Y-o-Y"
+              ],
+              [
+                "- Penetration at all time high backed by Digital and Duty-Free Initiatives"
+              ],
+              [
+                "- Non-Aero IPP INR 672 Up by 30% Y-o-Y"
+              ],
+              [
+                "(IPP: Income per pax = Non-Aero Income / Number of Passengers)"
+              ]
+            ]
+          },
+          {
+            "title": "Others (notes)",
+            "headers": [
+              "text"
+            ],
+            "rows": [
+              [
+                "- Up by 22% Y-o-Y"
+              ]
+            ]
+          },
+          {
+            "title": "Cargo (notes)",
+            "headers": [
+              "text"
+            ],
+            "rows": [
+              [
+                "- Up by 18% Y-o-Y"
+              ]
+            ]
+          }
+        ],
+        "charts": [
+          {
+            "title": "Revenue Mix FY26",
+            "type": "pie",
+            "x_axis": "",
+            "y_axis": "Percentage",
+            "values": [
+              {
+                "label": "Aero",
+                "value": "38%"
+              },
+              {
+                "label": "Non-Aero",
+                "value": "49%"
+              },
+              {
+                "label": "Cargo",
+                "value": "6%"
+              },
+              {
+                "label": "Others",
+                "value": "7%"
+              }
+            ]
+          },
+          {
+            "title": "Revenue Build-up FY26",
+            "type": "waterfall",
+            "x_axis": [
+              "FY25",
+              "Aero",
+              "Non-Aero",
+              "Cargo",
+              "Others",
+              "FY26"
+            ],
+            "y_axis": "\u20b9 crore",
+            "legend": [
+              "Increase",
+              "Decrease",
+              "Total"
+            ],
+            "values": [
+              {
+                "label": "FY25",
+                "value": "10,224",
+                "series": "Total"
+              },
+              {
+                "label": "Aero",
+                "value": "1,034",
+                "series": "Increase"
+              },
+              {
+                "label": "Non-Aero",
+                "value": "1,533",
+                "series": "Increase"
+              },
+              {
+                "label": "Cargo",
+                "value": "120",
+                "series": "Increase"
+              },
+              {
+                "label": "Others",
+                "value": "170",
+                "series": "Increase"
+              },
+              {
+                "label": "FY26",
+                "value": "13,081",
+                "series": "Total"
+              }
+            ]
+          }
+        ],
+        "slide_summary": "Adani Airport Holdings Ltd (AAHL) delivered a meaningful revenue expansion driven predominantly by Non-Aero, which is the largest revenue mix and the primary source of incremental growth; Aero also grew but represents a smaller share of total revenue. Improved monetisation per passenger is evident across both businesses with Aero yield (YPP) and Non-Aero income per pax (IPP) up substantially, while tariff revisions and higher penetration from digital and duty-free initiatives supported the uplift. Cargo and Others contributed modest incremental revenue, and the overall build-up shows the majority of the FY26 increase came from Non-Aero followed by Aero, indicating a shift toward higher non-aero monetisation at AAHL."
+      },
+      "page 24": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL : Transport & Logistics \t6 Adani Airport Holdings Ltd (AAHL)",
+            "level": "h1"
+          },
+          {
+            "text": "Operational Efficiency",
+            "level": "h2"
+          },
+          {
+            "text": "Security Check Queue",
+            "level": "h3"
+          },
+          {
+            "text": "Immigrations",
+            "level": "h3"
+          },
+          {
+            "text": "Car Parking",
+            "level": "h3"
+          },
+          {
+            "text": "Check In",
+            "level": "h3"
+          },
+          {
+            "text": "Non-Aero Performance",
+            "level": "h2"
+          },
+          {
+            "text": "Non Aero Revenue",
+            "level": "h3"
+          },
+          {
+            "text": "Non-aero revenue Mix FY26",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Non Aero Revenue",
+            "headers": [
+              "Category",
+              "Q4-25",
+              "Q4-26",
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "Duty Free",
+                "406",
+                "530",
+                "1,602",
+                "2,114"
+              ],
+              [
+                "Food & Beverages (F&B)",
+                "258",
+                "272",
+                "627",
+                "955"
+              ],
+              [
+                "Lease & Retails",
+                "287",
+                "337",
+                "973",
+                "1,422"
+              ],
+              [
+                "Car Park",
+                "70",
+                "88",
+                "266",
+                "326"
+              ],
+              [
+                "Passenger Services & Others",
+                "278",
+                "432",
+                "1,400",
+                "1,583"
+              ],
+              [
+                "Total",
+                "1,299",
+                "1,657",
+                "4,867",
+                "6,401"
+              ]
+            ],
+            "unit_context": "\n\u0018 crore"
+          },
+          {
+            "title": "KPI Benchmark as per Guidelines",
+            "headers": [
+              "Particular",
+              "KPI Benchmark as per Guidelines",
+              "Particular",
+              "KPI Benchmark as per Guidelines"
+            ],
+            "rows": [
+              [
+                "Security Check Queue",
+                "95% of peak pax < 5 mins",
+                "Car Park",
+                "95% of drivers take less than 5 minutes"
+              ],
+              [
+                "Immigrations",
+                "95% of peak pax wait less than 10 minutes- Arrivals/Dep",
+                "Check In",
+                "95% of peak pax < 5 mins"
+              ]
+            ]
+          }
+        ],
+        "charts": [
+          {
+            "title": "Security Check Queue",
+            "type": "bar",
+            "x_axis": [
+              "AMD",
+              "LKO",
+              "IXE",
+              "BOM",
+              "JAI",
+              "GAU",
+              "TRV"
+            ],
+            "y_axis": "Percentage (approx. 92% - 100%)",
+            "legend": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Benchmark"
+            ]
+          },
+          {
+            "title": "Immigrations",
+            "type": "bar",
+            "x_axis": [
+              "AMD",
+              "LKO",
+              "IXE",
+              "BOM",
+              "JAI",
+              "GAU",
+              "TRV"
+            ],
+            "y_axis": "Percentage (approx. 92% - 100%)",
+            "legend": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Benchmark"
+            ]
+          },
+          {
+            "title": "Car Parking",
+            "type": "bar",
+            "x_axis": [
+              "AMD",
+              "LKO",
+              "IXE",
+              "BOM",
+              "JAI",
+              "GAU",
+              "TRV"
+            ],
+            "y_axis": "Percentage (approx. 92% - 100%)",
+            "legend": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Benchmark"
+            ]
+          },
+          {
+            "title": "Check In",
+            "type": "bar",
+            "x_axis": [
+              "AMD",
+              "LKO",
+              "IXE",
+              "BOM",
+              "JAI",
+              "GAU",
+              "TRV"
+            ],
+            "y_axis": "Percentage (approx. 92% - 100%)",
+            "legend": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Benchmark"
+            ]
+          },
+          {
+            "title": "Non-aero revenue Mix FY26",
+            "type": "pie",
+            "x_axis": [
+              "Duty Free",
+              "F&B",
+              "Lease & Retails",
+              "Car Park",
+              "Passenger Services & Others"
+            ],
+            "y_axis": "Percentage",
+            "legend": [
+              "Duty Free",
+              "F&B",
+              "Lease & Retails",
+              "Car Park",
+              "Passenger Services & Others"
+            ],
+            "values": [
+              {
+                "label": "Duty Free",
+                "value": "34%"
+              },
+              {
+                "label": "F&B",
+                "value": "14%"
+              },
+              {
+                "label": "Lease & Retails",
+                "value": "22%"
+              },
+              {
+                "label": "Car Park",
+                "value": "5%"
+              },
+              {
+                "label": "Passenger Services & Others",
+                "value": "25%"
+              }
+            ]
+          }
+        ],
+        "slide_summary": "Adani Airport Holdings Ltd (AAHL) demonstrates broadly strong operational performance across security checks, immigrations, car parking and check-in with most airports meeting or exceeding the visible KPI benchmark line, although there is some variation between airports indicating pockets that lag the benchmark. Non-aero revenues show a clear uplift year-on-year and quarter-on-quarter across all categories, with Duty Free the single largest contributor to non-aero income and a diversified revenue mix where passenger services and lease & retail together form a significant portion of non-aero monetization. The combination of generally high operational KPI attainment and notable non-aero revenue growth implies improved passenger throughput handling and stronger non-aero monetization at AAHL airports, supporting both service quality and revenue diversification."
+      },
+      "page 25": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL : Transport & Logistics \t6 Adani Road Transport Ltd (ARTL)",
+            "level": "h1"
+          },
+          {
+            "text": "Portfolio of 20 projects",
+            "level": "h2"
+          },
+          {
+            "text": "Project Completion Status",
+            "level": "h2"
+          },
+          {
+            "text": "Model",
+            "level": "h3"
+          },
+          {
+            "text": "Activity",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Model / Nos / Lane KMs (split columns as shown)",
+            "headers": [
+              "Model",
+              "Nos",
+              "Lane KMs",
+              "Nos",
+              "Lane KMs"
+            ],
+            "rows": [
+              [
+                "HAM",
+                "7",
+                "1323",
+                "1",
+                "245"
+              ],
+              [
+                "BOT",
+                "1",
+                "406",
+                "4",
+                "3176"
+              ],
+              [
+                "TOT",
+                "2",
+                "622",
+                "-",
+                "-"
+              ]
+            ],
+            "unit_context": "Lane KMs"
+          },
+          {
+            "title": "Construction (in Lane-KM) activity",
+            "headers": [
+              "Activity",
+              "Q4-25",
+              "Q4-26",
+              "% change",
+              "FY25",
+              "FY26",
+              "% change"
+            ],
+            "rows": [
+              [
+                "Construction (in Lane-KM)",
+                "694.6",
+                "110.7",
+                "(84%)",
+                "2410.1",
+                "1451.7",
+                "(40%)"
+              ]
+            ],
+            "unit_context": "Lane KMs"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Project Completion Status",
+            "type": "bar",
+            "x_axis": [
+              "AVRL",
+              "KSRL",
+              "BHRL",
+              "HURL",
+              "UPRL"
+            ],
+            "y_axis": "Completion (%)",
+            "legend": [
+              "Till Q3-26",
+              "Till Q4-26"
+            ],
+            "values": [
+              {
+                "label": "AVRL",
+                "value": "72%",
+                "series": "Till Q3-26"
+              },
+              {
+                "label": "AVRL",
+                "value": "76%",
+                "series": "Till Q4-26"
+              },
+              {
+                "label": "KSRL",
+                "value": "81%",
+                "series": "Till Q3-26"
+              },
+              {
+                "label": "KSRL",
+                "value": "86%",
+                "series": "Till Q4-26"
+              },
+              {
+                "label": "BHRL",
+                "value": "99%",
+                "series": "Till Q3-26"
+              },
+              {
+                "label": "BHRL",
+                "value": "99%",
+                "series": "Till Q4-26"
+              },
+              {
+                "label": "HURL",
+                "value": "93%",
+                "series": "Till Q3-26"
+              },
+              {
+                "label": "HURL",
+                "value": "99%",
+                "series": "Till Q4-26"
+              },
+              {
+                "label": "UPRL",
+                "value": "97%",
+                "series": "Till Q3-26"
+              },
+              {
+                "label": "UPRL",
+                "value": "99%",
+                "series": "Till Q4-26"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Operational [10]  Construction in progress [5]  New Projects [5]",
+          "Ganga Expressway inaugurated on 29th April '26",
+          "BPRPL: Bilaspur Pathrapali Road Pvt Ltd | MRRPL: Mancherial Repallewada Road Pvt Ltd | SKRPL: Suryapet Khammam Road Pvt Ltd | VBPL: Vijayawada Bypass Project Ltd | NPRL: Nanasa Pidgaon Road Ltd | BKRL: Badakumari Karki Road Ltd | K KRL: Kodad Khammam Road Ltd | AVRL: Azhiyur Vengalam Road Ltd | PRSTL: PRS Tolls Ltd | PPRL: Panagarh Palsit Road Ltd | BHRL: Budaon Hardoi Road Ltd | HURL: Hardoi Unnao Road Ltd | UPRL: Unnao Prayagraj Roads Ltd | KSRL: Kagal Satara Road Ltd | SKRL: Shri Kedar nath Ropeways Ltd | SSRL: Sultanaganj Sabour Road Ltd | MSRL: Munger Sultanaganj Road Ltd | DP JRL: D P Jain TOLL Roads Private Limited | CTL: CORR Tollways"
+        ],
+        "slide_summary": "Adani Road Transport Ltd (ARTL) operates a mixed portfolio of operational, under-construction and new concessions, and the portfolio is moving toward handover and commissioning. Most BOT concessions are effectively at or near full completion by Q4-26 while the HAM concession shows only modest incremental progress over the same period, indicating that near-term operational cash flows will be driven by BOT completions. Reported lane-KM construction activity has declined sharply QoQ and year-on-year, signalling a slowdown in new lane delivery and a likely lull in near-term capacity additions; the recent Ganga Expressway inauguration reflects recent commissioning activity and concentration of completion outcomes."
+      },
+      "page 26": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL : Primary Industry \u2013 Mining Services and IRM",
+            "level": "h1"
+          },
+          {
+            "text": "Mining Services Portfolio",
+            "level": "h2"
+          },
+          {
+            "text": "Total Peak Capacity 145.4 MMTPA",
+            "level": "h3"
+          },
+          {
+            "text": "Integrated Resource Management (IRM)",
+            "level": "h2"
+          },
+          {
+            "text": "Dispatch volume to Mine Owners during FY26",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Operational Service Contracts",
+            "headers": [
+              "Operational Service Contracts",
+              "Customer/Owner",
+              "Peak Capacity",
+              "Q4-25",
+              "Q4-26",
+              "% Change",
+              "FY25",
+              "FY26",
+              "% change"
+            ],
+            "rows": [
+              [
+                "PEKB",
+                "RRVUNL",
+                "18.0",
+                "4.5",
+                "3.3",
+                "(27%)",
+                "12.5",
+                "13.3",
+                "6%"
+              ],
+              [
+                "GP II",
+                "MAHAGENCO",
+                "23.6",
+                "-",
+                "0.0",
+                "-",
+                "-",
+                "0.0",
+                "-"
+              ],
+              [
+                "GP III",
+                "CSPGCL",
+                "5.0",
+                "1.4",
+                "1.2",
+                "(13%)",
+                "4.4",
+                "3.8",
+                "(14%)"
+              ],
+              [
+                "Talabira",
+                "NLCIL",
+                "23.0",
+                "5.7",
+                "7.8",
+                "37%",
+                "17.2",
+                "19.2",
+                "11%"
+              ],
+              [
+                "Suliyari",
+                "APMDC",
+                "6.0",
+                "1.3",
+                "1.7",
+                "33%",
+                "5.6",
+                "6.5",
+                "16%"
+              ],
+              [
+                "Parsa",
+                "RRVUNL",
+                "5.0",
+                "0.1",
+                "0.8",
+                "6x",
+                "0.1",
+                "3.0",
+                "24x"
+              ],
+              [
+                "Kurmitar",
+                "OMC",
+                "6.0",
+                "1.0",
+                "1.3",
+                "26%",
+                "3.4",
+                "3.6",
+                "6%"
+              ],
+              [
+                "Total Operational",
+                "",
+                "86.6",
+                "14.0",
+                "16.1",
+                "15%",
+                "43.3",
+                "49.4",
+                "14%"
+              ]
+            ],
+            "unit_context": "MMT"
+          },
+          {
+            "title": "Integrated Resource Management (IRM) - Activity",
+            "headers": [
+              "Activity",
+              "Q4-25",
+              "Q4-26",
+              "% change",
+              "FY25",
+              "FY26",
+              "% change"
+            ],
+            "rows": [
+              [
+                "Volume in MMT",
+                "15.3",
+                "9.3",
+                "(40%)",
+                "56.5",
+                "44.6",
+                "(21%)"
+              ]
+            ],
+            "unit_context": "MMT"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Total Peak Capacity 145.4 MMTPA",
+            "type": "pie",
+            "x_axis": [
+              "Ramp up in progress",
+              "Current runrate capacity",
+              "Under development"
+            ],
+            "y_axis": "MMTPA",
+            "legend": [
+              "Ramp up in progress",
+              "Current runrate capacity",
+              "Under development"
+            ],
+            "values": [
+              {
+                "label": "Ramp up in progress",
+                "value": "37.2"
+              },
+              {
+                "label": "Current runrate capacity",
+                "value": "49.4"
+              },
+              {
+                "label": "Under development",
+                "value": "58.8"
+              }
+            ]
+          },
+          {
+            "title": "Dispatch volume to Mine Owners during FY26",
+            "type": "pie",
+            "x_axis": [
+              "State Power Cos.",
+              "National Mineral Corp",
+              "State Mineral Corp"
+            ],
+            "values": [
+              {
+                "label": "State Power Cos.",
+                "value": "41%"
+              },
+              {
+                "label": "National Mineral Corp",
+                "value": "39%"
+              },
+              {
+                "label": "State Mineral Corp",
+                "value": "20%"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Total 18 Mining Service Contracts from 11 Customers across 6 states",
+          "Total 7 service contracts operational including 1 iron ore mine",
+          "GP-II service contract operational during the quarter with peak capacity of 23.6 MMTPA",
+          "\u2713 43% growth available from operational contracts",
+          "IRM: Integrated Resource Management | PEKB: Parsa East Kente Basen | GP III: Gare Pelma III | GP II: Gare Pelma II | MMT: Million Metric Tonne | RRVUNL \u2013 Rajasthan Rajya Vidyut Utpadan Nigam Ltd | CSPGCL \u2013 Chhattisgarh State Power Generation Company Ltd | NLCIL \u2013 NLC India Ltd | APMDC \u2013 Andhra Pradesh Mineral Development Corporation Ltd | OMC \u2013 Odisha Mining Corporation Ltd"
+        ],
+        "slide_summary": "AEL's mining services portfolio shows a clear capacity growth runway with a large portion of peak capacity still under development, a moderate current run\u2011rate and a smaller ramp\u2011up tranche, indicating meaningful future uplift from existing contracts. Operational dispatch volumes improved overall both quarter\u2011on\u2011quarter and year\u2011on\u2011year driven by strong gains at several contracts while a few established contracts recorded declines, and management highlights significant additional growth available from operational contracts and the recent commissioning of GP\u2011II. The IRM business registered a notable sequential and annual decline in volumes, suggesting near\u2011term weakening in run\u2011rates for IRM despite the broader capacity upside in mining services."
+      },
+      "page 27": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL : Primary Industry \u2013 Commercial Mining and Metals",
+            "level": "h1"
+          },
+          {
+            "text": "Commercial Mining",
+            "level": "h2"
+          },
+          {
+            "text": "Copper",
+            "level": "h2"
+          },
+          {
+            "text": "Volume of Carmichael mine, Australia",
+            "level": "h3"
+          },
+          {
+            "text": "Copper Products Volume",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Volume of Carmichael mine, Australia",
+            "headers": [
+              "Volume",
+              "UoM",
+              "Q4-25",
+              "Q4-26",
+              "% change",
+              "FY25",
+              "FY26",
+              "% change"
+            ],
+            "rows": [
+              [
+                "Production",
+                "MMT",
+                "3.0",
+                "1.9",
+                "(37%)",
+                "12.9",
+                "11.4",
+                "(11%)"
+              ],
+              [
+                "Sales",
+                "MMT",
+                "2.8",
+                "2.1",
+                "(24%)",
+                "12.5",
+                "11.5",
+                "(8%)"
+              ]
+            ],
+            "unit_context": "MMT"
+          },
+          {
+            "title": "Copper Products Volume",
+            "headers": [
+              "Volume",
+              "UoM",
+              "Q4-25",
+              "Q4-26",
+              "% change",
+              "FY25",
+              "FY26",
+              "% change"
+            ],
+            "rows": [
+              [
+                "Production",
+                "KT",
+                "14.8",
+                "56.0",
+                "279%",
+                "30.0",
+                "114.2",
+                "281%"
+              ],
+              [
+                "Sales",
+                "KT",
+                "16.4",
+                "59.6",
+                "264%",
+                "27.9",
+                "113.6",
+                "307%"
+              ]
+            ],
+            "unit_context": "KT"
+          }
+        ],
+        "pdf_text": [
+          "Carmichael mine in Australia is the only operational mine with peak capacity of 15 MMTPA",
+          "Copper smelting and refining complex strategically located in Mundra, Gujarat having capacity of 500 KTPA",
+          "During Q4, Copper plant operated at ~45% of annual capacity"
+        ],
+        "slide_summary": "AEL: Primary Industry \u2013 Commercial Mining and Metals shows diverging operational performance across its assets. Carmichael mine in Australia recorded lower quarterly and modestly lower annual production and sales versus the prior period, indicating reduced output well below its 15 MMTPA peak capacity and limited near-term uplift. The Mundra copper smelting and refining complex delivered very strong quarter-on-quarter and year-on-year volume growth, but it still operated at only around 45% of annual capacity in Q4, signalling significant spare capacity and upside for further throughput and sales growth."
+      },
+      "page 28": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani \u2014 Section 04 title slide introducing the Financial Highlights section of the presentation."
+      },
+      "page 29": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "AEL: Consolidated Financial Highlights FY26 Y-o-Y",
+            "level": "h1"
+          },
+          {
+            "text": "Consolidated",
+            "level": "h2"
+          },
+          {
+            "text": "ANIL Ecosystem",
+            "level": "h2"
+          },
+          {
+            "text": "Airports",
+            "level": "h2"
+          },
+          {
+            "text": "IRM",
+            "level": "h2"
+          },
+          {
+            "text": "Mining Service",
+            "level": "h2"
+          },
+          {
+            "text": "TOTAL INCOME",
+            "level": "h3"
+          },
+          {
+            "text": "EBITDA",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Total Income - Consolidated",
+            "headers": [
+              "FY25",
+              "Established",
+              "Incubating",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "1,00,365",
+                "1,629",
+                "949",
+                "1,02,943"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "Total Income - ANIL Ecosystem",
+            "headers": [
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "14,236",
+                "15,563"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "Total Income - Airports",
+            "headers": [
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "10,224",
+                "13,081"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "Total Income - IRM",
+            "headers": [
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "40,989",
+                "29,112"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "Total Income - Mining Service",
+            "headers": [
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "3,787",
+                "4,536"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "EBITDA - Consolidated",
+            "headers": [
+              "FY25",
+              "Decrease",
+              "Increase",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "16,722",
+                "(1,521)",
+                "1,263",
+                "16,464"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "EBITDA - ANIL Ecosystem",
+            "headers": [
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "4,776",
+                "4,532"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "EBITDA - Airports",
+            "headers": [
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "3,480",
+                "5,394"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "EBITDA - IRM",
+            "headers": [
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "3,585",
+                "2,767"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          },
+          {
+            "title": "EBITDA - Mining Service",
+            "headers": [
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "1,688",
+                "1,986"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          }
+        ],
+        "pdf_text": [
+          "\u25b2 9% Increased in line with higher volume",
+          "\u25b2 28% Increased in line with tariff revision and non-aero growth",
+          "\u25bc (29%) Impacted due to low volume and prices",
+          "\u25b2 20% Increased in line with higher volume",
+          "\u25bc (5%) Impacted due to lower realization",
+          "\u25b2 55% Increased in line with revenue and non-recurring income",
+          "\u25bc (23%) Impacted due to low volume and prices",
+          "\u25b2 18% Increased in line with higher volume",
+          "\u20b9 crore"
+        ],
+        "slide_summary": "AEL consolidated income was broadly stable year-on-year with only a modest net change driven by small established and incubating contributions, while consolidated EBITDA remained largely flat. The ANIL Ecosystem delivered modest top-line growth driven by higher volumes but saw EBITDA soften due to lower realizations, indicating margin pressure in that segment. Airports showed material improvement in both income and EBITDA driven by tariff revisions and non-aero growth, IRM experienced pronounced declines in both income and EBITDA driven by weak volumes and prices, and Mining Services posted healthy double-digit volume-driven increases in both revenue and EBITDA."
+      },
+      "page 30": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "AEL: Consolidated Financial Highlights Q4-26 Y-o-Y",
+            "level": "h1"
+          },
+          {
+            "text": "TOTAL INCOME",
+            "level": "h2"
+          },
+          {
+            "text": "EBITDA",
+            "level": "h2"
+          },
+          {
+            "text": "Consolidated",
+            "level": "h2"
+          },
+          {
+            "text": "ANIL Ecosystem",
+            "level": "h2"
+          },
+          {
+            "text": "Airports",
+            "level": "h2"
+          },
+          {
+            "text": "IRM",
+            "level": "h2"
+          },
+          {
+            "text": "Mining Service",
+            "level": "h2"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Consolidated - Total Income (waterfall)",
+            "type": "waterfall",
+            "x_axis": [
+              "Q4-25",
+              "Established",
+              "Incubating",
+              "Q4-26"
+            ],
+            "y_axis": "Total Income (\u20b9 crore)",
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "27,602"
+              },
+              {
+                "label": "Established",
+                "value": "4,987",
+                "series": "Increase"
+              },
+              {
+                "label": "Incubating",
+                "value": "599",
+                "series": "Increase"
+              },
+              {
+                "label": "Q4-26",
+                "value": "33,187"
+              }
+            ]
+          },
+          {
+            "title": "ANIL Ecosystem - Total Income",
+            "type": "bar",
+            "x_axis": [
+              "Q4-25",
+              "Q4-26"
+            ],
+            "y_axis": "Total Income (\u20b9 crore)",
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "3,661"
+              },
+              {
+                "label": "Q4-26",
+                "value": "5,168"
+              },
+              {
+                "label": "annotation",
+                "value": "41% Increased on account of higher volume"
+              }
+            ]
+          },
+          {
+            "title": "Airports - Total Income",
+            "type": "bar",
+            "x_axis": [
+              "Q4-25",
+              "Q4-26"
+            ],
+            "y_axis": "Total Income (\u20b9 crore)",
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "2,831"
+              },
+              {
+                "label": "Q4-26",
+                "value": "3,429"
+              },
+              {
+                "label": "annotation",
+                "value": "21% Increased in line with tariff revision and non-aero growth"
+              }
+            ]
+          },
+          {
+            "title": "IRM - Total Income",
+            "type": "bar",
+            "x_axis": [
+              "Q4-25",
+              "Q4-26"
+            ],
+            "y_axis": "Total Income (\u20b9 crore)",
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "10,528"
+              },
+              {
+                "label": "Q4-26",
+                "value": "7,044"
+              },
+              {
+                "label": "annotation",
+                "value": "(33%) Impacted due to low volume and prices"
+              }
+            ]
+          },
+          {
+            "title": "Mining Service - Total Income",
+            "type": "bar",
+            "x_axis": [
+              "Q4-25",
+              "Q4-26"
+            ],
+            "y_axis": "Total Income (\u20b9 crore)",
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "1,272"
+              },
+              {
+                "label": "Q4-26",
+                "value": "1,293"
+              },
+              {
+                "label": "annotation",
+                "value": "2% Increased in line with increase in volume"
+              }
+            ]
+          },
+          {
+            "title": "Consolidated - EBITDA (waterfall)",
+            "type": "waterfall",
+            "x_axis": [
+              "Q4-25",
+              "Decrease",
+              "Increase",
+              "Q4-26"
+            ],
+            "y_axis": "EBITDA (\u20b9 crore)",
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "4,346"
+              },
+              {
+                "label": "Decrease",
+                "value": "(580)",
+                "series": "Decrease"
+              },
+              {
+                "label": "Increase",
+                "value": "714",
+                "series": "Increase"
+              },
+              {
+                "label": "Q4-26",
+                "value": "4,479"
+              }
+            ]
+          },
+          {
+            "title": "ANIL Ecosystem - EBITDA",
+            "type": "bar",
+            "x_axis": [
+              "Q4-25",
+              "Q4-26"
+            ],
+            "y_axis": "EBITDA (\u20b9 crore)",
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "1,110"
+              },
+              {
+                "label": "Q4-26",
+                "value": "1,173"
+              },
+              {
+                "label": "annotation",
+                "value": "6% Increased in line with revenue, margin impacted due to lower realization"
+              }
+            ]
+          },
+          {
+            "title": "Airports - EBITDA",
+            "type": "bar",
+            "x_axis": [
+              "Q4-25",
+              "Q4-26"
+            ],
+            "y_axis": "EBITDA (\u20b9 crore)",
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "953"
+              },
+              {
+                "label": "Q4-26",
+                "value": "1,670"
+              },
+              {
+                "label": "annotation",
+                "value": "75% Increased in line with revenue and non-recurring income"
+              }
+            ]
+          },
+          {
+            "title": "IRM - EBITDA",
+            "type": "bar",
+            "x_axis": [
+              "Q4-25",
+              "Q4-26"
+            ],
+            "y_axis": "EBITDA (\u20b9 crore)",
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "924"
+              },
+              {
+                "label": "Q4-26",
+                "value": "698"
+              },
+              {
+                "label": "annotation",
+                "value": "(24%) Impacted due to low volume and prices"
+              }
+            ]
+          },
+          {
+            "title": "Mining Service - EBITDA",
+            "type": "bar",
+            "x_axis": [
+              "Q4-25",
+              "Q4-26"
+            ],
+            "y_axis": "EBITDA (\u20b9 crore)",
+            "values": [
+              {
+                "label": "Q4-25",
+                "value": "588"
+              },
+              {
+                "label": "Q4-26",
+                "value": "562"
+              },
+              {
+                "label": "annotation",
+                "value": "(4%) Impacted due to service contract mix"
+              }
+            ]
+          }
+        ],
+        "slide_summary": "AEL consolidated shows year-on-year total income growth driven by additions from both established and incubating businesses, producing only a marginal improvement in consolidated EBITDA which suggests limited net margin expansion. Within the portfolio ANIL Ecosystem delivered strong volume-led growth (+41%) with modest EBITDA improvement, and Airports posted healthy revenue growth with a material EBITDA uplift (c.+75%) thanks to tariff revision, non-aero and non-recurring items. IRM is a clear underperformer with significant declines in both revenue and EBITDA due to low volumes and weak prices, while Mining Services had marginal revenue growth but a slight EBITDA contraction driven by service contract mix, indicating that near-term portfolio performance is concentrated in ANIL Ecosystem and Airports while IRM and Mining Services are pressuring overall profitability."
+      },
+      "page 31": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani section slide titled \"Debt Profile\" (05) serving as a section header/divider."
+      },
+      "page 32": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "AEL: Consolidated Debt Movement FY26 vis-\u00e0-vis FY24",
+            "level": "h1"
+          },
+          {
+            "text": "Interest coverage ratio",
+            "level": "h2"
+          },
+          {
+            "text": "Debt Service coverage ratio",
+            "level": "h2"
+          },
+          {
+            "text": "Net External Debt/ EBITDA",
+            "level": "h2"
+          },
+          {
+            "text": "External debt from Mar-24",
+            "level": "h2"
+          },
+          {
+            "text": "External debt",
+            "level": "h2"
+          },
+          {
+            "text": "EBITDA at peak capacity",
+            "level": "h2"
+          },
+          {
+            "text": "Rs. 37,825 cr",
+            "level": "h3"
+          },
+          {
+            "text": "accounted for",
+            "level": "h3"
+          },
+          {
+            "text": "yet to unlock",
+            "level": "h3"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Interest coverage ratio",
+            "type": "line",
+            "x_axis": [
+              "FY21",
+              "FY22",
+              "FY23",
+              "FY24",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Interest coverage ratio",
+            "values": [
+              {
+                "label": "FY21",
+                "value": "2.8"
+              },
+              {
+                "label": "FY22",
+                "value": "2.4"
+              },
+              {
+                "label": "FY23",
+                "value": "3.1"
+              },
+              {
+                "label": "FY24",
+                "value": "3.6"
+              },
+              {
+                "label": "FY25",
+                "value": "3.4"
+              },
+              {
+                "label": "FY26",
+                "value": "2.6"
+              }
+            ]
+          },
+          {
+            "title": "Debt Service coverage ratio",
+            "type": "line",
+            "x_axis": [
+              "FY21",
+              "FY22",
+              "FY23",
+              "FY24",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Debt Service coverage ratio",
+            "values": [
+              {
+                "label": "FY21",
+                "value": "1.7"
+              },
+              {
+                "label": "FY22",
+                "value": "1.8"
+              },
+              {
+                "label": "FY23",
+                "value": "2.5"
+              },
+              {
+                "label": "FY24",
+                "value": "2.5"
+              },
+              {
+                "label": "FY25",
+                "value": "2.6"
+              },
+              {
+                "label": "FY26",
+                "value": "1.9"
+              }
+            ]
+          },
+          {
+            "title": "Net External Debt/ EBITDA",
+            "type": "line",
+            "x_axis": [
+              "FY21",
+              "FY22",
+              "FY23",
+              "FY24",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Net External Debt / EBITDA",
+            "values": [
+              {
+                "label": "FY21",
+                "value": "3.0"
+              },
+              {
+                "label": "FY22",
+                "value": "5.2"
+              },
+              {
+                "label": "FY23",
+                "value": "2.2"
+              },
+              {
+                "label": "FY24",
+                "value": "2.3"
+              },
+              {
+                "label": "FY25",
+                "value": "2.9"
+              },
+              {
+                "label": "FY26",
+                "value": "3.9"
+              }
+            ]
+          }
+        ],
+        "tables": [
+          {
+            "title": "External debt allocation (from Mar-24) Rs. 37,825 cr",
+            "headers": [
+              "% in entity",
+              "accounted for",
+              "yet to unlock"
+            ],
+            "rows": [
+              [
+                "40% in AAHL Airports",
+                "Construction of Navi Mumbai Airport; PPRA Payment of Three Airports; Construction of New Terminals; Capex expenditure for Non-aero activities",
+                "Navi Mumbai Airport"
+              ],
+              [
+                "24% in ARTL Roads",
+                "Construction of Ganga Expressway project; Construction of other projects",
+                "Ganga Expressway"
+              ],
+              [
+                "14% in KCL Copper",
+                "Construction of Copper plant 500 KTPA; Working capital requirements",
+                "Copper Plant"
+              ],
+              [
+                "19% in MPL PVC",
+                "Construction of PVC plant 1 MMTPA",
+                "PVC Plant"
+              ]
+            ],
+            "unit_context": "Rs. 37,825 cr"
+          }
+        ],
+        "pdf_text": [
+          "PPRA: Past Period Regulatory Assets | AAHL: Adani Airports Holding Ltd | ARTL: Adani Road Transport Ltd | KCL: Kutch Copper Ltd | MPL: Mundra Petrochem Ltd"
+        ],
+        "slide_summary": "AEL's consolidated debt presentation shows coverage metrics that improved into FY24 and then softened by FY26, indicating that interest and debt\u2011service cushions peaked earlier and have weakened more recently. Net external debt relative to EBITDA was volatile, peaking mid\u2011period then moderating before rising again into FY26, which implies leverage pressure has re-emerged despite interim improvement. External borrowings are concentrated in core infrastructure projects \u2014 airports, roads, copper and PVC \u2014 with a large share funding airport and road projects and several high\u2011value assets (notably the Navi Mumbai Airport and Ganga Expressway) still representing future EBITDA unlock opportunities, so operational ramp\u2011up on those projects will be critical to convert the committed debt into sustained cashflow coverage."
+      },
+      "page 33": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "AEL: Consolidated Debt Details",
+            "level": "h1"
+          },
+          {
+            "text": "\u20b9 crore",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Consolidated Debt Details",
+            "headers": [
+              "Segment",
+              "As at Mar-24 Total",
+              "As at Mar-25 Long-Term Debt",
+              "As at Mar-25 Working Capital Debt",
+              "As at Mar-25 Total",
+              "As at Mar-26 Long-Term Debt",
+              "As at Mar-26 Working Capital Debt",
+              "As at Mar-26 Total"
+            ],
+            "rows": [
+              [
+                "ANIL Ecosystem",
+                "4,010",
+                "2,997",
+                "546",
+                "3,543",
+                "2,092",
+                "1,012",
+                "3,104"
+              ],
+              [
+                "Airport",
+                "19,206",
+                "27,714",
+                "143",
+                "27,857",
+                "29,616",
+                "129",
+                "29,746"
+              ],
+              [
+                "Road",
+                "8,038",
+                "14,588",
+                "-",
+                "14,588",
+                "17,179",
+                "-",
+                "17,179"
+              ],
+              [
+                "Copper",
+                "3,578",
+                "5,411",
+                "1,530",
+                "6,942",
+                "5,063",
+                "3,782",
+                "8,844"
+              ],
+              [
+                "IRM",
+                "1,249",
+                "106",
+                "890",
+                "996",
+                "123",
+                "562",
+                "685"
+              ],
+              [
+                "Mining Services",
+                "978",
+                "965",
+                "364",
+                "1,330",
+                "1,029",
+                "320",
+                "1,349"
+              ],
+              [
+                "Australia Project",
+                "6,882",
+                "7,886",
+                "929",
+                "8,815",
+                "9,299",
+                "945",
+                "10,244"
+              ],
+              [
+                "Defence",
+                "415",
+                "265",
+                "487",
+                "752",
+                "1,016",
+                "487",
+                "1,503"
+              ],
+              [
+                "PVC",
+                "-",
+                "1,759",
+                "-",
+                "1,759",
+                "7,278",
+                "-",
+                "7,278"
+              ],
+              [
+                "Corporate & Others",
+                "5,768",
+                "8,761",
+                "894",
+                "9,655",
+                "5,901",
+                "869",
+                "6,770"
+              ],
+              [
+                "Gross Debt",
+                "50,124",
+                "70,452",
+                "5,784",
+                "76,236",
+                "78,596",
+                "8,107",
+                "86,702"
+              ],
+              [
+                "Less : Shareholder's Loan",
+                "12,090",
+                "19,928",
+                "39",
+                "19,968",
+                "10,804",
+                "38",
+                "10,842"
+              ],
+              [
+                "External Debt",
+                "38,035",
+                "50,524",
+                "5,745",
+                "56,269",
+                "67,791",
+                "8,069",
+                "75,860"
+              ],
+              [
+                "Less : Cash & Bank Balances",
+                "7,068",
+                "",
+                "",
+                "6,962",
+                "",
+                "",
+                "11,809"
+              ],
+              [
+                "Net External Debt",
+                "30,966",
+                "",
+                "",
+                "49,306",
+                "",
+                "",
+                "64,051"
+              ]
+            ],
+            "unit_context": "\u20b9 crore"
+          }
+        ],
+        "pdf_text": [
+          "Increase in external debt during the period deployed in incubating infra-assets"
+        ],
+        "slide_summary": "AEL experienced a clear increase in consolidated debt between Mar\u201124 and Mar\u201126 driven by growth in both long\u2011term borrowings and working capital, resulting in higher gross and external debt and a rising net external debt position despite larger cash balances. The debt build\u2011up is concentrated in infrastructure operating segments (notably airport, road, copper, Australia project and PVC) reflecting ongoing capital deployment into incubating infra\u2011assets. This pattern signals elevated leverage and continued funding needs until these projects begin to generate sufficient operating cash flows."
+      },
+      "page 34": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani section title slide titled \"ESG Highlights\" (06), indicating the start of the ESG highlights section."
+      },
+      "page 35": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL: ESG Rating & Performance Highlights",
+            "level": "h1"
+          },
+          {
+            "text": "Ratings",
+            "level": "h2"
+          },
+          {
+            "text": "Performance Highlights",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Ratings",
+            "headers": [
+              "Agency / Index",
+              "Score",
+              "Comment"
+            ],
+            "rows": [
+              [
+                "DJSI CSA (2025)",
+                "63",
+                "Ranked among the top 4 companies in its sector globally and placed in the 98th percentile"
+              ],
+              [
+                "CDP - CC (2025)",
+                "A",
+                "Denotes \u201cLeadership Category\u201d indicating AEL dedication and commitment to lowering GHG emissions and their overall environmental impact"
+              ],
+              [
+                "CDP - Water Stewardship (2025)",
+                "A",
+                "Represents best practice performance, display of environmental leadership through verified progress, and sector-leading action"
+              ],
+              [
+                "Sustainalytics",
+                "35.2",
+                "The change in risk categorization (medium to high risk) is due to sector reclassification from T&D3 to the Conglomerates sector, resulting in a revised peer benchmarking and rating criteria"
+              ],
+              [
+                "TPI",
+                "Level 3",
+                "Denotes \u201cIntegrating climate change into operational decision making\u201d"
+              ],
+              [
+                "Care Edge ESG Ratings",
+                "83.0",
+                "Categorized in \u2018Leadership\u2019 category for its ESG performance (a SEBI registered ESG rating agency)"
+              ],
+              [
+                "CRISIL",
+                "51",
+                "Denotes \u201cAdequate\u201d, Increase from previous score of 50 (a SEBI registered ESG rating agency)"
+              ],
+              [
+                "NSE",
+                "68",
+                "Categorized as \u2018Aspiring\u2019 for its ESG performance (a SEBI registered agency)"
+              ]
+            ]
+          },
+          {
+            "title": "Performance Highlights",
+            "headers": [
+              "Segment",
+              "Primary performance metric",
+              "Secondary performance metric"
+            ],
+            "rows": [
+              [
+                "ANIL Ecosystem",
+                "21% renewable energy in electricity mix",
+                "100% water withdrawal from non-competing sources"
+              ],
+              [
+                "Data Center",
+                "59% renewable energy in electricity mix",
+                "3 Operational sites achieved Zero Liquid Discharge (ZLD) status"
+              ],
+              [
+                "Airports",
+                "59% renewable energy in electricity mix",
+                "12% reduction in scope 1 & 2 emission intensity^1"
+              ],
+              [
+                "Mining Services",
+                "28% reduction in scope 1 & 2 emission intensity^2",
+                "4% reduction in water consumption^2 intensity"
+              ],
+              [
+                "AEL",
+                "99% of waste managed through reuse, recycle and other recovery operations",
+                "4,29,622 trees planted in FY26"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Achieved in FY26 against FY25 ; 1: Per million Pax ; 2: Per ton of ROM (coal + iron ore) ; 3: Traders and distributors"
+        ],
+        "slide_summary": "AEL demonstrates broad ESG progress across third\u2011party ratings and operational KPIs: multiple rating agencies place the company in leadership or adequate categories while one agency\u2019s risk score rose after a sector reclassification, highlighting benchmarking sensitivity rather than a single operational failure. Operationally, data centres and airports lead in renewable electricity adoption while the ANIL ecosystem lags relative to those asset classes but shows strong water-source stewardship; mining services and airports have delivered measurable emissions\u2011intensity reductions while mining also reduced water intensity, indicating targeted decarbonisation and resource efficiency in asset-heavy businesses. Company-wide waste recovery is effectively near-total and large-scale tree planting was executed in FY26, signaling strong circularity and nature-restoration initiatives, though mixed scores across different raters imply continued focus is needed to align external benchmarking with operational improvements."
+      },
+      "page 36": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani thank-you slide featuring the Adani logo at top left and a central \"Thank You\" heading with an illustrated industrial and port-themed artwork across the bottom."
+      },
+      "page 37": {
+        "slide_type": "cover_admin",
+        "slide_summary": "This slide is the Appendix page of the Adani presentation (page 33)."
+      },
+      "page 38": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL: Energy & Utility \t6 Water",
+            "level": "h1"
+          },
+          {
+            "text": "Project Model",
+            "level": "h2"
+          },
+          {
+            "text": "Project / Location",
+            "level": "h2"
+          },
+          {
+            "text": "Capacity",
+            "level": "h2"
+          },
+          {
+            "text": "Project Status",
+            "level": "h2"
+          },
+          {
+            "text": "Concession Period (In Yrs) (Const. + O&M)",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "AEL: Energy & Utility \t6 Water - Projects",
+            "headers": [
+              "Project Model",
+              "Project / Location",
+              "Capacity",
+              "Project Status",
+              "Concession Period (In Yrs) (Const. + O&M)"
+            ],
+            "rows": [
+              [
+                "HAM",
+                "Prayagraj Water Pvt Ltd (PWPL) / Uttar Pradesh",
+                "326 MLD",
+                "\u001a Project Status > COD Achieved",
+                "2 + 15"
+              ],
+              [
+                "HAM",
+                "Bhagalpur Waste Water Ltd (BWWL) / Bihar",
+                "45 MLD",
+                "\u001a Project Status > ~96%; Applied for Pre-COD with available 11 MLD flow.",
+                "2 + 15"
+              ],
+              [
+                "HAM",
+                "Morsagar Bisalpur Water Ltd (MBWL) / Rajasthan",
+                "200 MCM",
+                "\u001a Project Status > Pre-engineering works are in process.",
+                "2.75 + 20"
+              ],
+              [
+                "HAM",
+                "Brahmani Barrage Water Ltd (BBWL) / Rajasthan",
+                "55 MCM",
+                "\u001a Project Status > Pre-engineering works are in process.",
+                "2.75 + 20"
+              ],
+              [
+                "EPC",
+                "Shakkar Pench Micro Lift Irrigation Project / MP",
+                "95000 Ha",
+                "\u001a Project Status > Dam & Pipelaying execution agencies finalized. Pipe supply execution is initiated.",
+                "6 + 5"
+              ],
+              [
+                "EPC",
+                "Mithi River Development and Pollution Control Project (Package III)",
+                "18 Nos Gate Pump area.",
+                "\u001a LOA issued on 09th Dec 25.",
+                "6+10"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "COD \t6 Commercial Operation Date I MLD \t6 Million Liters Per Day I Ha \t6 Hectare I MCM \t6 Million Cubic Meter"
+        ],
+        "slide_summary": "AEL: Energy & Utility \t6 Water presents a diversified project portfolio where a subset of HAM projects has moved to operational status or is imminently approaching COD while other HAM assets remain in pre-engineering, indicating a pipeline that will shift from development to revenue generation in the near term. EPC assignments show active execution and procurement progress with irrigation and river-control packages advancing from award to construction, implying near-term construction activity and short-term cash flow needs alongside long-duration concession profiles that support sustained annuity-like revenue over the concession life."
+      },
+      "page 39": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL: Transport & Logistics \u2013 AAHL (Airports)",
+            "level": "h1"
+          },
+          {
+            "text": "Volume Details",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Volume Details",
+            "headers": [
+              "Airport",
+              "Passengers (In Mn) - Q4-25",
+              "Passengers (In Mn) - Q4-26",
+              "Passengers (In Mn) - FY25",
+              "Passengers (In Mn) - FY26",
+              "ATM (In '000) - Q4-25",
+              "ATM (In '000) - Q4-26",
+              "ATM (In '000) - FY25",
+              "ATM (In '000) - FY26",
+              "Cargo (In Lacs MT) - Q4-25",
+              "Cargo (In Lacs MT) - Q4-26",
+              "Cargo (In Lacs MT) - FY25",
+              "Cargo (In Lacs MT) - FY26"
+            ],
+            "rows": [
+              [
+                "Ahmedabad",
+                "3.7",
+                "3.6",
+                "13.4",
+                "13.8",
+                "27.4",
+                "26.3",
+                "101.1",
+                "103.5",
+                "0.3",
+                "0.4",
+                "1.0",
+                "1.4"
+              ],
+              [
+                "Lucknow",
+                "1.7",
+                "1.6",
+                "6.4",
+                "6.1",
+                "11.7",
+                "10.0",
+                "49.7",
+                "40.3",
+                "0.1",
+                "0.1",
+                "0.2",
+                "0.2"
+              ],
+              [
+                "Mangaluru",
+                "0.6",
+                "0.6",
+                "2.3",
+                "2.5",
+                "4.5",
+                "4.2",
+                "16.8",
+                "17.9",
+                "0.0",
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              [
+                "Jaipur",
+                "1.7",
+                "1.5",
+                "6.1",
+                "5.6",
+                "13.1",
+                "11.9",
+                "48.4",
+                "43.6",
+                "0.1",
+                "0.1",
+                "0.2",
+                "0.3"
+              ],
+              [
+                "Guwahati",
+                "1.7",
+                "1.7",
+                "6.2",
+                "6.6",
+                "11.7",
+                "11.2",
+                "46.0",
+                "47.4",
+                "0.1",
+                "0.1",
+                "0.3",
+                "0.3"
+              ],
+              [
+                "Thiruvananthapuram",
+                "1.2",
+                "1.1",
+                "4.9",
+                "4.7",
+                "7.2",
+                "7.2",
+                "31.8",
+                "30.0",
+                "0.1",
+                "0.0",
+                "0.2",
+                "0.2"
+              ],
+              [
+                "Mumbai",
+                "14.2",
+                "14.0",
+                "55.1",
+                "55.3",
+                "82.3",
+                "83.0",
+                "330.1",
+                "331.8",
+                "2.2",
+                "2.3",
+                "8.9",
+                "9.3"
+              ],
+              [
+                "Navi Mumbai",
+                "-",
+                "0.6",
+                "-",
+                "0.6",
+                "-",
+                "4.5",
+                "-",
+                "4.5",
+                "-",
+                "0.0",
+                "-",
+                "0.0"
+              ],
+              [
+                "Total",
+                "24.7",
+                "24.7",
+                "94.4",
+                "95.3",
+                "157.8",
+                "158.3",
+                "623.8",
+                "619.0",
+                "2.7",
+                "3.0",
+                "10.9",
+                "11.7"
+              ]
+            ],
+            "unit_context": "Passengers: In Mn; ATM: In '000; Cargo: In Lacs MT"
+          }
+        ],
+        "pdf_text": [
+          "ATM \u2013 Air Traffic Movement"
+        ],
+        "slide_summary": "AEL: Transport & Logistics \u2013 AAHL (Airports) shows a broadly stable passenger volume profile year\u2011on\u2011year with a slight increase in full\u2011year volumes, driven predominantly by Mumbai which accounts for the largest share of passengers, ATMs and cargo. Air traffic movements are similarly steady overall while cargo volumes show an upward trend year\u2011on\u2011year, indicating improving freight activity. The emergence of Navi Mumbai in the latest period indicates network expansion contributing incremental ATM and passenger volumes, but the portfolio remains concentrated with a single hub driving the majority of throughput which implies concentration risk and dependency on Mumbai for group performance."
+      },
+      "page 40": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL: Transport & Logistics \t6 ARTL (Roads)",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Project portfolio - ARTL (Roads)",
+            "headers": [
+              "Project Model",
+              "Project SPV / Location",
+              "Length (KMs)",
+              "Financial Closure",
+              "Project Completion Status",
+              "Concession Period (in Yrs) (Const. + O&M)"
+            ],
+            "rows": [
+              [
+                "HAM",
+                "Bilaspur Pathrapali Road Pvt Ltd (BPRPL) / Chhattisgarh",
+                "53.3",
+                "Secured",
+                "Operational",
+                "2 + 15"
+              ],
+              [
+                "HAM",
+                "Suryapet Khammam Road Pvt Ltd (SKRPL) / Telangana",
+                "58.6",
+                "Secured",
+                "Operational",
+                "2.5 + 15"
+              ],
+              [
+                "HAM",
+                "Mancherial Repallewada Road Pvt Ltd (MRRPL) / Telangana",
+                "42.0",
+                "Secured",
+                "Operational",
+                "2 + 15"
+              ],
+              [
+                "HAM",
+                "Vijayawada Bypass Project Ltd (VBPL) / Andhra Pradesh",
+                "17.9",
+                "Secured",
+                "Operational",
+                "2.5 + 15"
+              ],
+              [
+                "HAM",
+                "Nanasa Pidgaon Road Ltd (NPRL) / Madhya Pradesh",
+                "47.4",
+                "Secured",
+                "Operational",
+                "2 + 15"
+              ],
+              [
+                "HAM",
+                "Azhiyur Vengalam Road Ltd (AVRL) / Kerala",
+                "40.8",
+                "Secured",
+                "76.0%",
+                "2.5 + 15"
+              ],
+              [
+                "HAM",
+                "Kodad Khammam Road Ltd (KKRL) / Telangana",
+                "31.8",
+                "Secured",
+                "Operational",
+                "2 + 15"
+              ],
+              [
+                "HAM",
+                "Badakumari Karki Road Ltd (BKRL) / Odisha",
+                "47.5",
+                "Secured",
+                "Operational",
+                "2.5 + 15"
+              ],
+              [
+                "HAM",
+                "Munger Sultanganj Road Ltd (MSRL) / Bihar",
+                "41.8",
+                "TBD",
+                "Under Development",
+                "4 + 15"
+              ],
+              [
+                "HAM",
+                "Sultanganj Sabour Road Ltd (SSRL) / Bihar",
+                "41.1",
+                "TBD",
+                "Under Development",
+                "4 + 15"
+              ],
+              [
+                "HAM",
+                "Sree Vishwa Varadhi Private Limited/ Bihar",
+                "35.22",
+                "Secured",
+                "Under Development",
+                "4 + 15"
+              ],
+              [
+                "Ropeway",
+                "Shri Kedarnath Ropeways Ltd (SKRL) / Uttarakhand",
+                "12.9",
+                "TBD",
+                "Under Development",
+                "6 + 29"
+              ]
+            ],
+            "unit_context": "KMs"
+          }
+        ],
+        "slide_summary": "AEL: Transport & Logistics \t6 ARTL (Roads) shows a portfolio heavily weighted to HAM road projects, most of which have achieved financial closure and are operational, indicating near-term cash generation from toll operations. Several projects remain under development with financial closure marked as TBD, signalling execution and funding risk for those assets. Concession tenors cluster around short construction plus mid-length O&M periods for roads while the ropeway has a materially longer concession profile, and one HAM project is close to completion (reported ~three quarters), suggesting staggered near-term commissioning and revenue ramps across the portfolio."
+      },
+      "page 41": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL: Transport & Logistics \t6 ARTL (Roads)",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "AEL: Transport & Logistics \t6 ARTL (Roads)",
+            "headers": [
+              "Project Model",
+              "Project SPV / Location",
+              "Length (KMs)",
+              "Financial Closure",
+              "Project Completion Status",
+              "Concession Period (in Yrs) (Const. + O&M)"
+            ],
+            "rows": [
+              [
+                "BOT",
+                "Panagarh Palsit Road Pvt Ltd (PPRPL) / West Bengal",
+                "67.8",
+                "Secured",
+                "Operational",
+                "2.5 + 18"
+              ],
+              [
+                "BOT",
+                "Kagal Satara Road Pvt Ltd (KSRPL) / Maharashtra",
+                "65.1",
+                "Secured",
+                "85.5%",
+                "2 + 16"
+              ],
+              [
+                "BOT",
+                "Maharashtra Border Check Post Network Ltd (MBCPNL) / Maharashtra",
+                "24 BCPs",
+                "Secured",
+                "21 BCPs Operation\n2 COD Achieved",
+                "1.5 + 23"
+              ],
+              [
+                "BOT",
+                "Ganga Expressway, Uttar Pradesh",
+                "464.2",
+                "",
+                "",
+                ""
+              ],
+              [
+                "BOT",
+                "Budaun Hardoi Road Pvt Ltd (BHRPL)",
+                "151.7",
+                "Secured",
+                "99.5%",
+                "3 + 27"
+              ],
+              [
+                "BOT",
+                "Hardoi Unnao Road Pvt Ltd (HURPL)",
+                "155.7",
+                "Secured",
+                "99.0%",
+                "3 + 27"
+              ],
+              [
+                "BOT",
+                "Unnao Prayagraj Road Pvt Ltd (UPRPL)",
+                "156.8",
+                "Secured",
+                "99.5%",
+                "3 + 27"
+              ],
+              [
+                "TOT",
+                "DPJ TOT Road Private Limited",
+                "105.9",
+                "Secured",
+                "Operational",
+                "0 + 20"
+              ],
+              [
+                "TOT",
+                "PRS Tolls Pvt Ltd / Gujarat",
+                "49.5",
+                "Secured",
+                "Operational",
+                "0 + 20"
+              ],
+              [
+                "TOT",
+                "CORR Tollways Limited (CTL)",
+                "60.15",
+                "TBD",
+                "Under Development",
+                "0 + 25"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "HAM: Hybrid Annuity Model | TOT: Toll Operate Transfer | BOT: Build Operate Transfer"
+        ],
+        "slide_summary": "AEL: Transport & Logistics \t6 ARTL (Roads) shows a portfolio where most BOT projects have secured financial closure and are at advanced stages of completion, indicating low near-term construction risk and a shift toward operations for those assets. The portfolio includes very large-scale projects such as the Ganga Expressway where financing/completion status is not indicated, representing a material development focus and potential execution/financing risk. TOT assets are largely operational with secured financing, while at least one TOT asset remains under development with financing labelled TBD, highlighting a mix of steady cash-generating assets and a smaller set of higher development-risk projects."
+      },
+      "page 42": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL: Primary Industries \t6 Mining Services",
+            "level": "h1"
+          },
+          {
+            "text": "Coal Mine Service Contracts",
+            "level": "h2"
+          },
+          {
+            "text": "Other Mine Service Contracts",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Coal Mine Service Contracts",
+            "headers": [
+              "Name of Mine & State",
+              "Peak Capacity",
+              "Customer (Owner)",
+              "SPV Name"
+            ],
+            "rows": [
+              [
+                "PEKB, Chhattisgarh",
+                "18.0 MMT",
+                "RRVUNL",
+                "Parsa Kente Collieries Ltd"
+              ],
+              [
+                "Gare Pelma III, Chhattisgarh",
+                "5.0 MMT",
+                "CSPGCL",
+                "Gare Pelma III Collieries Pvt. Ltd"
+              ],
+              [
+                "Talabira II & III, Odisha",
+                "23.0 MMT",
+                "NLCIL",
+                "Talabira (Odisha) Mining Pvt Ltd"
+              ],
+              [
+                "Suliyari, Madhya Pradesh",
+                "6.0 MMT",
+                "APMDC",
+                "Adani Enterprises Ltd"
+              ],
+              [
+                "Parsa, Chhattisgarh",
+                "5.0 MMT",
+                "RRVUNL",
+                "Rajasthan Collieries Ltd"
+              ],
+              [
+                "Gare Pelma II, Chhattisgarh",
+                "23.6 MMT",
+                "MAHAGENCO",
+                "Gare Pelma II Collieries Pvt. Ltd"
+              ],
+              [
+                "Kente Extension, Chhattisgarh",
+                "9.0 MMT",
+                "RRUVNL",
+                "Rajasthan Collieries Ltd"
+              ],
+              [
+                "Pelma, Chhattisgarh",
+                "15.0 MMT",
+                "SECL",
+                "Pelma Collieries Ltd"
+              ],
+              [
+                "Dahegaon Gowari, Maharashtra",
+                "1.5 MMT",
+                "ACL",
+                "Adani Mining Ltd"
+              ],
+              [
+                "Dhirauli, Madhya Pradesh",
+                "6.5 MMT",
+                "MEL",
+                "Adani Mining Ltd"
+              ],
+              [
+                "Gondkhari, Maharashtra",
+                "2.0 MMT",
+                "MEL",
+                "Adani Mining Ltd"
+              ],
+              [
+                "Mara II Mahan, Madhya Pradesh",
+                "TBD",
+                "MEL",
+                "Adani Mining Ltd"
+              ],
+              [
+                "GBU East, Madhya Pradesh",
+                "3.0 MMT",
+                "MEL",
+                "Adani Mining Ltd"
+              ],
+              [
+                "Jitpur, Jharkhand",
+                "2.5 MMT",
+                "TMPL",
+                "Adani Mining Ltd"
+              ],
+              [
+                "Purunga, Jharkhand",
+                "2.25 MMT",
+                "ACL",
+                "Adani Mining Ltd"
+              ]
+            ],
+            "unit_context": "MMT"
+          },
+          {
+            "title": "Other Mine Service Contracts",
+            "headers": [
+              "Name of Mine & State",
+              "Peak Capacity",
+              "Customer (Owner)",
+              "SPV Name"
+            ],
+            "rows": [
+              [
+                "Srikurmam (South) mineral deposit, Andhra Pradesh",
+                "10 MMT",
+                "APMDC",
+                "Alluvial Heavy Minerals Ltd"
+              ],
+              [
+                "Kurmitar, Odisha",
+                "6.0 MMT",
+                "OMC",
+                "Kurmitar Iron Ore Mining Pvt Ltd"
+              ],
+              [
+                "Taldih, Odisha",
+                "7.0 MMT",
+                "SAIL",
+                "Adani Enterprises Ltd"
+              ]
+            ],
+            "unit_context": "MMT"
+          }
+        ],
+        "pdf_text": [
+          "PEKB: Parsa East Kente Basen | RRVUNL: Rajasthan Rajya Vidyut Utpadan Nigam Ltd | CSPGCL: Chhattisgarh State Power Generation Company Ltd | NLCIL: NLC India Ltd | APMDC: Andhra Pradesh Mineral Development Corporation Ltd | SECL: South Eastern Coalfields Ltd | ACL: Ambuja Cements Ltd | MEL: Mahan Energen Ltd | OMC: Odisha Mining Corporation Ltd | SAIL: Steel Authority of India Ltd"
+        ],
+        "slide_summary": "AEL: Primary Industries \t6 Mining Services operates a diversified portfolio of coal and other mineral service contracts across multiple Indian states, with a mix of high-capacity, large-scale mines and smaller/development-stage sites. The portfolio includes multiple large (>20 MMT) coal contracts alongside numerous mid- and small-sized operations and several contracts still showing \"TBD\" capacity, indicating both significant scale and assets in development; many customers are state utilities and large industrial owners, and multiple SPVs are Adani-linked, reflecting vertical integration and strong exposure to power-sector counterparties."
+      },
+      "page 43": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "AEL: Primary Industries \t6 Commercial Mining",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Domestic Commercial Mining Contracts",
+            "headers": [
+              "Mine Contracts",
+              "Name of Mine & State",
+              "Peak Capacity",
+              "SPV Name"
+            ],
+            "rows": [
+              [
+                "Domestic Commercial Mining Contracts",
+                "Gondulpura, Jharkhand",
+                "4.0 MMT",
+                "Adani Enterprises Ltd"
+              ],
+              [
+                "",
+                "Bijahan, Odisha",
+                "5.3 MMT",
+                "Mahanadi Mines and Minerals Pvt Ltd"
+              ],
+              [
+                "",
+                "Gondbahera Ujheni, Madhya Pradesh",
+                "4.1 MMT",
+                "MP Natural Resources Pvt Ltd"
+              ],
+              [
+                "",
+                "Jhigador, Chhattisgarh",
+                "TBD",
+                "CG Natural Resources Pvt Ltd"
+              ],
+              [
+                "",
+                "Khargaon, Chhattisgarh",
+                "TBD",
+                "CG Natural Resources Pvt Ltd"
+              ],
+              [
+                "",
+                "Rampia & Dip side of Rampia, Odisha",
+                "15.0 MMT",
+                "Jhar Mineral Resources Pvt Ltd"
+              ]
+            ],
+            "unit_context": "MMT"
+          }
+        ],
+        "slide_summary": "AEL's domestic commercial mining portfolio spans multiple states (Jharkhand, Odisha, Madhya Pradesh and Chhattisgarh) and is operated through several separate SPVs, reflecting geographic diversification and a decentralized operating structure. The portfolio is unevenly sized with one Rampia complex materially larger than the other assets, several mines showing defined peak capacities while a couple are listed as TBD which indicates those projects are at earlier development or approval stages; two Chhattisgarh mines being managed by the same SPV suggests a localized operational concentration there."
+      },
+      "page 44": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani \u2014 section title slide introducing the ESG Framework."
+      },
+      "page 45": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "AEL: ESG backed by Assurance",
+            "level": "h1"
+          },
+          {
+            "text": "Our Key ESG Commitments",
+            "level": "h2"
+          },
+          {
+            "text": "Guiding principles",
+            "level": "h2"
+          },
+          {
+            "text": "Policy structure",
+            "level": "h2"
+          },
+          {
+            "text": "Focus Area",
+            "level": "h2"
+          },
+          {
+            "text": "Policy and ESG Alignment framework backed by robust assurance program",
+            "level": "h3"
+          },
+          {
+            "text": "Vision",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Our Key ESG Commitments",
+            "headers": [
+              "Commitments (left box)",
+              "Commitments (right box)"
+            ],
+            "rows": [
+              [
+                "Aim to achieve No-Net Loss to biodiversity and align with IBBI/ TNFD principles\nBecoming a net water positive company\nBecome a signatory to UN Global Compact (UNGC)",
+                "Airport and data center businesses to become operational net zero by 2029 and 2030 respectively\nCreating shared value for communities through integrated and sustainable development\nAchieve 'zero harm' through institutionalizing systems, controls and standards"
+              ]
+            ]
+          },
+          {
+            "title": "Guiding principles",
+            "headers": [
+              "Column 1",
+              "Column 2",
+              "Column 3"
+            ],
+            "rows": [
+              [
+                "UNGC",
+                "SDG",
+                "SBTi"
+              ],
+              [
+                "GRI Standard",
+                "BRSR",
+                "DJSI"
+              ],
+              [
+                "TCFD",
+                "IBBI/ TNFD",
+                "CDP"
+              ]
+            ]
+          },
+          {
+            "title": "Policy structure",
+            "headers": [
+              "E",
+              "S",
+              "G"
+            ],
+            "rows": [
+              [
+                "\u2022 Climate Change Policy\n\u2022 Environment Policy\n\u2022 Energy and Emission Policy\n\u2022 Water Stewardship Policy\n\u2022 Biodiversity Policy",
+                "\u2022 Human Rights\n\u2022 Corporate Social Responsibility Policy\n\u2022 Occupational Health and Safety Policy",
+                "\u2022 Board Diversity\n\u2022 Anti-corruption and anti-bribery\n\u2022 Related Party Transaction Policy"
+              ]
+            ]
+          },
+          {
+            "title": "Focus Area",
+            "headers": [
+              "Focus Areas"
+            ],
+            "rows": [
+              [
+                "Climate Action"
+              ],
+              [
+                "Affordable and clean energy"
+              ],
+              [
+                "Clean water and sanitation"
+              ],
+              [
+                "Responsible consumption"
+              ],
+              [
+                "Biodiversity conservation"
+              ],
+              [
+                "No poverty"
+              ],
+              [
+                "Zero hunger"
+              ],
+              [
+                "Good health and well being"
+              ],
+              [
+                "Quality education"
+              ],
+              [
+                "Decent work and economic growth"
+              ],
+              [
+                "Industry, innovation & infrastructure"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "ESG - Environmental, Social & Governance | UNGC - United Nations Global Compact | SDG - Sustainable Development Goals | SBTi - Science Based Targets initiative | GRI - Global Reporting Initiative | BRSR - Business Responsibility and Sustainability Reporting | DJSI - Dow Jones Sustainability Indices | TCFD - Task Force on Climate-Related Financial Disclosures | IBBI - India Business & Biodiversity Initiative | TNFD - Task Force for Nature Related Financial Disclosure | CDP - Carbon Disclosure Project"
+        ],
+        "slide_summary": "AEL has articulated a formal ESG programme anchored by policies, assurance and alignment to global reporting and sustainability frameworks, signaling an institutionalised approach to governance and disclosure. The company is prioritising biodiversity protection, water positivity and adherence to UNGC principles while setting operational net\u2011zero targets for its airport and data\u2011center businesses and committing to institutionalise systems to achieve 'zero harm', which should strengthen operational risk management and stakeholder confidence. Broad focus across environmental, social and governance policies and explicit mapping to global standards and sustainability goals indicates a push to create shared value for communities and improve ESG credibility for investors and partners."
+      },
+      "page 46": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "AEL: Adopted UN Sustainable Development Goals",
+            "level": "h1"
+          },
+          {
+            "text": "United Nations\nSustainable Development Goals 2030",
+            "level": "h2"
+          },
+          {
+            "text": "THE GLOBAL GOALS\nFor Sustainable Development",
+            "level": "h3"
+          },
+          {
+            "text": "Women's Education",
+            "level": "h2"
+          },
+          {
+            "text": "Women's Health",
+            "level": "h2"
+          },
+          {
+            "text": "Women's Empowerment",
+            "level": "h2"
+          },
+          {
+            "text": "Ecology",
+            "level": "h2"
+          },
+          {
+            "text": "Local & Rural Infra Development",
+            "level": "h2"
+          },
+          {
+            "text": "Water Secure Nation",
+            "level": "h2"
+          },
+          {
+            "text": "Multiple Locations",
+            "level": "h3"
+          },
+          {
+            "text": "Sarguja",
+            "level": "h3"
+          },
+          {
+            "text": "Sarguja & Tamnar",
+            "level": "h3"
+          },
+          {
+            "text": "Mundra",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "AEL initiatives aligned to UN SDGs",
+            "headers": [
+              "Theme",
+              "SDG(s)",
+              "Location",
+              "Initiative"
+            ],
+            "rows": [
+              [
+                "Women's Education",
+                "1. No Poverty\n2. Zero Hunger\n4. Quality Education",
+                "Multiple Locations",
+                "Own schools, digitalization and up gradation of Govt. school to provide cost free education to the needy.\nProject Suposhan undertaken by Adani Wilmar is successfully continuing its operation."
+              ],
+              [
+                "Women's Health",
+                "3. Good Health & Well Being",
+                "Sarguja",
+                "Partnered with self help group to educate and provide sanitary pads for safe menstrual hygiene to ensure better health."
+              ],
+              [
+                "Women's Empowerment",
+                "2. Zero Hunger\n5. Gender Equality\n8. Decent Work & Economic Growth",
+                "Sarguja & Tamnar",
+                "Various projects undertaken by Gauri Self help groups for collection and marketing of Non-Timber Forest Produce"
+              ],
+              [
+                "Ecology",
+                "7. Affordable and Clean Energy\n13. Climate Action\n14. Life Below Water\n15. Life on Land",
+                "Mundra",
+                "Conservation of mangroves in coordination with GUIDE"
+              ],
+              [
+                "Local & Rural Infra Development",
+                "9. Industry, Innovation & Infra Structure\n11. Sustainable Cities & Communities",
+                "Sarguja",
+                "Organic Farming and Integrated Multi purpose business model"
+              ],
+              [
+                "Water Secure Nation",
+                "6. Clean Water and Sanitation",
+                "Multiple Locations",
+                "Deepening of ponds and tanks, Rooftop Rainwater Harvesting, Recharging Bore wells"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Social philosophy drives initiatives that are aligned with UN Sustainable Development Goals",
+          "UNSDG \u2013 United Nations Sustainable Development Goals"
+        ],
+        "slide_summary": "AEL has explicitly mapped its community and sustainability activities to specific UN Sustainable Development Goals and is implementing targeted programs across multiple geographies. The company concentrates on women-focused interventions (education, health and economic empowerment) alongside ecology, local infrastructure and water-security projects, using partnerships with entities such as Adani Wilmar, local self-help groups and GUIDE to deliver initiatives. This indicates a decentralized, location-specific CSR approach that prioritizes gender inclusion, livelihoods, ecosystem conservation and basic service delivery, likely supporting local resilience and the company\u2019s social license to operate."
+      },
+      "page 47": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "AEL: Strong Governance Framework",
+            "level": "h1"
+          },
+          {
+            "text": "Key Governance Areas",
+            "level": "h2"
+          },
+          {
+            "text": "Key Highlights",
+            "level": "h2"
+          },
+          {
+            "text": "ESG Governance Structure",
+            "level": "h2"
+          },
+          {
+            "text": "Roles & Responsibilities of AEL Corp ESG Function",
+            "level": "h2"
+          },
+          {
+            "text": "Roles & Responsibilities of BU ESG Team",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Key Governance Areas",
+            "headers": [
+              "Key Governance Areas",
+              "Key Highlights"
+            ],
+            "rows": [
+              [
+                "Board Independence & Diversity",
+                "\u2713 50% Independent Directors\n\u2713 12.5% Women Directors"
+              ],
+              [
+                "Corporate Responsibility, CSR & Nomination & Remuneration",
+                "\u2713 Corporate Responsibility Committee in place with 100% Independent Directors to provide assurance on ESG aspects\n\u2713 Corporate Social Responsibility Committee in place with 67% Independent Directors\n\u2713 Nomination and Remuneration Committee with 100% Independent Directors"
+              ],
+              [
+                "Audit Oversight",
+                "\u2713 Audit Committee consisting of 100% Independent Directors (100% non-promoter/ non-executive)\n\u2713 Statutory Auditors : M/s. Shah Dhandharia & Co. LLP"
+              ],
+              [
+                "Risk Management",
+                "\u2713 Risk Management Committee in place with 50% Independent Directors\n\u2713 Sub-Committees of Risk Management Committee with 67% independent directors:\n\u25aa Mergers & Acquisitions Committee\n\u25aa Legal, Regulatory & Tax Committee\n\u25aa Commodity Price Risk Committee\n\u25aa Reputation Risk Committee"
+              ],
+              [
+                "Related Party Transactions",
+                "\u2713 Detailed Policy in place for Related Party Transactions (RPT) to ensure all RPTs are on \u2018arm\u2019s length\u2019 basis\n\u2713 All RPTs are reviewed by the Audit Committee and are duly disclosed in the annual report\n\u2713 All RPTs beyond statutory thresholds require shareholder approval by way of ordinary resolution."
+              ],
+              [
+                "Stakeholders Relationship",
+                "\u2713 Stakeholders Relationship Committee in place with 75% Independent Directors"
+              ],
+              [
+                "Anti Corruption and Anti Bribery & Code of Conduct",
+                "\u2713 Anti Corruption and Anti Bribery policy in place with Zero tolerance of Bribery and Corruption.\n\u2713 Code Of Conduct For Board Of Directors And Senior Management in place.\n\u2713 Insider Trading Code in Place"
+              ]
+            ]
+          }
+        ],
+        "trees": [
+          {
+            "title": "ESG Governance Structure",
+            "nodes": [
+              {
+                "label": "Board of Directors",
+                "parent": null
+              },
+              {
+                "label": "CSR Committee",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "CRC Committee",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "RMC Committee",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "Stakeholder Relationship Committee",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "ESG Head AEL Corporate",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "ESG Heads AEL BUs",
+                "parent": "ESG Head AEL Corporate"
+              }
+            ]
+          }
+        ],
+        "slide_summary": "AEL presents a centralized and well-defined governance framework with clear board-level oversight and specialized committees to assure ESG and compliance outcomes. The governance model emphasizes independent oversight across audit, risk, nomination and ESG-related committees, supported by formal policies for related-party transactions and anti-corruption, which together strengthen control and disclosure discipline. A dedicated corporate ESG head and business-unit ESG leads sit below the board-level committees, implying a structured approach to implementing ESG priorities, capacity building, reporting to external rating agencies and guiding business units through transition and performance monitoring."
+      },
+      "page 48": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani Enterprises Limited disclaimer stating that the presentation contains forward\u2011looking statements that may differ materially from actual results, does not constitute an offer or recommendation to buy or sell securities, and makes no representation or warranty as to the completeness, accuracy or currency of the information."
+      },
+      "page 49": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Adani: closing 'Thank You' slide featuring the Adani logo and a large illustrative industry artwork."
+      },
+      "doc_id": "bda2827bb36a61e02ce00788"
+    }
+  },
+  "elapsed_seconds": 2.562,
+  "checked_at": "2026-09-11T05:13:44.011268+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "ppt",
+    "ticker": "ADANIENT",
+    "quarter": "Q4",
+    "fy": "FY26"
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

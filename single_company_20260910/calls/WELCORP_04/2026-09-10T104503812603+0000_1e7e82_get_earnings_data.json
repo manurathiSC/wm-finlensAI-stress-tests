@@ -1,0 +1,22 @@
+{
+  "case_id": "WELCORP_04",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "WELCORP",
+    "since_date": "2026-03-10",
+    "content": [
+      "summary",
+      "actions_planned",
+      "actions_executed"
+    ],
+    "top_k": 20
+  },
+  "started_at": "2026-09-10T10:45:03.812603+00:00",
+  "elapsed_seconds": 60.969,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

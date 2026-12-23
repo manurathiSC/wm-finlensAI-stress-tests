@@ -1,0 +1,1814 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "AURIONPRO",
+    "period": "Q4FY26",
+    "source": "ppt",
+    "presentation": {
+      "pdf_name": "AURIONPRO_May_2026.pdf",
+      "ticker": "AURIONPRO",
+      "period": "Q4FY26",
+      "total_pages": 23,
+      "page 1": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Aurionpro Solutions Limited letter dated May 12, 2026 to BSE Limited and National Stock Exchange of India Ltd requesting uploading of the enclosed Investor Presentation for the year ended March 31, 2026 (Script Code: 532668 / AURIONPRO)."
+      },
+      "page 2": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Aurionpro investor presentation cover slide for Q4 & Financial Year ended 31st March'26."
+      },
+      "page 3": {
+        "slide_type": "cover_admin",
+        "slide_summary": "This Safe Harbor slide for Aurionpro Solutions Limited states the presentation has been prepared solely for information purposes and does not constitute an offer or recommendation, disclaims any warranty or liability for accuracy or completeness, and warns that forward-looking statements are subject to risks and uncertainties."
+      },
+      "page 4": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Aurionpro Snapshot",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Aurionpro Snapshot metrics",
+            "headers": [
+              "Metric",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Clients",
+                "400+ Clients"
+              ],
+              [
+                "Employees",
+                "3,000 + Employees"
+              ],
+              [
+                "Global presence",
+                "Global presence across 30+ countries"
+              ],
+              [
+                "Years of Experience",
+                "28+ Years of Experience"
+              ],
+              [
+                "Product offering",
+                "Bouquet of IP-led products"
+              ],
+              [
+                "Revenue",
+                "INR 1,411 Cr Revenue"
+              ],
+              [
+                "EBITDA Margin",
+                "20% EBITDA Margin"
+              ],
+              [
+                "Net Worth",
+                "INR 1,745 Cr Net Worth"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Note: (1) Data as of FY26 unless stated otherwise; (2) All the above numbers are on consolidated basis"
+        ],
+        "slide_summary": "Aurionpro presents itself as a mature, IP-led technology and services company with a broad global footprint and an established client base, supported by a sizable employee pool that enables global delivery capabilities. The company\u2019s consolidated financial position shows meaningful revenue, strong profitability and substantial net worth, indicating healthy operational margins and balance-sheet strength to support continued product investment and growth."
+      },
+      "page 5": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Company Overview",
+            "level": "h1"
+          },
+          {
+            "text": "Platform-led provider of Advanced Technology Solutions enabling enterprises to accelerate Digital Innovation across Banking, Mobility, Payments and Government sectors",
+            "level": "h2"
+          },
+          {
+            "text": "FY26",
+            "level": "h3"
+          },
+          {
+            "text": "Banking and Fintech",
+            "level": "h3"
+          },
+          {
+            "text": "Technology Innovation Group",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "FY26 Key Metrics",
+            "headers": [
+              "INR 1,800 Cr + Order Book",
+              "INR 1,411 Cr Revenue",
+              "20% EBITDA Margin"
+            ],
+            "rows": [
+              [
+                "15.3% PAT Margin",
+                "15.2% ROCE",
+                "12.2% ROE"
+              ]
+            ],
+            "unit_context": "INR Cr"
+          },
+          {
+            "title": "Banking and Fintech",
+            "headers": [
+              "FY26",
+              "Details"
+            ],
+            "rows": [
+              [
+                "INR 751 Cr (53%)",
+                "Lending Suite / Transaction Banking / Banking and Payment Services"
+              ]
+            ]
+          },
+          {
+            "title": "Technology Innovation Group",
+            "headers": [
+              "FY26",
+              "Details"
+            ],
+            "rows": [
+              [
+                "INR 660 Cr (47%)",
+                "DC and Hybrid Cloud Services / Transit Solutions / Smart City"
+              ]
+            ]
+          }
+        ],
+        "slide_summary": "Aurionpro positions itself as a platform-led, IP-driven technology provider focused on banking, mobility, payments and government, highlighting a strategy centered on chosen verticals, vertical integration across the value chain and integrated transit/AFC offerings. The business shows strong revenue visibility from a sizable order book and a profitable operating profile with healthy EBITDA and double-digit return metrics, indicating solid operational efficiency and margin generation. The FY26 mix is balanced across two complementary segments with Banking & Fintech contributing a modestly larger share than Technology Innovation Group; this split, combined with product suites (lending, transaction banking, payment services) and infrastructure/services (cloud, transit solutions, smart city), implies diversified revenue streams and resilience driven by both product and services-led growth."
+      },
+      "page 6": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Section title slide labeled \"Financial Performance\" indicating the start of the presentation section covering the company's financial performance."
+      },
+      "page 7": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Financials",
+            "level": "h1"
+          },
+          {
+            "text": "Revenue (INR Cr)",
+            "level": "h2"
+          },
+          {
+            "text": "EBITDA (INR Cr.) & Margin (%)",
+            "level": "h2"
+          },
+          {
+            "text": "**PAT (INR Cr.) & Margin (%)",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Revenue (INR Cr) - Q4 comparison",
+            "headers": [
+              "Metric",
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "Change Q4FY25->Q4FY26",
+              "Change Q3FY26->Q4FY26"
+            ],
+            "rows": [
+              [
+                "Revenue (INR Cr)",
+                "327",
+                "371",
+                "346",
+                "6%",
+                "-7%"
+              ]
+            ],
+            "unit_context": "INR Cr"
+          },
+          {
+            "title": "EBITDA (INR Cr.) & Margin (%) - Q4 comparison",
+            "headers": [
+              "Metric",
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "Change Q4FY25->Q4FY26",
+              "Change Q3FY26->Q4FY26"
+            ],
+            "rows": [
+              [
+                "EBITDA (INR Cr)",
+                "66",
+                "75",
+                "67",
+                "1%",
+                "-11%"
+              ],
+              [
+                "EBITDA Margin (%)",
+                "20.2%",
+                "20.3%",
+                "19.3%",
+                "",
+                ""
+              ]
+            ],
+            "unit_context": "INR Cr"
+          },
+          {
+            "title": "**PAT (INR Cr.) & Margin (%) - Q4 comparison",
+            "headers": [
+              "Metric",
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "Change Q4FY25->Q4FY26",
+              "Change Q3FY26->Q4FY26"
+            ],
+            "rows": [
+              [
+                "PAT (INR Cr)",
+                "51",
+                "45",
+                "62",
+                "21%",
+                "39%"
+              ],
+              [
+                "PAT Margin (%)",
+                "15.7%",
+                "12.1%",
+                "18.0%",
+                "",
+                ""
+              ]
+            ],
+            "unit_context": "INR Cr"
+          },
+          {
+            "title": "Revenue (INR Cr) - FY comparison",
+            "headers": [
+              "Metric",
+              "FY25",
+              "FY26",
+              "Change FY25->FY26"
+            ],
+            "rows": [
+              [
+                "Revenue (INR Cr)",
+                "1,173",
+                "1,411",
+                "20%"
+              ]
+            ],
+            "unit_context": "INR Cr"
+          },
+          {
+            "title": "EBITDA (INR Cr.) & Margin (%) - FY comparison",
+            "headers": [
+              "Metric",
+              "FY25",
+              "FY26",
+              "Change FY25->FY26"
+            ],
+            "rows": [
+              [
+                "EBITDA (INR Cr)",
+                "242",
+                "282",
+                "17%"
+              ],
+              [
+                "EBITDA Margin (%)",
+                "20.6%",
+                "20.0%",
+                ""
+              ]
+            ],
+            "unit_context": "INR Cr"
+          },
+          {
+            "title": "**PAT (INR Cr.) & Margin (%) - FY comparison",
+            "headers": [
+              "Metric",
+              "FY25",
+              "FY26",
+              "Change FY25->FY26"
+            ],
+            "rows": [
+              [
+                "PAT (INR Cr)",
+                "192",
+                "215",
+                "12%"
+              ],
+              [
+                "PAT Margin (%)",
+                "16.4%",
+                "15.3%",
+                ""
+              ]
+            ],
+            "unit_context": "INR Cr"
+          }
+        ],
+        "pdf_text": [
+          "**Q4 FY26 and FY26 PAT includes a one-time charge of INR (1.99 Cr) and INR 6.11 Cr related to the new labour code, which has been disclosed under exceptional item"
+        ],
+        "slide_summary": "Aurionpro's Q4 performance shows revenue increased year-on-year but fell sequentially, indicating modest annual growth offset by quarter-to-quarter softness. EBITDA was roughly flat year-on-year but declined sequentially with a small compression in margin, suggesting operating profitability weakened in the latest quarter despite annual improvement. Reported PAT rose materially both year-on-year and sequentially, though the PAT line for Q4 FY26 and FY26 is affected by disclosed one-time labour-code related charges, and the FY view shows strong revenue growth with EBITDA up year-on-year while both EBITDA and PAT margins are slightly lower, implying growth was not fully margin accretive. "
+      },
+      "page 8": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "Key Statistics",
+            "level": "h1"
+          },
+          {
+            "text": "Sale of Software Service (INR Cr)",
+            "level": "h2"
+          },
+          {
+            "text": "Sale of Equipment & Product Licenses (INR Cr)",
+            "level": "h2"
+          },
+          {
+            "text": "Revenue Break-up (Geography-wise)",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Sale of Software Service (INR Cr)",
+            "headers": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "178",
+                "255",
+                "218",
+                "767",
+                "933"
+              ]
+            ],
+            "unit_context": "INR Cr"
+          },
+          {
+            "title": "Sale of Equipment & Product Licenses (INR Cr)",
+            "headers": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "rows": [
+              [
+                "149",
+                "116",
+                "128",
+                "406",
+                "478"
+              ]
+            ],
+            "unit_context": "INR Cr"
+          }
+        ],
+        "charts": [
+          {
+            "title": "Revenue Break-up (Geography-wise)",
+            "type": "pie",
+            "x_axis": [
+              "India",
+              "APAC (Other than India)",
+              "USA & Europe",
+              "MEA & Rest of the World"
+            ],
+            "y_axis": "Percentage",
+            "legend": [
+              "India",
+              "APAC (Other than India)",
+              "USA & Europe",
+              "MEA & Rest of the World"
+            ],
+            "values": [
+              {
+                "label": "India",
+                "value": "64%"
+              },
+              {
+                "label": "APAC (Other than India)",
+                "value": "21%"
+              },
+              {
+                "label": "USA & Europe",
+                "value": "12%"
+              },
+              {
+                "label": "MEA & Rest of the World",
+                "value": "3%"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "*All numbers have been rounded off"
+        ],
+        "slide_summary": "Aurionpro shows stronger performance in software services versus equipment and product licenses, with software services exhibiting clear year-on-year growth while equipment & product licenses also increased year-on-year but displayed more mixed quarter-to-quarter movement. The quarterly pattern for software services indicates a peak in the prior quarter followed by a moderation in the latest quarter, suggesting some short-term volatility within an overall upward annual trend. Revenue remains highly concentrated in India, with a majority share and limited geographic diversification, implying reliance on the domestic market and potential exposure to regional demand cycles."
+      },
+      "page 9": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Segment Highlights",
+            "level": "h1"
+          },
+          {
+            "text": "Banking & Fintech: Revenue (INR Cr)",
+            "level": "h2"
+          },
+          {
+            "text": "TIG: Revenue (INR Cr)",
+            "level": "h2"
+          },
+          {
+            "text": "Banking & Fintech",
+            "level": "h2"
+          },
+          {
+            "text": "TIG",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Banking & Fintech highlights",
+            "headers": [
+              "Highlights"
+            ],
+            "rows": [
+              [
+                "Aurionpro successfully went live with its iCashpro cash management platform at Commercial Bank of Ceylon, Sri Lanka strengthening its international footprint in transaction banking"
+              ],
+              [
+                "Secured a mandate from Diamond Trust Bank (Kenya) to implement its next-gen cash management platform, expanding its footprint in East Africa\u2019s transaction banking market"
+              ],
+              [
+                "Launched Fintra, an AI-native trade finance platform that streamlines core processes with agentic AI and human oversight, setting new benchmarks in efficiency and compliance."
+              ]
+            ]
+          },
+          {
+            "title": "TIG highlights",
+            "headers": [
+              "Highlights"
+            ],
+            "rows": [
+              [
+                "Aurionpro secured a mandate from Diamond Trust Bank (Kenya) to implement its next-gen cash management platform, expanding its footprint in East Africa\u2019s transaction banking market"
+              ],
+              [
+                "Aurionpro Solutions launched Fintra, an AI-native trade finance platform that streamlines core processes with agentic AI and human oversight, setting new benchmarks in efficiency and compliance."
+              ]
+            ]
+          }
+        ],
+        "charts": [
+          {
+            "title": "Banking & Fintech: Revenue (INR Cr)",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Revenue (INR Cr)",
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "158"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "202"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "156"
+              },
+              {
+                "label": "FY25",
+                "value": "631"
+              },
+              {
+                "label": "FY26",
+                "value": "751"
+              }
+            ]
+          },
+          {
+            "title": "TIG: Revenue (INR Cr)",
+            "type": "bar",
+            "x_axis": [
+              "Q4FY25",
+              "Q3FY26",
+              "Q4FY26",
+              "FY25",
+              "FY26"
+            ],
+            "y_axis": "Revenue (INR Cr)",
+            "values": [
+              {
+                "label": "Q4FY25",
+                "value": "169"
+              },
+              {
+                "label": "Q3FY26",
+                "value": "169"
+              },
+              {
+                "label": "Q4FY26",
+                "value": "190"
+              },
+              {
+                "label": "FY25",
+                "value": "524"
+              },
+              {
+                "label": "FY26",
+                "value": "660"
+              }
+            ]
+          }
+        ],
+        "slide_summary": "Aurionpro's Banking & Fintech and TIG segments show clear year-on-year revenue expansion driven by international customer wins and new product launches, indicating successful monetization of its cash management and trade finance platforms. The segment-level highlights point to traction in Sri Lanka and East Africa and the launch of an AI-native trade finance product, signaling both geographic expansion and product innovation as growth drivers. Quarterly data show some short-term volatility in Banking & Fintech while TIG displays sequential improvement, suggesting differing near-term demand dynamics despite consistent annual growth across both segments."
+      },
+      "page 10": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Consolidated Profit & Loss",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Consolidated Profit & Loss",
+            "headers": [
+              "Particulars (INR Cr)",
+              "Q4 FY26",
+              "Q3 FY26",
+              "QoQ",
+              "Q4 FY25",
+              "YoY",
+              "FY26",
+              "FY25",
+              "YoY"
+            ],
+            "rows": [
+              [
+                "Revenue from Operations",
+                "346",
+                "371",
+                "(7%)",
+                "327",
+                "6%",
+                "1,411",
+                "1,173",
+                "20%"
+              ],
+              [
+                "Total Expenses",
+                "279",
+                "296",
+                "(6%)",
+                "261",
+                "7%",
+                "1,129",
+                "931",
+                "21%"
+              ],
+              [
+                "EBITDA",
+                "67",
+                "75",
+                "(11%)",
+                "66",
+                "1%",
+                "282",
+                "242",
+                "17%"
+              ],
+              [
+                "EBITDA %",
+                "19%",
+                "20%",
+                "(99 bps)",
+                "20%",
+                "(83 bps)",
+                "20%",
+                "21%",
+                "(60 bps)"
+              ],
+              [
+                "Depreciation & Amortization",
+                "10",
+                "10",
+                "(5%)",
+                "9",
+                "19%",
+                "39",
+                "26",
+                "49%"
+              ],
+              [
+                "Finance Cost",
+                "5",
+                "2",
+                "-",
+                "2",
+                "-",
+                "10",
+                "7",
+                "53%"
+              ],
+              [
+                "Exceptional Items",
+                "-2",
+                "8",
+                "-",
+                "-",
+                "-",
+                "6",
+                "-",
+                "-"
+              ],
+              [
+                "Other Income",
+                "14",
+                "2",
+                "-",
+                "4",
+                "-",
+                "29",
+                "20",
+                "45%"
+              ],
+              [
+                "PBT",
+                "68",
+                "57",
+                "18%",
+                "60",
+                "13%",
+                "256",
+                "229",
+                "12%"
+              ],
+              [
+                "Tax",
+                "5",
+                "13",
+                "(57%)",
+                "8",
+                "(37%)",
+                "41",
+                "37",
+                "11%"
+              ],
+              [
+                "PAT*",
+                "62",
+                "45",
+                "39%",
+                "51",
+                "21%",
+                "215",
+                "192",
+                "12%"
+              ],
+              [
+                "PAT %",
+                "18%",
+                "12%",
+                "593 bps",
+                "16%",
+                "230 bps",
+                "15%",
+                "16%",
+                "(111 bps)"
+              ],
+              [
+                "EPS* (Basic in Rs.)",
+                "11.60",
+                "8.00",
+                "45%",
+                "9.54",
+                "22%",
+                "39.58",
+                "35.40",
+                "12%"
+              ]
+            ],
+            "unit_context": "INR Cr"
+          }
+        ],
+        "pdf_text": [
+          "*From continuing operations"
+        ],
+        "slide_summary": "Aurionpro consolidated results show a slight sequential revenue decline in the quarter but a clear year-on-year and full-year revenue expansion, indicating solid top-line growth for FY26. Despite higher full-year expenses (including depreciation and finance costs) and a QoQ contraction in EBITDA and EBITDA margin, profitability at the PBT and PAT levels improved sequentially and annually thanks to other income and lower effective tax in the quarter. Overall the year shows meaningful revenue and PAT growth with EPS rising, while margin pressure from higher operating and non-operating costs has slightly compressed EBITDA margins."
+      },
+      "page 11": {
+        "slide_type": "financial_data",
+        "headings": [
+          {
+            "text": "Balance Sheet",
+            "level": "h1"
+          },
+          {
+            "text": "ASSETS",
+            "level": "h2"
+          },
+          {
+            "text": "EQUITY AND LIABILITIES",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Balance Sheet - Assets (Particulars (INR Cr))",
+            "headers": [
+              "Particulars (INR Cr)",
+              "FY26",
+              "FY25"
+            ],
+            "rows": [
+              [
+                "Property, Plant & Equipment",
+                "136",
+                "146"
+              ],
+              [
+                "Right of Use Assets",
+                "8",
+                "12"
+              ],
+              [
+                "Goodwill",
+                "535",
+                "497"
+              ],
+              [
+                "Other Intangible assets",
+                "145",
+                "76"
+              ],
+              [
+                "Intangible Assets Under Development",
+                "67",
+                "20"
+              ],
+              [
+                "Financial Assets - Other Financial Assets",
+                "84",
+                "42"
+              ],
+              [
+                "Income Tax Assets (net)",
+                "36",
+                "26"
+              ],
+              [
+                "Deferred Tax Assets (net)",
+                "19",
+                "11"
+              ],
+              [
+                "Other Non-Current Assets",
+                "45",
+                "8"
+              ],
+              [
+                "Sub-Total Non-Current Assets",
+                "1,076",
+                "839"
+              ],
+              [
+                "Inventories",
+                "33",
+                "33"
+              ],
+              [
+                "Financial Assets - Trade Receivables",
+                "377",
+                "306"
+              ],
+              [
+                "Financial Assets - Cash and Cash Equivalents",
+                "132",
+                "269"
+              ],
+              [
+                "Financial Assets - Bank Balances (other than above)",
+                "73",
+                "93"
+              ],
+              [
+                "Financial Assets - Loans",
+                "4",
+                "7"
+              ],
+              [
+                "Financial Assets - Other Financial Assets",
+                "310",
+                "238"
+              ],
+              [
+                "Other Current Assets",
+                "305",
+                "165"
+              ],
+              [
+                "Sub-Total Current Assets",
+                "1,233",
+                "1,111"
+              ],
+              [
+                "Assets Classified as Held for Sale",
+                "26",
+                ""
+              ],
+              [
+                "TOTAL ASSETS",
+                "2,335",
+                "1,950"
+              ]
+            ],
+            "unit_context": "INR Cr"
+          },
+          {
+            "title": "Balance Sheet - Equity and Liabilities (Particulars (INR Cr))",
+            "headers": [
+              "Particulars (INR Cr)",
+              "FY26",
+              "FY25"
+            ],
+            "rows": [
+              [
+                "Equity Share Capital",
+                "54",
+                "54"
+              ],
+              [
+                "Other Equity",
+                "1,684",
+                "1,450"
+              ],
+              [
+                "Equity Attributable to Equity Shareholders",
+                "1,738",
+                "1,503"
+              ],
+              [
+                "Non-Controlling Interest",
+                "7",
+                "5"
+              ],
+              [
+                "Sub-Total Equity",
+                "1,745",
+                "1,508"
+              ],
+              [
+                "Non-Current Liabilities - Borrowings",
+                "1",
+                "4"
+              ],
+              [
+                "Non-Current Liabilities - Lease Liability",
+                "4",
+                "7"
+              ],
+              [
+                "Non-Current Liabilities - Other Financial Liabilities",
+                "35",
+                "39"
+              ],
+              [
+                "Other Non-Current Liabilities",
+                "4",
+                "7"
+              ],
+              [
+                "Deferred Tax Liabilities (Net)",
+                "2",
+                "2"
+              ],
+              [
+                "Provisions",
+                "21",
+                "8"
+              ],
+              [
+                "Sub-Total Non-Current Liabilities",
+                "67",
+                "65"
+              ],
+              [
+                "Current Liabilities - Borrowings",
+                "50",
+                "13"
+              ],
+              [
+                "Current Liabilities - Lease Liabilities",
+                "5",
+                "7"
+              ],
+              [
+                "Current Liabilities - Trade Payables",
+                "123",
+                "167"
+              ],
+              [
+                "Current Liabilities - Other Financial Liabilities",
+                "198",
+                "84"
+              ],
+              [
+                "Other Current Liabilities",
+                "111",
+                "76"
+              ],
+              [
+                "Provisions (Current)",
+                "13",
+                "15"
+              ],
+              [
+                "Current Tax Liabilities (net)",
+                "22",
+                "15"
+              ],
+              [
+                "Sub-Total Current Liabilities",
+                "521",
+                "376"
+              ],
+              [
+                "Liabilities Associated with Assets Classified Held for Sale",
+                "1",
+                ""
+              ],
+              [
+                "TOTAL EQUITY AND LIABILITIES",
+                "2,335",
+                "1,950"
+              ]
+            ],
+            "unit_context": "INR Cr"
+          }
+        ],
+        "slide_summary": "Aurionpro's balance sheet shows a clear increase in scale year-on-year driven by growth in both non-current and current assets, with equity rising alongside liabilities. The company has a notably higher goodwill and other intangible asset base and materially more other financial assets and trade receivables, while cash balances have declined, which implies capital has been deployed into acquisitions, investments or working capital. On the liabilities side, current borrowings and overall current liabilities have increased, indicating greater short-term funding or working capital utilisation, while equity has also strengthened, keeping the balance sheet balanced and reflecting financings from both equity and short-term liabilities."
+      },
+      "page 12": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Annexures \u2014 section divider slide indicating the start of the annexures section of the presentation."
+      },
+      "page 13": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Our Focus Areas",
+            "level": "h1"
+          },
+          {
+            "text": "Transaction Banking",
+            "level": "h2"
+          },
+          {
+            "text": "\u203a Transaction banking platform that provides a comprehensive solution for full-spectrum corporate banking, giving a superior and consistent client experience.",
+            "level": "h3"
+          },
+          {
+            "text": "Lending Suite",
+            "level": "h2"
+          },
+          {
+            "text": "\u203a End-to-end Credit Risk Management Platform that boosts productivity, improves credit quality, and lowers operational risks.",
+            "level": "h3"
+          },
+          {
+            "text": "Transit Solutions",
+            "level": "h2"
+          },
+          {
+            "text": "\u203a Redefining the tomorrow of connected and contactless transit systems in today with transit solutions",
+            "level": "h3"
+          },
+          {
+            "text": "Platform Services",
+            "level": "h2"
+          },
+          {
+            "text": "\u203a Consulting and integration service umbrella supporting Government-to-government transfer of technology, Consulting for Software Products, Managed IT Services for Software, Data Center & Hybrid Cloud Services",
+            "level": "h3"
+          }
+        ],
+        "pdf_text": [
+          "Confidential. Copyright \u00a9 2023 Aurionpro Solutions. All rights reserved.",
+          "12"
+        ],
+        "slide_summary": "Aurionpro Solutions is positioning itself across four core offerings \u2014 Transaction Banking, Lending Suite, Transit Solutions and Platform Services \u2014 signalling a strategic focus on enterprise digital solutions for financial institutions and public transit operators. The Transaction Banking and Lending Suite emphasise enhanced client experience and stronger credit-risk controls, indicating a push to deepen relationships with banks and reduce operational risk for clients; Transit Solutions and Platform Services show diversification into contactless mobility and managed integration/cloud services, implying a move to capture recurring, large-scale integration and infrastructure opportunities."
+      },
+      "page 14": {
+        "slide_type": "operating_metrics",
+        "headings": [
+          {
+            "text": "(A) Transaction Banking",
+            "level": "h1"
+          },
+          {
+            "text": "Enterprise Products and Platforms",
+            "level": "h1"
+          },
+          {
+            "text": "Next-Gen Transaction Banking",
+            "level": "h2"
+          },
+          {
+            "text": "iCashpro",
+            "level": "h3"
+          },
+          {
+            "text": "5 Million",
+            "level": "h2"
+          },
+          {
+            "text": "24x7",
+            "level": "h2"
+          },
+          {
+            "text": "6000",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Enterprise Products",
+            "headers": [
+              "Product"
+            ],
+            "rows": [
+              [
+                "Corporate Internet Banking"
+              ],
+              [
+                "Collections"
+              ],
+              [
+                "Liquidity"
+              ],
+              [
+                "Trade Finance"
+              ],
+              [
+                "Receivables Management"
+              ],
+              [
+                "Payments"
+              ],
+              [
+                "Financial Supply Chain"
+              ],
+              [
+                "Forex Services"
+              ]
+            ]
+          },
+          {
+            "title": "Platform metrics",
+            "headers": [
+              "Metric",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "5 Million",
+                "Transactions per hour: benchmarked to handle"
+              ],
+              [
+                "24x7",
+                "Availability leading to seamless experience"
+              ],
+              [
+                "6000",
+                "Concurrency level: Allowing increased responsiveness"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "A complete spectrum of corporate banking solution, giving a superior and consistent client experience across customer segments."
+        ],
+        "slide_summary": "iCashpro Transaction Banking presents a broad enterprise product set covering collections, payments, liquidity, trade finance, receivables management, financial supply chain and forex services, indicating a full-suite platform for corporate clients. The platform is engineered for high throughput, continuous availability and substantial concurrency capacity, which implies it is positioned to support large-scale, always-on enterprise operations with responsive performance and reliable client experience."
+      },
+      "page 15": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "(B) Lending Suite",
+            "level": "h1"
+          },
+          {
+            "text": "Comprehensive credit risk management solution that boosts productivity, improves credit quality, and lowers operational risks.",
+            "level": "h2"
+          },
+          {
+            "text": "Retail Banking",
+            "level": "h3"
+          },
+          {
+            "text": "SME",
+            "level": "h3"
+          },
+          {
+            "text": "Commercial Banking",
+            "level": "h3"
+          },
+          {
+            "text": "Large Corporates",
+            "level": "h3"
+          },
+          {
+            "text": "Financial Institutions",
+            "level": "h3"
+          },
+          {
+            "text": "Credit Risk Management Solution Universe",
+            "level": "h2"
+          },
+          {
+            "text": "Financial Analysis",
+            "level": "h3"
+          },
+          {
+            "text": "Collaterals Management",
+            "level": "h3"
+          },
+          {
+            "text": "Commercial Approval",
+            "level": "h3"
+          },
+          {
+            "text": "Commercial Loan Origination",
+            "level": "h3"
+          },
+          {
+            "text": "Debt Recovery",
+            "level": "h3"
+          },
+          {
+            "text": "Limits Management",
+            "level": "h3"
+          },
+          {
+            "text": "Retail Loan Origination",
+            "level": "h3"
+          },
+          {
+            "text": "Commercial Pre Qualification",
+            "level": "h3"
+          },
+          {
+            "text": "Commercial Post Approval",
+            "level": "h3"
+          },
+          {
+            "text": "Commercial Acceptance",
+            "level": "h3"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Target Segments",
+            "headers": [
+              "Segments"
+            ],
+            "rows": [
+              [
+                "Retail Banking"
+              ],
+              [
+                "SME"
+              ],
+              [
+                "Commercial Banking"
+              ],
+              [
+                "Large Corporates"
+              ],
+              [
+                "Financial Institutions"
+              ]
+            ]
+          },
+          {
+            "title": "Credit Risk Management Solution Universe - Modules",
+            "headers": [
+              "Module"
+            ],
+            "rows": [
+              [
+                "Financial Analysis"
+              ],
+              [
+                "Collaterals Management"
+              ],
+              [
+                "Commercial Approval"
+              ],
+              [
+                "Commercial Loan Origination"
+              ],
+              [
+                "Debt Recovery"
+              ],
+              [
+                "Limits Management"
+              ],
+              [
+                "Retail Loan Origination"
+              ],
+              [
+                "Commercial Pre Qualification"
+              ],
+              [
+                "Commercial Post Approval"
+              ],
+              [
+                "Commercial Acceptance"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Aurionpro",
+          "LEAD THE NEXT",
+          "14"
+        ],
+        "slide_summary": "Aurionpro Lending Suite presents a broad, end-to-end credit risk management offering targeted at Retail Banking, SME, Commercial Banking, Large Corporates and Financial Institutions. The suite is modular and covers the full lending lifecycle\u2014from pre-qualification, origination (retail and commercial), limits and collateral management, through approval, post-approval and recovery\u2014indicating the product is designed to reduce operational risk and improve credit quality across customer segments. The breadth of modules implies the solution is positioned to boost productivity and standardize credit processes across multiple lending workflows and client types."
+      },
+      "page 16": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "(C) Transit Solutions",
+            "level": "h1"
+          },
+          {
+            "text": "Building on long-term partnerships with transit agencies and operators, banks, system integrators, and payment companies, our product solutions, a team of experts, and pedigree enable us to solve problems and deliver solutions that are changing the world of mobility.",
+            "level": "h2"
+          },
+          {
+            "text": "3 Major Metro City Chooses Aurionpro for Automated Fare Collection System",
+            "level": "h2"
+          },
+          {
+            "text": "Automated Gates",
+            "level": "h3"
+          },
+          {
+            "text": "Transit Payment Solutions",
+            "level": "h3"
+          },
+          {
+            "text": "Automated Fare Collection",
+            "level": "h3"
+          },
+          {
+            "text": "Intelligent Transport Management System (ITMS)",
+            "level": "h3"
+          },
+          {
+            "text": "Mumbai",
+            "level": "h3"
+          },
+          {
+            "text": "Delhi",
+            "level": "h3"
+          },
+          {
+            "text": "Chennai",
+            "level": "h3"
+          }
+        ],
+        "trees": [
+          {
+            "title": "3 Major Metro City Chooses Aurionpro for Automated Fare Collection System",
+            "nodes": [
+              {
+                "label": "3 Major Metro City Chooses Aurionpro for Automated Fare Collection System",
+                "parent": null
+              },
+              {
+                "label": "Mumbai",
+                "parent": "3 Major Metro City Chooses Aurionpro for Automated Fare Collection System"
+              },
+              {
+                "label": "Delhi",
+                "parent": "3 Major Metro City Chooses Aurionpro for Automated Fare Collection System"
+              },
+              {
+                "label": "Chennai",
+                "parent": "3 Major Metro City Chooses Aurionpro for Automated Fare Collection System"
+              }
+            ]
+          }
+        ],
+        "slide_summary": "Aurionpro is positioning its transit business as a comprehensive provider of urban mobility solutions\u2014covering automated gates, transit payment solutions, automated fare collection and ITMS\u2014and emphasises long-term partnerships with transit agencies, banks, system integrators and payment companies. The slide signals concrete market traction and credibility by highlighting that three major Indian metro cities (Mumbai, Delhi and Chennai) have chosen Aurionpro for automated fare collection, implying strong urban adoption, a growing reference base and a scalable opportunity in public transit deployments."
+      },
+      "page 17": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "D) Platform Services \t6 Data Center",
+            "level": "h1"
+          },
+          {
+            "text": "Consulting and planning",
+            "level": "h2"
+          },
+          {
+            "text": "Design and Engineering",
+            "level": "h2"
+          },
+          {
+            "text": "Construction Services",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Key team & capabilities",
+            "headers": [
+              "No.",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "1",
+                "~ 100 years of cumulative team experience in DC industry"
+              ],
+              [
+                "2",
+                "Team compromises of Industry leaders from Ex IBM, Emerson, Sterling & Wilson, AECOM, Sudlows"
+              ],
+              [
+                "3",
+                "Experience in design of large DC up to 60MW Data Centre"
+              ],
+              [
+                "4",
+                "Designed and Executed projects which are Certified by Uptime Institute for Tier III & IV standards"
+              ],
+              [
+                "5",
+                "Experienced Project Delivery team in successfully executing Green & Brown Field"
+              ],
+              [
+                "6",
+                "In-House MEP Engineering team: Design, Detailed Engineering and Delivery under one roof."
+              ]
+            ]
+          },
+          {
+            "title": "Service offerings",
+            "headers": [
+              "Service"
+            ],
+            "rows": [
+              [
+                "Consulting and planning"
+              ],
+              [
+                "Design and Engineering"
+              ],
+              [
+                "Construction Services"
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "16"
+        ],
+        "slide_summary": "Aurionpro Platform Services \t6 Data Center demonstrates an end-to-end capability driven by an experienced team and industry leaders, which supports credibility in consulting, design and construction for large data center projects. The business highlights emphasize strong in-house engineering and project delivery capabilities and prior execution of projects meeting recognised uptime standards, implying the group can pursue and deliver complex, certified Tier-level data center builds and greenfield/brownfield conversions. The explicit service offering of consulting and planning, design and engineering, and construction services positions the unit to capture full lifecycle work and reduce reliance on external partners."
+      },
+      "page 18": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "(D) Platform Services \u2013 Hybrid Cloud",
+            "level": "h1"
+          },
+          {
+            "text": "Consulting",
+            "level": "h2"
+          },
+          {
+            "text": "Deployment Services",
+            "level": "h2"
+          },
+          {
+            "text": "Migration Services",
+            "level": "h2"
+          },
+          {
+            "text": "SOAR (only L1)",
+            "level": "h2"
+          },
+          {
+            "text": "Cloud Managed Services",
+            "level": "h2"
+          },
+          {
+            "text": "High End Services (Roadmap)",
+            "level": "h2"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Consulting",
+            "headers": [
+              "Service Items"
+            ],
+            "rows": [
+              [
+                "Assessment Services"
+              ],
+              [
+                "Architecting Services"
+              ],
+              [
+                "Cloud Budgeting and Estimation"
+              ],
+              [
+                "Cloud Optimization"
+              ],
+              [
+                "POC"
+              ],
+              [
+                "Cloud Deployment Planning (Roadmap)"
+              ],
+              [
+                "Deployment Services"
+              ]
+            ]
+          },
+          {
+            "title": "Deployment Services",
+            "headers": [
+              "Service Items"
+            ],
+            "rows": [
+              [
+                "Cloud Infra Deployment"
+              ],
+              [
+                "Security Implementation"
+              ],
+              [
+                "Performance and Resource Monitoring"
+              ],
+              [
+                "Resource Optimization"
+              ],
+              [
+                "Billing tools configuration"
+              ]
+            ]
+          },
+          {
+            "title": "Migration Services",
+            "headers": [
+              "Service Items"
+            ],
+            "rows": [
+              [
+                "Workload Migration (IaaS, PaaS)"
+              ],
+              [
+                "Data Migration"
+              ]
+            ]
+          },
+          {
+            "title": "SOAR (only L1)",
+            "headers": [
+              "Service Items"
+            ],
+            "rows": [
+              [
+                "Policy, Design, Audit, Monitoring, Event Response and Continuous Improvement"
+              ]
+            ]
+          },
+          {
+            "title": "Cloud Managed Services",
+            "headers": [
+              "Service Items"
+            ],
+            "rows": [
+              [
+                "SLA based onsite/remote operations."
+              ],
+              [
+                "Continuous resource optimization"
+              ],
+              [
+                "DB Management Services"
+              ],
+              [
+                "DR/BCP reliability and resilience"
+              ]
+            ]
+          },
+          {
+            "title": "High End Services (Roadmap)",
+            "headers": [
+              "Service Items"
+            ],
+            "rows": [
+              [
+                "Application Modernization"
+              ],
+              [
+                "Data Warehousing"
+              ],
+              [
+                "Security Policy and Posturing"
+              ],
+              [
+                "Security Audits"
+              ]
+            ]
+          }
+        ],
+        "slide_summary": "Aurionpro Platform Services \u2013 Hybrid Cloud presents a comprehensive, end-to-end cloud services portfolio that spans consulting, deployment, migration, security (SOAR), managed operations and higher\u2011end roadmap capabilities. The offering emphasizes cloud adoption enablers (assessment, architecture, budgeting, POCs and deployment planning), operational efficiency (resource and performance optimization, billing configuration) and security/resilience (security implementation, SOAR L1, DR/BCP and security audits), indicating a focus on both initial cloud migration and ongoing managed services. This structure implies the business is positioned to capture both one\u2011time professional services and recurring managed\u2011services revenue while differentiating through security, monitoring and application/data modernization capabilities to support larger digital transformation programs."
+      },
+      "page 19": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "(D) Platform Services -Treasury & Capital Market Operations",
+            "level": "h1"
+          },
+          {
+            "text": "Aurionpro Market System",
+            "level": "h2"
+          },
+          {
+            "text": "Advisory Solutions",
+            "level": "h2"
+          },
+          {
+            "text": "Project Management Solutions",
+            "level": "h2"
+          },
+          {
+            "text": "Delivery Solutions",
+            "level": "h2"
+          },
+          {
+            "text": "End-to-end service expertise in all implementation and upgrade projects for Capital markets, Treasury, Risk management, and Regulatory requirements",
+            "level": "h3"
+          }
+        ],
+        "pdf_text": [
+          "End-to-end service expertise in all implementation and upgrade projects for Capital markets, Treasury, Risk management, and Regulatory requirements"
+        ],
+        "slide_summary": "Platform Services - Treasury & Capital Market Operations positions Aurionpro as a full-service provider centered on its Aurionpro Market System platform, complemented by advisory, project management and delivery capabilities. The structure signals a one-stop implementation and upgrade offering for capital markets, treasury, risk management and regulatory requirements, implying the company aims to capture end-to-end engagements rather than isolated technology sales. Emphasizing advisory and project delivery capabilities suggests a strategic focus on services-led revenue and repeatable implementation engagements across regulated financial clients."
+      },
+      "page 20": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "(D) Platform Services -Digital Banking Engagement",
+            "level": "h1"
+          },
+          {
+            "text": "Tailored for Banks Personalized for Business",
+            "level": "h2"
+          }
+        ],
+        "trees": [
+          {
+            "title": "Platform capabilities radial",
+            "nodes": [
+              {
+                "label": "Tailored for Banks Personalized for Business",
+                "parent": null
+              },
+              {
+                "label": "1 Multi entity, Multilingual, Multi-group, Conventional/ Islamic",
+                "parent": "Tailored for Banks Personalized for Business"
+              },
+              {
+                "label": "2 Modular Architecture",
+                "parent": "Tailored for Banks Personalized for Business"
+              },
+              {
+                "label": "3 Latest Technology",
+                "parent": "Tailored for Banks Personalized for Business"
+              },
+              {
+                "label": "4 Interactive Dashboards",
+                "parent": "Tailored for Banks Personalized for Business"
+              },
+              {
+                "label": "5 Cloud Native",
+                "parent": "Tailored for Banks Personalized for Business"
+              },
+              {
+                "label": "6 Advanced Analytics",
+                "parent": "Tailored for Banks Personalized for Business"
+              },
+              {
+                "label": "7 Open Banking Support",
+                "parent": "Tailored for Banks Personalized for Business"
+              }
+            ]
+          }
+        ],
+        "pdf_text": [
+          "A one-stop solution for banks to provide a unified experience to corporate customers",
+          "Built on API-first architecture, AuroDigi is designed to handle huge volumes of transactions and can be connected to multiple backend systems for processing",
+          "19"
+        ],
+        "slide_summary": "Platform Services - Digital Banking Engagement (AuroDigi) positions Aurionpro's offering as a unified, bank-focused digital solution that targets corporate customers and supports large-scale transaction volumes. The product emphasizes API-first connectivity, modular and cloud-native architecture, multi-entity and multilingual support, interactive dashboards, advanced analytics and open banking capabilities, implying it is designed for scalable integration with legacy backends while enabling customized, analytics-driven banking services."
+      },
+      "page 21": {
+        "slide_type": "corporate_structure",
+        "headings": [
+          {
+            "text": "Key Leadership and Board of Directors",
+            "level": "h1"
+          },
+          {
+            "text": "BOARD OF DIRECTORS",
+            "level": "h2"
+          }
+        ],
+        "trees": [
+          {
+            "title": "Key Leadership and Board of Directors",
+            "nodes": [
+              {
+                "label": "Key Leadership and Board of Directors",
+                "parent": null
+              },
+              {
+                "label": "Mr Paresh Zaveri\nChairman & Managing Director",
+                "parent": "Key Leadership and Board of Directors"
+              },
+              {
+                "label": "Mr Ashish Rai\nVice Chairman & CEO",
+                "parent": "Key Leadership and Board of Directors"
+              },
+              {
+                "label": "Mr Shekhar Mullatti\nPresident & Global Head \u2013 Banking",
+                "parent": "Key Leadership and Board of Directors"
+              },
+              {
+                "label": "Mr Sanjay Bali\nPresident & Global Head \u2013 Tech Innovation Group",
+                "parent": "Key Leadership and Board of Directors"
+              },
+              {
+                "label": "Mr. Sanjay Varma\nPresident & Global Head - Fintech Solutions Group",
+                "parent": "Key Leadership and Board of Directors"
+              },
+              {
+                "label": "Board of Directors",
+                "parent": "Key Leadership and Board of Directors"
+              },
+              {
+                "label": "Mr Paresh Zaveri\nChairman & Managing Director",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "Mr Amit Sheth\nCo-Chairman & Director",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "Mr Ashish Rai\nVice Chairman & Group CEO",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "Mr Ajay Kumar Choudhary\nIndependent Director",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "Mr Hong Guan Bernard Chew\nIndependent Director",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "Dr Rajeev Uberoi\nIndependent Director",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "Ms Sudha Bhushan\nIndependent Director",
+                "parent": "Board of Directors"
+              },
+              {
+                "label": "Mr Ajay Sarupria\nDirector",
+                "parent": "Board of Directors"
+              }
+            ]
+          }
+        ],
+        "slide_summary": "Aurionpro's leadership slide shows a compact executive team led by Paresh Zaveri as Chairman & Managing Director with Ashish Rai occupying a dual executive and board role (Vice Chairman / Group CEO), indicating strong founder/management continuity at the top. The executive team includes dedicated global heads for Banking, Tech Innovation and Fintech Solutions, signalling a focus on sectoral leadership and product-led business units while the board composition includes a Co-Chairman and multiple independent directors, suggesting formal governance and external oversight. The overlap of senior executives on the board implies concentrated decision-making but the presence of several independent directors provides balancing oversight for corporate governance."
+      },
+      "page 22": {
+        "slide_type": "strategic_overview",
+        "headings": [
+          {
+            "text": "Award Recognitions and Accolades",
+            "level": "h1"
+          }
+        ],
+        "tables": [
+          {
+            "title": "Award Recognitions and Accolades",
+            "headers": [
+              "Recognition",
+              "Description"
+            ],
+            "rows": [
+              [
+                "Chartis",
+                "Integro Technologies is a 'Category Leader 2025' focused on Credit Lending Operations for Alternative Finance, Collateral Management Systems, Limits Management Systems, Loan Management Systems, and Loan Origination Systems."
+              ],
+              [
+                "Chartis",
+                "Integro Technologies is a \u2018Category Leader 2024 \u2019 focused on Limits Management Systems, Collateral Management Systems, Loan Management Systems, Loan Origination Systems, and Private and Non-bank Credit Systems"
+              ],
+              [
+                "Chartis RiskTech100 2024",
+                "Integro Technologies Lending Operations\nIntegro Technologies Wins RiskTech 100 2024 Award for Best Limits Management, under the category of Lending Operations."
+              ],
+              [
+                "Gartner",
+                "iCashpro listed as Representative Vendor in Gartner\u2019s Market Guide for Commercial Banking Cash Management and Trade Finance Solutions 2023"
+              ],
+              [
+                "Gartner",
+                "SmartLender listed as Representative Vendor in Gartner\u2019s Market Guide for Commercial Loan Origination Solutions 2023"
+              ],
+              [
+                "Forrester",
+                "Forrester\u2019s Landscape Report Q4, 2023 Aurionpro has been featured in the Forrester report titled \"The Cash Management Solutions Landscape, Q4, 2023\""
+              ]
+            ]
+          }
+        ],
+        "pdf_text": [
+          "Investor Presentation",
+          "21"
+        ],
+        "slide_summary": "Integro Technologies has received multiple independent recognitions from Chartis, RiskTech, Gartner and Forrester that collectively validate its leadership in lending operations, limits management, collateral and loan management/origination systems and cash management solutions. These accolades reinforce market credibility with banks and non\u2011bank lenders, indicate competitive product maturity across limits and loan origination technology, and should support commercial traction and pipeline development."
+      },
+      "page 23": {
+        "slide_type": "cover_admin",
+        "slide_summary": "Aurionpro closing slide thanking the audience and providing contact details: phone +91-22-4040 7070 and email investor@aurionpro.com."
+      },
+      "doc_id": "5ac8399ff0918c16cd598692"
+    }
+  },
+  "elapsed_seconds": 2.453,
+  "checked_at": "2026-09-11T05:14:01.754614+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "ppt",
+    "ticker": "AURIONPRO",
+    "quarter": "Q4",
+    "fy": "FY26"
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

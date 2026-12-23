@@ -1,0 +1,17 @@
+{
+  "case_id": "FSL_03",
+  "tool": "search_across_sources",
+  "arguments": {
+    "ticker": "FSL",
+    "query": "FSL: Track the healthcare BPaaS wind-down and new large-deal ramp-ups, including whether FY27 guidance still holds. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources.",
+    "top_k": 5
+  },
+  "started_at": "2026-09-10T10:32:40.071865+00:00",
+  "elapsed_seconds": 60.656,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

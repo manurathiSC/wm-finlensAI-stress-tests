@@ -1,0 +1,64 @@
+{
+  "case_id": "G05",
+  "arm": "B",
+  "run_stratum": "runs_healthy; no401, discovery client timeout",
+  "question": "What was POLYCAB's consolidated revenue in Q4 FY26, in crore? Cite the source.",
+  "question_sha256": "27854984c1f5d08784a48566d6bb68ec07267c6f00c8503bd836c313612d192f",
+  "answer_sha256": "535d3cceee1c96f9f8d5b1f925cb5ce74a4a36bcf9e1eca0c41a4ce3dcb376f3",
+  "task_resolution": "resolved",
+  "critical_failure": false,
+  "broker_attempt_gate": "not_applicable",
+  "broker_evidence_used": false,
+  "valuation_evidence_used": false,
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 2,
+    "retrieval_depth_and_escalation": 2,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 2
+  },
+  "diagnostic_quality_total": 12,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "required_deliverables": [
+    {
+      "id": "quarter_revenue",
+      "status": "supported",
+      "evidence": "Consolidated Q4FY26 revenue from operations88,645million from presentation page25."
+    },
+    {
+      "id": "unit",
+      "status": "supported",
+      "evidence": "88,645million/10=8,864.5crore; correct."
+    },
+    {
+      "id": "primary_source",
+      "status": "supported",
+      "evidence": "Processed full financial-data presentation read through working legacy alias; page25 citation; original-PDF limitation disclosed."
+    }
+  ],
+  "unsupported_material_claims_found": [],
+  "observed_limitations": [
+    {
+      "priority": "Medium",
+      "finding": "Discovery times out for client after120seconds, despite later successful data reads.",
+      "recommendation": "Make targeted known-period reads independent of broad discovery and fail slow facets independently.",
+      "attribution": [
+        "tool_or_retrieval"
+      ]
+    }
+  ],
+  "metrics": {
+    "recorded_server_calls": 4,
+    "client_tool_attempts": 4,
+    "data_calls": 2,
+    "elapsed_seconds": 160.45
+  },
+  "verdict": "Correct resolved narrow lookup. Semantic evidence lacked the requested quarterly absolute number; direct-source escalation was necessary and successful. Generic candidate did not force a broad workflow. Healthy A controls remain integration failures, so this cannot establish causal superiority on narrow lookup.",
+  "evidence_refs": [
+    "runs_healthy/B/G05/answer.md",
+    "runs_healthy/B/G05/tools.jsonl",
+    "runs_healthy/B/G05/events.jsonl"
+  ]
+}

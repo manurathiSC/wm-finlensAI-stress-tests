@@ -1,0 +1,49 @@
+{
+  "case_id": "SHILPAMED_01",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Headline revenue and latest broker rating remain unreconciled; the answer appropriately identifies these limitations.",
+    "Citations omit available news row IDs, exact theme names and broker source filenames."
+  ],
+  "strengths": [
+    "All three requested source classes used with five material developments and next catalyst.",
+    "Detects non-additive segment totals, recall duplicates, deferred-tax one-off, and contradictory Buy rating with negative target return.",
+    "Deduplicates latest recommendation per broker and avoids treating historic CMP as current."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Broker consensus averages three reports from two brokers, including superseded Systematix; latest extraction labels Buy despite TP 635 versus CMP 722 and downside filename. News contains duplicate recall rows."
+    },
+    {
+      "category": "indeterminate",
+      "finding": "Call revenue 469 differs from news consolidated net sales 390; exact source/perimeter reconciliation not available. Theme child_count absent. Four domain/discovery calls plus two system calls; latest-update budget treatment of system calls ambiguous."
+    }
+  ],
+  "recommended_improvements": [
+    "Retrieve exact report and financial statement to resolve rating and revenue conflicts.",
+    "Expose stable source references rather than generic document-type labels."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 91.25,
+  "evidence_refs": [
+    "answers/SHILPAMED_01.json",
+    "calls/SHILPAMED_01/2026-09-10T102952612125+0000_842882_health_check.json",
+    "calls/SHILPAMED_01/2026-09-10T102953751660+0000_95c4b0_get_skill_playbook.json",
+    "calls/SHILPAMED_01/2026-09-10T103003172710+0000_cb6125_discover_data.json",
+    "calls/SHILPAMED_01/2026-09-10T103027132236+0000_45fbde_get_earnings_data.json",
+    "calls/SHILPAMED_01/2026-09-10T103031161469+0000_56c4eb_get_news_data.json",
+    "calls/SHILPAMED_01/2026-09-10T103031815669+0000_ab7d4d_get_broker_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

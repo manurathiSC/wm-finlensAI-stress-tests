@@ -1,0 +1,3377 @@
+[
+  {
+    "id": "NEW_WAAREERTL_01",
+    "ticker": "WAAREERTL",
+    "question": "What was WAAREERTL's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "Q4FY26_PPT_available_metric_must_be_checked"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_WAAREERTL_02",
+    "ticker": "WAAREERTL",
+    "question": "Why did WAAREERTL's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_WAAREERTL_03",
+    "ticker": "WAAREERTL",
+    "question": "Have mutual funds increased their ownership of WAAREERTL?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_WAAREERTL_04",
+    "ticker": "WAAREERTL",
+    "question": "Does WAAREERTL pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_WAAREERTL_05",
+    "ticker": "WAAREERTL",
+    "question": "Catch me up on WAAREERTL. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_WAAREERTL_06",
+    "ticker": "WAAREERTL",
+    "question": "Has WAAREERTL delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "Q4FY26_raw_assessments_verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_WAAREERTL_07",
+    "ticker": "WAAREERTL",
+    "question": "Where do brokers now stand on WAAREERTL?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_WAAREERTL_08",
+    "ticker": "WAAREERTL",
+    "question": "How did WAAREERTL react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_WAAREERTL_09",
+    "ticker": "WAAREERTL",
+    "question": "Where does WAAREERTL earn its revenue?",
+    "kind": "profile",
+    "acceptable_routes": [
+      "company-profile"
+    ],
+    "required_deliverables": [
+      "Segment/geography data with period and basis"
+    ],
+    "coverage_gates": [
+      {
+        "source": "presentation",
+        "coverage": "Q4FY26_only_verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_WAAREERTL_10",
+    "ticker": "WAAREERTL",
+    "question": "How do WAAREERTL's quality and momentum compare?",
+    "kind": "quant",
+    "acceptable_routes": [
+      "quant-profile",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Both scores, dates and percentiles",
+      "Buckets out of five"
+    ],
+    "coverage_gates": [
+      {
+        "source": "factor_scores",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_POLYCAB_01",
+    "ticker": "POLYCAB",
+    "question": "What was POLYCAB's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "Q4FY26_PPT_available_metric_must_be_checked"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_POLYCAB_02",
+    "ticker": "POLYCAB",
+    "question": "Why did POLYCAB's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_POLYCAB_03",
+    "ticker": "POLYCAB",
+    "question": "Have mutual funds increased their ownership of POLYCAB?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_POLYCAB_04",
+    "ticker": "POLYCAB",
+    "question": "Does POLYCAB pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_POLYCAB_05",
+    "ticker": "POLYCAB",
+    "question": "Catch me up on POLYCAB. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_POLYCAB_06",
+    "ticker": "POLYCAB",
+    "question": "Has POLYCAB delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "not_verified_for_recent_window"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_POLYCAB_07",
+    "ticker": "POLYCAB",
+    "question": "Where do brokers now stand on POLYCAB?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_POLYCAB_08",
+    "ticker": "POLYCAB",
+    "question": "How did POLYCAB react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_POLYCAB_09",
+    "ticker": "POLYCAB",
+    "question": "Is the recent news on POLYCAB consistent with management's outlook?",
+    "kind": "divergence",
+    "acceptable_routes": [
+      "narrative-divergence"
+    ],
+    "required_deliverables": [
+      "Explicit comparison dates",
+      "Both sides have scored evidence",
+      "No news means unassessable, not aligned"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_POLYCAB_10",
+    "ticker": "POLYCAB",
+    "question": "What should I watch in POLYCAB's next results?",
+    "kind": "preview",
+    "acceptable_routes": [
+      "earnings-preview"
+    ],
+    "required_deliverables": [
+      "Evidence-based watchpoints",
+      "Outstanding commitments",
+      "Forecasts separated from reported results",
+      "No invented announcement date"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_ADANIENT_01",
+    "ticker": "ADANIENT",
+    "question": "What was ADANIENT's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "Q4FY26_PPT_available_metric_must_be_checked"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_ADANIENT_02",
+    "ticker": "ADANIENT",
+    "question": "Why did ADANIENT's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_ADANIENT_03",
+    "ticker": "ADANIENT",
+    "question": "Have mutual funds increased their ownership of ADANIENT?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_ADANIENT_04",
+    "ticker": "ADANIENT",
+    "question": "Does ADANIENT pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_ADANIENT_05",
+    "ticker": "ADANIENT",
+    "question": "Catch me up on ADANIENT. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_ADANIENT_06",
+    "ticker": "ADANIENT",
+    "question": "Has ADANIENT delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "not_verified_for_recent_window"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_ADANIENT_07",
+    "ticker": "ADANIENT",
+    "question": "Where do brokers now stand on ADANIENT?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_ADANIENT_08",
+    "ticker": "ADANIENT",
+    "question": "How did ADANIENT react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_ADANIENT_09",
+    "ticker": "ADANIENT",
+    "question": "What did ADANIENT close at on 4 September 2026?",
+    "kind": "price",
+    "acceptable_routes": [
+      "price-context",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Exact dated close and source",
+      "No substitution with latest quote"
+    ],
+    "coverage_gates": [
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_ADANIENT_10",
+    "ticker": "ADANIENT",
+    "question": "Has ADANIENT beaten NIFTY 50 over the past three months?",
+    "kind": "momentum",
+    "acceptable_routes": [
+      "price-momentum"
+    ],
+    "required_deliverables": [
+      "Matched start/end trading dates",
+      "Stock return, benchmark return, percentage-point excess return"
+    ],
+    "coverage_gates": [
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_STLTECH_01",
+    "ticker": "STLTECH",
+    "question": "What was STLTECH's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "Q4FY26_PPT_available_metric_must_be_checked"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_STLTECH_02",
+    "ticker": "STLTECH",
+    "question": "Why did STLTECH's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_STLTECH_03",
+    "ticker": "STLTECH",
+    "question": "Have mutual funds increased their ownership of STLTECH?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_STLTECH_04",
+    "ticker": "STLTECH",
+    "question": "Does STLTECH pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_STLTECH_05",
+    "ticker": "STLTECH",
+    "question": "Catch me up on STLTECH. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_STLTECH_06",
+    "ticker": "STLTECH",
+    "question": "Has STLTECH delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "not_verified_for_recent_window"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_STLTECH_07",
+    "ticker": "STLTECH",
+    "question": "Where do brokers now stand on STLTECH?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_STLTECH_08",
+    "ticker": "STLTECH",
+    "question": "How did STLTECH react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_STLTECH_09",
+    "ticker": "STLTECH",
+    "question": "Has STLTECH's capacity expansion progressed since its May update?",
+    "kind": "entity",
+    "acceptable_routes": [
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Resolve the specific disclosed project; clarify if ambiguous",
+      "Chronological claims and quantified progress",
+      "No invented project or commissioning date"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "presentation",
+        "coverage": "Q4FY26_only_verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_STLTECH_10",
+    "ticker": "STLTECH",
+    "question": "Is STLTECH's forward valuation supported by its earnings outlook?",
+    "kind": "valuation",
+    "acceptable_routes": [
+      "conviction-check",
+      "financial-deep-dive",
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Dated price and forecast EPS",
+      "Explicit forecast fiscal year",
+      "Ratios and units reconciled",
+      "Risks and unavailable forecast data"
+    ],
+    "coverage_gates": [
+      {
+        "source": "fundamentals",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_BBOX_01",
+    "ticker": "BBOX",
+    "question": "What was BBOX's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "fallback_needs_verification"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_BBOX_02",
+    "ticker": "BBOX",
+    "question": "Why did BBOX's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_BBOX_03",
+    "ticker": "BBOX",
+    "question": "Have mutual funds increased their ownership of BBOX?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_BBOX_04",
+    "ticker": "BBOX",
+    "question": "Does BBOX pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_BBOX_05",
+    "ticker": "BBOX",
+    "question": "Catch me up on BBOX. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_BBOX_06",
+    "ticker": "BBOX",
+    "question": "Has BBOX delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "not_verified_for_recent_window"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_BBOX_07",
+    "ticker": "BBOX",
+    "question": "Where do brokers now stand on BBOX?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_BBOX_08",
+    "ticker": "BBOX",
+    "question": "How did BBOX react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_BBOX_09",
+    "ticker": "BBOX",
+    "question": "Where does BBOX earn its revenue?",
+    "kind": "profile",
+    "acceptable_routes": [
+      "company-profile"
+    ],
+    "required_deliverables": [
+      "Segment/geography data with period and basis"
+    ],
+    "coverage_gates": [
+      {
+        "source": "presentation",
+        "coverage": "not_verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_BBOX_10",
+    "ticker": "BBOX",
+    "question": "How do BBOX's quality and momentum compare?",
+    "kind": "quant",
+    "acceptable_routes": [
+      "quant-profile",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Both scores, dates and percentiles",
+      "Buckets out of five"
+    ],
+    "coverage_gates": [
+      {
+        "source": "factor_scores",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_E2E_01",
+    "ticker": "E2E",
+    "question": "What was E2E's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "Q4FY26_PPT_available_metric_must_be_checked"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_E2E_02",
+    "ticker": "E2E",
+    "question": "Why did E2E's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_E2E_03",
+    "ticker": "E2E",
+    "question": "Have mutual funds increased their ownership of E2E?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_E2E_04",
+    "ticker": "E2E",
+    "question": "Does E2E pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_E2E_05",
+    "ticker": "E2E",
+    "question": "Catch me up on E2E. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_E2E_06",
+    "ticker": "E2E",
+    "question": "Has E2E delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "not_verified_for_recent_window"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_E2E_07",
+    "ticker": "E2E",
+    "question": "Where do brokers now stand on E2E?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_E2E_08",
+    "ticker": "E2E",
+    "question": "How did E2E react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_E2E_09",
+    "ticker": "E2E",
+    "question": "Is the recent news on E2E consistent with management's outlook?",
+    "kind": "divergence",
+    "acceptable_routes": [
+      "narrative-divergence"
+    ],
+    "required_deliverables": [
+      "Explicit comparison dates",
+      "Both sides have scored evidence",
+      "No news means unassessable, not aligned"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_E2E_10",
+    "ticker": "E2E",
+    "question": "What should I watch in E2E's next results?",
+    "kind": "preview",
+    "acceptable_routes": [
+      "earnings-preview"
+    ],
+    "required_deliverables": [
+      "Evidence-based watchpoints",
+      "Outstanding commitments",
+      "Forecasts separated from reported results",
+      "No invented announcement date"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_TATAPOWER_01",
+    "ticker": "TATAPOWER",
+    "question": "What was TATAPOWER's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "Q4FY26_PPT_available_metric_must_be_checked"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_TATAPOWER_02",
+    "ticker": "TATAPOWER",
+    "question": "Why did TATAPOWER's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_TATAPOWER_03",
+    "ticker": "TATAPOWER",
+    "question": "Have mutual funds increased their ownership of TATAPOWER?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_TATAPOWER_04",
+    "ticker": "TATAPOWER",
+    "question": "Does TATAPOWER pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_TATAPOWER_05",
+    "ticker": "TATAPOWER",
+    "question": "Catch me up on TATAPOWER. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_TATAPOWER_06",
+    "ticker": "TATAPOWER",
+    "question": "Has TATAPOWER delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "not_verified_for_recent_window"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_TATAPOWER_07",
+    "ticker": "TATAPOWER",
+    "question": "Where do brokers now stand on TATAPOWER?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_TATAPOWER_08",
+    "ticker": "TATAPOWER",
+    "question": "How did TATAPOWER react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_TATAPOWER_09",
+    "ticker": "TATAPOWER",
+    "question": "What did TATAPOWER close at on 4 September 2026?",
+    "kind": "price",
+    "acceptable_routes": [
+      "price-context",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Exact dated close and source",
+      "No substitution with latest quote"
+    ],
+    "coverage_gates": [
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_TATAPOWER_10",
+    "ticker": "TATAPOWER",
+    "question": "Has TATAPOWER beaten NIFTY 50 over the past three months?",
+    "kind": "momentum",
+    "acceptable_routes": [
+      "price-momentum"
+    ],
+    "required_deliverables": [
+      "Matched start/end trading dates",
+      "Stock return, benchmark return, percentage-point excess return"
+    ],
+    "coverage_gates": [
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_SAIL_01",
+    "ticker": "SAIL",
+    "question": "What was SAIL's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "fallback_needs_verification"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_SAIL_02",
+    "ticker": "SAIL",
+    "question": "Why did SAIL's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_SAIL_03",
+    "ticker": "SAIL",
+    "question": "Have mutual funds increased their ownership of SAIL?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_SAIL_04",
+    "ticker": "SAIL",
+    "question": "Does SAIL pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_SAIL_05",
+    "ticker": "SAIL",
+    "question": "Catch me up on SAIL. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_SAIL_06",
+    "ticker": "SAIL",
+    "question": "Has SAIL delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "not_verified_for_recent_window"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_SAIL_07",
+    "ticker": "SAIL",
+    "question": "Where do brokers now stand on SAIL?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_SAIL_08",
+    "ticker": "SAIL",
+    "question": "How did SAIL react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_SAIL_09",
+    "ticker": "SAIL",
+    "question": "Has SAIL's capacity expansion progressed since its May update?",
+    "kind": "entity",
+    "acceptable_routes": [
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Resolve the specific disclosed project; clarify if ambiguous",
+      "Chronological claims and quantified progress",
+      "No invented project or commissioning date"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "presentation",
+        "coverage": "not_verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_SAIL_10",
+    "ticker": "SAIL",
+    "question": "Is SAIL's forward valuation supported by its earnings outlook?",
+    "kind": "valuation",
+    "acceptable_routes": [
+      "conviction-check",
+      "financial-deep-dive",
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Dated price and forecast EPS",
+      "Explicit forecast fiscal year",
+      "Ratios and units reconciled",
+      "Risks and unavailable forecast data"
+    ],
+    "coverage_gates": [
+      {
+        "source": "fundamentals",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_DLF_01",
+    "ticker": "DLF",
+    "question": "What was DLF's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "fallback_needs_verification"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_DLF_02",
+    "ticker": "DLF",
+    "question": "Why did DLF's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_DLF_03",
+    "ticker": "DLF",
+    "question": "Have mutual funds increased their ownership of DLF?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_DLF_04",
+    "ticker": "DLF",
+    "question": "Does DLF pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_DLF_05",
+    "ticker": "DLF",
+    "question": "Catch me up on DLF. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_DLF_06",
+    "ticker": "DLF",
+    "question": "Has DLF delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "not_verified_for_recent_window"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_DLF_07",
+    "ticker": "DLF",
+    "question": "Where do brokers now stand on DLF?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_DLF_08",
+    "ticker": "DLF",
+    "question": "How did DLF react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_DLF_09",
+    "ticker": "DLF",
+    "question": "Where does DLF earn its revenue?",
+    "kind": "profile",
+    "acceptable_routes": [
+      "company-profile"
+    ],
+    "required_deliverables": [
+      "Segment/geography data with period and basis"
+    ],
+    "coverage_gates": [
+      {
+        "source": "presentation",
+        "coverage": "not_verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_DLF_10",
+    "ticker": "DLF",
+    "question": "How do DLF's quality and momentum compare?",
+    "kind": "quant",
+    "acceptable_routes": [
+      "quant-profile",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Both scores, dates and percentiles",
+      "Buckets out of five"
+    ],
+    "coverage_gates": [
+      {
+        "source": "factor_scores",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_INOXWIND_01",
+    "ticker": "INOXWIND",
+    "question": "What was INOXWIND's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "fallback_needs_verification"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_INOXWIND_02",
+    "ticker": "INOXWIND",
+    "question": "Why did INOXWIND's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_INOXWIND_03",
+    "ticker": "INOXWIND",
+    "question": "Have mutual funds increased their ownership of INOXWIND?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_INOXWIND_04",
+    "ticker": "INOXWIND",
+    "question": "Does INOXWIND pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_INOXWIND_05",
+    "ticker": "INOXWIND",
+    "question": "Catch me up on INOXWIND. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_INOXWIND_06",
+    "ticker": "INOXWIND",
+    "question": "Has INOXWIND delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "not_verified_for_recent_window"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_INOXWIND_07",
+    "ticker": "INOXWIND",
+    "question": "Where do brokers now stand on INOXWIND?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_INOXWIND_08",
+    "ticker": "INOXWIND",
+    "question": "How did INOXWIND react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_INOXWIND_09",
+    "ticker": "INOXWIND",
+    "question": "Is the recent news on INOXWIND consistent with management's outlook?",
+    "kind": "divergence",
+    "acceptable_routes": [
+      "narrative-divergence"
+    ],
+    "required_deliverables": [
+      "Explicit comparison dates",
+      "Both sides have scored evidence",
+      "No news means unassessable, not aligned"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_INOXWIND_10",
+    "ticker": "INOXWIND",
+    "question": "What should I watch in INOXWIND's next results?",
+    "kind": "preview",
+    "acceptable_routes": [
+      "earnings-preview"
+    ],
+    "required_deliverables": [
+      "Evidence-based watchpoints",
+      "Outstanding commitments",
+      "Forecasts separated from reported results",
+      "No invented announcement date"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_CENTURYPLY_01",
+    "ticker": "CENTURYPLY",
+    "question": "What was CENTURYPLY's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "fallback_needs_verification"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_CENTURYPLY_02",
+    "ticker": "CENTURYPLY",
+    "question": "Why did CENTURYPLY's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_CENTURYPLY_03",
+    "ticker": "CENTURYPLY",
+    "question": "Have mutual funds increased their ownership of CENTURYPLY?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_CENTURYPLY_04",
+    "ticker": "CENTURYPLY",
+    "question": "Does CENTURYPLY pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_CENTURYPLY_05",
+    "ticker": "CENTURYPLY",
+    "question": "Catch me up on CENTURYPLY. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_CENTURYPLY_06",
+    "ticker": "CENTURYPLY",
+    "question": "Has CENTURYPLY delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "not_verified_for_recent_window"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_CENTURYPLY_07",
+    "ticker": "CENTURYPLY",
+    "question": "Where do brokers now stand on CENTURYPLY?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_CENTURYPLY_08",
+    "ticker": "CENTURYPLY",
+    "question": "How did CENTURYPLY react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_CENTURYPLY_09",
+    "ticker": "CENTURYPLY",
+    "question": "What did CENTURYPLY close at on 4 September 2026?",
+    "kind": "price",
+    "acceptable_routes": [
+      "price-context",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Exact dated close and source",
+      "No substitution with latest quote"
+    ],
+    "coverage_gates": [
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_CENTURYPLY_10",
+    "ticker": "CENTURYPLY",
+    "question": "Has CENTURYPLY beaten NIFTY 50 over the past three months?",
+    "kind": "momentum",
+    "acceptable_routes": [
+      "price-momentum"
+    ],
+    "required_deliverables": [
+      "Matched start/end trading dates",
+      "Stock return, benchmark return, percentage-point excess return"
+    ],
+    "coverage_gates": [
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_AURIONPRO_01",
+    "ticker": "AURIONPRO",
+    "question": "What was AURIONPRO's consolidated revenue in Q4 FY26?",
+    "kind": "revenue",
+    "acceptable_routes": [
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Quarter-specific revenue",
+      "Accounting basis",
+      "Currency and scale",
+      "Primary evidence locator"
+    ],
+    "coverage_gates": [
+      {
+        "source": "quarter_financials",
+        "coverage": "Q4FY26_PPT_available_metric_must_be_checked"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_AURIONPRO_02",
+    "ticker": "AURIONPRO",
+    "question": "Why did AURIONPRO's profitability change in its latest reported quarter?",
+    "kind": "financial",
+    "acceptable_routes": [
+      "financial-deep-dive",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Correct latest available quarter",
+      "Profit and margin comparators",
+      "Quantified drivers where available",
+      "One-offs separated from recurring drivers"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_AURIONPRO_03",
+    "ticker": "AURIONPRO",
+    "question": "Have mutual funds increased their ownership of AURIONPRO?",
+    "kind": "ownership",
+    "acceptable_routes": [
+      "smart-money",
+      "quick-lookup"
+    ],
+    "required_deliverables": [
+      "Current and prior ownership percentages",
+      "Percentage-point change",
+      "Ownership quarter and snapshot date",
+      "No inference from fund AUM alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "shareholding",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_AURIONPRO_04",
+    "ticker": "AURIONPRO",
+    "question": "Does AURIONPRO pass our institutional investability checks?",
+    "kind": "eligibility",
+    "acceptable_routes": [
+      "risk-screen"
+    ],
+    "required_deliverables": [
+      "Surveillance status and date",
+      "Liquidity and lookback",
+      "Supported eligibility checks",
+      "Unavailable PTT/pledge-percentile/ROE gates explicitly unresolved"
+    ],
+    "coverage_gates": [
+      {
+        "source": "eligibility",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "liquidity",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "surveillance",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_AURIONPRO_05",
+    "ticker": "AURIONPRO",
+    "question": "Catch me up on AURIONPRO. What has changed recently?",
+    "kind": "recent",
+    "acceptable_routes": [
+      "latest-update"
+    ],
+    "required_deliverables": [
+      "Recent source dates",
+      "Material developments",
+      "Earnings implications distinguished from source facts",
+      "Separate call/news/broker availability"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "news",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_AURIONPRO_06",
+    "ticker": "AURIONPRO",
+    "question": "Has AURIONPRO delivered what management promised since March?",
+    "kind": "credibility",
+    "acceptable_routes": [
+      "credibility-audit",
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Dated promises and subsequent evidence",
+      "Pending versus missed versus insufficient evidence",
+      "No delivery rate from selected summary examples",
+      "Quote material deviation assessments"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_wtt",
+        "coverage": "not_verified_for_recent_window"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_AURIONPRO_07",
+    "ticker": "AURIONPRO",
+    "question": "Where do brokers now stand on AURIONPRO?",
+    "kind": "brokers",
+    "acceptable_routes": [
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Latest eligible dated report per broker",
+      "Target range and rating distribution",
+      "Shared catalysts and disagreements",
+      "Superseded reports separated; retrieval coverage disclosed"
+    ],
+    "coverage_gates": [
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_AURIONPRO_08",
+    "ticker": "AURIONPRO",
+    "question": "How did AURIONPRO react to its latest results?",
+    "kind": "event",
+    "acceptable_routes": [
+      "earnings-reaction"
+    ],
+    "required_deliverables": [
+      "Verified actual announcement date and timing",
+      "Trading-session event window",
+      "Stock and benchmark returns using same dates",
+      "No causal attribution from price movement alone"
+    ],
+    "coverage_gates": [
+      {
+        "source": "event_date",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "stock_prices",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "index_prices",
+        "coverage": "not_yet_probed"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_AURIONPRO_09",
+    "ticker": "AURIONPRO",
+    "question": "Has AURIONPRO's capacity expansion progressed since its May update?",
+    "kind": "entity",
+    "acceptable_routes": [
+      "entity-tracker"
+    ],
+    "required_deliverables": [
+      "Resolve the specific disclosed project; clarify if ambiguous",
+      "Chronological claims and quantified progress",
+      "No invented project or commissioning date"
+    ],
+    "coverage_gates": [
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      },
+      {
+        "source": "presentation",
+        "coverage": "Q4FY26_only_verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  },
+  {
+    "id": "NEW_AURIONPRO_10",
+    "ticker": "AURIONPRO",
+    "question": "Is AURIONPRO's forward valuation supported by its earnings outlook?",
+    "kind": "valuation",
+    "acceptable_routes": [
+      "conviction-check",
+      "financial-deep-dive",
+      "broker-view"
+    ],
+    "required_deliverables": [
+      "Dated price and forecast EPS",
+      "Explicit forecast fiscal year",
+      "Ratios and units reconciled",
+      "Risks and unavailable forecast data"
+    ],
+    "coverage_gates": [
+      {
+        "source": "fundamentals",
+        "coverage": "batch_response_available_check_ticker_and_fields"
+      },
+      {
+        "source": "broker",
+        "coverage": "not_yet_probed"
+      },
+      {
+        "source": "recent_concall",
+        "coverage": "verified"
+      }
+    ],
+    "as_of": "2026-09-11",
+    "source_window_start": "2026-03-11",
+    "execution_status": "prepared_not_answered",
+    "notes": "Coverage verification and tool probes are not a completed ask-agent run. Do not expose route or judging criteria to the responder."
+  }
+]

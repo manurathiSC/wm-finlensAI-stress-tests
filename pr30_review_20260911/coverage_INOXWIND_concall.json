@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "INOXWIND",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "INOXWIND_Q1FY27_6a7e087d4f55f13979b0cfaa",
+    "mode": "raw_files",
+    "broadcast_date": "2026-08-12T18:31:48.000Z",
+    "summary": "Management framed the call around a deliberate strategic pivot that is already supporting a strong operating backdrop. INOX Wind said it is moving away from EPC and turnkey execution toward an equipment-supply model under Vision 2.0, with equipment supply now about 59% of third-party orders and roughly 60% of the order book, a shift management said should improve revenue realization, cash generation, and working capital while reducing disruption from land, customer-readiness, and weather issues. Against that transition, Q1 FY27 consolidated performance was still described as healthy across revenue, EBITDA, PBT, PAT, and cash profit, and the company reiterated full-year guidance for about 75% revenue growth and a 20% to 22% EBITDA margin. Management pointed to an order backlog of about 4.4 GW, giving 24 to 36 months of visibility, alongside a 1.5 GW MOU with INOX Clean Energy and progress on the 4X turbine, which is nearing installation and commercial launch. The company said the financial benefits of the mix shift should begin showing by late Q2 or Q3 and strengthen further in the second half.",
+    "wtt": null
+  },
+  "elapsed_seconds": 3.641,
+  "checked_at": "2026-09-11T05:12:53.535032+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "INOXWIND",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

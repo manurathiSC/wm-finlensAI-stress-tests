@@ -1,0 +1,51 @@
+{
+  "case_id": "AUTOAXLES_01",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 91.25,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No broker perspective returned.",
+    "Currency symbols and formula subtraction are corrupted as question marks in stored answer."
+  ],
+  "strengths": [
+    "Five material dated developments, next commissioning catalyst and correct QoQ/margin arithmetic.",
+    "Rejects erroneous deteriorated label for smaller expected decline, separates operating revenue from unverified alternative basis, and identifies one-off uplift.",
+    "Deduplicates five news rows into three events."
+  ],
+  "failure_attribution": [
+    {
+      "category": "source_coverage",
+      "finding": "No broker records returned."
+    },
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Processed theme contradicts its own forecast direction and uses different unlabeled revenue basis."
+    },
+    {
+      "category": "indeterminate",
+      "finding": "Question-mark character corruption in stored answer reduces display clarity; cannot attribute to generation versus serialization from trace."
+    }
+  ],
+  "evidence_refs": [
+    "answers/AUTOAXLES_01.json",
+    "calls/AUTOAXLES_01/2026-09-10T104930603652+0000_e0229b_health_check.json",
+    "calls/AUTOAXLES_01/2026-09-10T104940112523+0000_039ade_get_skill_playbook.json",
+    "calls/AUTOAXLES_01/2026-09-10T105011149120+0000_9d266e_get_earnings_data.json",
+    "calls/AUTOAXLES_01/2026-09-10T105014522871+0000_22af4e_get_news_data.json",
+    "calls/AUTOAXLES_01/2026-09-10T105015239409+0000_b88bc1_get_broker_data.json"
+  ],
+  "recommended_improvements": [
+    "Use ASCII INR and explicit minus sign in formulas; add news IDs/doc IDs to improve exact traceability."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

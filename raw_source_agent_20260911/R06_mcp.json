@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "finlens": {
+      "command": "C:\\Users\\manur\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "args": [
+        "-u",
+        "C:\\Users\\manur\\Repos\\wm-finlensAI\\scripts\\eval\\results\\raw_source_agent_20260911\\candidate_stdio.py"
+      ],
+      "env": {
+        "FINLENS_TRACE_FILE": "C:\\Users\\manur\\Repos\\wm-finlensAI\\scripts\\eval\\results\\raw_source_agent_20260911\\R06_tools.jsonl",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

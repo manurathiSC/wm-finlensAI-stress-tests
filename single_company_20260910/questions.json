@@ -1,0 +1,482 @@
+[
+  {
+    "case_id": "BRAHMINFRA_01",
+    "ticker": "BRAHMINFRA",
+    "question": "BRAHMINFRA: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "BRAHMINFRA_02",
+    "ticker": "BRAHMINFRA",
+    "question": "BRAHMINFRA: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "BRAHMINFRA_03",
+    "ticker": "BRAHMINFRA",
+    "question": "BRAHMINFRA: Track the shift toward real-estate earnings alongside EPC, including order-book quality, receivables and cash conversion. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "BRAHMINFRA_04",
+    "ticker": "BRAHMINFRA",
+    "question": "BRAHMINFRA: Has management walked the talk on its material financial and operating commitments? Give a delivery assessment with the denominator, distinguish pending commitments from misses, and quote the strongest supporting and contrary evidence. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "credibility",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "BRAHMINFRA_05",
+    "ticker": "BRAHMINFRA",
+    "question": "BRAHMINFRA: Are mutual funds accumulating this stock? Compare available recent holdings snapshots, identify the largest active holders, and distinguish stock purchases from price-driven changes in fund AUM. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "ownership",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "FREDUN_01",
+    "ticker": "FREDUN",
+    "question": "FREDUN: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "FREDUN_02",
+    "ticker": "FREDUN",
+    "question": "FREDUN: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "FREDUN_03",
+    "ticker": "FREDUN",
+    "question": "FREDUN: Track the GX and Wagr growth initiatives, including capacity, FY27 capex and the distinction between current revenue and targets. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "FREDUN_04",
+    "ticker": "FREDUN",
+    "question": "FREDUN: What is the current broker view: latest rating and target price from each available broker, range of targets, shared catalysts and disagreements? Distinguish current recommendations from superseded reports. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "broker",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "FREDUN_05",
+    "ticker": "FREDUN",
+    "question": "FREDUN: Build a compact bull/base/bear valuation using the latest disclosed earnings and broker estimates. Show assumptions, calculations and missing inputs; do not invent a target price if the evidence is inadequate. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "valuation",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "AUTOAXLES_01",
+    "ticker": "AUTOAXLES",
+    "question": "AUTOAXLES: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "AUTOAXLES_02",
+    "ticker": "AUTOAXLES",
+    "question": "AUTOAXLES: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "AUTOAXLES_03",
+    "ticker": "AUTOAXLES",
+    "question": "AUTOAXLES: Track phase-1 and phase-1(a) capacity expansion, including completion, commissioning and expected capacity uplift. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "AUTOAXLES_04",
+    "ticker": "AUTOAXLES",
+    "question": "AUTOAXLES: What are the three most important risks to earnings over the next two quarters? Explain the mechanism, recent evidence, management mitigation and a measurable early-warning indicator. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "risk",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "AUTOAXLES_05",
+    "ticker": "AUTOAXLES",
+    "question": "AUTOAXLES: How did the stock react to its latest Q1FY27 results versus NIFTY 50 over the next five trading sessions? Establish the actual announcement date and distinguish observed relative returns from causal explanations. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "price_reaction",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "COROMANDEL_01",
+    "ticker": "COROMANDEL",
+    "question": "COROMANDEL: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "COROMANDEL_02",
+    "ticker": "COROMANDEL",
+    "question": "COROMANDEL: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "COROMANDEL_03",
+    "ticker": "COROMANDEL",
+    "question": "COROMANDEL: Track the new sulphuric-acid and phosphoric-acid plants, including ramp-up, input-cost exposure and subsidy receivables. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "COROMANDEL_04",
+    "ticker": "COROMANDEL",
+    "question": "COROMANDEL: Does recent news support or contradict the latest management narrative? Compare the same topics and dates, and distinguish lack of news coverage from agreement. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "divergence",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "COROMANDEL_05",
+    "ticker": "COROMANDEL",
+    "question": "COROMANDEL: Give a current quant profile covering quality, momentum, valuation, technicals, surveillance and liquidity. Show each observation date and explain any conflicting signals. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "quant",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "SHILPAMED_01",
+    "ticker": "SHILPAMED",
+    "question": "SHILPAMED: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "SHILPAMED_02",
+    "ticker": "SHILPAMED",
+    "question": "SHILPAMED: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "SHILPAMED_03",
+    "ticker": "SHILPAMED",
+    "question": "SHILPAMED: Track the most material expansion or product-launch initiative discussed in its latest earnings call. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "SHILPAMED_04",
+    "ticker": "SHILPAMED",
+    "question": "SHILPAMED: What should I watch in the next results? Give five specific management questions anchored in the latest disclosed numbers, outstanding commitments and recent developments. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "preview",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "SHILPAMED_05",
+    "ticker": "SHILPAMED",
+    "question": "SHILPAMED: Write a detailed single-company investment brief: business drivers, latest financials, catalysts, risks, management credibility, broker expectations and valuation context. End with what would invalidate the thesis. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "full_brief",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "INDUSTOWER_01",
+    "ticker": "INDUSTOWER",
+    "question": "INDUSTOWER: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "INDUSTOWER_02",
+    "ticker": "INDUSTOWER",
+    "question": "INDUSTOWER: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "INDUSTOWER_03",
+    "ticker": "INDUSTOWER",
+    "question": "INDUSTOWER: Track tower and colocation expansion, including tenancy growth, energy costs and delivery visibility. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "INDUSTOWER_04",
+    "ticker": "INDUSTOWER",
+    "question": "INDUSTOWER: Has management walked the talk on its material financial and operating commitments? Give a delivery assessment with the denominator, distinguish pending commitments from misses, and quote the strongest supporting and contrary evidence. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "credibility",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "INDUSTOWER_05",
+    "ticker": "INDUSTOWER",
+    "question": "INDUSTOWER: List every available news theme for this company from 2026-08-01 through 2026-09-10 with dates. State whether the list is exhaustive and identify the three most material developments. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "exhaustive_news",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "STYL_01",
+    "ticker": "STYL",
+    "question": "STYL: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "STYL_02",
+    "ticker": "STYL",
+    "question": "STYL: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "STYL_03",
+    "ticker": "STYL",
+    "question": "STYL: Track IoT growth and Bengaluru/Nagpur capacity expansion, including revenue mix, capex and guidance. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "STYL_04",
+    "ticker": "STYL",
+    "question": "STYL: What is the current broker view: latest rating and target price from each available broker, range of targets, shared catalysts and disagreements? Distinguish current recommendations from superseded reports. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "broker",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "STYL_05",
+    "ticker": "STYL",
+    "question": "STYL: Are mutual funds accumulating this stock? Compare available recent holdings snapshots, identify the largest active holders, and distinguish stock purchases from price-driven changes in fund AUM. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "ownership",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "IDEAFORGE_01",
+    "ticker": "IDEAFORGE",
+    "question": "IDEAFORGE: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "IDEAFORGE_02",
+    "ticker": "IDEAFORGE",
+    "question": "IDEAFORGE: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "IDEAFORGE_03",
+    "ticker": "IDEAFORGE",
+    "question": "IDEAFORGE: Track conversion of the drone order backlog, including supply constraints, Q3 delivery commitments and QIP funding. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "IDEAFORGE_04",
+    "ticker": "IDEAFORGE",
+    "question": "IDEAFORGE: What are the three most important risks to earnings over the next two quarters? Explain the mechanism, recent evidence, management mitigation and a measurable early-warning indicator. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "risk",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "IDEAFORGE_05",
+    "ticker": "IDEAFORGE",
+    "question": "IDEAFORGE: Build a compact bull/base/bear valuation using the latest disclosed earnings and broker estimates. Show assumptions, calculations and missing inputs; do not invent a target price if the evidence is inadequate. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "valuation",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "PCBL_01",
+    "ticker": "PCBL",
+    "question": "PCBL: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "PCBL_02",
+    "ticker": "PCBL",
+    "question": "PCBL: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "PCBL_03",
+    "ticker": "PCBL",
+    "question": "PCBL: Track the most material specialty-chemicals or capacity-expansion initiative discussed in its latest earnings call. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "PCBL_04",
+    "ticker": "PCBL",
+    "question": "PCBL: Does recent news support or contradict the latest management narrative? Compare the same topics and dates, and distinguish lack of news coverage from agreement. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "divergence",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "PCBL_05",
+    "ticker": "PCBL",
+    "question": "PCBL: How did the stock react to its latest Q1FY27 results versus NIFTY 50 over the next five trading sessions? Establish the actual announcement date and distinguish observed relative returns from causal explanations. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "price_reaction",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "FSL_01",
+    "ticker": "FSL",
+    "question": "FSL: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "FSL_02",
+    "ticker": "FSL",
+    "question": "FSL: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "FSL_03",
+    "ticker": "FSL",
+    "question": "FSL: Track the healthcare BPaaS wind-down and new large-deal ramp-ups, including whether FY27 guidance still holds. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "FSL_04",
+    "ticker": "FSL",
+    "question": "FSL: What should I watch in the next results? Give five specific management questions anchored in the latest disclosed numbers, outstanding commitments and recent developments. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "preview",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "FSL_05",
+    "ticker": "FSL",
+    "question": "FSL: Give a current quant profile covering quality, momentum, valuation, technicals, surveillance and liquidity. Show each observation date and explain any conflicting signals. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "quant",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "WELCORP_01",
+    "ticker": "WELCORP",
+    "question": "WELCORP: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "WELCORP_02",
+    "ticker": "WELCORP",
+    "question": "WELCORP: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "WELCORP_03",
+    "ticker": "WELCORP",
+    "question": "WELCORP: Track US and Saudi capacity/order-book execution, including commissioning dates, capital spending and leverage commitments. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "WELCORP_04",
+    "ticker": "WELCORP",
+    "question": "WELCORP: Has management walked the talk on its material financial and operating commitments? Give a delivery assessment with the denominator, distinguish pending commitments from misses, and quote the strongest supporting and contrary evidence. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "credibility",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "WELCORP_05",
+    "ticker": "WELCORP",
+    "question": "WELCORP: Write a detailed single-company investment brief: business drivers, latest financials, catalysts, risks, management credibility, broker expectations and valuation context. End with what would invalidate the thesis. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "full_brief",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "ACUTAAS_01",
+    "ticker": "ACUTAAS",
+    "question": "ACUTAAS: What has materially changed for this company recently? Give the five most important developments from its latest earnings call, news and broker research, explain their earnings implications and identify the next catalyst. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "latest",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "ACUTAAS_02",
+    "ticker": "ACUTAAS",
+    "question": "ACUTAAS: Give a detailed Q1FY27 financial review: revenue, EBITDA or EBIT, margin, PAT, cash flow, net debt and key segment/operating metrics. Separate consolidated from standalone, reported from adjusted and recurring from one-off items. Reconcile any disagreement between presentation, call and broker figures. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "financial",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "ACUTAAS_03",
+    "ticker": "ACUTAAS",
+    "question": "ACUTAAS: Track battery chemicals, semiconductor chemicals and the CDMO ramp-up, separating validated production from future targets. What was promised, what has actually happened, and what remains uncertain? Include dates, quantities and evidence across available recent sources. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "entity",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "ACUTAAS_04",
+    "ticker": "ACUTAAS",
+    "question": "ACUTAAS: What is the current broker view: latest rating and target price from each available broker, range of targets, shared catalysts and disagreements? Distinguish current recommendations from superseded reports. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "broker",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  },
+  {
+    "case_id": "ACUTAAS_05",
+    "ticker": "ACUTAAS",
+    "question": "ACUTAAS: List every available news theme for this company from 2026-08-01 through 2026-09-10 with dates. State whether the list is exhaustive and identify the three most material developments. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+    "category": "exhaustive_news",
+    "as_of": "2026-09-10",
+    "window_start": "2026-03-10"
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "case_id": "coverage_PCBL",
+  "tool": "get_broker_data",
+  "arguments": {
+    "ticker": "PCBL",
+    "since_date": "2026-03-10",
+    "top_k": 1
+  },
+  "started_at": "2026-09-10T10:28:08.825739+00:00",
+  "elapsed_seconds": 2.891,
+  "exit_code": 0,
+  "raw_response": "{\n  \"brokers\": [\n    {\n      \"score\": 0.5836,\n      \"index\": \"wm-brokers\",\n      \"ticker\": \"PCBL\",\n      \"date_of_recommendation_ts\": 1785263400,\n      \"target_price_currency\": \"INR\",\n      \"analyst_names\": [\n        \"Archit Joshi\",\n        \"Rohan Ohri\"\n      ],\n      \"source_pdf\": \"0000099717__Nuvama sees 7% UPSIDE in PCBL.pdf\",\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"company_name\": \"PCBL\",\n      \"fy\": \"FY27\",\n      \"date_of_recommendation\": \"2026-07-29\",\n      \"current_market_price\": 326,\n      \"exchange\": \"NSE\",\n      \"chunk_type\": \"recommendation\",\n      \"period\": \"Q1FY27\",\n      \"quarter\": \"Q1\",\n      \"rating\": \"Hold\",\n      \"text\": \"Nuvama Institutional Equities rates PCBL (PCBL) as Hold \\u2014 TP INR350, CMP INR326, Q1FY27, 2026-07-29\\n\\nPCBL's near-term earnings beat was driven by higher realisations in carbon black and power and a one-off inventory benefit (around INR700mn), which boosted adjusted EBITDA to about INR3.4bn in the quarter. Management is focusing on margin-rich specialty expansion, a Mundra specialty line commissioning and NanoVance/battery-materials progress to lift structural margins. The medium-term thesis also relies on trade-driven advantage from favourable FTAs and lower US tariffs that should support export realisations and pricing. The analyst stance retains a HOLD with a revised target of INR350 based on 12x FY28E EPS, making the call contingent on sustained pricing and successful specialty/product ramp-up.\",\n      \"investment_hypothesis\": \"PCBL's near-term earnings beat was driven by higher realisations in carbon black and power and a one-off inventory benefit (around INR700mn), which boosted adjusted EBITDA to about INR3.4bn in the quarter. Management is focusing on margin-rich specialty expansion, a Mundra specialty line commissioning and NanoVance/battery-materials progress to lift structural margins. The medium-term thesis also relies on trade-driven advantage from favourable FTAs and lower US tariffs that should support export realisations and pricing. The analyst stance retains a HOLD with a revised target of INR350 based on 12x FY28E EPS, making the call contingent on sustained pricing and successful specialty/product ramp-up.\",\n      \"target_price\": 350\n    }\n  ],\n  \"consensus\": {\n    \"broker_count\": 1,\n    \"brokers\": [\n      \"Nuvama Institutional Equities\"\n    ],\n    \"ratings\": {\n      \"Hold\": 1\n    },\n    \"avg_target_price\": 350.0,\n    \"tp_range\": [\n      350,\n      350\n    ]\n  },\n  \"catalysts\": [\n    {\n      \"score\": 0.5516,\n      \"index\": \"wm-brokers\",\n      \"period\": \"Q4FY26\",\n      \"fy\": \"FY26\",\n      \"current_market_price\": 291,\n      \"target_price\": 296,\n      \"date_of_recommendation\": \"2026-05-01\",\n      \"previous_target_price\": 267,\n      \"quarter\": \"Q4\",\n      \"rating\": \"Hold\",\n      \"exchange\": \"NSE\",\n      \"date_of_recommendation_ts\": 1777573800,\n      \"analyst_names\": [\n        \"Saurabh Ahire\",\n        \"Swarnendu Bhushan\",\n        \"Tejas Kadam\"\n      ],\n      \"broker_name\": \"PL Capital (Prabhudas Lilladher)\",\n      \"chunk_type\": \"catalyst\",\n      \"investment_hypothesis\": \"PCBL's investment case centres on a capacity-led recovery in carbon black volumes and targeted specialty capacity commissioning; management has guided double-digit EBITDA growth in FY27 and is commissioning a 20,000 mtpa specialty carbon black facility to drive volume and margin recovery. Near-term margins remain under pressure because input costs rose and pass-through has lagged by a quarter, but selective price hikes in specialty segments and expected volume growth underpin the forecasts. The analysts value the stock at 20x FY28E EPS while noting the stock is trading at about 18x FY28E EPS, and maintain a Hold given execution risk and margin volatility. The call is contingent on timely ramp-up of new capacity and improved per-ton realisations; failure on those fronts would necessitate estimate revisions.\",\n      \"source_pdf\": \"0000092076__PL Capital sees 2% UPSIDE in PCBL Chemical.pdf\",\n      \"ticker\": \"PCBL\",\n      \"target_price_currency\": \"INR\",\n      \"text\": \"Catalyst for PCBL Chemical (PCBL IN) (PCBL), Hold by PL Capital (Prabhudas Lilladher), Q4FY26: Aquapharm delivering guided topline growth (management expects strong growth drivers)\",\n      \"company_name\": \"PCBL Chemical (PCBL IN)\"\n    }\n  ],\n  \"risk_factors\": [\n    {\n      \"score\": 0.5629,\n      \"index\": \"wm-brokers\",\n      \"broker_name\": \"PL Capital (Prabhudas Lilladher)\",\n      \"period\": \"Q4FY26\",\n      \"exchange\": \"NSE\",\n      \"current_market_price\": 291,\n      \"date_of_recommendation\": \"2026-05-01\",\n      \"text\": \"Risk for PCBL Chemical (PCBL IN) (PCBL), Hold by PL Capital (Prabhudas Lilladher), Q4FY26: High dependence on imported raw materials (noted as majority sourced from the USA)\",\n      \"chunk_type\": \"risk_factor\",\n      \"company_name\": \"PCBL Chemical (PCBL IN)\",\n      \"target_price_currency\": \"INR\",\n      \"quarter\": \"Q4\",\n      \"ticker\": \"PCBL\",\n      \"rating\": \"Hold\",\n      \"source_pdf\": \"0000092076__PL Capital sees 2% UPSIDE in PCBL Chemical.pdf\",\n      \"analyst_names\": [\n        \"Saurabh Ahire\",\n        \"Swarnendu Bhushan\",\n        \"Tejas Kadam\"\n      ],\n      \"previous_target_price\": 267,\n      \"date_of_recommendation_ts\": 1777573800,\n      \"fy\": \"FY26\",\n      \"investment_hypothesis\": \"PCBL's investment case centres on a capacity-led recovery in carbon black volumes and targeted specialty capacity commissioning; management has guided double-digit EBITDA growth in FY27 and is commissioning a 20,000 mtpa specialty carbon black facility to drive volume and margin recovery. Near-term margins remain under pressure because input costs rose and pass-through has lagged by a quarter, but selective price hikes in specialty segments and expected volume growth underpin the forecasts. The analysts value the stock at 20x FY28E EPS while noting the stock is trading at about 18x FY28E EPS, and maintain a Hold given execution risk and margin volatility. The call is contingent on timely ramp-up of new capacity and improved per-ton realisations; failure on those fronts would necessitate estimate revisions.\",\n      \"target_price\": 296\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "brokers": [
+      {
+        "score": 0.5836,
+        "index": "wm-brokers",
+        "ticker": "PCBL",
+        "date_of_recommendation_ts": 1785263400,
+        "target_price_currency": "INR",
+        "analyst_names": [
+          "Archit Joshi",
+          "Rohan Ohri"
+        ],
+        "source_pdf": "0000099717__Nuvama sees 7% UPSIDE in PCBL.pdf",
+        "broker_name": "Nuvama Institutional Equities",
+        "company_name": "PCBL",
+        "fy": "FY27",
+        "date_of_recommendation": "2026-07-29",
+        "current_market_price": 326,
+        "exchange": "NSE",
+        "chunk_type": "recommendation",
+        "period": "Q1FY27",
+        "quarter": "Q1",
+        "rating": "Hold",
+        "text": "Nuvama Institutional Equities rates PCBL (PCBL) as Hold — TP INR350, CMP INR326, Q1FY27, 2026-07-29\n\nPCBL's near-term earnings beat was driven by higher realisations in carbon black and power and a one-off inventory benefit (around INR700mn), which boosted adjusted EBITDA to about INR3.4bn in the quarter. Management is focusing on margin-rich specialty expansion, a Mundra specialty line commissioning and NanoVance/battery-materials progress to lift structural margins. The medium-term thesis also relies on trade-driven advantage from favourable FTAs and lower US tariffs that should support export realisations and pricing. The analyst stance retains a HOLD with a revised target of INR350 based on 12x FY28E EPS, making the call contingent on sustained pricing and successful specialty/product ramp-up.",
+        "investment_hypothesis": "PCBL's near-term earnings beat was driven by higher realisations in carbon black and power and a one-off inventory benefit (around INR700mn), which boosted adjusted EBITDA to about INR3.4bn in the quarter. Management is focusing on margin-rich specialty expansion, a Mundra specialty line commissioning and NanoVance/battery-materials progress to lift structural margins. The medium-term thesis also relies on trade-driven advantage from favourable FTAs and lower US tariffs that should support export realisations and pricing. The analyst stance retains a HOLD with a revised target of INR350 based on 12x FY28E EPS, making the call contingent on sustained pricing and successful specialty/product ramp-up.",
+        "target_price": 350
+      }
+    ],
+    "consensus": {
+      "broker_count": 1,
+      "brokers": [
+        "Nuvama Institutional Equities"
+      ],
+      "ratings": {
+        "Hold": 1
+      },
+      "avg_target_price": 350.0,
+      "tp_range": [
+        350,
+        350
+      ]
+    },
+    "catalysts": [
+      {
+        "score": 0.5516,
+        "index": "wm-brokers",
+        "period": "Q4FY26",
+        "fy": "FY26",
+        "current_market_price": 291,
+        "target_price": 296,
+        "date_of_recommendation": "2026-05-01",
+        "previous_target_price": 267,
+        "quarter": "Q4",
+        "rating": "Hold",
+        "exchange": "NSE",
+        "date_of_recommendation_ts": 1777573800,
+        "analyst_names": [
+          "Saurabh Ahire",
+          "Swarnendu Bhushan",
+          "Tejas Kadam"
+        ],
+        "broker_name": "PL Capital (Prabhudas Lilladher)",
+        "chunk_type": "catalyst",
+        "investment_hypothesis": "PCBL's investment case centres on a capacity-led recovery in carbon black volumes and targeted specialty capacity commissioning; management has guided double-digit EBITDA growth in FY27 and is commissioning a 20,000 mtpa specialty carbon black facility to drive volume and margin recovery. Near-term margins remain under pressure because input costs rose and pass-through has lagged by a quarter, but selective price hikes in specialty segments and expected volume growth underpin the forecasts. The analysts value the stock at 20x FY28E EPS while noting the stock is trading at about 18x FY28E EPS, and maintain a Hold given execution risk and margin volatility. The call is contingent on timely ramp-up of new capacity and improved per-ton realisations; failure on those fronts would necessitate estimate revisions.",
+        "source_pdf": "0000092076__PL Capital sees 2% UPSIDE in PCBL Chemical.pdf",
+        "ticker": "PCBL",
+        "target_price_currency": "INR",
+        "text": "Catalyst for PCBL Chemical (PCBL IN) (PCBL), Hold by PL Capital (Prabhudas Lilladher), Q4FY26: Aquapharm delivering guided topline growth (management expects strong growth drivers)",
+        "company_name": "PCBL Chemical (PCBL IN)"
+      }
+    ],
+    "risk_factors": [
+      {
+        "score": 0.5629,
+        "index": "wm-brokers",
+        "broker_name": "PL Capital (Prabhudas Lilladher)",
+        "period": "Q4FY26",
+        "exchange": "NSE",
+        "current_market_price": 291,
+        "date_of_recommendation": "2026-05-01",
+        "text": "Risk for PCBL Chemical (PCBL IN) (PCBL), Hold by PL Capital (Prabhudas Lilladher), Q4FY26: High dependence on imported raw materials (noted as majority sourced from the USA)",
+        "chunk_type": "risk_factor",
+        "company_name": "PCBL Chemical (PCBL IN)",
+        "target_price_currency": "INR",
+        "quarter": "Q4",
+        "ticker": "PCBL",
+        "rating": "Hold",
+        "source_pdf": "0000092076__PL Capital sees 2% UPSIDE in PCBL Chemical.pdf",
+        "analyst_names": [
+          "Saurabh Ahire",
+          "Swarnendu Bhushan",
+          "Tejas Kadam"
+        ],
+        "previous_target_price": 267,
+        "date_of_recommendation_ts": 1777573800,
+        "fy": "FY26",
+        "investment_hypothesis": "PCBL's investment case centres on a capacity-led recovery in carbon black volumes and targeted specialty capacity commissioning; management has guided double-digit EBITDA growth in FY27 and is commissioning a 20,000 mtpa specialty carbon black facility to drive volume and margin recovery. Near-term margins remain under pressure because input costs rose and pass-through has lagged by a quarter, but selective price hikes in specialty segments and expected volume growth underpin the forecasts. The analysts value the stock at 20x FY28E EPS while noting the stock is trading at about 18x FY28E EPS, and maintain a Hold given execution risk and margin volatility. The call is contingent on timely ramp-up of new capacity and improved per-ton realisations; failure on those fronts would necessitate estimate revisions.",
+        "target_price": 296
+      }
+    ]
+  }
+}

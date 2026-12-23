@@ -1,0 +1,39 @@
+{
+  "arm": "B",
+  "case": "G09",
+  "finished": true,
+  "exit_code": 0,
+  "answer_present": true,
+  "calls": 8,
+  "data_calls": 5,
+  "skills": [
+    "credibility-audit"
+  ],
+  "broker_attempted": false,
+  "broker_reports_retrieved": 0,
+  "source_calls": 3,
+  "tool_errors": [
+    {
+      "tool": "get_source_data",
+      "arguments": {
+        "ticker": "WAAREERTL",
+        "source": "ppt",
+        "quarter": "Q1",
+        "fy": "FY27"
+      },
+      "error": "No PPT found for WAAREERTL Q1FY27"
+    }
+  ],
+  "elapsed_seconds": 223.06,
+  "usage": [
+    {
+      "input_tokens": 544843,
+      "cached_input_tokens": 489728,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2500,
+      "reasoning_output_tokens": 59
+    }
+  ],
+  "non_mcp_actions": [],
+  "answer_sha256": "df5322b33e30932b55f2bebeca10fdc0cc27280e3c0c5a52bade5c8692420e36"
+}

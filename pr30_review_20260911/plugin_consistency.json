@@ -1,0 +1,132 @@
+{
+  "source_manifest_version": "0.3.0",
+  "bundle_manifest_version": "0.3.0",
+  "scope": "existing unpacked marketplace; no rebuild, zip validation, or publication performed",
+  "skills": [
+    {
+      "skill": "adaptive-sector-report",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "broker-view",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "company-brief",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "company-profile",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "conviction-check",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "credibility-audit",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "dc-theme-portfolio-report",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "earnings-preview",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "earnings-reaction",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "entity-tracker",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "financial-deep-dive",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "fund-view",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "latest-update",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "narrative-divergence",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "peer-comparison",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "peer-quant-compare",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "price-context",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "price-momentum",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "quant-profile",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "quick-lookup",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "risk-radar",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "risk-screen",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "sector-report",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "sector-scan",
+      "description_exists": true,
+      "bundle_matches_source": true
+    },
+    {
+      "skill": "smart-money",
+      "description_exists": true,
+      "bundle_matches_source": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "ADANIENT",
+    "period": "Q4FY26",
+    "source": "concall",
+    "run_name": "ADANIENT_Q4FY26_69fd5b180429253e049461c7",
+    "mode": "raw_files",
+    "broadcast_date": "2026-04-30T00:00:00.000Z",
+    "summary": "Management framed the call around a material pivot into mature infrastructure and services, noting roughly 80% of EBITDA now comes from these core businesses and reported consolidated FY26 EBITDA of INR 16,464 crore. They emphasised disciplined, self\u2011funded expansion and a deliberate program to separate sector\u2011leading platforms \u2014 particularly airports, roads, the ANIL energy ecosystem and MDO services \u2014 to unlock value, with airports flagged for operational readiness toward a 2027\u201328 separation. Management highlighted strong airport momentum and selective acquisitions that broaden capabilities, while acknowledging timing and accounting effects that understate steady operational performance and that mining services faced near\u2011term disruption from severe weather and FX impacts. Capital allocation priorities were reiterated, with large airport and PVC capex underway as primary investments mature and generate more stable cash flows. Near term, management expects a clear EBITDA uplift from key projects \u2014 Navi Mumbai Airport, Kutch Copper and Ganga Expressway \u2014 to contribute roughly INR 3,000 crore of incremental EBITDA in the next fiscal, while leverage is expected to remain broadly stable.",
+    "wtt": null
+  },
+  "elapsed_seconds": 3.875,
+  "checked_at": "2026-09-11T05:13:46.027743+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "ADANIENT",
+    "quarter": "Q4",
+    "fy": "FY26",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

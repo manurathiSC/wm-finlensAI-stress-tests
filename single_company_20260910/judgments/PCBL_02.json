@@ -1,0 +1,52 @@
+{
+  "case_id": "PCBL_02",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Cash flow, debt, standalone accounts, complete segment bridge and adjusted PAT missing.",
+    "Available INR22,900 quarterly EBITDA/ton, INR16,500-17,000 annual guidance, INR300 +/-50 crore capex and non-reaffirmed INR75 crore Aquapharm exit rate are omitted."
+  ],
+  "strengths": [
+    "Correct group margins, operating volumes and Aquapharm business figures.",
+    "Illustrative 330 crore EBITDA normalization clearly separated from an official adjusted metric.",
+    "Correctly treats inventory reversal and tariff refund as expectations rather than realized cash."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw PPT NoSuchBucket, earnings summary timeout and broker timeout; detailed earnings fallback worked."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Detailed financial note omits material per-ton guidance and Aquapharm guidance uncertainty already present in exact traces."
+    }
+  ],
+  "recommended_improvements": [
+    "Add available per-ton economics, capex envelope and Aquapharm guidance evolution.",
+    "Restore primary statements and broker reconciliation for cash, debt and exceptional items."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 3,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 85.0,
+  "evidence_refs": [
+    "answers/PCBL_02.json",
+    "calls/PCBL_02/2026-09-10T103014017353+0000_cdad70_health_check.json",
+    "calls/PCBL_02/2026-09-10T103015519081+0000_93f3c1_get_skill_playbook.json",
+    "calls/PCBL_02/2026-09-10T103116397965+0000_f4e390_get_raw_document.json",
+    "calls/PCBL_02/2026-09-10T103117693737+0000_00ba24_get_presentation_data.json",
+    "calls/PCBL_02/2026-09-10T103319358428+0000_42ca68_get_earnings_data.json",
+    "calls/PCBL_02/2026-09-10T103328034586+0000_5a5d69_get_presentation_data.json",
+    "calls/PCBL_02/2026-09-10T103351946348+0000_24ef50_track_over_time.json",
+    "calls/PCBL_02/2026-09-10T103419907631+0000_199bcc_get_broker_data.json",
+    "calls/PCBL_02/2026-09-10T103448613470+0000_ed6c3c_get_earnings_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "coverage_FREDUN",
+  "tool": "get_broker_data",
+  "arguments": {
+    "ticker": "FREDUN",
+    "since_date": "2026-03-10",
+    "top_k": 1
+  },
+  "started_at": "2026-09-10T10:28:00.372700+00:00",
+  "elapsed_seconds": 60.625,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "WELCORP_05",
+  "tool": "get_stock_technicals",
+  "arguments": {
+    "ticker": "WELCORP",
+    "fields": [
+      "dist_52wk_high",
+      "dist_200d_ma",
+      "rsi_14d",
+      "cagr_1yr",
+      "rel_strength_nifty50"
+    ]
+  },
+  "started_at": "2026-09-10T10:35:57.341732+00:00",
+  "elapsed_seconds": 1.062,
+  "exit_code": 0,
+  "raw_response": "{\n  \"count\": 1,\n  \"results\": {\n    \"WELCORP\": {\n      \"ticker\": \"WELCORP\",\n      \"ric\": \"WGSR.NS\",\n      \"date\": \"2026-09-09\",\n      \"calculation_date\": \"2026-09-09T15:40:35.685185\",\n      \"dist_52wk_high\": -0.9919805404583593,\n      \"dist_200d_ma\": 113.22035791963229,\n      \"rsi_14d\": 78.53107344632767,\n      \"cagr_1yr\": 194.51806845289252,\n      \"rel_strength_nifty50\": null\n    }\n  }\n}\n",
+  "stderr": "",
+  "result": {
+    "count": 1,
+    "results": {
+      "WELCORP": {
+        "ticker": "WELCORP",
+        "ric": "WGSR.NS",
+        "date": "2026-09-09",
+        "calculation_date": "2026-09-09T15:40:35.685185",
+        "dist_52wk_high": -0.9919805404583593,
+        "dist_200d_ma": 113.22035791963229,
+        "rsi_14d": 78.53107344632767,
+        "cagr_1yr": 194.51806845289252,
+        "rel_strength_nifty50": null
+      }
+    }
+  }
+}

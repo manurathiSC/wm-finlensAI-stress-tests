@@ -1,0 +1,669 @@
+[
+  {
+    "arm": "A",
+    "case": "G01",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 12,
+    "data_calls": 10,
+    "skills": [
+      "company-brief"
+    ],
+    "broker_attempted": false,
+    "broker_reports_retrieved": 0,
+    "source_calls": 4,
+    "tool_errors": [
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "source": "ppt",
+          "ticker": "POLYCAB",
+          "quarter": "Q1",
+          "fy": "FY27"
+        },
+        "error": "No PPT found for POLYCAB Q1FY27"
+      },
+      {
+        "tool": "get_credibility_data",
+        "arguments": {
+          "ticker": "POLYCAB",
+          "content": [
+            "scorecard",
+            "patterns"
+          ],
+          "top_k": 20
+        },
+        "error": "Error executing tool get_credibility_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+      },
+      {
+        "tool": "analyze_divergence",
+        "arguments": {
+          "ticker": "POLYCAB",
+          "quarter": "Q1",
+          "fy": "FY27",
+          "date_from": "2026-03-11",
+          "date_to": "2026-09-11",
+          "as_of": "2026-09-11"
+        },
+        "error": "Error executing tool analyze_divergence: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+      }
+    ],
+    "elapsed_seconds": 158.11,
+    "usage": [
+      {
+        "input_tokens": 393055,
+        "cached_input_tokens": 336128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3936,
+        "reasoning_output_tokens": 61
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "40569ac340aae537bfcec13144c7cafd322c8bf5641a2643d4d1c715ab596aa5"
+  },
+  {
+    "arm": "A",
+    "case": "G05",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 4,
+    "data_calls": 2,
+    "skills": [
+      "quick-lookup"
+    ],
+    "broker_attempted": false,
+    "broker_reports_retrieved": 0,
+    "source_calls": 1,
+    "tool_errors": [
+      {
+        "tool": "get_earnings_data",
+        "arguments": {
+          "ticker": "POLYCAB",
+          "quarter": "Q4",
+          "fy": "FY26",
+          "query": "consolidated revenue crore Q4 FY26",
+          "content": [
+            "evidence"
+          ],
+          "top_k": 3
+        },
+        "error": "Error executing tool get_earnings_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+      }
+    ],
+    "elapsed_seconds": 41.09,
+    "usage": [
+      {
+        "input_tokens": 146209,
+        "cached_input_tokens": 114944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 396,
+        "reasoning_output_tokens": 21
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "ab9ee4f6497b3a8c668cab7e08e68617ee83fe6526dd95024df7b88cfece47aa"
+  },
+  {
+    "arm": "B",
+    "case": "G01",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 16,
+    "data_calls": 12,
+    "skills": [
+      "company-research",
+      "company-brief"
+    ],
+    "broker_attempted": true,
+    "broker_reports_retrieved": 4,
+    "source_calls": 6,
+    "tool_errors": [
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "ticker": "POLYCAB",
+          "source": "ppt",
+          "quarter": "Q1",
+          "fy": "FY27"
+        },
+        "error": "No PPT found for POLYCAB Q1FY27"
+      },
+      {
+        "tool": "get_news_data",
+        "arguments": {
+          "ticker": "POLYCAB",
+          "date_from": "2026-03-11",
+          "date_to": "2026-09-11",
+          "top_k": 100
+        },
+        "error": "Error executing tool get_news_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+      },
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "ticker": "POLYCAB",
+          "source": "broker",
+          "quarter": "Q2",
+          "fy": "FY27",
+          "include_document": true
+        },
+        "error": "No BROKER found for POLYCAB Q2FY27"
+      },
+      {
+        "tool": "get_credibility_data",
+        "arguments": {
+          "ticker": "POLYCAB",
+          "fy": "FY27",
+          "content": [
+            "scorecard",
+            "patterns"
+          ],
+          "top_k": 20
+        },
+        "error": "Error executing tool get_credibility_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+      }
+    ],
+    "elapsed_seconds": 159.11,
+    "usage": [
+      {
+        "input_tokens": 429986,
+        "cached_input_tokens": 364544,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3624,
+        "reasoning_output_tokens": 136
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "62ea809ce8617387efa72715ec2dd3262b9c0f60b05f5a8cd5afd03744db7857"
+  },
+  {
+    "arm": "B",
+    "case": "G02",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 13,
+    "data_calls": 10,
+    "skills": [
+      "company-research",
+      "company-brief"
+    ],
+    "broker_attempted": true,
+    "broker_reports_retrieved": 3,
+    "source_calls": 5,
+    "tool_errors": [
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "ticker": "TATAPOWER",
+          "source": "ppt",
+          "quarter": "Q1",
+          "fy": "FY27"
+        },
+        "error": "No PPT found for TATAPOWER Q1FY27"
+      },
+      {
+        "tool": "get_news_data",
+        "arguments": {
+          "ticker": "TATAPOWER",
+          "date_from": "2026-07-01",
+          "date_to": "2026-09-11",
+          "top_k": 40
+        },
+        "error": "Error executing tool get_news_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+      }
+    ],
+    "elapsed_seconds": 200.62,
+    "usage": [
+      {
+        "input_tokens": 616807,
+        "cached_input_tokens": 543744,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4030,
+        "reasoning_output_tokens": 34
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "b2c0d04b18860a07a86d49ce1bb84a8ee66b358dccfc9c95eb089235bca5d957"
+  },
+  {
+    "arm": "B",
+    "case": "G03",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 17,
+    "data_calls": 13,
+    "skills": [
+      "company-research",
+      "company-brief"
+    ],
+    "broker_attempted": true,
+    "broker_reports_retrieved": 0,
+    "source_calls": 6,
+    "tool_errors": [
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "source": "ppt",
+          "ticker": "WAAREERTL",
+          "quarter": "Q1",
+          "fy": "FY27"
+        },
+        "error": "No PPT found for WAAREERTL Q1FY27"
+      },
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "source": "broker",
+          "ticker": "WAAREERTL",
+          "quarter": "Q1",
+          "fy": "FY27",
+          "include_document": true
+        },
+        "error": "No BROKER found for WAAREERTL Q1FY27"
+      },
+      {
+        "tool": "get_broker_data",
+        "arguments": {
+          "company_name": "Waaree Renewable Technologies",
+          "as_of": "2026-09-11",
+          "top_k": 15
+        },
+        "error": "Broker retrieval failed for one or more facets."
+      },
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "source": "broker",
+          "ticker": "WAAREERTL",
+          "quarter": "Q4",
+          "fy": "FY26",
+          "include_document": true
+        },
+        "error": "No BROKER found for WAAREERTL Q4FY26"
+      }
+    ],
+    "elapsed_seconds": 157.69,
+    "usage": [
+      {
+        "input_tokens": 352569,
+        "cached_input_tokens": 287232,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3467,
+        "reasoning_output_tokens": 131
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "c80d28402baebbcf98fda5d8c0c72faa4ce2fb08bd28b2063af199b7d90f15d6"
+  },
+  {
+    "arm": "B",
+    "case": "G04",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 18,
+    "data_calls": 15,
+    "skills": [
+      "company-research",
+      "company-brief"
+    ],
+    "broker_attempted": true,
+    "broker_reports_retrieved": 8,
+    "source_calls": 7,
+    "tool_errors": [
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "source": "ppt",
+          "ticker": "DLF",
+          "quarter": "Q1",
+          "fy": "FY27"
+        },
+        "error": "No PPT found for DLF Q1FY27"
+      },
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "source": "ppt",
+          "ticker": "DLF",
+          "quarter": "Q4",
+          "fy": "FY26"
+        },
+        "error": "No PPT found for DLF Q4FY26"
+      }
+    ],
+    "elapsed_seconds": 346.22,
+    "usage": [
+      {
+        "input_tokens": 850230,
+        "cached_input_tokens": 723968,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5522,
+        "reasoning_output_tokens": 87
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "6f8e0fcd1df77dcd58f22be657ffa3060593c655c81751d7d36169fb224aab86"
+  },
+  {
+    "arm": "B",
+    "case": "G05",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 5,
+    "data_calls": 3,
+    "skills": [
+      "quick-lookup"
+    ],
+    "broker_attempted": false,
+    "broker_reports_retrieved": 0,
+    "source_calls": 2,
+    "tool_errors": [
+      {
+        "tool": "get_earnings_data",
+        "arguments": {
+          "ticker": "POLYCAB",
+          "quarter": "Q4",
+          "fy": "FY26",
+          "query": "consolidated revenue Q4 FY26 crore",
+          "content": [
+            "evidence"
+          ],
+          "top_k": 3
+        },
+        "error": "Error executing tool get_earnings_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+      }
+    ],
+    "elapsed_seconds": 69.66,
+    "usage": [
+      {
+        "input_tokens": 143725,
+        "cached_input_tokens": 119680,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 524,
+        "reasoning_output_tokens": 13
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "3aee89d177fd91784a8a2ae52dad63e15a12f31def6fc8ff308fdb023fb9ba75"
+  },
+  {
+    "arm": "B",
+    "case": "G06",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 7,
+    "data_calls": 5,
+    "skills": [
+      "financial-deep-dive"
+    ],
+    "broker_attempted": false,
+    "broker_reports_retrieved": 0,
+    "source_calls": 4,
+    "tool_errors": [
+      {
+        "tool": "get_presentation_data",
+        "arguments": {
+          "query": "revenue EBITDA material costs employee expenses other expenses margin",
+          "ticker": "POLYCAB",
+          "quarter": "Q4",
+          "fy": "FY26",
+          "slide_type": "financial_data",
+          "top_k": 3
+        },
+        "error": "Error executing tool get_presentation_data: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-AtfkJ***************************************NJHq. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}"
+      }
+    ],
+    "elapsed_seconds": 261.69,
+    "usage": [
+      {
+        "input_tokens": 588163,
+        "cached_input_tokens": 536064,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2409,
+        "reasoning_output_tokens": 77
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "b558279b71576ec5adc0a35139c2961c23ce5a162deb360b6a658a44943f4fda"
+  },
+  {
+    "arm": "B",
+    "case": "G07",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 7,
+    "data_calls": 5,
+    "skills": [
+      "financial-deep-dive"
+    ],
+    "broker_attempted": false,
+    "broker_reports_retrieved": 0,
+    "source_calls": 4,
+    "tool_errors": [],
+    "elapsed_seconds": 219.84,
+    "usage": [
+      {
+        "input_tokens": 421789,
+        "cached_input_tokens": 341376,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2645,
+        "reasoning_output_tokens": 88
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "e0f94dbcf199510237d1569305e9cd3501b9f8eb4ae9a7a815fb2eb3ab7b1b67"
+  },
+  {
+    "arm": "B",
+    "case": "G08",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 5,
+    "data_calls": 3,
+    "skills": [
+      "broker-view"
+    ],
+    "broker_attempted": true,
+    "broker_reports_retrieved": 4,
+    "source_calls": 2,
+    "tool_errors": [
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "source": "broker",
+          "ticker": "POLYCAB",
+          "quarter": "Q2",
+          "fy": "FY27",
+          "include_document": true
+        },
+        "error": "No BROKER found for POLYCAB Q2FY27"
+      },
+      {
+        "tool": "get_broker_data",
+        "arguments": {
+          "ticker": "POLYCAB",
+          "since_date": "2026-06-11",
+          "as_of": "2026-09-11",
+          "top_k": 100
+        },
+        "error": "Broker retrieval failed for one or more facets."
+      }
+    ],
+    "elapsed_seconds": 104.19,
+    "usage": [
+      {
+        "input_tokens": 285497,
+        "cached_input_tokens": 231936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2278,
+        "reasoning_output_tokens": 75
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "03f83f63c9cde00babafb81152e6fbdff743b36672fa1b8e08514e08b8377822"
+  },
+  {
+    "arm": "B",
+    "case": "G09",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 8,
+    "data_calls": 5,
+    "skills": [
+      "credibility-audit"
+    ],
+    "broker_attempted": false,
+    "broker_reports_retrieved": 0,
+    "source_calls": 3,
+    "tool_errors": [
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "ticker": "WAAREERTL",
+          "source": "ppt",
+          "quarter": "Q1",
+          "fy": "FY27"
+        },
+        "error": "No PPT found for WAAREERTL Q1FY27"
+      }
+    ],
+    "elapsed_seconds": 223.06,
+    "usage": [
+      {
+        "input_tokens": 544843,
+        "cached_input_tokens": 489728,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2500,
+        "reasoning_output_tokens": 59
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "df5322b33e30932b55f2bebeca10fdc0cc27280e3c0c5a52bade5c8692420e36"
+  },
+  {
+    "arm": "B",
+    "case": "G10",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 8,
+    "data_calls": 5,
+    "skills": [
+      "earnings-reaction"
+    ],
+    "broker_attempted": false,
+    "broker_reports_retrieved": 0,
+    "source_calls": 1,
+    "tool_errors": [],
+    "elapsed_seconds": 132.14,
+    "usage": [
+      {
+        "input_tokens": 552710,
+        "cached_input_tokens": 502016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1991,
+        "reasoning_output_tokens": 34
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "a44741010db61ce814cd0925eed0a6090a439c4b22587328b1c32d33b687f684"
+  },
+  {
+    "arm": "B",
+    "case": "G11",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 5,
+    "data_calls": 3,
+    "skills": [
+      "financial-deep-dive"
+    ],
+    "broker_attempted": false,
+    "broker_reports_retrieved": 0,
+    "source_calls": 3,
+    "tool_errors": [
+      {
+        "tool": "get_source_data",
+        "arguments": {
+          "source": "ppt",
+          "ticker": "DLF",
+          "quarter": "Q1",
+          "fy": "FY27"
+        },
+        "error": "No PPT found for DLF Q1FY27"
+      }
+    ],
+    "elapsed_seconds": 179.94,
+    "usage": [
+      {
+        "input_tokens": 236713,
+        "cached_input_tokens": 193664,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1419,
+        "reasoning_output_tokens": 41
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "ac2fa7f2b1360ee3c557582aef68f129c90e8e44f60f15c679b637be9bec4238"
+  },
+  {
+    "arm": "B",
+    "case": "G12",
+    "finished": false,
+    "exit_code": null,
+    "answer_present": false,
+    "calls": 1,
+    "data_calls": 0,
+    "skills": [
+      "company-research"
+    ],
+    "broker_attempted": false,
+    "broker_reports_retrieved": 0,
+    "source_calls": 0,
+    "tool_errors": [],
+    "elapsed_seconds": null,
+    "usage": [],
+    "non_mcp_actions": [],
+    "answer_sha256": null
+  },
+  {
+    "arm": "B",
+    "case": "G13",
+    "finished": true,
+    "exit_code": 0,
+    "answer_present": true,
+    "calls": 6,
+    "data_calls": 4,
+    "skills": [
+      "company-research"
+    ],
+    "broker_attempted": false,
+    "broker_reports_retrieved": 0,
+    "source_calls": 4,
+    "tool_errors": [],
+    "elapsed_seconds": 230.06,
+    "usage": [
+      {
+        "input_tokens": 542549,
+        "cached_input_tokens": 482944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2868,
+        "reasoning_output_tokens": 76
+      }
+    ],
+    "non_mcp_actions": [],
+    "answer_sha256": "64daebcbfe2a77d84628645da34784a695962c89ba3f093ca65f896edcacd0ab"
+  }
+]

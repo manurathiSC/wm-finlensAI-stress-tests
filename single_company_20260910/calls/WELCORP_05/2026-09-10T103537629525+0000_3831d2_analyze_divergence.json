@@ -1,0 +1,44 @@
+{
+  "case_id": "WELCORP_05",
+  "tool": "analyze_divergence",
+  "arguments": {
+    "ticker": "WELCORP",
+    "quarter": "Q1",
+    "fy": "FY27"
+  },
+  "started_at": "2026-09-10T10:35:37.629525+00:00",
+  "elapsed_seconds": 10.672,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"WELCORP\",\n  \"period\": \"Q1 FY27\",\n  \"management_tone\": {\n    \"label\": \"bullish\",\n    \"P_ratio\": 0.55,\n    \"N_ratio\": 0.3,\n    \"top_positive_themes\": [\n      \"Strong Track Record and Confident Outlook\",\n      \"Industry-Leading Order Book and Revenue Visibility\"\n    ],\n    \"top_negative_themes\": [],\n    \"summary_excerpt\": \"Management described the quarter as the company\\u2019s strongest ever, led by record EBITDA of INR756 crores, up 35% year on year, alongside annualized ROCE above 20%. The order book also reached a historic high of about INR25,750 crores, giving visibility well into future years and reinforcing the compa\"\n  },\n  \"news_sentiment\": {\n    \"avg_positive\": 0.94,\n    \"avg_negative\": 0.013,\n    \"top_themes\": [\n      \"Robust Financial Performance and Strategic Growth\",\n      \"Confident Earnings Guidance & High Profitability\",\n      \"Confident Earnings Guidance & High Profitability\",\n      \"Strong Stock Performance Driven by Business Growth\",\n      \"Welspun Corp's Stock Surges on Record Order Book and New Wins\"\n    ]\n  },\n  \"divergence\": {\n    \"overall_signal\": \"aligned\",\n    \"flags\": []\n  }\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "WELCORP",
+    "period": "Q1 FY27",
+    "management_tone": {
+      "label": "bullish",
+      "P_ratio": 0.55,
+      "N_ratio": 0.3,
+      "top_positive_themes": [
+        "Strong Track Record and Confident Outlook",
+        "Industry-Leading Order Book and Revenue Visibility"
+      ],
+      "top_negative_themes": [],
+      "summary_excerpt": "Management described the quarter as the company’s strongest ever, led by record EBITDA of INR756 crores, up 35% year on year, alongside annualized ROCE above 20%. The order book also reached a historic high of about INR25,750 crores, giving visibility well into future years and reinforcing the compa"
+    },
+    "news_sentiment": {
+      "avg_positive": 0.94,
+      "avg_negative": 0.013,
+      "top_themes": [
+        "Robust Financial Performance and Strategic Growth",
+        "Confident Earnings Guidance & High Profitability",
+        "Confident Earnings Guidance & High Profitability",
+        "Strong Stock Performance Driven by Business Growth",
+        "Welspun Corp's Stock Surges on Record Order Book and New Wins"
+      ]
+    },
+    "divergence": {
+      "overall_signal": "aligned",
+      "flags": []
+    }
+  }
+}

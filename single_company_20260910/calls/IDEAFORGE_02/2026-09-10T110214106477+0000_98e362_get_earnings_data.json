@@ -1,0 +1,39 @@
+{
+  "case_id": "IDEAFORGE_02",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "IDEAFORGE",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary"
+    ]
+  },
+  "started_at": "2026-09-10T11:02:14.106477+00:00",
+  "elapsed_seconds": 1.672,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"IDEAFORGE\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.5999,\n      \"index\": \"concall-summaries\",\n      \"doc_id\": \"6a8525958509acd766ab688d\",\n      \"broadcast_date_ts\": 1786991400,\n      \"period\": \"Q1FY27\",\n      \"sid\": \"IDE\",\n      \"broadcast_date\": \"2026-08-18\",\n      \"doc_type\": \"overall_summary\",\n      \"quarter\": \"Q1\",\n      \"text\": \"Management said FY27 began steadily, with revenue from operations reaching INR68.6 crores and EBITDA turning positive as more of its prior investments began showing up in both orders and financial results. The company entered the year with an opening order book of more than INR300 crores and said it had reduced that to about INR256.8 crores by June 30, while converting more than 20% of the backlog into revenue; fulfilling the remaining orders and delivering them by Q3 remained the main priority. Tone on demand was constructive, with management pointing to a revived Indian drone market, improving defense procurement conditions, and stronger activity expected in the second half of the year. At the same time, it acknowledged supply-chain disruptions, especially around thermal cameras and other electronic components, which created mix-driven gross margin pressure in Q1 and some timing shifts, though delivery commitments were not expected to slip. Management also stressed balance-sheet strength after a INR500 crores QIP and a potential INR151 crores debt support for YETI, alongside continued emphasis on in-house mission-critical technology, certification progress, and new combat and high-altitude logistics programs.\",\n      \"run_name\": \"IDEAFORGE_Q1FY27_6a8525958509acd766ab688d\",\n      \"ticker\": \"IDEAFORGE\",\n      \"fy\": \"FY27\"\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "IDEAFORGE",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.5999,
+        "index": "concall-summaries",
+        "doc_id": "6a8525958509acd766ab688d",
+        "broadcast_date_ts": 1786991400,
+        "period": "Q1FY27",
+        "sid": "IDE",
+        "broadcast_date": "2026-08-18",
+        "doc_type": "overall_summary",
+        "quarter": "Q1",
+        "text": "Management said FY27 began steadily, with revenue from operations reaching INR68.6 crores and EBITDA turning positive as more of its prior investments began showing up in both orders and financial results. The company entered the year with an opening order book of more than INR300 crores and said it had reduced that to about INR256.8 crores by June 30, while converting more than 20% of the backlog into revenue; fulfilling the remaining orders and delivering them by Q3 remained the main priority. Tone on demand was constructive, with management pointing to a revived Indian drone market, improving defense procurement conditions, and stronger activity expected in the second half of the year. At the same time, it acknowledged supply-chain disruptions, especially around thermal cameras and other electronic components, which created mix-driven gross margin pressure in Q1 and some timing shifts, though delivery commitments were not expected to slip. Management also stressed balance-sheet strength after a INR500 crores QIP and a potential INR151 crores debt support for YETI, alongside continued emphasis on in-house mission-critical technology, certification progress, and new combat and high-altitude logistics programs.",
+        "run_name": "IDEAFORGE_Q1FY27_6a8525958509acd766ab688d",
+        "ticker": "IDEAFORGE",
+        "fy": "FY27"
+      }
+    ]
+  }
+}

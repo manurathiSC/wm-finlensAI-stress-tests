@@ -1,0 +1,23 @@
+{
+  "execution": "OK",
+  "result": {
+    "count": 1,
+    "results": {
+      "RELIANCE": {
+        "ticker": "RELIANCE",
+        "full_name": "Reliance Industries Ltd",
+        "avg_liq_in_cr": 1590.3131,
+        "liq_perc_days_rpt": 100.0,
+        "liq_one_mil_perc_rpt": 0.0063,
+        "liq_max_rpt": 0.014,
+        "raw_turnover_mean": 15903130579.5469,
+        "lookback_start_date": "2026-06-11",
+        "lookback_end_date": "2026-09-10",
+        "raw_turnover_mean_scaled_in_cr": 1590.3131,
+        "liquidity_grade": "high"
+      }
+    }
+  },
+  "elapsed_seconds": 0.547,
+  "checked_at": "2026-09-11T05:08:36.141121+00:00"
+}

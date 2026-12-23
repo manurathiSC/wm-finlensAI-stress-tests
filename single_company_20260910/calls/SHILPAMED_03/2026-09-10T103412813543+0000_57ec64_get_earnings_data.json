@@ -1,0 +1,22 @@
+{
+  "case_id": "SHILPAMED_03",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary",
+      "themes_positive"
+    ],
+    "top_k": 5
+  },
+  "started_at": "2026-09-10T10:34:12.813543+00:00",
+  "elapsed_seconds": 60.797,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

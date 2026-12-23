@@ -1,0 +1,17 @@
+{
+  "case_id": "coverage_SHILPAMED",
+  "tool": "get_presentation_data",
+  "arguments": {
+    "ticker": "SHILPAMED",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "query": "financial results business operating highlights",
+    "top_k": 1
+  },
+  "started_at": "2026-09-10T10:27:49.882112+00:00",
+  "elapsed_seconds": 2.141,
+  "exit_code": 0,
+  "raw_response": "[]\n",
+  "stderr": "",
+  "result": []
+}

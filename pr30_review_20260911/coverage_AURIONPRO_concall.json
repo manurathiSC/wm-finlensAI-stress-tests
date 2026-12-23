@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "AURIONPRO",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "AURIONPRO_Q1FY27_6a715f164e7abff3c6ea8875",
+    "mode": "raw_files",
+    "broadcast_date": "2026-08-03T13:28:21.000Z",
+    "summary": "Management said the quarter was softer than usual but reflected a deliberate buildout for the next phase of growth, with revenue up 6.3% year on year to Rs. 358 crores, EBITDA at Rs. 61 crores and a 17% margin. They stressed that the miss versus their normal growth and profitability trajectory was driven by execution gaps and temporary margin pressure from reassigning capacity toward order conversion, banking R&D, and a new AI-native stack, even as demand remained healthy. Q1 brought a record 23 new customer logos, a large U.S. order, a transaction banking mandate, and the start of a major data center project, supporting a strong pipeline and improving deal activity. At the same time, Middle East disruption continued to delay some closures, leaving banking growth there at zero, so the company is pivoting toward Southeast Asia, Europe, and the U.S. Management expects performance to accelerate through the year, with Q3 and Q4 stronger than Q1, margin pressure to normalize over the next one to two quarters, and H1 cash flow possibly remaining negative or near zero.",
+    "wtt": null
+  },
+  "elapsed_seconds": 2.484,
+  "checked_at": "2026-09-11T05:12:56.024024+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "AURIONPRO",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

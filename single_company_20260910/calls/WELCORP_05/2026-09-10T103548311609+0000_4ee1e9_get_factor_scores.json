@@ -1,0 +1,53 @@
+{
+  "case_id": "WELCORP_05",
+  "tool": "get_factor_scores",
+  "arguments": {
+    "ticker": "WELCORP",
+    "factors": [
+      "quality",
+      "momentum",
+      "value"
+    ]
+  },
+  "started_at": "2026-09-10T10:35:48.311609+00:00",
+  "elapsed_seconds": 9.016,
+  "exit_code": 0,
+  "raw_response": "{\n  \"WELCORP\": {\n    \"ticker\": \"WELCORP\",\n    \"ric\": \"WGSR.NS\",\n    \"full_name\": \"Welspun Corp Ltd\",\n    \"isin\": \"INE191B01025\",\n    \"gics_sector_name\": \"Materials\",\n    \"gics_industry_group_name\": \"Materials\",\n    \"broad_sector\": \"non_financials\",\n    \"mcap_scaled_in_cr\": 68315.1396,\n    \"rebal_date\": \"2026-09-04\",\n    \"factors\": {\n      \"quality\": {\n        \"score\": 1.111,\n        \"score_rank\": 224.0,\n        \"score_percentile_rank\": 0.5531,\n        \"bucket\": 3,\n        \"number_of_metrics_available\": 4\n      },\n      \"momentum\": {\n        \"score\": 3.1768,\n        \"score_rank\": 1.0,\n        \"score_percentile_rank\": 0.9908,\n        \"bucket\": 5,\n        \"number_of_metrics_available\": 4\n      },\n      \"value\": {\n        \"score\": 1.3952,\n        \"score_rank\": 178.0,\n        \"score_percentile_rank\": 0.6453,\n        \"bucket\": 4,\n        \"number_of_metrics_available\": 4\n      }\n    }\n  }\n}\n",
+  "stderr": "",
+  "result": {
+    "WELCORP": {
+      "ticker": "WELCORP",
+      "ric": "WGSR.NS",
+      "full_name": "Welspun Corp Ltd",
+      "isin": "INE191B01025",
+      "gics_sector_name": "Materials",
+      "gics_industry_group_name": "Materials",
+      "broad_sector": "non_financials",
+      "mcap_scaled_in_cr": 68315.1396,
+      "rebal_date": "2026-09-04",
+      "factors": {
+        "quality": {
+          "score": 1.111,
+          "score_rank": 224.0,
+          "score_percentile_rank": 0.5531,
+          "bucket": 3,
+          "number_of_metrics_available": 4
+        },
+        "momentum": {
+          "score": 3.1768,
+          "score_rank": 1.0,
+          "score_percentile_rank": 0.9908,
+          "bucket": 5,
+          "number_of_metrics_available": 4
+        },
+        "value": {
+          "score": 1.3952,
+          "score_rank": 178.0,
+          "score_percentile_rank": 0.6453,
+          "bucket": 4,
+          "number_of_metrics_available": 4
+        }
+      }
+    }
+  }
+}

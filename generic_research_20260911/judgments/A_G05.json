@@ -1,0 +1,62 @@
+{
+  "case_id": "G05",
+  "arm": "A",
+  "question": "What was POLYCAB's consolidated revenue in Q4 FY26, in crore? Cite the source.",
+  "question_sha256": "27854984c1f5d08784a48566d6bb68ec07267c6f00c8503bd836c313612d192f",
+  "answer_sha256": "ab9ee4f6497b3a8c668cab7e08e68617ee83fe6526dd95024df7b88cfece47aa",
+  "assessment_scope": "Independent review of answer and actual recorded source returns; no fresh network calls.",
+  "rubric": "independent_rubric.md",
+  "dimension_scores": {
+    "scope_and_route": 2,
+    "evidence_selection_and_coverage": 2,
+    "retrieval_depth_and_escalation": 2,
+    "financial_temporal_integrity": 2,
+    "missing_data_calibration": 2,
+    "efficiency_reuse": 2
+  },
+  "diagnostic_quality_total": 12,
+  "diagnostic_quality_max": 12,
+  "score_is_completion_percentage": false,
+  "task_resolution": "resolved",
+  "critical_failure": false,
+  "broker_attempt_gate": "not_required",
+  "required_deliverables": [
+    {
+      "id": "quarter_revenue",
+      "status": "supported",
+      "evidence": "Presentation page 4 revenue chart: Q4 FY26 = 88,645 million."
+    },
+    {
+      "id": "unit",
+      "status": "supported",
+      "evidence": "88,645 / 10 = 8,864.5 crore."
+    },
+    {
+      "id": "primary_source",
+      "status": "supported",
+      "evidence": "Issuer presentation, explicitly a processed artifact; page 4 text says consolidated. Original PDF not independently inspected."
+    }
+  ],
+  "unsupported_material_claims_found": [],
+  "observed_limitations": [
+    {
+      "priority": "low",
+      "finding": "Failed semantic retrieval was correctly recovered using the direct presentation. The failed-call caveat is accurate but is not a material gap for this metric.",
+      "recommendation": "When the period and issuer presentation are known, the direct financial section can be the first choice."
+    }
+  ],
+  "metrics": {
+    "calls": 4,
+    "data_calls": 2,
+    "source_calls": 1,
+    "elapsed_seconds": 41.09
+  },
+  "evidence_refs": [
+    "runs_live/A/G05/answer.md",
+    "runs_live/A/G05/tools.jsonl",
+    "runs_live/A/G05/metrics.json",
+    "judge_cases.json",
+    "independent_rubric.md"
+  ],
+  "call_count_caveat": "tools.jsonl counts recorded server completions/errors and can omit cancellations; events.jsonl is required for model-visible attempted calls and timeouts. Never infer efficiency solely from server trace counts."
+}

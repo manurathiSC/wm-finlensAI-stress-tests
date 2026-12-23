@@ -1,0 +1,53 @@
+{
+  "case_id": "WELCORP_04",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 85.0,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No audited delivery numerator/denominator or substantive historical success assessment.",
+    "Requested strongest supporting/contrary quotations are replaced by paraphrased ledger entries.",
+    "No original source or PPT outcomes verification."
+  ],
+  "strengths": [
+    "Correctly distinguishes open FY27 deadlines from misses and avoids scoring0/0 as0%.",
+    "Deduplicates repeated60-65% statements and distinguishes spend from delivery."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw concall File not found and earnings timeout; timeline recovered narrow evidence."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "WTT denominator0/null delivery and no outcomes sufficient for material commitment universe."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Does not supply requested exact supporting/contrary excerpts or explicitly label why no contrary quote can be substantiated."
+    }
+  ],
+  "evidence_refs": [
+    "answers/WELCORP_04.json",
+    "calls/WELCORP_04/2026-09-10T103037074524+0000_4c910f_health_check.json",
+    "calls/WELCORP_04/2026-09-10T103038098651+0000_af374e_get_skill_playbook.json",
+    "calls/WELCORP_04/2026-09-10T103443670559+0000_f3d16c_get_raw_document.json",
+    "calls/WELCORP_04/2026-09-10T103446071592+0000_ae23b7_get_credibility_data.json",
+    "calls/WELCORP_04/2026-09-10T104503812603+0000_1e7e82_get_earnings_data.json",
+    "calls/WELCORP_04/2026-09-10T104926534545+0000_8a485f_track_over_time.json"
+  ],
+  "recommended_improvements": [
+    "Quote the strongest returned evidence as processed excerpts with exact attribution; state no substantiated contrary delivery evidence when absent.",
+    "Recover complete disclosures and build a deadline-aware ledger before scoring delivery."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

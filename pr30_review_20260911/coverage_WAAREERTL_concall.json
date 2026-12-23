@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "WAAREERTL",
+    "period": "Q1FY27",
+    "source": "concall",
+    "run_name": "WAAREERTL_Q1FY27_6a6c191501da9335ffb5c7b5",
+    "mode": "raw_files",
+    "broadcast_date": "2026-07-30T17:47:01.000Z",
+    "summary": "Management said the company made a strong start to FY27, with sharp year-on-year growth in revenue, EBITDA and PAT, supported by disciplined operations and solid project delivery. Execution remained robust at 888.81 MWp in the quarter, while the consolidated unexecuted order book stood at about \u20b95,300 crore, giving visibility over the next 12 to 18 months, alongside around \u20b9925 crore already executed from the current backlog. Management described the order book as healthy across pure solar EPC and BESS, and said the business is actively pursuing a large pipeline of about 27 GW domestically and 10 GW overseas. At the same time, it acknowledged tougher competition and solar overcapacity, and said it will keep bidding only where profitability and risk-reward thresholds are met. A key strategic move was the acquisition of a 55% stake in Associated Power Structures, which management said broadens the platform into transmission and grid evacuation, adds manufacturing support, and creates cross-selling opportunities. Near term, management expects more order inflows during the year, with activity potentially accelerating ahead of regulatory deadlines.",
+    "wtt": null
+  },
+  "elapsed_seconds": 3.219,
+  "checked_at": "2026-09-11T05:12:40.274230+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "WAAREERTL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

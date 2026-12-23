@@ -1,0 +1,18 @@
+{
+  "case_id": "PCBL_05",
+  "tool": "get_stock_prices",
+  "arguments": {
+    "mode": "by_ticker",
+    "ticker": "PCBL",
+    "start_date": "2026-08-03",
+    "end_date": "2026-08-13"
+  },
+  "started_at": "2026-09-10T10:34:37.069216+00:00",
+  "elapsed_seconds": 60.672,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

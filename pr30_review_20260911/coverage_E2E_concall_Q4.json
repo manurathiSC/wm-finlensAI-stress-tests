@@ -1,0 +1,23 @@
+{
+  "execution": "OK",
+  "result": {
+    "error": "No concall run found for E2E Q4FY26",
+    "available_quarters": [
+      "Q1FY27"
+    ]
+  },
+  "elapsed_seconds": 0.703,
+  "checked_at": "2026-09-11T05:13:49.737043+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "E2E",
+    "quarter": "Q4",
+    "fy": "FY26",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

@@ -1,0 +1,50 @@
+{
+  "case_id": "FSL_04",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 4,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 98.75,
+  "task_resolution": "resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No confirmed results date or numerical current broker forecast returned, both clearly disclosed."
+  ],
+  "strengths": [
+    "Five specific measurable questions anchored in guidance, deals, cash recovery, AI commercialization and attrition.",
+    "Distinguishes contemporaneous/post-call news and avoids double-counting partnership themes.",
+    "Does not transform null WTT data or sample sentiment into false certainty."
+  ],
+  "failure_attribution": [
+    {
+      "category": "source_coverage",
+      "finding": "WTT has zero tracked commitments and Q1 broker retrieval is empty."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "actions_planned was present as an empty array, not an absent response key; wording should distinguish empty from missing."
+    }
+  ],
+  "evidence_refs": [
+    "answers/FSL_04.json",
+    "calls/FSL_04/2026-09-10T103023955972+0000_fd4cf6_health_check.json",
+    "calls/FSL_04/2026-09-10T103025093747+0000_99eeab_get_skill_playbook.json",
+    "calls/FSL_04/2026-09-10T103240639398+0000_44d005_discover_data.json",
+    "calls/FSL_04/2026-09-10T103241894887+0000_9a99d5_get_earnings_data.json",
+    "calls/FSL_04/2026-09-10T103245837255+0000_cd3e2a_get_credibility_data.json",
+    "calls/FSL_04/2026-09-10T103249103459+0000_479247_get_news_data.json",
+    "calls/FSL_04/2026-09-10T104454274952+0000_2fd205_search_across_sources.json",
+    "calls/FSL_04/2026-09-10T104501084549+0000_a81dab_get_broker_data.json",
+    "calls/FSL_04/2026-09-10T104940154011+0000_2915a3_get_earnings_data.json"
+  ],
+  "recommended_improvements": [
+    "Describe actions_planned as present but empty, and include eligible earlier broker forecasts only with their dated relevance limits."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

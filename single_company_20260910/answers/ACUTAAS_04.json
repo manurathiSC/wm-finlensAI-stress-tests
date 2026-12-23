@@ -1,0 +1,25 @@
+{
+  "case_id": "ACUTAAS_04",
+  "question": "ACUTAAS: What is the current broker view: latest rating and target price from each available broker, range of targets, shared catalysts and disagreements? Distinguish current recommendations from superseded reports. As of 10 September 2026, use source disclosures published from 10 March through 10 September 2026. Older figures quoted in those disclosures may be shown only as clearly labelled comparators. Cite evidence and state source gaps.",
+  "parse": {
+    "ticker": "ACUTAAS",
+    "period": "Q1FY27 / recent six-month publication window",
+    "as_of": "2026-09-10",
+    "depth": "detailed",
+    "focus": "broker"
+  },
+  "selected_skills": [
+    "broker-view"
+  ],
+  "answer_markdown": "Only one broker report was returned for Acutaas in the requested six-month window. It is insufficient to establish a broad consensus, rating dispersion or a time series of revisions.\n\n| Broker | Report date / period | Rating | Target | Then-CMP | Implied upside then |\n|---|---|---|---:|---:|---:|\n| IDBI Capital | 4 May 2026 / Q4 FY26 | Buy | INR3,001 | INR2,597 | 15.6%, approximately the report's 16% |\n\nSource: 0000092223__IDBI Capital sees 16% UPSIDE in Acutaas Chemicals-.pdf, recommendation and catalyst chunks. No previous target is supplied. The tool returns broker_count=1, one Buy and average TP=3,001; these describe one retrieved report, not market-wide agreement. The upside is calculated as 3,001 / 2,597 - 1 and uses the May price, not a September quote.\n\nThe thesis depends on CDMO commercialization, particularly the Fermion contract and Ankleshwar ramp, plus new R&D capacity and higher-margin molecules. The report's capex-linked CDMO objective is INR10 billion, or INR1,000 crore, by FY28. These are catalysts and estimates rather than reported revenue. Although the hypothesis refers to upward estimates, exact old/new EPS numbers or valuation multiples were not returned, so I cannot quantify an earnings revision or decompose the target change.\n\nThe later 28 July Q1 FY27 call provides a useful operational check: revenue rose 59.1% YoY to INR329.7 crore; battery validation and initial supply were reported; CDMO pipeline confidence continued. However, specialty chemicals declined 10.6%, and management explicitly said current-quarter margins may not persist while maintaining roughly 25% FY27 growth and FY26-like EBITDA margins. [ACUTAAS | Q1 FY27 | overall_summary | 6a69761401da9335ffc5e7f6]\n\nMy inference is that July supports parts of the commercialization thesis but leaves the future mix/margin and conversion assumptions open. It is not evidence that IDBI reaffirmed its May target after Q1. No competing broker, later report or current share price was retrieved. A defensible comparison needs the latest distinct report per broker, its forecast table, valuation basis and timestamped price before giving a current consensus/upside conclusion.\n\n---\nSkill: broker-view\nWhy: broker intent.\n\nFlow:\n\n1. `health_check` `{}` — indexes: not exposed in response; buckets: not exposed in response; returned: not exposed as a single count; ~62 response tokens; 1.0s.\n2. `get_skill_playbook` `{\"skill_name\": \"broker-view\"}` — indexes: not exposed in response; buckets: not exposed in response; returned: playbook text; ~1,111 response tokens; 0.8s.\n3. `get_broker_data` `{\"ticker\": \"ACUTAAS\", \"since_date\": \"2026-03-10\", \"top_k\": 30}` — indexes: wm-brokers; buckets: not exposed in response; returned: not exposed as a single count; ~2,606 response tokens; 35.5s.\n4. `get_earnings_data` `{\"ticker\": \"ACUTAAS\", \"quarter\": \"Q1\", \"fy\": \"FY27\", \"content\": [\"summary\"]}` — indexes: not exposed in response; buckets: not exposed in response; returned: not exposed as a single count; ~10 response tokens; 60.7s.\n5. `get_earnings_data` `{\"ticker\": \"ACUTAAS\", \"quarter\": \"Q1\", \"fy\": \"FY27\", \"content\": [\"summary\"]}` — indexes: concall-summaries; buckets: not exposed in response; returned: not exposed as a single count; ~423 response tokens; 18.0s.\n\nTotal calls: 5. Response-text input proxy: ~4.3k tokens; answer ~0.5k. Command-rate cost proxy: ~$0.021 (±50%; $3/M input, $15/M output; excludes repeated conversation context and tool-service charges; not measured billing).",
+  "status": "partial",
+  "trace_files": [
+    "calls\\ACUTAAS_04\\2026-09-10T103046526110+0000_e946f1_health_check.json",
+    "calls\\ACUTAAS_04\\2026-09-10T103047510320+0000_af3d12_get_skill_playbook.json",
+    "calls\\ACUTAAS_04\\2026-09-10T103608200210+0000_cd533a_get_broker_data.json",
+    "calls\\ACUTAAS_04\\2026-09-10T103643667760+0000_5e191d_get_earnings_data.json",
+    "calls\\ACUTAAS_04\\2026-09-10T104609979606+0000_de17a2_get_earnings_data.json"
+  ],
+  "notes": [],
+  "responder": "root agent simulation; original static review visible in context"
+}

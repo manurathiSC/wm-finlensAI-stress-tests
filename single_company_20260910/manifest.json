@@ -1,0 +1,154 @@
+{
+  "as_of": "2026-09-10",
+  "window_start": "2026-03-10",
+  "selection_seed": 20260910,
+  "mode": "agent simulation of unchanged ask.md with real deployed MCP calls through existing call_tool.py; wrapper environment selects existing .mcp.json endpoint",
+  "baseline_local_preflight": "AWS windmill profile unavailable; remote MCP healthy",
+  "source_files": [
+    {
+      "path": ".claude\\commands\\ask.md",
+      "sha256": "dedd6607188c8dd2576a307d50fd732bb006d7c44622f9cee80b8aa219afa83e",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\.claude__commands__ask.md"
+    },
+    {
+      "path": "scripts\\eval\\system_prompt.md",
+      "sha256": "4edcf7556618a46f699a0d7e17fe0988d676abc9d6569d672e975596c6ac54e0",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\scripts__eval__system_prompt.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\server.py",
+      "sha256": "904ce19f0b7079c7665b197f5cb0db96a850ec813e909f0395d69fd42cbb8a3a",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__server.py"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\s3v_client.py",
+      "sha256": "1ee064e7a980ee95bfdcc272104c8ce163e2a4bdb7ed7e50e8d4f0babe349da3",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__s3v_client.py"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\adaptive-sector-report.md",
+      "sha256": "6a26977260e128744e80a42317623555e19f48687f3cc715e539cb0485678d8b",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__adaptive-sector-report.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\broker-view.md",
+      "sha256": "537f3121faef10029d868cca50c851730c03803149fb3eefcf27c0b1a86170fc",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__broker-view.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\company-brief.md",
+      "sha256": "c1bc7e4d50e4091d34d53edfea40769798d6e62eb3d109c3d96e40f68933ab8d",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__company-brief.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\company-profile.md",
+      "sha256": "94c41cdf6fd04a678132d823d64bc0072dff8107afa92bb7ede9a41f51731140",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__company-profile.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\conviction-check.md",
+      "sha256": "61ad00c58e082b0eeae070c3270a049afc34c8a91c452090b915ac467fc45218",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__conviction-check.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\credibility-audit.md",
+      "sha256": "8524a7b7f5fc87def70fda5c5d9fb1cef34698ad5227de1cdd9b66641c211277",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__credibility-audit.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\dc-theme-portfolio-report.md",
+      "sha256": "f2c1be23af0672a888f58a043f5c0c0df9c9e5efeea9aa7ccb2bde7c79eab4f0",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__dc-theme-portfolio-report.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\earnings-preview.md",
+      "sha256": "fd4d4c7d5f451be439b1753c0acd95d687b72f189c57b0ecdc788e9a1386164c",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__earnings-preview.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\earnings-reaction.md",
+      "sha256": "616aab7cf7b85a170a3638b1cb5be6e35824168ae4b8c246339dd7e3d90ac1dc",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__earnings-reaction.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\entity-tracker.md",
+      "sha256": "8d9a3817110b33afbeae9e9995d61a42ffb0964a5283c03a2bbc8aa9b3a2cd0e",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__entity-tracker.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\financial-deep-dive.md",
+      "sha256": "6c2e86eb9d1a47c28d52143de557c14c649e4c4c1208291c0b44518411bb6bdd",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__financial-deep-dive.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\fund-view.md",
+      "sha256": "4832c47726ae19530c54ee6cd9370073cf7b1e06b39dea07d364d033f88bac46",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__fund-view.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\latest-update.md",
+      "sha256": "04ace113883c86949f11b5d67e65bd76a243494ac862b38a084d15332ee64a78",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__latest-update.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\narrative-divergence.md",
+      "sha256": "d004b47dba6dbbfc37d89e2051bd1b8e4994e2b8a4bcd8263389ac3f89f33ba1",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__narrative-divergence.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\peer-comparison.md",
+      "sha256": "92e507ae3ab2670509b39d3a5d73c2ccf52230d118c772d1bfdf007548bf9414",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__peer-comparison.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\peer-quant-compare.md",
+      "sha256": "590f441de43c3667eba1ca159a3e7cac967feeff9c9bf173bdafb9213ae2c8fb",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__peer-quant-compare.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\price-context.md",
+      "sha256": "3d6166564bcf24348d3503946dd252d5cf9642eb1c2bf71445df56e787d477d4",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__price-context.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\price-momentum.md",
+      "sha256": "6e2086bd91dedd1519c8572baa8c881e64788e9d7f7087768471f7429ed2e2cb",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__price-momentum.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\quant-profile.md",
+      "sha256": "9115ffc56e675ae4b6e4fc3a62c898cac9a8518ead5f475107a407d05e60aa2b",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__quant-profile.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\quick-lookup.md",
+      "sha256": "32e8ea619ddadb50df6afbd9821d2c6ef1639eb045284551e464e648477f6583",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__quick-lookup.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\risk-radar.md",
+      "sha256": "82ef0ad4a3ab26d19c9fce6b7cc5873c64cc50b4dc2a909b3ce905add3f3645e",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__risk-radar.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\risk-screen.md",
+      "sha256": "241015c3b873a63942d43c3b3ec32c38893adf8c2ca3c4bddcf45cece40dda67",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__risk-screen.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\sector-report.md",
+      "sha256": "19ee712fdb3ee0134bceb5d4d84762615466818d452b2055ef8db81721cb27e2",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__sector-report.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\sector-scan.md",
+      "sha256": "6f001ccbf9fa944bb2045eda29d8dfd3d6ea5c2c92a291d1a8cdbb1b913c2fa0",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__sector-scan.md"
+    },
+    {
+      "path": "backend\\app\\mcp_server\\skills\\smart-money.md",
+      "sha256": "07f831e2266fd8645e1b3da45a8ba8e4875d0a37a9489fc95242e3237364ad09",
+      "snapshot": "scripts\\eval\\results\\single_company_20260910\\snapshots\\backend__app__mcp_server__skills__smart-money.md"
+    }
+  ]
+}

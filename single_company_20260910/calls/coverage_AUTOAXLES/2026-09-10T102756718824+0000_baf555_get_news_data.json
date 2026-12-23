@@ -1,0 +1,44 @@
+{
+  "case_id": "coverage_AUTOAXLES",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "AUTOAXLES",
+    "mode": "filter",
+    "date_from": "2026-03-10",
+    "date_to": "2026-09-10",
+    "top_k": 2
+  },
+  "started_at": "2026-09-10T10:27:56.718824+00:00",
+  "elapsed_seconds": 0.61,
+  "exit_code": 0,
+  "raw_response": "[\n  {\n    \"id\": 91285,\n    \"ticker\": \"AUTOAXLES\",\n    \"ric\": \"ATOA.NS\",\n    \"company_name\": \"Automotive Axles Ltd\",\n    \"date\": \"2026-08-05\",\n    \"theme_name\": \"June-Quarter Financial Results\",\n    \"theme_details\": \"Automotive Axles Ltd reported its financial performance for the June quarter. The company's revenue from operations for this period reached 5.17 billion rupees, and its profit for the quarter stood at 456 million rupees.\",\n    \"positive\": 0.0,\n    \"negative\": 0.0,\n    \"neutral\": 1.0,\n    \"created_at\": \"2026-08-06T23:33:19.255344\"\n  },\n  {\n    \"id\": 76413,\n    \"ticker\": \"AUTOAXLES\",\n    \"ric\": \"ATOA.NS\",\n    \"company_name\": \"Automotive Axles Ltd\",\n    \"date\": \"2026-05-19\",\n    \"theme_name\": \"March-Quarter Financial Performance and Dividend\",\n    \"theme_details\": \"Automotive Axles Ltd announced its financial results for the March quarter, reporting a profit of 539 million rupees and revenue from operations totaling 6.64 billion rupees. Concurrently, the company recommended a final dividend of 32 rupees per share.\",\n    \"positive\": 0.9,\n    \"negative\": 0.0,\n    \"neutral\": 0.1,\n    \"created_at\": \"2026-05-20T23:35:46.200418\"\n  }\n]\n",
+  "stderr": "",
+  "result": [
+    {
+      "id": 91285,
+      "ticker": "AUTOAXLES",
+      "ric": "ATOA.NS",
+      "company_name": "Automotive Axles Ltd",
+      "date": "2026-08-05",
+      "theme_name": "June-Quarter Financial Results",
+      "theme_details": "Automotive Axles Ltd reported its financial performance for the June quarter. The company's revenue from operations for this period reached 5.17 billion rupees, and its profit for the quarter stood at 456 million rupees.",
+      "positive": 0.0,
+      "negative": 0.0,
+      "neutral": 1.0,
+      "created_at": "2026-08-06T23:33:19.255344"
+    },
+    {
+      "id": 76413,
+      "ticker": "AUTOAXLES",
+      "ric": "ATOA.NS",
+      "company_name": "Automotive Axles Ltd",
+      "date": "2026-05-19",
+      "theme_name": "March-Quarter Financial Performance and Dividend",
+      "theme_details": "Automotive Axles Ltd announced its financial results for the March quarter, reporting a profit of 539 million rupees and revenue from operations totaling 6.64 billion rupees. Concurrently, the company recommended a final dividend of 32 rupees per share.",
+      "positive": 0.9,
+      "negative": 0.0,
+      "neutral": 0.1,
+      "created_at": "2026-05-20T23:35:46.200418"
+    }
+  ]
+}

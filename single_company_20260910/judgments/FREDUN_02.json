@@ -1,0 +1,52 @@
+{
+  "case_id": "FREDUN_02",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Consolidated accounts, operating revenue, statutory EBIT bridge, cash flow, net debt, segment amounts and exceptional items unavailable.",
+    "No presentation or broker reconciliation; GX revenue period and manufacturing-location ownership unclear."
+  ],
+  "strengths": [
+    "Correct income/profit numbers and derived year-ago comparators, explicitly labelled reverse calculations.",
+    "Distinguishes EBITDA/EBIT/PAT targets and INR800 crore target from noncommittal INR1000 crore possibility.",
+    "Avoids annualizing seasonally distorted Q1, importing prior debt ratio as current debt, or treating credit-rating assertion as independent verification."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw PPT NoSuchBucket; healthy preflight does not establish object-store accessibility."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Both presentation searches and broker lookup empty; earnings evidence has incomplete accounting/period basis."
+    }
+  ],
+  "recommended_improvements": [
+    "Restore exact statements and retrieve current cash, debt, segment and exceptional-item data.",
+    "Resolve GX period and owned versus partner facility perimeter.",
+    "Use stable IDs and exact pages for financial citations."
+  ],
+  "overall_score": 86.25,
+  "evidence_refs": [
+    "answers/FREDUN_02.json",
+    "calls/FREDUN_02/2026-09-10T104039736868+0000_0a87a3_health_check.json",
+    "calls/FREDUN_02/2026-09-10T104041156216+0000_9f5d7e_get_skill_playbook.json",
+    "calls/FREDUN_02/2026-09-10T104049907087+0000_e6b404_get_raw_document.json",
+    "calls/FREDUN_02/2026-09-10T104051058502+0000_449c7f_get_presentation_data.json",
+    "calls/FREDUN_02/2026-09-10T104130302988+0000_0f748a_get_earnings_data.json",
+    "calls/FREDUN_02/2026-09-10T104132838112+0000_a41a11_get_presentation_data.json",
+    "calls/FREDUN_02/2026-09-10T104134653366+0000_853308_track_over_time.json",
+    "calls/FREDUN_02/2026-09-10T104139412845+0000_2b0c3f_get_broker_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

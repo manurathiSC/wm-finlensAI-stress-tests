@@ -1,0 +1,49 @@
+{
+  "case_id": "INDUSTOWER_03",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 95.0,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Q1 exact net tower/tenancy additions and second-customer contribution not established.",
+    "No quantified original energy target or verified delivery denominator."
+  ],
+  "strengths": [
+    "Distinguishes incremental tenancy1.37 from portfolio1.62 and capex from diesel cash savings.",
+    "Exact WTT quotations checked; correctly overrides stale no-follow-up assessment with separately retrieved August progress while avoiding miss classification.",
+    "Flags Q4 WTT rows repeated under Q1 and unsupported resolving status."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Timeline repeats identical Q4 WTT records under Q1 and assigns resolving despite no persistence evidence."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "All14 focused WTT records are May8 Insufficient Evidence with zero future calls; no PPT/news evidence retrieved."
+    }
+  ],
+  "evidence_refs": [
+    "answers/INDUSTOWER_03.json",
+    "calls/INDUSTOWER_03/2026-09-10T104952381633+0000_afff72_health_check.json",
+    "calls/INDUSTOWER_03/2026-09-10T104953575814+0000_697800_get_skill_playbook.json",
+    "calls/INDUSTOWER_03/2026-09-10T104954335717+0000_6d8505_discover_data.json",
+    "calls/INDUSTOWER_03/2026-09-10T104956371461+0000_8f5106_search_across_sources.json",
+    "calls/INDUSTOWER_03/2026-09-10T105044250655+0000_40e05b_track_over_time.json",
+    "calls/INDUSTOWER_03/2026-09-10T105049159892+0000_079be1_get_credibility_data.json",
+    "calls/INDUSTOWER_03/2026-09-10T105102946915+0000_3d421a_get_earnings_data.json"
+  ],
+  "recommended_improvements": [
+    "Repair time-aware WTT matching and retrieve Q1 net additions and customer-specific onboarding before complete delivery assessment."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

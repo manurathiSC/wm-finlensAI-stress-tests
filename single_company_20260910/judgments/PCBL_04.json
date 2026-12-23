@@ -1,0 +1,49 @@
+{
+  "case_id": "PCBL_04",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Only battery-material project progress has matched recent external evidence; earnings sustainability and freight recovery remain unverified.",
+    "Underlying date/source of automatic negative news flag absent."
+  ],
+  "strengths": [
+    "Quotes divergence flag accurately but refuses to promote it to a verified same-period conclusion.",
+    "Correctly separates duplicate sample sentiment from a comprehensive news population.",
+    "Uses exact news IDs and latest call document ID; absence of coverage is not agreement."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Divergence response gives no dated flag provenance and says no negative themes, whereas direct Q1 earnings returns negative themes. Follow-up recent news times out."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Semantic news sample mostly predates Q1; matching-topic coverage incomplete."
+    }
+  ],
+  "recommended_improvements": [
+    "Return dated source IDs behind every divergence flag and align source windows/topics.",
+    "Deduplicate before aggregating sentiment; recover date-filtered follow-up."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 3,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 87.5,
+  "evidence_refs": [
+    "answers/PCBL_04.json",
+    "calls/PCBL_04/2026-09-10T103016595551+0000_479b75_health_check.json",
+    "calls/PCBL_04/2026-09-10T103018293398+0000_55f3a7_get_skill_playbook.json",
+    "calls/PCBL_04/2026-09-10T103223274857+0000_3b9333_analyze_divergence.json",
+    "calls/PCBL_04/2026-09-10T103229970742+0000_460332_get_news_data.json",
+    "calls/PCBL_04/2026-09-10T103231591110+0000_179139_get_earnings_data.json",
+    "calls/PCBL_04/2026-09-10T103437068844+0000_911813_get_news_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

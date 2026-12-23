@@ -1,0 +1,94 @@
+{
+  "case_id": "STYL_05",
+  "tool": "get_mf_nav",
+  "arguments": {
+    "mf_id": "M_FRANU",
+    "start_date": "2026-03-10",
+    "end_date": "2026-09-10",
+    "compute_returns": true,
+    "limit": 10
+  },
+  "started_at": "2026-09-10T11:00:11.754287+00:00",
+  "elapsed_seconds": 0.954,
+  "exit_code": 0,
+  "raw_response": "{\n  \"count\": 1,\n  \"results\": {\n    \"M_FRANU\": {\n      \"mf_id\": \"M_FRANU\",\n      \"latest_date\": \"2026-09-10\",\n      \"latest_aum\": 5095.55753,\n      \"latest_nav_date\": \"2026-09-09\",\n      \"latest_nav\": 11.4653,\n      \"series\": [\n        {\n          \"mf_id\": \"M_FRANU\",\n          \"date\": \"2026-09-10\",\n          \"nav\": null,\n          \"aum\": 5095.55753\n        },\n        {\n          \"mf_id\": \"M_FRANU\",\n          \"date\": \"2026-09-09\",\n          \"nav\": 11.4653,\n          \"aum\": 5095.55753\n        },\n        {\n          \"mf_id\": \"M_FRANU\",\n          \"date\": \"2026-09-08\",\n          \"nav\": 11.5269,\n          \"aum\": 5095.55753\n        },\n        {\n          \"mf_id\": \"M_FRANU\",\n          \"date\": \"2026-09-07\",\n          \"nav\": 11.4125,\n          \"aum\": 5095.55753\n        },\n        {\n          \"mf_id\": \"M_FRANU\",\n          \"date\": \"2026-09-06\",\n          \"nav\": null,\n          \"aum\": 5095.55753\n        },\n        {\n          \"mf_id\": \"M_FRANU\",\n          \"date\": \"2026-09-05\",\n          \"nav\": null,\n          \"aum\": 5095.55753\n        },\n        {\n          \"mf_id\": \"M_FRANU\",\n          \"date\": \"2026-09-04\",\n          \"nav\": 11.3775,\n          \"aum\": 5095.55753\n        },\n        {\n          \"mf_id\": \"M_FRANU\",\n          \"date\": \"2026-09-03\",\n          \"nav\": 11.3826,\n          \"aum\": 5095.55753\n        },\n        {\n          \"mf_id\": \"M_FRANU\",\n          \"date\": \"2026-09-02\",\n          \"nav\": 11.3373,\n          \"aum\": 5095.55753\n        },\n        {\n          \"mf_id\": \"M_FRANU\",\n          \"date\": \"2026-09-01\",\n          \"nav\": 11.4202,\n          \"aum\": 5029.480665\n        }\n      ],\n      \"return_1m\": 0.39,\n      \"return_3m\": 0.39,\n      \"return_6m\": 0.39,\n      \"return_1y\": 0.39\n    }\n  }\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "count": 1,
+    "results": {
+      "M_FRANU": {
+        "mf_id": "M_FRANU",
+        "latest_date": "2026-09-10",
+        "latest_aum": 5095.55753,
+        "latest_nav_date": "2026-09-09",
+        "latest_nav": 11.4653,
+        "series": [
+          {
+            "mf_id": "M_FRANU",
+            "date": "2026-09-10",
+            "nav": null,
+            "aum": 5095.55753
+          },
+          {
+            "mf_id": "M_FRANU",
+            "date": "2026-09-09",
+            "nav": 11.4653,
+            "aum": 5095.55753
+          },
+          {
+            "mf_id": "M_FRANU",
+            "date": "2026-09-08",
+            "nav": 11.5269,
+            "aum": 5095.55753
+          },
+          {
+            "mf_id": "M_FRANU",
+            "date": "2026-09-07",
+            "nav": 11.4125,
+            "aum": 5095.55753
+          },
+          {
+            "mf_id": "M_FRANU",
+            "date": "2026-09-06",
+            "nav": null,
+            "aum": 5095.55753
+          },
+          {
+            "mf_id": "M_FRANU",
+            "date": "2026-09-05",
+            "nav": null,
+            "aum": 5095.55753
+          },
+          {
+            "mf_id": "M_FRANU",
+            "date": "2026-09-04",
+            "nav": 11.3775,
+            "aum": 5095.55753
+          },
+          {
+            "mf_id": "M_FRANU",
+            "date": "2026-09-03",
+            "nav": 11.3826,
+            "aum": 5095.55753
+          },
+          {
+            "mf_id": "M_FRANU",
+            "date": "2026-09-02",
+            "nav": 11.3373,
+            "aum": 5095.55753
+          },
+          {
+            "mf_id": "M_FRANU",
+            "date": "2026-09-01",
+            "nav": 11.4202,
+            "aum": 5029.480665
+          }
+        ],
+        "return_1m": 0.39,
+        "return_3m": 0.39,
+        "return_6m": 0.39,
+        "return_1y": 0.39
+      }
+    }
+  }
+}

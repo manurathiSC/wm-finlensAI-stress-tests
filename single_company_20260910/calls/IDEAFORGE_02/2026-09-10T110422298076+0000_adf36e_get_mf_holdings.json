@@ -1,0 +1,651 @@
+{
+  "case_id": "IDEAFORGE_02",
+  "tool": "get_mf_holdings",
+  "arguments": {
+    "mode": "by_stock",
+    "ticker": "IDEAFORGE"
+  },
+  "started_at": "2026-09-10T11:04:22.298076+00:00",
+  "elapsed_seconds": 24.141,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"IDEAFORGE\",\n  \"as_of\": \"2026-09-06\",\n  \"fund_count\": 90,\n  \"aggregate_weight\": 53.6397,\n  \"funds\": [\n    {\n      \"mf_id\": \"M_MAAD\",\n      \"fund_name\": \"Mahindra Manulife Small Cap Fund\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 1.22679,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MAAA\",\n      \"fund_name\": \"Mahindra Manulife Small Cap Fund(IDCW)\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 1.22679,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MARW\",\n      \"fund_name\": \"Mahindra Manulife Small Cap Fund(IDCW Payout)\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 1.22679,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MAAR\",\n      \"fund_name\": \"Mahindra Manulife Small Cap Fund-Reg(IDCW)\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 1.22679,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MAAN\",\n      \"fund_name\": \"Mahindra Manulife Small Cap Fund-Reg(IDCW Payout)\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 1.22679,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MAAI\",\n      \"fund_name\": \"Mahindra Manulife Small Cap Fund\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 1.22679,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HEIT\",\n      \"fund_name\": \"Helios Small Cap Fund(IDCW Payout)\",\n      \"amc\": \"Helios Capital Asset Management (India) Private Limited\",\n      \"weight\": 1.1347,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HEIN\",\n      \"fund_name\": \"Helios Small Cap Fund-Reg(IDCW)\",\n      \"amc\": \"Helios Capital Asset Management (India) Private Limited\",\n      \"weight\": 1.1347,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HEOS\",\n      \"fund_name\": \"Helios Small Cap Fund\",\n      \"amc\": \"Helios Capital Asset Management (India) Private Limited\",\n      \"weight\": 1.1347,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HEOO\",\n      \"fund_name\": \"Helios Small Cap Fund-Reg(IDCW Payout)\",\n      \"amc\": \"Helios Capital Asset Management (India) Private Limited\",\n      \"weight\": 1.1347,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HEOI\",\n      \"fund_name\": \"Helios Small Cap Fund\",\n      \"amc\": \"Helios Capital Asset Management (India) Private Limited\",\n      \"weight\": 1.1347,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HEIW\",\n      \"fund_name\": \"Helios Small Cap Fund(IDCW)\",\n      \"amc\": \"Helios Capital Asset Management (India) Private Limited\",\n      \"weight\": 1.1347,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDCUG\",\n      \"fund_name\": \"HDFC Defence Fund\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.99246,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDCUE\",\n      \"fund_name\": \"HDFC Defence Fund\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.99246,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDFWC\",\n      \"fund_name\": \"HDFC Defence Fund-Reg(IDCW)\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.99246,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDFWD\",\n      \"fund_name\": \"HDFC Defence Fund(IDCW Reinvest)\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.99246,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDFWE\",\n      \"fund_name\": \"HDFC Defence Fund-Reg(IDCW Reinvest)\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.99246,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDFWU\",\n      \"fund_name\": \"HDFC Defence Fund(IDCW)\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.99246,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRME\",\n      \"fund_name\": \"TRUSTMF Mid Cap Fund\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.89738,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRFS\",\n      \"fund_name\": \"TRUSTMF Mid Cap Fund\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.89738,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDCWI\",\n      \"fund_name\": \"HDFC Innovation Fund(IDCW)\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.8801,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDCVW\",\n      \"fund_name\": \"HDFC Innovation Fund(IDCW Reinvest)\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.8801,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDCEO\",\n      \"fund_name\": \"HDFC Innovation Fund\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.8801,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDCDW\",\n      \"fund_name\": \"HDFC Innovation Fund-Reg(IDCW Reinvest)\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.8801,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDCGV\",\n      \"fund_name\": \"HDFC Innovation Fund\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.8801,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_HDCIW\",\n      \"fund_name\": \"HDFC Innovation Fund-Reg(IDCW)\",\n      \"amc\": \"HDFC Asset Management Company Limited\",\n      \"weight\": 0.8801,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRMF\",\n      \"fund_name\": \"TRUSTMF Flexi Cap Fund-Reg(IDCW)\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.82495,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRML\",\n      \"fund_name\": \"TRUSTMF Flexi Cap Fund\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.82495,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRUX\",\n      \"fund_name\": \"TRUSTMF Flexi Cap Fund(IDCW)\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.82495,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRTX\",\n      \"fund_name\": \"TRUSTMF Flexi Cap Fund-Reg(IDCW)\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.82495,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRSX\",\n      \"fund_name\": \"TRUSTMF Flexi Cap Fund(IDCW)\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.82495,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRMM\",\n      \"fund_name\": \"TRUSTMF Flexi Cap Fund\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.82495,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRMR\",\n      \"fund_name\": \"TRUSTMF Multi Cap Fund\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.64653,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRMI\",\n      \"fund_name\": \"TRUSTMF Multi Cap Fund\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.64653,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_FRSD\",\n      \"fund_name\": \"Franklin India Small Cap Fund(IDCW)\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 0.6272,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_FRRL\",\n      \"fund_name\": \"Franklin India Small Cap Fund\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 0.6272,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_FRRI\",\n      \"fund_name\": \"Franklin India Small Cap Fund(IDCW)\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 0.6272,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_FRSM\",\n      \"fund_name\": \"Franklin India Small Cap Fund\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 0.6272,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_FRMW\",\n      \"fund_name\": \"Franklin India Small Cap Fund(IDCW Payout)\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 0.6272,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_FRMY\",\n      \"fund_name\": \"Franklin India Small Cap Fund(IDCW Payout)\",\n      \"amc\": \"Franklin Templeton Asset Management (India) Private Limited\",\n      \"weight\": 0.6272,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANAI\",\n      \"fund_name\": \"Bandhan Innovation Fund-Reg(IDCW Reinvest)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.59728,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANAT\",\n      \"fund_name\": \"Bandhan Innovation Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.59728,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANAF\",\n      \"fund_name\": \"Bandhan Innovation Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.59728,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANAV\",\n      \"fund_name\": \"Bandhan Innovation Fund-Reg(IDCW)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.59728,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANDV\",\n      \"fund_name\": \"Bandhan Innovation Fund(IDCW Reinvest)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.59728,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANHV\",\n      \"fund_name\": \"Bandhan Innovation Fund(IDCW)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.59728,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MAMM\",\n      \"fund_name\": \"Mahindra Manulife Manufacturing Fund\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 0.5727,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MAMU\",\n      \"fund_name\": \"Mahindra Manulife Manufacturing Fund-Reg(IDCW Payout)\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 0.5727,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MAMR\",\n      \"fund_name\": \"Mahindra Manulife Manufacturing Fund(IDCW Payout)\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 0.5727,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MAMA\",\n      \"fund_name\": \"Mahindra Manulife Manufacturing Fund\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 0.5727,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MAMD\",\n      \"fund_name\": \"Mahindra Manulife Manufacturing Fund(IDCW)\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 0.5727,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MAML\",\n      \"fund_name\": \"Mahindra Manulife Manufacturing Fund-Reg(IDCW)\",\n      \"amc\": \"Mahindra Manulife Investment Management Private Limited\",\n      \"weight\": 0.5727,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRFM\",\n      \"fund_name\": \"TRUSTMF Large & Mid Cap Fund\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.51744,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_TRFT\",\n      \"fund_name\": \"TRUSTMF Large & Mid Cap Fund\",\n      \"amc\": \"Trust Asset Management Private Limited\",\n      \"weight\": 0.51744,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANAE\",\n      \"fund_name\": \"Bandhan Business Cycle Fund-Reg(IDCW)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.47205,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANAC\",\n      \"fund_name\": \"Bandhan Business Cycle Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.47205,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANAS\",\n      \"fund_name\": \"Bandhan Business Cycle Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.47205,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANAB\",\n      \"fund_name\": \"Bandhan Business Cycle Fund-Reg(IDCW Reinvst)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.47205,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANAU\",\n      \"fund_name\": \"Bandhan Business Cycle Fund(IDCW)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.47205,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_BANHB\",\n      \"fund_name\": \"Bandhan Business Cycle Fund(IDCW Reinvest)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.47205,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDSU\",\n      \"fund_name\": \"Bandhan Infrastructure Fund(IDCW)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.36686,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDFI\",\n      \"fund_name\": \"Bandhan Infrastructure Fund(IDCW Reinvest)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.36686,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDFII\",\n      \"fund_name\": \"Bandhan Infrastructure Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.36686,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDFIN\",\n      \"fund_name\": \"Bandhan Infrastructure Fund-Reg(IDCW)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.36686,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDFIR\",\n      \"fund_name\": \"Bandhan Infrastructure Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.36686,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDFX\",\n      \"fund_name\": \"Bandhan Infrastructure Fund-Reg(IDCW Reinvest)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.36686,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ALTY\",\n      \"fund_name\": \"Altiva Hybrid Long-Short Fund\",\n      \"amc\": \"Edelweiss Asset Management Limited - SIF\",\n      \"weight\": 0.23515,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ALTA\",\n      \"fund_name\": \"Altiva Hybrid Long-Short Fund-Reg(IDCW)\",\n      \"amc\": \"Edelweiss Asset Management Limited - SIF\",\n      \"weight\": 0.23515,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ALTV\",\n      \"fund_name\": \"Altiva Hybrid Long-Short Fund(IDCW)\",\n      \"amc\": \"Edelweiss Asset Management Limited - SIF\",\n      \"weight\": 0.23515,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ALTI\",\n      \"fund_name\": \"Altiva Hybrid Long-Short Fund(IDCW)\",\n      \"amc\": \"Edelweiss Asset Management Limited - SIF\",\n      \"weight\": 0.23515,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ALTH\",\n      \"fund_name\": \"Altiva Hybrid Long-Short Fund\",\n      \"amc\": \"Edelweiss Asset Management Limited - SIF\",\n      \"weight\": 0.23515,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_ALTB\",\n      \"fund_name\": \"Altiva Hybrid Long-Short Fund-Reg(IDCW)\",\n      \"amc\": \"Edelweiss Asset Management Limited - SIF\",\n      \"weight\": 0.23515,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDCH\",\n      \"fund_name\": \"Bandhan Aggressive Hybrid Fund(IDCW Reinv)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.20551,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDHC\",\n      \"fund_name\": \"Bandhan Aggressive Hybrid Fund-Reg(IDCW Reinv)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.20551,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDHB\",\n      \"fund_name\": \"Bandhan Aggressive Hybrid Fund(IDCW)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.20551,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDHH\",\n      \"fund_name\": \"Bandhan Aggressive Hybrid Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.20551,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDHR\",\n      \"fund_name\": \"Bandhan Aggressive Hybrid Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.20551,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDHY\",\n      \"fund_name\": \"Bandhan Aggressive Hybrid Fund-Reg(IDCW)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.20551,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDFE\",\n      \"fund_name\": \"Bandhan Small Cap Fund(IDCW)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.16988,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDCB\",\n      \"fund_name\": \"Bandhan Small Cap Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.16988,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDFR\",\n      \"fund_name\": \"Bandhan Small Cap Fund-Reg(IDCW)\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.16988,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_IDFM\",\n      \"fund_name\": \"Bandhan Small Cap Fund\",\n      \"amc\": \"Bandhan AMC Limited\",\n      \"weight\": 0.16988,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MOL1\",\n      \"fund_name\": \"Motilal Oswal BSE 1000 Index Fund\",\n      \"amc\": \"Motilal Oswal Asset Management Company Limited\",\n      \"weight\": 0.0115,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_MOA1\",\n      \"fund_name\": \"Motilal Oswal BSE 1000 Index Fund\",\n      \"amc\": \"Motilal Oswal Asset Management Company Limited\",\n      \"weight\": 0.0115,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_AXNP\",\n      \"fund_name\": \"Axis Innovation Fund\",\n      \"amc\": \"Axis Asset Management Company Ltd.\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_AXNE\",\n      \"fund_name\": \"Axis Innovation Fund\",\n      \"amc\": \"Axis Asset Management Company Ltd.\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_AXOA\",\n      \"fund_name\": \"Axis Innovation Fund-Reg(IDCW)\",\n      \"amc\": \"Axis Asset Management Company Ltd.\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_AXOI\",\n      \"fund_name\": \"Axis Innovation Fund(IDCW)\",\n      \"amc\": \"Axis Asset Management Company Ltd.\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_AXISS\",\n      \"fund_name\": \"Axis Innovation Fund-Reg(IDCW)\",\n      \"amc\": \"Axis Asset Management Company Ltd.\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    },\n    {\n      \"mf_id\": \"M_AXISW\",\n      \"fund_name\": \"Axis Innovation Fund(IDCW)\",\n      \"amc\": \"Axis Asset Management Company Ltd.\",\n      \"weight\": 0.0,\n      \"type\": \"Equity\"\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "IDEAFORGE",
+    "as_of": "2026-09-06",
+    "fund_count": 90,
+    "aggregate_weight": 53.6397,
+    "funds": [
+      {
+        "mf_id": "M_MAAD",
+        "fund_name": "Mahindra Manulife Small Cap Fund",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 1.22679,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MAAA",
+        "fund_name": "Mahindra Manulife Small Cap Fund(IDCW)",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 1.22679,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MARW",
+        "fund_name": "Mahindra Manulife Small Cap Fund(IDCW Payout)",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 1.22679,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MAAR",
+        "fund_name": "Mahindra Manulife Small Cap Fund-Reg(IDCW)",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 1.22679,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MAAN",
+        "fund_name": "Mahindra Manulife Small Cap Fund-Reg(IDCW Payout)",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 1.22679,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MAAI",
+        "fund_name": "Mahindra Manulife Small Cap Fund",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 1.22679,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HEIT",
+        "fund_name": "Helios Small Cap Fund(IDCW Payout)",
+        "amc": "Helios Capital Asset Management (India) Private Limited",
+        "weight": 1.1347,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HEIN",
+        "fund_name": "Helios Small Cap Fund-Reg(IDCW)",
+        "amc": "Helios Capital Asset Management (India) Private Limited",
+        "weight": 1.1347,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HEOS",
+        "fund_name": "Helios Small Cap Fund",
+        "amc": "Helios Capital Asset Management (India) Private Limited",
+        "weight": 1.1347,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HEOO",
+        "fund_name": "Helios Small Cap Fund-Reg(IDCW Payout)",
+        "amc": "Helios Capital Asset Management (India) Private Limited",
+        "weight": 1.1347,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HEOI",
+        "fund_name": "Helios Small Cap Fund",
+        "amc": "Helios Capital Asset Management (India) Private Limited",
+        "weight": 1.1347,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HEIW",
+        "fund_name": "Helios Small Cap Fund(IDCW)",
+        "amc": "Helios Capital Asset Management (India) Private Limited",
+        "weight": 1.1347,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDCUG",
+        "fund_name": "HDFC Defence Fund",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.99246,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDCUE",
+        "fund_name": "HDFC Defence Fund",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.99246,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDFWC",
+        "fund_name": "HDFC Defence Fund-Reg(IDCW)",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.99246,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDFWD",
+        "fund_name": "HDFC Defence Fund(IDCW Reinvest)",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.99246,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDFWE",
+        "fund_name": "HDFC Defence Fund-Reg(IDCW Reinvest)",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.99246,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDFWU",
+        "fund_name": "HDFC Defence Fund(IDCW)",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.99246,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRME",
+        "fund_name": "TRUSTMF Mid Cap Fund",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.89738,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRFS",
+        "fund_name": "TRUSTMF Mid Cap Fund",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.89738,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDCWI",
+        "fund_name": "HDFC Innovation Fund(IDCW)",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.8801,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDCVW",
+        "fund_name": "HDFC Innovation Fund(IDCW Reinvest)",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.8801,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDCEO",
+        "fund_name": "HDFC Innovation Fund",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.8801,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDCDW",
+        "fund_name": "HDFC Innovation Fund-Reg(IDCW Reinvest)",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.8801,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDCGV",
+        "fund_name": "HDFC Innovation Fund",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.8801,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_HDCIW",
+        "fund_name": "HDFC Innovation Fund-Reg(IDCW)",
+        "amc": "HDFC Asset Management Company Limited",
+        "weight": 0.8801,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRMF",
+        "fund_name": "TRUSTMF Flexi Cap Fund-Reg(IDCW)",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.82495,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRML",
+        "fund_name": "TRUSTMF Flexi Cap Fund",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.82495,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRUX",
+        "fund_name": "TRUSTMF Flexi Cap Fund(IDCW)",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.82495,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRTX",
+        "fund_name": "TRUSTMF Flexi Cap Fund-Reg(IDCW)",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.82495,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRSX",
+        "fund_name": "TRUSTMF Flexi Cap Fund(IDCW)",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.82495,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRMM",
+        "fund_name": "TRUSTMF Flexi Cap Fund",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.82495,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRMR",
+        "fund_name": "TRUSTMF Multi Cap Fund",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.64653,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRMI",
+        "fund_name": "TRUSTMF Multi Cap Fund",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.64653,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_FRSD",
+        "fund_name": "Franklin India Small Cap Fund(IDCW)",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 0.6272,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_FRRL",
+        "fund_name": "Franklin India Small Cap Fund",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 0.6272,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_FRRI",
+        "fund_name": "Franklin India Small Cap Fund(IDCW)",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 0.6272,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_FRSM",
+        "fund_name": "Franklin India Small Cap Fund",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 0.6272,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_FRMW",
+        "fund_name": "Franklin India Small Cap Fund(IDCW Payout)",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 0.6272,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_FRMY",
+        "fund_name": "Franklin India Small Cap Fund(IDCW Payout)",
+        "amc": "Franklin Templeton Asset Management (India) Private Limited",
+        "weight": 0.6272,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANAI",
+        "fund_name": "Bandhan Innovation Fund-Reg(IDCW Reinvest)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.59728,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANAT",
+        "fund_name": "Bandhan Innovation Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.59728,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANAF",
+        "fund_name": "Bandhan Innovation Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.59728,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANAV",
+        "fund_name": "Bandhan Innovation Fund-Reg(IDCW)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.59728,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANDV",
+        "fund_name": "Bandhan Innovation Fund(IDCW Reinvest)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.59728,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANHV",
+        "fund_name": "Bandhan Innovation Fund(IDCW)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.59728,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MAMM",
+        "fund_name": "Mahindra Manulife Manufacturing Fund",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 0.5727,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MAMU",
+        "fund_name": "Mahindra Manulife Manufacturing Fund-Reg(IDCW Payout)",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 0.5727,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MAMR",
+        "fund_name": "Mahindra Manulife Manufacturing Fund(IDCW Payout)",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 0.5727,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MAMA",
+        "fund_name": "Mahindra Manulife Manufacturing Fund",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 0.5727,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MAMD",
+        "fund_name": "Mahindra Manulife Manufacturing Fund(IDCW)",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 0.5727,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MAML",
+        "fund_name": "Mahindra Manulife Manufacturing Fund-Reg(IDCW)",
+        "amc": "Mahindra Manulife Investment Management Private Limited",
+        "weight": 0.5727,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRFM",
+        "fund_name": "TRUSTMF Large & Mid Cap Fund",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.51744,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_TRFT",
+        "fund_name": "TRUSTMF Large & Mid Cap Fund",
+        "amc": "Trust Asset Management Private Limited",
+        "weight": 0.51744,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANAE",
+        "fund_name": "Bandhan Business Cycle Fund-Reg(IDCW)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.47205,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANAC",
+        "fund_name": "Bandhan Business Cycle Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.47205,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANAS",
+        "fund_name": "Bandhan Business Cycle Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.47205,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANAB",
+        "fund_name": "Bandhan Business Cycle Fund-Reg(IDCW Reinvst)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.47205,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANAU",
+        "fund_name": "Bandhan Business Cycle Fund(IDCW)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.47205,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_BANHB",
+        "fund_name": "Bandhan Business Cycle Fund(IDCW Reinvest)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.47205,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDSU",
+        "fund_name": "Bandhan Infrastructure Fund(IDCW)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.36686,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDFI",
+        "fund_name": "Bandhan Infrastructure Fund(IDCW Reinvest)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.36686,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDFII",
+        "fund_name": "Bandhan Infrastructure Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.36686,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDFIN",
+        "fund_name": "Bandhan Infrastructure Fund-Reg(IDCW)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.36686,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDFIR",
+        "fund_name": "Bandhan Infrastructure Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.36686,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDFX",
+        "fund_name": "Bandhan Infrastructure Fund-Reg(IDCW Reinvest)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.36686,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ALTY",
+        "fund_name": "Altiva Hybrid Long-Short Fund",
+        "amc": "Edelweiss Asset Management Limited - SIF",
+        "weight": 0.23515,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ALTA",
+        "fund_name": "Altiva Hybrid Long-Short Fund-Reg(IDCW)",
+        "amc": "Edelweiss Asset Management Limited - SIF",
+        "weight": 0.23515,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ALTV",
+        "fund_name": "Altiva Hybrid Long-Short Fund(IDCW)",
+        "amc": "Edelweiss Asset Management Limited - SIF",
+        "weight": 0.23515,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ALTI",
+        "fund_name": "Altiva Hybrid Long-Short Fund(IDCW)",
+        "amc": "Edelweiss Asset Management Limited - SIF",
+        "weight": 0.23515,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ALTH",
+        "fund_name": "Altiva Hybrid Long-Short Fund",
+        "amc": "Edelweiss Asset Management Limited - SIF",
+        "weight": 0.23515,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_ALTB",
+        "fund_name": "Altiva Hybrid Long-Short Fund-Reg(IDCW)",
+        "amc": "Edelweiss Asset Management Limited - SIF",
+        "weight": 0.23515,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDCH",
+        "fund_name": "Bandhan Aggressive Hybrid Fund(IDCW Reinv)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.20551,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDHC",
+        "fund_name": "Bandhan Aggressive Hybrid Fund-Reg(IDCW Reinv)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.20551,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDHB",
+        "fund_name": "Bandhan Aggressive Hybrid Fund(IDCW)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.20551,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDHH",
+        "fund_name": "Bandhan Aggressive Hybrid Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.20551,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDHR",
+        "fund_name": "Bandhan Aggressive Hybrid Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.20551,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDHY",
+        "fund_name": "Bandhan Aggressive Hybrid Fund-Reg(IDCW)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.20551,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDFE",
+        "fund_name": "Bandhan Small Cap Fund(IDCW)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.16988,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDCB",
+        "fund_name": "Bandhan Small Cap Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.16988,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDFR",
+        "fund_name": "Bandhan Small Cap Fund-Reg(IDCW)",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.16988,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_IDFM",
+        "fund_name": "Bandhan Small Cap Fund",
+        "amc": "Bandhan AMC Limited",
+        "weight": 0.16988,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MOL1",
+        "fund_name": "Motilal Oswal BSE 1000 Index Fund",
+        "amc": "Motilal Oswal Asset Management Company Limited",
+        "weight": 0.0115,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_MOA1",
+        "fund_name": "Motilal Oswal BSE 1000 Index Fund",
+        "amc": "Motilal Oswal Asset Management Company Limited",
+        "weight": 0.0115,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_AXNP",
+        "fund_name": "Axis Innovation Fund",
+        "amc": "Axis Asset Management Company Ltd.",
+        "weight": 0.0,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_AXNE",
+        "fund_name": "Axis Innovation Fund",
+        "amc": "Axis Asset Management Company Ltd.",
+        "weight": 0.0,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_AXOA",
+        "fund_name": "Axis Innovation Fund-Reg(IDCW)",
+        "amc": "Axis Asset Management Company Ltd.",
+        "weight": 0.0,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_AXOI",
+        "fund_name": "Axis Innovation Fund(IDCW)",
+        "amc": "Axis Asset Management Company Ltd.",
+        "weight": 0.0,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_AXISS",
+        "fund_name": "Axis Innovation Fund-Reg(IDCW)",
+        "amc": "Axis Asset Management Company Ltd.",
+        "weight": 0.0,
+        "type": "Equity"
+      },
+      {
+        "mf_id": "M_AXISW",
+        "fund_name": "Axis Innovation Fund(IDCW)",
+        "amc": "Axis Asset Management Company Ltd.",
+        "weight": 0.0,
+        "type": "Equity"
+      }
+    ]
+  }
+}

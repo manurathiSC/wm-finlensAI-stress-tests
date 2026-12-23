@@ -1,0 +1,43 @@
+{
+  "execution": "OK",
+  "result": [
+    {
+      "ticker": "RELIANCE",
+      "ric": "RELI.NS",
+      "isin": "INE002A01018",
+      "full_name": "Reliance Industries Ltd",
+      "fundamentals_date": "2026-08-28",
+      "shareholding_date": "2026-08-31",
+      "shareholding_quarter_end": "2026-06-30",
+      "valuation_date": "2026-09-04",
+      "mcap_rank": 1.0,
+      "mcap_scaled_in_cr": 1741637.7335,
+      "gics_sector_name": "Energy",
+      "broad_sector": "non_financials",
+      "mf_shareholding_pct_t": 9.934796771091774,
+      "mf_shareholding_pct_t_minus_1": 9.78167307863404,
+      "mf_shareholding_pct_abs_change": 0.1531236924577346,
+      "mf_change_1yr": 0.6173891195766945,
+      "mf_change_3yr": 3.4824019813904865,
+      "dii_shareholding_pct_t": 20.82893101512161,
+      "dii_shareholding_pct_abs_change": 0.28133273955520366,
+      "fii_shareholding_pct_t": 16.904554067752255,
+      "fii_shareholding_pct_abs_change": -1.7612946523712445,
+      "insurance_shareholding_pct_t": 9.04685695825641,
+      "promoter_shareholding_pct_t": 49.6248060615747,
+      "promoter_shareholding_pct_abs_change": -0.3744693453855845,
+      "retail_shareholding_pct_t": 7.0419757192400665,
+      "promoter_pledged_shareholding_pct_t": 0.0,
+      "pledged_shareholding_pct_t": 0.0,
+      "promoter_pledged_pct_abs_change": null,
+      "raw_sdp": 0.0342,
+      "raw_roe_percent": 14.098,
+      "num_mfs_holding": 2499.0,
+      "mf_sdp_check_all_cap": 1,
+      "mf_sdp_check_smallcap": null,
+      "sdp_fail_flag": 1
+    }
+  ],
+  "elapsed_seconds": 0.359,
+  "checked_at": "2026-09-11T05:07:47.727821+00:00"
+}

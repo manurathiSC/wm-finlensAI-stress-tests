@@ -1,0 +1,47 @@
+{
+  "case_id": "COROMANDEL_05",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 3,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 88.75,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Liquidity, dated exchange surveillance and absolute valuation metrics are unavailable."
+  ],
+  "strengths": [
+    "Accurate factor and technical transcription; preserves observation dates and calculation timestamp.",
+    "Flags bucket/percentile incompatibility without inventing the missing transformation.",
+    "Does not turn null surveillance dates or missing liquidity into a current clean/investable verdict."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Liquidity query fails UndefinedColumn; technical benchmark relative strength is null; surveillance as-on dates are null."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Factor definitions/ranking universe and source-publication dates are not supplied; observations establish snapshot timing only."
+    }
+  ],
+  "evidence_refs": [
+    "answers/COROMANDEL_05.json",
+    "calls/COROMANDEL_05/2026-09-10T110635504370+0000_8fe857_health_check.json",
+    "calls/COROMANDEL_05/2026-09-10T110642160428+0000_de0c78_get_skill_playbook.json",
+    "calls/COROMANDEL_05/2026-09-10T110649331128+0000_8e029c_get_factor_scores.json",
+    "calls/COROMANDEL_05/2026-09-10T110655175211+0000_29d86c_get_stock_technicals.json",
+    "calls/COROMANDEL_05/2026-09-10T110703250822+0000_326ad2_get_surveillance_status.json",
+    "calls/COROMANDEL_05/2026-09-10T110710838030+0000_ec25af_get_liquidity_profile.json"
+  ],
+  "recommended_improvements": [
+    "Publish factor definitions and ranking universe; repair liquidity schema and provide surveillance as-on dates."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

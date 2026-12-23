@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "DLF",
+    "period": "Q4FY26",
+    "source": "concall",
+    "run_name": "DLF_Q4FY26_6a0b56078c01eb65952fb019",
+    "mode": "raw_files",
+    "broadcast_date": "2026-05-18T20:05:42.000Z",
+    "summary": "Strong cash generation and a fortified balance sheet were the dominant messages, with collections topping INR 13,500 crores in FY26 and a reported net cash position of INR 14,155 crores. Management struck a constructive tone, stressing capital discipline and a clear deployment framework for roughly INR 11,200 crores parked in RERA escrow\u2014planned to unlock in FY27\u2013FY28 for higher shareholder returns, committed capex to grow the annuity portfolio, and selective, margin\u2011accretive land buys. They highlighted healthy demand and pricing in the super\u2011luxury franchise and annual sales bookings in line with guidance, while also pointing to a lumpy but strong rental performance and an exceptional year-on-year EBITDA/NOI increase that should not be read as a new baseline. That optimism is tempered by explicit cautions: limited construction capacity, geopolitical leasing caution among large tenants, and legal/regulatory timing for specific launches, so launches will be paced to absorption and execution capability. Near term, management reiterated the RERA unlock timetable, a conservative conversion view on remaining launches, and an expectation of roughly INR 8,200 crores exit rental in FY27 alongside a proposed dividend of INR 8 per share.",
+    "wtt": null
+  },
+  "elapsed_seconds": 3.094,
+  "checked_at": "2026-09-11T05:13:56.830835+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "DLF",
+    "quarter": "Q4",
+    "fy": "FY26",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

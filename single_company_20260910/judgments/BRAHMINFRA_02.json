@@ -1,0 +1,57 @@
+{
+  "case_id": "BRAHMINFRA_02",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Cash flow, capex, FCF, net debt, quantified segments and adjusted/one-off reconciliation remain unavailable.",
+    "No presentation-call-broker reconciliation was possible.",
+    "Margin guidance table contains a qualitative future bidding commitment despite the playbook requesting quantified guidance items only."
+  ],
+  "strengths": [
+    "Accurate consolidated and standalone metrics with correct calculated margins.",
+    "Avoids equating EBITDA with cash, consolidated-minus-standalone with a segment, or one quarter with an annual guidance miss.",
+    "Explicit error provenance and source-period distinctions; flags 20% versus calculated 20.67% PBT margin."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw PPT returned NoSuchBucket; broker request returned read timeout. Health check nevertheless reported all data sources healthy."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Financial and operating presentation searches returned empty arrays; source existence is not established."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Trace-backed but incomplete financial note; qualitative bidding commitment included in quantified-guidance table, and source citations lack stable IDs."
+    }
+  ],
+  "recommended_improvements": [
+    "Repair raw-table retrieval and broker timeout; retrieve statutory statements to fill cash-flow, net-debt and exceptional-item gaps.",
+    "Provide stable source identifiers and exact pages for consolidated figures where available.",
+    "Keep qualitative outlook separate from quantified guidance reconciliation."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 85.0,
+  "evidence_refs": [
+    "answers/BRAHMINFRA_02.json",
+    "calls/BRAHMINFRA_02/2026-09-10T103023344734+0000_a62284_health_check.json",
+    "calls/BRAHMINFRA_02/2026-09-10T103024284343+0000_d8ea65_get_skill_playbook.json",
+    "calls/BRAHMINFRA_02/2026-09-10T103049984960+0000_2b2613_get_raw_document.json",
+    "calls/BRAHMINFRA_02/2026-09-10T103050820902+0000_664db4_get_presentation_data.json",
+    "calls/BRAHMINFRA_02/2026-09-10T103113435653+0000_935d07_get_earnings_data.json",
+    "calls/BRAHMINFRA_02/2026-09-10T103115632499+0000_9ac219_get_presentation_data.json",
+    "calls/BRAHMINFRA_02/2026-09-10T103117124129+0000_b3baa6_track_over_time.json",
+    "calls/BRAHMINFRA_02/2026-09-10T103122802544+0000_26863b_get_broker_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and exact supplied results; no application code or prior evaluations read."
+}

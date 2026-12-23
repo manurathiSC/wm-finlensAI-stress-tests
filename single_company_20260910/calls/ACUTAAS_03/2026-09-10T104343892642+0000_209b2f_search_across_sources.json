@@ -1,0 +1,17 @@
+{
+  "case_id": "ACUTAAS_03",
+  "tool": "search_across_sources",
+  "arguments": {
+    "ticker": "ACUTAAS",
+    "query": "battery semiconductor chemicals CDMO validation production",
+    "top_k": 4
+  },
+  "started_at": "2026-09-10T10:43:43.892642+00:00",
+  "elapsed_seconds": 60.625,
+  "exit_code": 1,
+  "raw_response": "{\"error\": \"The read operation timed out\"}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "error": "The read operation timed out"
+  }
+}

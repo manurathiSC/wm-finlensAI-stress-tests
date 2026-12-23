@@ -1,0 +1,92 @@
+{
+  "case_id": "FSL_04",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "FSL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "content": [
+      "summary",
+      "actions_planned",
+      "themes_negative"
+    ]
+  },
+  "started_at": "2026-09-10T10:32:41.894887+00:00",
+  "elapsed_seconds": 3.938,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"FSL\",\n  \"period\": \"Q1FY27\",\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.5359,\n      \"index\": \"concall-summaries\",\n      \"period\": \"Q1FY27\",\n      \"fy\": \"FY27\",\n      \"ticker\": \"FSL\",\n      \"sid\": \"FISO\",\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"text\": \"Management described a quarter of broad-based growth, margin expansion, and unusually strong large-deal momentum, while acknowledging a specific healthcare setback that was expected to be offset over time. Revenue reached INR27.2 billion, up 12.3% year on year in constant currency, marking an 11th straight quarter of sequential growth, while EBIT rose 34.8% to INR3,367 million and margin improved to 12.4%. The company signed four large deals for the sixth consecutive quarter, produced its highest ACV intake in four quarters, and continued to add new logos across its sales engine. Management said healthcare AI adoption is now embedded in production workflows, even as one BPaaS engagement is being wound down after a client leadership change and strategic reset, with a limited 1% to 1.5% impact on growth. Elsewhere, BFS, Europe, South Africa, and utilities remained strong, while CMT and healthcare payer revenue were affected by timing and recalibration. Management reaffirmed FY27 constant-currency revenue growth guidance of 10% to 13% and EBIT margin guidance of 12.25% to 12.75%, expecting pipeline wins and quick-ramping deals to offset the healthcare headwind.\",\n      \"broadcast_date_ts\": 1786386600,\n      \"quarter\": \"Q1\",\n      \"broadcast_date\": \"2026-08-11\",\n      \"doc_type\": \"overall_summary\",\n      \"doc_id\": \"6a7beb164f55f13979882d6f\"\n    }\n  ],\n  \"themes_negative\": [\n    {\n      \"score\": 0.4021,\n      \"index\": \"concall-themes\",\n      \"fy\": \"FY27\",\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"broadcast_date\": \"2026-08-11\",\n      \"doc_id\": \"6a7beb164f55f13979882d6f\",\n      \"sid\": \"FISO\",\n      \"theme_name\": \"Recoverability and Counterparty Risk in Complex Delivery Models\",\n      \"quarter\": \"Q1\",\n      \"text\": \"Recoverability and Counterparty Risk in Complex Delivery Models: Management booked conservative reserves because one affected program involves a multi-partner structure in which the company must pay partners before recovering amounts, creating collection risk even where contractual recoverability exists. This also applies to other disputed amounts where the company is pursuing recovery through client discussions or insurance, underscoring that complex delivery and ecosystem arrangements can create timing uncertainty, working-capital strain, and residual downside despite optimistic recovery expectations.\",\n      \"sentiment_label\": \"negative\",\n      \"ticker\": \"FSL\",\n      \"broadcast_date_ts\": 1786386600,\n      \"doc_type\": \"neg_theme\"\n    },\n    {\n      \"score\": 0.3952,\n      \"index\": \"concall-themes\",\n      \"broadcast_date\": \"2026-08-11\",\n      \"broadcast_date_ts\": 1786386600,\n      \"theme_name\": \"Execution Volatility in Consumer Technology\",\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"doc_type\": \"neg_theme\",\n      \"quarter\": \"Q1\",\n      \"text\": \"Execution Volatility in Consumer Technology: Reported CMT performance has been affected by timing volatility in work packets and program transitions in certain consumer tech engagements, particularly in Silicon Valley. While underlying revenue still grew, the commentary indicates that near-term results in this segment can be uneven as deal and delivery timing shifts between quarters, creating execution noise and potentially delaying steady revenue recognition.\",\n      \"doc_id\": \"6a7beb164f55f13979882d6f\",\n      \"ticker\": \"FSL\",\n      \"sentiment_label\": \"negative\",\n      \"fy\": \"FY27\",\n      \"sid\": \"FISO\"\n    },\n    {\n      \"score\": 0.3848,\n      \"index\": \"concall-themes\",\n      \"doc_type\": \"neg_theme\",\n      \"sid\": \"FISO\",\n      \"doc_id\": \"6a7beb164f55f13979882d6f\",\n      \"sentiment_label\": \"negative\",\n      \"theme_name\": \"Elevated Workforce Attrition and Retention Pressure\",\n      \"text\": \"Elevated Workforce Attrition and Retention Pressure: Voluntary attrition remained high at 27.5% for the quarter, indicating continuing retention pressure across the workforce. Although headcount increased and hiring remained focused on offshore and nearshore locations to support cost economics, elevated attrition can disrupt delivery stability, increase replacement costs, and make it harder to preserve domain expertise in critical talent segments.\",\n      \"fy\": \"FY27\",\n      \"broadcast_date\": \"2026-08-11\",\n      \"quarter\": \"Q1\",\n      \"ticker\": \"FSL\",\n      \"run_name\": \"FSL_Q1FY27_6a7beb164f55f13979882d6f\",\n      \"broadcast_date_ts\": 1786386600\n    }\n  ],\n  \"actions_planned\": []\n}\n",
+  "stderr": "",
+  "result": {
+    "ticker": "FSL",
+    "period": "Q1FY27",
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.5359,
+        "index": "concall-summaries",
+        "period": "Q1FY27",
+        "fy": "FY27",
+        "ticker": "FSL",
+        "sid": "FISO",
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "text": "Management described a quarter of broad-based growth, margin expansion, and unusually strong large-deal momentum, while acknowledging a specific healthcare setback that was expected to be offset over time. Revenue reached INR27.2 billion, up 12.3% year on year in constant currency, marking an 11th straight quarter of sequential growth, while EBIT rose 34.8% to INR3,367 million and margin improved to 12.4%. The company signed four large deals for the sixth consecutive quarter, produced its highest ACV intake in four quarters, and continued to add new logos across its sales engine. Management said healthcare AI adoption is now embedded in production workflows, even as one BPaaS engagement is being wound down after a client leadership change and strategic reset, with a limited 1% to 1.5% impact on growth. Elsewhere, BFS, Europe, South Africa, and utilities remained strong, while CMT and healthcare payer revenue were affected by timing and recalibration. Management reaffirmed FY27 constant-currency revenue growth guidance of 10% to 13% and EBIT margin guidance of 12.25% to 12.75%, expecting pipeline wins and quick-ramping deals to offset the healthcare headwind.",
+        "broadcast_date_ts": 1786386600,
+        "quarter": "Q1",
+        "broadcast_date": "2026-08-11",
+        "doc_type": "overall_summary",
+        "doc_id": "6a7beb164f55f13979882d6f"
+      }
+    ],
+    "themes_negative": [
+      {
+        "score": 0.4021,
+        "index": "concall-themes",
+        "fy": "FY27",
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "broadcast_date": "2026-08-11",
+        "doc_id": "6a7beb164f55f13979882d6f",
+        "sid": "FISO",
+        "theme_name": "Recoverability and Counterparty Risk in Complex Delivery Models",
+        "quarter": "Q1",
+        "text": "Recoverability and Counterparty Risk in Complex Delivery Models: Management booked conservative reserves because one affected program involves a multi-partner structure in which the company must pay partners before recovering amounts, creating collection risk even where contractual recoverability exists. This also applies to other disputed amounts where the company is pursuing recovery through client discussions or insurance, underscoring that complex delivery and ecosystem arrangements can create timing uncertainty, working-capital strain, and residual downside despite optimistic recovery expectations.",
+        "sentiment_label": "negative",
+        "ticker": "FSL",
+        "broadcast_date_ts": 1786386600,
+        "doc_type": "neg_theme"
+      },
+      {
+        "score": 0.3952,
+        "index": "concall-themes",
+        "broadcast_date": "2026-08-11",
+        "broadcast_date_ts": 1786386600,
+        "theme_name": "Execution Volatility in Consumer Technology",
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "doc_type": "neg_theme",
+        "quarter": "Q1",
+        "text": "Execution Volatility in Consumer Technology: Reported CMT performance has been affected by timing volatility in work packets and program transitions in certain consumer tech engagements, particularly in Silicon Valley. While underlying revenue still grew, the commentary indicates that near-term results in this segment can be uneven as deal and delivery timing shifts between quarters, creating execution noise and potentially delaying steady revenue recognition.",
+        "doc_id": "6a7beb164f55f13979882d6f",
+        "ticker": "FSL",
+        "sentiment_label": "negative",
+        "fy": "FY27",
+        "sid": "FISO"
+      },
+      {
+        "score": 0.3848,
+        "index": "concall-themes",
+        "doc_type": "neg_theme",
+        "sid": "FISO",
+        "doc_id": "6a7beb164f55f13979882d6f",
+        "sentiment_label": "negative",
+        "theme_name": "Elevated Workforce Attrition and Retention Pressure",
+        "text": "Elevated Workforce Attrition and Retention Pressure: Voluntary attrition remained high at 27.5% for the quarter, indicating continuing retention pressure across the workforce. Although headcount increased and hiring remained focused on offshore and nearshore locations to support cost economics, elevated attrition can disrupt delivery stability, increase replacement costs, and make it harder to preserve domain expertise in critical talent segments.",
+        "fy": "FY27",
+        "broadcast_date": "2026-08-11",
+        "quarter": "Q1",
+        "ticker": "FSL",
+        "run_name": "FSL_Q1FY27_6a7beb164f55f13979882d6f",
+        "broadcast_date_ts": 1786386600
+      }
+    ],
+    "actions_planned": []
+  }
+}

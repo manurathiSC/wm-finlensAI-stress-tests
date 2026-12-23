@@ -1,0 +1,27 @@
+{
+  "execution": "OK",
+  "result": {
+    "ticker": "INOXWIND",
+    "period": "Q4FY26",
+    "source": "concall",
+    "run_name": "INOXWIND_Q4FY26_6a1fa2151aa1f891ebbfbd67",
+    "mode": "raw_files",
+    "broadcast_date": "2026-06-02T18:10:37.000Z",
+    "summary": "Management framed the quarter as a platform for materially higher growth, reiterating conservative FY27 guidance targeting roughly 75% consolidated revenue expansion toward ~INR 7,500 crore while reporting flat Q4 consolidated revenue of INR 1,306 crore. They emphasized resilient profitability\u2014cash profit of INR 268 crore and robust margins despite geopolitical and logistics headwinds\u2014and prioritized shifting the business mix from turnkey toward equipment supply and tighter intra-group demand capture to shorten working capital cycles and preserve margins. Execution visibility was described as greater than 24 months with a diversified ~3.1 GW order book and the group affiliate expected to provide roughly one-third of near-term execution to create recurring internal demand; management also acknowledged material receivable delays, a delayed ECS import that contributed to a FY26 revenue shortfall (INR 4,600 crore reported versus a prior INR 5,000 crore guide), and the need to address PSU payment timing. Management reiterated Inox Green\u2019s FY27 EBITDA target of upwards of INR 600 crore, said this will largely convert to operating cash flow, expects about INR 400 crore of revenue recovery in Q1\u2013Q2, and flagged imminent demerger and acquisition consolidations in the coming months.",
+    "wtt": null
+  },
+  "elapsed_seconds": 3.329,
+  "checked_at": "2026-09-11T05:13:59.841073+00:00",
+  "tool": "get_source_data",
+  "arguments": {
+    "source": "concall",
+    "ticker": "INOXWIND",
+    "quarter": "Q4",
+    "fy": "FY26",
+    "facets": [
+      "summary",
+      "wtt"
+    ]
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

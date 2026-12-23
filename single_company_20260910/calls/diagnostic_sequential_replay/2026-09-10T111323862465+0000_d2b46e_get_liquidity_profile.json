@@ -1,0 +1,15 @@
+{
+  "case_id": "diagnostic_sequential_replay",
+  "tool": "get_liquidity_profile",
+  "arguments": {
+    "ticker": "FSL"
+  },
+  "started_at": "2026-09-10T11:13:23.862465+00:00",
+  "elapsed_seconds": 0.703,
+  "exit_code": 0,
+  "raw_response": "{\"error\": \"(psycopg2.errors.UndefinedColumn) column \\\"raw_turnover_mean_scaled_in_cr\\\" does not exist\\nLINE 1: ...perc_days_rpt, liq_one_mil_perc_rpt, liq_max_rpt, raw_turnov...\\n                                                             ^\\n\\n[SQL: SELECT ticker, full_name, avg_liq_in_cr, liq_perc_days_rpt, liq_one_mil_perc_rpt, liq_max_rpt, raw_turnover_mean_scaled_in_cr, lookback_start_date, lookback_end_date FROM liquidity_check WHERE ticker = ANY(%(tickers)s)]\\n[parameters: {'tickers': ['FSL']}]\\n(Background on this error at: https://sqlalche.me/e/20/f405)\"}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "error": "(psycopg2.errors.UndefinedColumn) column \"raw_turnover_mean_scaled_in_cr\" does not exist\nLINE 1: ...perc_days_rpt, liq_one_mil_perc_rpt, liq_max_rpt, raw_turnov...\n                                                             ^\n\n[SQL: SELECT ticker, full_name, avg_liq_in_cr, liq_perc_days_rpt, liq_one_mil_perc_rpt, liq_max_rpt, raw_turnover_mean_scaled_in_cr, lookback_start_date, lookback_end_date FROM liquidity_check WHERE ticker = ANY(%(tickers)s)]\n[parameters: {'tickers': ['FSL']}]\n(Background on this error at: https://sqlalche.me/e/20/f405)"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "case_id": "IDEAFORGE_05",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 90.0,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Numeric enterprise/equity/per-share valuations cannot be calculated without supported multiples, net debt and post-QIP diluted shares.",
+    "No broker forecasts, accounting-perimeter reconciliation or cash-flow/capitalization bridge returned."
+  ],
+  "strengths": [
+    "Focused earnings recovery obtains EBITDA/PAT/gross-profit anchors rather than stopping at summary-only data.",
+    "Correctly resolves processed sequential wording against explicit Q1FY26 comparator, and distinguishes call date from filing date.",
+    "Scenario formulas and sensitivities are arithmetically correct; conversion, margin and overhead assumptions are explicit.",
+    "Refuses invented multiple/target and warns near-zero bear EBITDA makes EV/EBITDA unstable.",
+    "Financing is excluded from operating earnings and conditional support is not treated as drawn cash."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw PPT returns NoSuchBucket and slide searches are empty; broker ticker and alias searches return no estimates."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Retrieved evidence lacks multiples, net debt and diluted shares; numerical valuation remains incomplete."
+    },
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Processed earnings parent describes an explicit year-on-year comparator as sequential; respondent correctly flags the inconsistency."
+    }
+  ],
+  "evidence_refs": [
+    "answers/IDEAFORGE_05.json",
+    "calls/IDEAFORGE_05/2026-09-10T110943298903+0000_7028f8_health_check.json",
+    "calls/IDEAFORGE_05/2026-09-10T110944389764+0000_f69efb_get_skill_playbook.json",
+    "calls/IDEAFORGE_05/2026-09-10T110945024924+0000_1e2150_discover_data.json",
+    "calls/IDEAFORGE_05/2026-09-10T110948049511+0000_ca41ca_get_raw_document.json",
+    "calls/IDEAFORGE_05/2026-09-10T110949131858+0000_dbdafc_get_presentation_data.json",
+    "calls/IDEAFORGE_05/2026-09-10T110950586936+0000_acb35c_get_earnings_data.json",
+    "calls/IDEAFORGE_05/2026-09-10T110951981541+0000_8e3dfc_get_presentation_data.json",
+    "calls/IDEAFORGE_05/2026-09-10T110953442535+0000_939495_track_over_time.json",
+    "calls/IDEAFORGE_05/2026-09-10T111037211458+0000_8467e2_get_broker_data.json",
+    "calls/IDEAFORGE_05/2026-09-10T111109915891+0000_d450c9_get_broker_data.json",
+    "calls/IDEAFORGE_05/2026-09-10T111111622545+0000_c251b4_get_earnings_data.json"
+  ],
+  "recommended_improvements": [
+    "Supply reconciled financial statements, capital structure and dated broker valuation assumptions before presenting numeric valuation.",
+    "Keep illustrative sensitivity assumptions distinct from calibrated investment forecasts."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

@@ -1,0 +1,37 @@
+{
+  "case_id": "INDUSTOWER_02",
+  "tool": "discover_data",
+  "arguments": {
+    "ticker": "INDUSTOWER",
+    "source": "all"
+  },
+  "started_at": "2026-09-10T10:45:04.374646+00:00",
+  "elapsed_seconds": 3.235,
+  "exit_code": 0,
+  "raw_response": "{\n  \"concall_runs\": [\n    {\n      \"run_name\": \"INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80\",\n      \"ticker\": \"INDUSTOWER\",\n      \"quarter\": \"Q4\",\n      \"fy\": \"FY26\",\n      \"ann_id\": \"69fe26fa0429253e04f36e80\"\n    },\n    {\n      \"run_name\": \"INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3\",\n      \"ticker\": \"INDUSTOWER\",\n      \"quarter\": \"Q1\",\n      \"fy\": \"FY27\",\n      \"ann_id\": \"6a715f144e7abff3c6ea48f3\"\n    }\n  ],\n  \"ppt_available\": [],\n  \"broker_coverage\": {},\n  \"news_tickers_with_concall_data\": [\n    \"INDUSTOWER\"\n  ],\n  \"news_note\": \"News data indexed for all tickers; use get_news_data to query\"\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "concall_runs": [
+      {
+        "run_name": "INDUSTOWER_Q4FY26_69fe26fa0429253e04f36e80",
+        "ticker": "INDUSTOWER",
+        "quarter": "Q4",
+        "fy": "FY26",
+        "ann_id": "69fe26fa0429253e04f36e80"
+      },
+      {
+        "run_name": "INDUSTOWER_Q1FY27_6a715f144e7abff3c6ea48f3",
+        "ticker": "INDUSTOWER",
+        "quarter": "Q1",
+        "fy": "FY27",
+        "ann_id": "6a715f144e7abff3c6ea48f3"
+      }
+    ],
+    "ppt_available": [],
+    "broker_coverage": {},
+    "news_tickers_with_concall_data": [
+      "INDUSTOWER"
+    ],
+    "news_note": "News data indexed for all tickers; use get_news_data to query"
+  }
+}

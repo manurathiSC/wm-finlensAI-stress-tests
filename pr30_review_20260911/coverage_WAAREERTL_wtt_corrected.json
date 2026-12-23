@@ -1,0 +1,54 @@
+{
+  "execution": "OK",
+  "result": {
+    "source": "concall",
+    "total": 2,
+    "results": [
+      {
+        "index": "concall-wtt",
+        "broadcast_date": "2026-04-24",
+        "deviation_assessment": "Quantitative evidence: The original commitment is specific about a 15% EBITDA threshold and reported margin ranges (~16%\u201319%, with some quarters ~19%\u201320%), but there are no later updates in the record to confirm or update these numbers. Qualitative narrative: Management frames expected sustained or improving margins as driven by operational efficiency, disciplined execution, and timely project delivery, yet no subsequent implementation details or milestones are provided. Missing disclosure: I expected quarter-by-quarter margin reports, timelines, or verifiable milestones to substantiate progress; none are present, so the updates do not provide any verifiable progress.",
+        "doc_id": "69ec37940429253e045bcc2f",
+        "run_name": "WAAREERTL_Q4FY26_69ec37940429253e045bcc2f",
+        "doc_type": "wtt_action",
+        "quarter": "Q4",
+        "num_future_calls": "0",
+        "tags": "Insufficient Evidence",
+        "fy": "FY26",
+        "broadcast_date_ts": 1776969000,
+        "planned_action": "Management uses a 15% EBITDA margin as a calculated budgeting and bidding threshold, reports current delivered margin ranges in the mid\u2011to\u2011high teens (roughly 16%\u201319%) with some quarters showing around 19%\u201320%, and expects margins to sustain or improve (not normalize lower) driven by operational efficiency, disciplined execution and timely project delivery.",
+        "content_tag": "Not Disclosed",
+        "future_calls_used": "",
+        "ticker": "WAAREERTL"
+      },
+      {
+        "index": "concall-wtt",
+        "tags": "Insufficient Evidence",
+        "deviation_assessment": "The original commitment is relatively specific and measurable: it cites current operational IPP capacity (~54.8 MWp), an additional ~227.1 MWp being set up (in the context of ~270 MW planned), funding from internal accruals with no project debt, and a multi\u2011decade horizon of 20\u201325 years. It also conveys qualitative strategy (asset\u2011light, modest smaller\u2011scale IPP projects intended to provide steady recurring revenue) but lacks interim milestones or nearer\u2011term delivery dates. No later updates are present in the provided evidence (matches array is empty), so there is no verifiable progress, confirming numbers, or disclosure of execution/funding status in the record. ",
+        "num_future_calls": "0",
+        "doc_id": "69ec37940429253e045bcc2f",
+        "fy": "FY26",
+        "planned_action": "The company will pursue modest, smaller\u2011scale IPP projects to provide steady recurring revenue over the next 20\u201325 years while remaining asset\u2011light: current operational IPP capacity is ~54.8 MWp, management is setting up an additional ~227.1 MWp (discussed in the context of roughly ~270 MW of planning), and stated that these IPP investments will be funded from internal accruals with no project debt.",
+        "quarter": "Q4",
+        "broadcast_date_ts": 1776969000,
+        "future_calls_used": "",
+        "broadcast_date": "2026-04-24",
+        "ticker": "WAAREERTL",
+        "content_tag": "Not Disclosed",
+        "doc_type": "wtt_action",
+        "run_name": "WAAREERTL_Q4FY26_69ec37940429253e045bcc2f"
+      }
+    ]
+  },
+  "elapsed_seconds": 3.813,
+  "checked_at": "2026-09-11T05:13:41.438181+00:00",
+  "tool": "filter_vectors",
+  "arguments": {
+    "source": "concall",
+    "ticker": "WAAREERTL",
+    "fy": "FY26",
+    "doc_type": "wtt_action",
+    "top_k": 2
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

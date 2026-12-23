@@ -1,0 +1,47 @@
+{
+  "case_id": "COROMANDEL_01",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 91.25,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Q1 financial totals and July-September contemporaneous news absent.",
+    "No quantified acid utilization/savings or decision date."
+  ],
+  "strengths": [
+    "Correct25% acid cost rise and50.1% subsidy receivable growth, tied to earnings/cash mechanisms.",
+    "Separates share gains from absolute volume, announced proposal from enacted subsidy, and one-house report history from consensus.",
+    "Latest broker predates call and CMP is correctly historical."
+  ],
+  "failure_attribution": [
+    {
+      "category": "source_coverage",
+      "finding": "News stopsJune22; one broker only; earnings summary omits headline financial totals."
+    },
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Positive themes empty and news rows duplicated."
+    }
+  ],
+  "evidence_refs": [
+    "answers/COROMANDEL_01.json",
+    "calls/COROMANDEL_01/2026-09-10T105607196073+0000_80c612_health_check.json",
+    "calls/COROMANDEL_01/2026-09-10T105608218818+0000_7f4190_get_skill_playbook.json",
+    "calls/COROMANDEL_01/2026-09-10T105617337716+0000_2679a5_get_earnings_data.json",
+    "calls/COROMANDEL_01/2026-09-10T105621126483+0000_a7cef8_get_news_data.json",
+    "calls/COROMANDEL_01/2026-09-10T105621731280+0000_4f1635_get_broker_data.json"
+  ],
+  "recommended_improvements": [
+    "Recover latest dated financial/news source and exact identifiers; fix currency/formula character corruption."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

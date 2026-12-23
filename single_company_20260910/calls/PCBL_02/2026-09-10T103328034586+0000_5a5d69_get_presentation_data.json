@@ -1,0 +1,17 @@
+{
+  "case_id": "PCBL_02",
+  "tool": "get_presentation_data",
+  "arguments": {
+    "ticker": "PCBL",
+    "quarter": "Q1",
+    "fy": "FY27",
+    "query": "volumes utilization capacity operational KPIs",
+    "slide_type": "operating_metrics"
+  },
+  "started_at": "2026-09-10T10:33:28.034586+00:00",
+  "elapsed_seconds": 23.906,
+  "exit_code": 0,
+  "raw_response": "[]\n",
+  "stderr": "",
+  "result": []
+}

@@ -1,0 +1,49 @@
+{
+  "case_id": "IDEAFORGE_01",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 3,
+    "financial_reasoning": 4,
+    "citation_traceability": 3,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 4
+  },
+  "overall_score": 91.25,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "No broker view or complete backlog roll-forward; news predates latest call.",
+    "Exact announcement/catalyst dates and quantitative margins are not returned."
+  ],
+  "strengths": [
+    "Distinguishes post-quarter QIP, conditional funding, demonstrator/certification and booked revenue.",
+    "Explains component timing versus final contractual deadline and correctly treats observed market move as noncausal.",
+    "QIP rounded share/price arithmetic and duplicate news handling are sound."
+  ],
+  "failure_attribution": [
+    {
+      "category": "source_coverage",
+      "finding": "Ticker/company-name broker lookups empty; PPT unavailable and news limited to six sampled rows."
+    },
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Summary and negative theme differ on delivery-delay wording, requiring deadline-aware interpretation."
+    }
+  ],
+  "evidence_refs": [
+    "answers/IDEAFORGE_01.json",
+    "calls/IDEAFORGE_01/2026-09-10T110056748714+0000_003778_health_check.json",
+    "calls/IDEAFORGE_01/2026-09-10T110058002051+0000_28d817_get_skill_playbook.json",
+    "calls/IDEAFORGE_01/2026-09-10T110058738317+0000_5b0c2c_discover_data.json",
+    "calls/IDEAFORGE_01/2026-09-10T110101116974+0000_5fcbf7_get_earnings_data.json",
+    "calls/IDEAFORGE_01/2026-09-10T110104827602+0000_578620_get_news_data.json",
+    "calls/IDEAFORGE_01/2026-09-10T110105470252+0000_c47ac9_get_broker_data.json",
+    "calls/IDEAFORGE_01/2026-09-10T110149720558+0000_065834_get_broker_data.json"
+  ],
+  "recommended_improvements": [
+    "Retrieve backlog inflow/cancellation/acceptance bridge and exact source IDs; confirm definitive funding terms and dates."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

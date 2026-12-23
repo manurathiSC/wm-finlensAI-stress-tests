@@ -1,0 +1,171 @@
+{
+  "case_id": "FREDUN_01",
+  "tool": "get_earnings_data",
+  "arguments": {
+    "ticker": "FREDUN",
+    "since_date": "2026-03-10",
+    "content": [
+      "summary",
+      "themes_positive",
+      "themes_negative"
+    ]
+  },
+  "started_at": "2026-09-10T10:40:11.888297+00:00",
+  "elapsed_seconds": 12.172,
+  "exit_code": 0,
+  "raw_response": "{\n  \"ticker\": \"FREDUN\",\n  \"period\": null,\n  \"mode\": \"retrieval\",\n  \"summary\": [\n    {\n      \"score\": 0.2624,\n      \"index\": \"concall-summaries\",\n      \"run_name\": \"FREDUN_Q4FY26_6a2d9cfbc69209b5610435e8\",\n      \"broadcast_date_ts\": 1781202600,\n      \"sid\": \"FRE\",\n      \"doc_type\": \"overall_summary\",\n      \"quarter\": \"Q4\",\n      \"period\": \"Q4FY26\",\n      \"ticker\": \"FREDUN\",\n      \"text\": \"Management presented the quarter and year as a strong finish marked by robust revenue and margin expansion, underscored by FY26 total income of INR 639.12 crore and FY26 EBITDA of INR 94.79 crore. They conveyed a confident but conservative tone, reiterating a strategic pivot toward higher\\u2011margin new\\u2011age consumer lines \\u2014 targeting a roughly 50/50 new\\u2011age-to\\u2011vintage mix near term and eventual 70/30 \\u2014 while rolling out hormonal and anti\\u2011aging portfolios, scaling a vertically integrated pet\\u2011care platform, and accelerating a mobility division aimed at a INR 100 crore run\\u2011rate within 2\\u20132.5 years. Management attributed recent EBITDA expansion to faster new\\u2011age growth and planned capacity additions to support diversification, but acknowledged tensions from elevated inventory (\\u2248INR 270 crore against an \\u2248INR 700 crore topline) and the potential for working\\u2011capital stretch during faster growth, noting debt\\u2011to\\u2011equity near 0.8 and positive operating cash flow. They described input\\u2011cost pressures as managed through supplier ordering and buffers, and set FY27 revenue growth guidance of ~25%\\u201330% with medium\\u2011term PAT margins of roughly 10%\\u201312%, saying current run\\u2011rates are on track.\",\n      \"doc_id\": \"6a2d9cfbc69209b5610435e8\",\n      \"fy\": \"FY26\",\n      \"broadcast_date\": \"2026-06-12\"\n    },\n    {\n      \"score\": 0.2295,\n      \"index\": \"concall-summaries\",\n      \"run_name\": \"FREDUN_Q1FY27_6a83d4178509acd766659584\",\n      \"quarter\": \"Q1\",\n      \"doc_type\": \"overall_summary\",\n      \"text\": \"Management opened on a clearly upbeat note, saying the quarter marked a sharp year-on-year rebound in operating performance, with total income, EBITDA and net profit all rising strongly and margins improving modestly. It framed the business around two growth engines: faster-expanding new-age brands and the more mature vintage portfolio, supported by capacity additions at its own facility, and said blended growth of roughly 30% to 35% is expected over the next three years. Management also pointed to the still-small GX business, with revenue around INR100-110 crores and presence in about 19 states, as evidence of a long domestic runway given low pharma penetration and strong repeat purchase behavior. Alongside core manufacturing, it described an expanding Wagr and pet care ecosystem, with major brands nearly fully onboarded, a beta portal in place, and service layers being built out. The call also acknowledged seasonality and some pricing-related distortions in Q1. Near term, management said growth should continue broadly at the current quarter\\u2019s pace, while capex of INR30 crore to INR40 crore is guided for FY27 as it scales capacity and upgrades facilities.\",\n      \"doc_id\": \"6a83d4178509acd766659584\",\n      \"broadcast_date\": \"2026-08-17\",\n      \"period\": \"Q1FY27\",\n      \"sid\": \"FRE\",\n      \"ticker\": \"FREDUN\",\n      \"fy\": \"FY27\",\n      \"broadcast_date_ts\": 1786905000\n    }\n  ],\n  \"themes_positive\": [\n    {\n      \"score\": 0.2552,\n      \"index\": \"concall-themes\",\n      \"run_name\": \"FREDUN_Q1FY27_6a83d4178509acd766659584\",\n      \"ticker\": \"FREDUN\",\n      \"fy\": \"FY27\",\n      \"doc_id\": \"6a83d4178509acd766659584\",\n      \"doc_type\": \"pos_theme\",\n      \"quarter\": \"Q1\",\n      \"sentiment_label\": \"positive\",\n      \"text\": \"New-Age Brand and Legacy Business Growth Momentum: Management highlighted a two-engine growth model in which new-age brands are growing about 35% to 45% year on year while the vintage business is still expanding at 15% to 20%. This mix is supporting a blended growth trajectory of roughly 30% to 35% over the next three years, indicating that both newer products and the core legacy portfolio are contributing to sustained business momentum.\",\n      \"broadcast_date\": \"2026-08-17\",\n      \"broadcast_date_ts\": 1786905000,\n      \"theme_name\": \"New-Age Brand and Legacy Business Growth Momentum\",\n      \"sid\": \"FRE\"\n    },\n    {\n      \"score\": 0.2284,\n      \"index\": \"concall-themes\",\n      \"ticker\": \"FREDUN\",\n      \"sentiment_label\": \"positive\",\n      \"fy\": \"FY26\",\n      \"theme_name\": \"Shift to higher\\u2011margin 'new\\u2011age' businesses driving margin expansion\",\n      \"broadcast_date\": \"2026-06-12\",\n      \"doc_type\": \"pos_theme\",\n      \"text\": \"Shift to higher\\u2011margin 'new\\u2011age' businesses driving margin expansion: New\\u2011age, consumer\\u2011facing segments are expanding rapidly and contributing disproportionately to margins and growth; reported new\\u2011age sales include pet care ~INR 42\\u201343 crore, mobility ~INR 29\\u201330 crore, nutraceuticals ~INR 26 crore and mass\\u2011market cosmetics ~INR 20\\u201322 crore. Management cites a 40\\u201350% CAGR for these businesses from a smaller base and gross margins typically in the 45\\u201355% range (with dermaceutics at ~80\\u201390% and hormones ~50%), and plans to shift the revenue mix toward new\\u2011age products (near\\u2011term ~50/50 and longer term ~70/30). This mix change is presented as the key driver of recent margin expansion and underpins medium\\u2011term targets of ~25\\u201330% top\\u2011line growth in FY27, roughly 10\\u201312% PAT and a 2x\\u20133x increase in top line over the coming years.\",\n      \"quarter\": \"Q4\",\n      \"broadcast_date_ts\": 1781202600,\n      \"sid\": \"FRE\",\n      \"doc_id\": \"6a2d9cfbc69209b5610435e8\",\n      \"run_name\": \"FREDUN_Q4FY26_6a2d9cfbc69209b5610435e8\"\n    },\n    {\n      \"score\": 0.226,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Robust product pipeline and commercialization momentum (hormones, anti\\u2011aging, fitness)\",\n      \"broadcast_date_ts\": 1781202600,\n      \"fy\": \"FY26\",\n      \"doc_id\": \"6a2d9cfbc69209b5610435e8\",\n      \"run_name\": \"FREDUN_Q4FY26_6a2d9cfbc69209b5610435e8\",\n      \"quarter\": \"Q4\",\n      \"doc_type\": \"pos_theme\",\n      \"ticker\": \"FREDUN\",\n      \"sentiment_label\": \"positive\",\n      \"broadcast_date\": \"2026-06-12\",\n      \"text\": \"Robust product pipeline and commercialization momentum (hormones, anti\\u2011aging, fitness): Management is executing multiple new launches that are differentiated in the market: a hormonal portfolio and an anti\\u2011aging line (including early NAD/NAD+ manufacturing and exclusive API import rights), along with therapeutic fitness products to complement hormone therapy. Several hormone formulations are positioned as among the first or second in the country and commercialization is planned via a ground\\u2011level commercial team focused initially on MMRDA and select metros, with additional online sales through the company website. The company expects these launches to address identified clinical segments (testosterone replacement, estrogen, pregnancy uses) and management frames regulatory tightening in anti\\u2011aging as a favourable tailwind to organized suppliers.\",\n      \"sid\": \"FRE\"\n    },\n    {\n      \"score\": 0.2208,\n      \"index\": \"concall-themes\",\n      \"doc_type\": \"pos_theme\",\n      \"theme_name\": \"Exceptional Quarterly Earnings Growth and Margin Expansion\",\n      \"sentiment_label\": \"positive\",\n      \"ticker\": \"FREDUN\",\n      \"run_name\": \"FREDUN_Q1FY27_6a83d4178509acd766659584\",\n      \"doc_id\": \"6a83d4178509acd766659584\",\n      \"broadcast_date\": \"2026-08-17\",\n      \"text\": \"Exceptional Quarterly Earnings Growth and Margin Expansion: The company delivered a very strong Q1 FY27 performance, with stand-alone total income rising 90.44% year on year to INR228.25 crores, EBITDA increasing 92.90% to INR32.78 crores, and net profit climbing 94.63% to INR13.17 crores. Profitability also improved, with EBITDA margin expanding to 14.36% and net profit margin increasing to 5.77%, showing that rapid revenue growth translated into better operating leverage and bottom-line strength.\",\n      \"quarter\": \"Q1\",\n      \"broadcast_date_ts\": 1786905000,\n      \"fy\": \"FY27\",\n      \"sid\": \"FRE\"\n    },\n    {\n      \"score\": 0.2189,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Healthy Organizational Depth and Execution Capability\",\n      \"sid\": \"FRE\",\n      \"doc_type\": \"pos_theme\",\n      \"doc_id\": \"6a83d4178509acd766659584\",\n      \"quarter\": \"Q1\",\n      \"broadcast_date_ts\": 1786905000,\n      \"broadcast_date\": \"2026-08-17\",\n      \"sentiment_label\": \"positive\",\n      \"text\": \"Healthy Organizational Depth and Execution Capability: The company has built a strong operating platform with separate CEOs across divisions, experienced leaders across pet care, nutrition, operations, finance, and R&D, and very low employee attrition. Management emphasized that the organization is now far better structured than it was several years ago, supported by a stable core team and an energized culture, which should help execution as the company scales further.\",\n      \"fy\": \"FY27\",\n      \"ticker\": \"FREDUN\",\n      \"run_name\": \"FREDUN_Q1FY27_6a83d4178509acd766659584\"\n    },\n    {\n      \"score\": 0.191,\n      \"index\": \"concall-themes\",\n      \"fy\": \"FY26\",\n      \"broadcast_date\": \"2026-06-12\",\n      \"theme_name\": \"Pet\\u2011care franchise execution and platform readiness\",\n      \"sentiment_label\": \"positive\",\n      \"doc_type\": \"pos_theme\",\n      \"broadcast_date_ts\": 1781202600,\n      \"run_name\": \"FREDUN_Q4FY26_6a2d9cfbc69209b5610435e8\",\n      \"ticker\": \"FREDUN\",\n      \"text\": \"Pet\\u2011care franchise execution and platform readiness: The pet vertical demonstrates both product traction and platform readiness: an integrated in\\u2011house manufacturing base produces allopathic, nutraceutical, herbal, grooming and functional\\u2011food SKUs; novel pet biscuits (including a specialty Jain variant) and 42 functional\\u2011food biscuit variants are being rolled out after strong initial demand; pet grooming products developed from human dermaceutics expertise have displaced incumbents in some markets; several pet products are progressing to advanced clinical stages and new formulations are expected within 12 months. The pet commerce and services portal (rebranded to wagr.in) is in soft\\u2011launch phase (target mid\\u2011June to early July), and the company is running education\\u2011first physician and influencer programs and symposiums to drive professional adoption and long\\u2011term credibility.\",\n      \"doc_id\": \"6a2d9cfbc69209b5610435e8\",\n      \"sid\": \"FRE\",\n      \"quarter\": \"Q4\"\n    }\n  ],\n  \"themes_negative\": [\n    {\n      \"score\": 0.371,\n      \"index\": \"concall-themes\",\n      \"theme_name\": \"Constrained medium\\u2011term profitability upside\",\n      \"sid\": \"FRE\",\n      \"run_name\": \"FREDUN_Q4FY26_6a2d9cfbc69209b5610435e8\",\n      \"doc_id\": \"6a2d9cfbc69209b5610435e8\",\n      \"sentiment_label\": \"negative\",\n      \"text\": \"Constrained medium\\u2011term profitability upside: Management explicitly cautions that profit expansion will moderate after the immediate product\\u2011driven growth phase and is targeting a normalized PAT margin of roughly 10\\u201312% over the next few years, signaling limited upside to margins beyond the near term. This guidance, together with the company\\u2019s exposure to input cost shocks, working capital drag and execution risks, implies a restrained earnings trajectory and a risk that investor expectations for continued rapid margin expansion may not be met.\",\n      \"broadcast_date_ts\": 1781202600,\n      \"ticker\": \"FREDUN\",\n      \"quarter\": \"Q4\",\n      \"broadcast_date\": \"2026-06-12\",\n      \"fy\": \"FY26\",\n      \"doc_type\": \"neg_theme\"\n    }\n  ]\n}\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": {
+    "ticker": "FREDUN",
+    "period": null,
+    "mode": "retrieval",
+    "summary": [
+      {
+        "score": 0.2624,
+        "index": "concall-summaries",
+        "run_name": "FREDUN_Q4FY26_6a2d9cfbc69209b5610435e8",
+        "broadcast_date_ts": 1781202600,
+        "sid": "FRE",
+        "doc_type": "overall_summary",
+        "quarter": "Q4",
+        "period": "Q4FY26",
+        "ticker": "FREDUN",
+        "text": "Management presented the quarter and year as a strong finish marked by robust revenue and margin expansion, underscored by FY26 total income of INR 639.12 crore and FY26 EBITDA of INR 94.79 crore. They conveyed a confident but conservative tone, reiterating a strategic pivot toward higher‑margin new‑age consumer lines — targeting a roughly 50/50 new‑age-to‑vintage mix near term and eventual 70/30 — while rolling out hormonal and anti‑aging portfolios, scaling a vertically integrated pet‑care platform, and accelerating a mobility division aimed at a INR 100 crore run‑rate within 2–2.5 years. Management attributed recent EBITDA expansion to faster new‑age growth and planned capacity additions to support diversification, but acknowledged tensions from elevated inventory (≈INR 270 crore against an ≈INR 700 crore topline) and the potential for working‑capital stretch during faster growth, noting debt‑to‑equity near 0.8 and positive operating cash flow. They described input‑cost pressures as managed through supplier ordering and buffers, and set FY27 revenue growth guidance of ~25%–30% with medium‑term PAT margins of roughly 10%–12%, saying current run‑rates are on track.",
+        "doc_id": "6a2d9cfbc69209b5610435e8",
+        "fy": "FY26",
+        "broadcast_date": "2026-06-12"
+      },
+      {
+        "score": 0.2295,
+        "index": "concall-summaries",
+        "run_name": "FREDUN_Q1FY27_6a83d4178509acd766659584",
+        "quarter": "Q1",
+        "doc_type": "overall_summary",
+        "text": "Management opened on a clearly upbeat note, saying the quarter marked a sharp year-on-year rebound in operating performance, with total income, EBITDA and net profit all rising strongly and margins improving modestly. It framed the business around two growth engines: faster-expanding new-age brands and the more mature vintage portfolio, supported by capacity additions at its own facility, and said blended growth of roughly 30% to 35% is expected over the next three years. Management also pointed to the still-small GX business, with revenue around INR100-110 crores and presence in about 19 states, as evidence of a long domestic runway given low pharma penetration and strong repeat purchase behavior. Alongside core manufacturing, it described an expanding Wagr and pet care ecosystem, with major brands nearly fully onboarded, a beta portal in place, and service layers being built out. The call also acknowledged seasonality and some pricing-related distortions in Q1. Near term, management said growth should continue broadly at the current quarter’s pace, while capex of INR30 crore to INR40 crore is guided for FY27 as it scales capacity and upgrades facilities.",
+        "doc_id": "6a83d4178509acd766659584",
+        "broadcast_date": "2026-08-17",
+        "period": "Q1FY27",
+        "sid": "FRE",
+        "ticker": "FREDUN",
+        "fy": "FY27",
+        "broadcast_date_ts": 1786905000
+      }
+    ],
+    "themes_positive": [
+      {
+        "score": 0.2552,
+        "index": "concall-themes",
+        "run_name": "FREDUN_Q1FY27_6a83d4178509acd766659584",
+        "ticker": "FREDUN",
+        "fy": "FY27",
+        "doc_id": "6a83d4178509acd766659584",
+        "doc_type": "pos_theme",
+        "quarter": "Q1",
+        "sentiment_label": "positive",
+        "text": "New-Age Brand and Legacy Business Growth Momentum: Management highlighted a two-engine growth model in which new-age brands are growing about 35% to 45% year on year while the vintage business is still expanding at 15% to 20%. This mix is supporting a blended growth trajectory of roughly 30% to 35% over the next three years, indicating that both newer products and the core legacy portfolio are contributing to sustained business momentum.",
+        "broadcast_date": "2026-08-17",
+        "broadcast_date_ts": 1786905000,
+        "theme_name": "New-Age Brand and Legacy Business Growth Momentum",
+        "sid": "FRE"
+      },
+      {
+        "score": 0.2284,
+        "index": "concall-themes",
+        "ticker": "FREDUN",
+        "sentiment_label": "positive",
+        "fy": "FY26",
+        "theme_name": "Shift to higher‑margin 'new‑age' businesses driving margin expansion",
+        "broadcast_date": "2026-06-12",
+        "doc_type": "pos_theme",
+        "text": "Shift to higher‑margin 'new‑age' businesses driving margin expansion: New‑age, consumer‑facing segments are expanding rapidly and contributing disproportionately to margins and growth; reported new‑age sales include pet care ~INR 42–43 crore, mobility ~INR 29–30 crore, nutraceuticals ~INR 26 crore and mass‑market cosmetics ~INR 20–22 crore. Management cites a 40–50% CAGR for these businesses from a smaller base and gross margins typically in the 45–55% range (with dermaceutics at ~80–90% and hormones ~50%), and plans to shift the revenue mix toward new‑age products (near‑term ~50/50 and longer term ~70/30). This mix change is presented as the key driver of recent margin expansion and underpins medium‑term targets of ~25–30% top‑line growth in FY27, roughly 10–12% PAT and a 2x–3x increase in top line over the coming years.",
+        "quarter": "Q4",
+        "broadcast_date_ts": 1781202600,
+        "sid": "FRE",
+        "doc_id": "6a2d9cfbc69209b5610435e8",
+        "run_name": "FREDUN_Q4FY26_6a2d9cfbc69209b5610435e8"
+      },
+      {
+        "score": 0.226,
+        "index": "concall-themes",
+        "theme_name": "Robust product pipeline and commercialization momentum (hormones, anti‑aging, fitness)",
+        "broadcast_date_ts": 1781202600,
+        "fy": "FY26",
+        "doc_id": "6a2d9cfbc69209b5610435e8",
+        "run_name": "FREDUN_Q4FY26_6a2d9cfbc69209b5610435e8",
+        "quarter": "Q4",
+        "doc_type": "pos_theme",
+        "ticker": "FREDUN",
+        "sentiment_label": "positive",
+        "broadcast_date": "2026-06-12",
+        "text": "Robust product pipeline and commercialization momentum (hormones, anti‑aging, fitness): Management is executing multiple new launches that are differentiated in the market: a hormonal portfolio and an anti‑aging line (including early NAD/NAD+ manufacturing and exclusive API import rights), along with therapeutic fitness products to complement hormone therapy. Several hormone formulations are positioned as among the first or second in the country and commercialization is planned via a ground‑level commercial team focused initially on MMRDA and select metros, with additional online sales through the company website. The company expects these launches to address identified clinical segments (testosterone replacement, estrogen, pregnancy uses) and management frames regulatory tightening in anti‑aging as a favourable tailwind to organized suppliers.",
+        "sid": "FRE"
+      },
+      {
+        "score": 0.2208,
+        "index": "concall-themes",
+        "doc_type": "pos_theme",
+        "theme_name": "Exceptional Quarterly Earnings Growth and Margin Expansion",
+        "sentiment_label": "positive",
+        "ticker": "FREDUN",
+        "run_name": "FREDUN_Q1FY27_6a83d4178509acd766659584",
+        "doc_id": "6a83d4178509acd766659584",
+        "broadcast_date": "2026-08-17",
+        "text": "Exceptional Quarterly Earnings Growth and Margin Expansion: The company delivered a very strong Q1 FY27 performance, with stand-alone total income rising 90.44% year on year to INR228.25 crores, EBITDA increasing 92.90% to INR32.78 crores, and net profit climbing 94.63% to INR13.17 crores. Profitability also improved, with EBITDA margin expanding to 14.36% and net profit margin increasing to 5.77%, showing that rapid revenue growth translated into better operating leverage and bottom-line strength.",
+        "quarter": "Q1",
+        "broadcast_date_ts": 1786905000,
+        "fy": "FY27",
+        "sid": "FRE"
+      },
+      {
+        "score": 0.2189,
+        "index": "concall-themes",
+        "theme_name": "Healthy Organizational Depth and Execution Capability",
+        "sid": "FRE",
+        "doc_type": "pos_theme",
+        "doc_id": "6a83d4178509acd766659584",
+        "quarter": "Q1",
+        "broadcast_date_ts": 1786905000,
+        "broadcast_date": "2026-08-17",
+        "sentiment_label": "positive",
+        "text": "Healthy Organizational Depth and Execution Capability: The company has built a strong operating platform with separate CEOs across divisions, experienced leaders across pet care, nutrition, operations, finance, and R&D, and very low employee attrition. Management emphasized that the organization is now far better structured than it was several years ago, supported by a stable core team and an energized culture, which should help execution as the company scales further.",
+        "fy": "FY27",
+        "ticker": "FREDUN",
+        "run_name": "FREDUN_Q1FY27_6a83d4178509acd766659584"
+      },
+      {
+        "score": 0.191,
+        "index": "concall-themes",
+        "fy": "FY26",
+        "broadcast_date": "2026-06-12",
+        "theme_name": "Pet‑care franchise execution and platform readiness",
+        "sentiment_label": "positive",
+        "doc_type": "pos_theme",
+        "broadcast_date_ts": 1781202600,
+        "run_name": "FREDUN_Q4FY26_6a2d9cfbc69209b5610435e8",
+        "ticker": "FREDUN",
+        "text": "Pet‑care franchise execution and platform readiness: The pet vertical demonstrates both product traction and platform readiness: an integrated in‑house manufacturing base produces allopathic, nutraceutical, herbal, grooming and functional‑food SKUs; novel pet biscuits (including a specialty Jain variant) and 42 functional‑food biscuit variants are being rolled out after strong initial demand; pet grooming products developed from human dermaceutics expertise have displaced incumbents in some markets; several pet products are progressing to advanced clinical stages and new formulations are expected within 12 months. The pet commerce and services portal (rebranded to wagr.in) is in soft‑launch phase (target mid‑June to early July), and the company is running education‑first physician and influencer programs and symposiums to drive professional adoption and long‑term credibility.",
+        "doc_id": "6a2d9cfbc69209b5610435e8",
+        "sid": "FRE",
+        "quarter": "Q4"
+      }
+    ],
+    "themes_negative": [
+      {
+        "score": 0.371,
+        "index": "concall-themes",
+        "theme_name": "Constrained medium‑term profitability upside",
+        "sid": "FRE",
+        "run_name": "FREDUN_Q4FY26_6a2d9cfbc69209b5610435e8",
+        "doc_id": "6a2d9cfbc69209b5610435e8",
+        "sentiment_label": "negative",
+        "text": "Constrained medium‑term profitability upside: Management explicitly cautions that profit expansion will moderate after the immediate product‑driven growth phase and is targeting a normalized PAT margin of roughly 10–12% over the next few years, signaling limited upside to margins beyond the near term. This guidance, together with the company’s exposure to input cost shocks, working capital drag and execution risks, implies a restrained earnings trajectory and a risk that investor expectations for continued rapid margin expansion may not be met.",
+        "broadcast_date_ts": 1781202600,
+        "ticker": "FREDUN",
+        "quarter": "Q4",
+        "broadcast_date": "2026-06-12",
+        "fy": "FY26",
+        "doc_type": "neg_theme"
+      }
+    ]
+  }
+}

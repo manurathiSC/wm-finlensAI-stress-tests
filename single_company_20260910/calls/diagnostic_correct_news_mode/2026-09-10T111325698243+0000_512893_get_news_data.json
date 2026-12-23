@@ -1,0 +1,17 @@
+{
+  "case_id": "diagnostic_correct_news_mode",
+  "tool": "get_news_data",
+  "arguments": {
+    "ticker": "ACUTAAS",
+    "date_from": "2026-08-01",
+    "date_to": "2026-09-10",
+    "mode": "filter",
+    "top_k": 100
+  },
+  "started_at": "2026-09-10T11:13:25.698243+00:00",
+  "elapsed_seconds": 0.672,
+  "exit_code": 0,
+  "raw_response": "[]\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": []
+}

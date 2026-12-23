@@ -1,0 +1,54 @@
+{
+  "execution": "OK",
+  "result": {
+    "source": "concall",
+    "total": 2,
+    "results": [
+      {
+        "index": "concall-wtt",
+        "doc_id": "689cd501d722dcb4ceb1064d",
+        "content_tag": "Not Disclosed",
+        "deviation_assessment": "The original commitment is specific and measurable: it sets a two-year timeline and numeric targets (repay more than INR 400 crore, move consolidated long-term debt from ~INR 1,400 crore toward zero) and describes cash-flow allocation priorities. It also includes qualitative strategy about retaining short-term debt for working capital and directing most near-term cash flow to debt reduction. No later statements (parentChunk evidence) are provided, so there are no reported repayment amounts, updated debt balances, milestones, or dates to verify progress; therefore the updates do not provide verifiable progress.",
+        "broadcast_date_ts": 1754937000,
+        "quarter": "Q1",
+        "broadcast_date": "2025-08-12",
+        "planned_action": "Management plans to repay the majority of long-term debt over the next two years, targeting repayment of more than INR 400 crore and aiming to bring long-term debt close to zero (consolidated debt was ~INR 1,400 crore as of March), while retaining short-term debt to fund higher working capital as turnover rises and directing most near-term cash flow to debt reduction.",
+        "num_future_calls": "2",
+        "ticker": "CENTURYPLY",
+        "run_name": "CENTURYPLY_Q1FY26_689cd501d722dcb4ceb1064d",
+        "future_calls_used": "CENTURYPLY_Q2FY26_691bea98beb4a24e5c621756, CENTURYPLY_Q3FY26_698bfa17fa8bff01a03f5ff6",
+        "doc_type": "wtt_action",
+        "tags": "Insufficient Evidence",
+        "fy": "FY26"
+      },
+      {
+        "index": "concall-wtt",
+        "fy": "FY26",
+        "tags": "Quantified Progress, Headwind Disclosure, Timeline Omission",
+        "future_calls_used": "CENTURYPLY_Q2FY26_691bea98beb4a24e5c621756, CENTURYPLY_Q3FY26_698bfa17fa8bff01a03f5ff6",
+        "doc_id": "689cd501d722dcb4ceb1064d",
+        "broadcast_date_ts": 1754937000,
+        "content_tag": "Revenue Growth",
+        "ticker": "CENTURYPLY",
+        "run_name": "CENTURYPLY_Q1FY26_689cd501d722dcb4ceb1064d",
+        "num_future_calls": "2",
+        "deviation_assessment": "Quantitative evidence: The Q3FY26 parentChunk explicitly states an expectation of over 25% volume/revenue growth and a 15%+ EBITDA margin, which numerically exceeds the originally stated 20% revenue target and aligns with the 15% margin target. Qualitative narrative: Management frames performance as an expectation, cites Punjab flooding and higher timber costs as prior headwinds, expresses confidence in restoring margins, and notes import exposure of about 7\u20138% for MDF sales. Missing disclosure: The update does not restate the original three\u2011quarter (nine\u2011month) timeline nor provide realized results, dated milestones, or verifiable achievements, so progress is not independently verifiable from this text.",
+        "doc_type": "wtt_action",
+        "planned_action": "Management reiterated company-level financial targets of 20% revenue growth and a 15% consolidated EBITDA margin and said they will attempt to deliver these targets, indicating this guidance is expected to hold over the next three quarters (nine months).",
+        "broadcast_date": "2025-08-12",
+        "quarter": "Q1"
+      }
+    ]
+  },
+  "elapsed_seconds": 1.062,
+  "checked_at": "2026-09-11T05:13:59.304515+00:00",
+  "tool": "filter_vectors",
+  "arguments": {
+    "source": "concall",
+    "ticker": "CENTURYPLY",
+    "fy": "FY26",
+    "doc_type": "wtt_action",
+    "top_k": 2
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

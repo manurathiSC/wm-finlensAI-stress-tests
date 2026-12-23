@@ -1,0 +1,48 @@
+{
+  "case_id": "WELCORP_03",
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 88.75,
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Nuvama July27 page4 explicitly says HFIW/ERW up and running and LSAW commissioning Q4FY27; answer omits both precise updates.",
+    "Facility-level spend amounts, utilization and matched actual leverage remain missing."
+  ],
+  "strengths": [
+    "Chronology distinguishes capital spending from physical commissioning and group EBITDA from new-plant contribution.",
+    "Does not compute order growth from unmatched order-book dates.",
+    "Correct source-gated PPT/WTT skips."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Initial cross-source call and timeline timed out; recovered search includes stale and current rows."
+    },
+    {
+      "category": "answer_synthesis",
+      "finding": "Did not extract material execution details from returned broker page_text, reducing actual-versus-promised coverage."
+    }
+  ],
+  "evidence_refs": [
+    "answers/WELCORP_03.json",
+    "calls/WELCORP_03/2026-09-10T103035066965+0000_5c937c_health_check.json",
+    "calls/WELCORP_03/2026-09-10T103036144603+0000_1b0fd3_get_skill_playbook.json",
+    "calls/WELCORP_03/2026-09-10T103343069268+0000_be9c0e_search_across_sources.json",
+    "calls/WELCORP_03/2026-09-10T104338704408+0000_11bdd2_search_across_sources.json",
+    "calls/WELCORP_03/2026-09-10T104809976289+0000_53ba3c_track_over_time.json"
+  ],
+  "recommended_improvements": [
+    "Include broker page4 HFIW/ERW operational status and Q4FY27 LSAW target with explicit attribution; original certificates need not be a prerequisite for reporting disclosed status.",
+    "Retry a focused timeline while staying in budget."
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

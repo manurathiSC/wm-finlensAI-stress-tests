@@ -1,0 +1,19 @@
+{
+  "execution": "OK",
+  "result": {
+    "source": "concall",
+    "total": 0,
+    "results": []
+  },
+  "elapsed_seconds": 0.844,
+  "checked_at": "2026-09-11T05:14:02.337100+00:00",
+  "tool": "filter_vectors",
+  "arguments": {
+    "source": "concall",
+    "ticker": "AURIONPRO",
+    "fy": "FY26",
+    "doc_type": "wtt_action",
+    "top_k": 2
+  },
+  "execution_mode": "hosted pre-PR source-coverage check"
+}

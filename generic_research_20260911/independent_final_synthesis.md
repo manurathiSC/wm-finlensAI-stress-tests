@@ -1,0 +1,21 @@
+# Independent final pilot synthesis
+
+The prototype is promising as an evidence planner beside specialists, but this experiment does not support making it the default or claiming broad analyst coverage yet. All20 planned executions now have independent judgments; the13 candidate questions span four companies. Prepared120-question and48-question banks are not executed results.
+
+The strongest demonstrated improvement is actual broker evidence and valuation in broad investment questions. Healthy A/G01 still omits broker retrieval despite successful discovery; healthy B/G01 uses seven retrieved broker labels, full-source forecasts, dated price/EPS valuation and September news. Narrow tasks stay with specialists. Exact revenue, the margin bridge, segment eliminations and management-only exclusions are substantively resolved. Detailed broker comparison preserves real source conflicts; historical cutoff handling is safe. These findings support testing an integrated version, not statistical generalization.
+
+Important residual issues remain:
+
+- Broad direct company-brief entry needs its own evidence gate; a generic wrapper cannot repair direct specialist users. Mandatory attempted evidence and substantive fulfillment must remain separate.
+- Default semantic news plus missing SQL fallback, repeated empty exact-date snapshots and repeated successful source reads are planner/contract problems. Explicit dependency fallbacks, bounded latest-on/before semantics and document reuse address them.
+- G09 mistakes April24/July30 transcript filings for April17/July23 calls. G10 andG12 handle event/filing distinctions safely, demonstrating inconsistent application rather than inevitable data failure. Return labelled event/filing/ingestion fields and inspect Main when actual event time matters.
+- DLF broker name aliases receive duplicate consensus votes. Canonicalize proven identities before selecting latest reports; do not merge distinct desks without evidence.
+- Service configuration is not readiness. Embedding auth failure, slow discovery and transport/dispatch stalls require separate states. Client events show120second timeouts and attempts absent from server completion logs. Healthy A/G05 controls remain integration anomalies, not poor numerical answers or normal comparative controls.
+- Missing primary documents limit complete statements and exact event timestamps. G11 also misses an available secondary broker P&L fallback; that could enrich a partial answer but cannot manufacture a quarterly balance sheet/cash-flow statement. Absent PPT never proves global source absence.
+- Returned source/count differences do not prove ingestion loss without eligibility/ID reconciliation. Sampled divergence should not turn missing retrieved negatives into management silence.
+
+No material fabricated financial number or post-cutoff evidence was found in the checked cases. This does not erase the actual G09 date error, incomplete deliverables or unverified table/source coverage. A12/12 diagnostic score can coexist with partial fulfillment when the correct behavior is to disclose a missing event timestamp; it is never a completion percentage.
+
+The read-only draft build_report.py and integration_recommendation.md accurately separate experimental instructions from deployed configuration, source JSON from original PDFs, outage and post-refresh strata, and independent review from blinded testing. The DLF source-absence wording should remain bounded to statements not obtained/verified; include its missed secondary fallback. The added supporting-repository metadata ownership pointers fit the necessary fix: source actual event dates rather than relabel filing dates. No further substantive narrative error was identified within this review scope.
+
+Before promotion, freeze a revised candidate and test actual integration/routing, current-date fallbacks, source reuse, cancellation/recovery, canonical brokers, dated promises and historical cutoffs with matched stable-service runs. Preserve explicit exclusions, direct specialist entry and honest partial answers. Independently judge actual source use and fulfillment, not tool-call presence or averaged scores. The historical60-case weighted scores remain a failure inventory rather than a numerical baseline.

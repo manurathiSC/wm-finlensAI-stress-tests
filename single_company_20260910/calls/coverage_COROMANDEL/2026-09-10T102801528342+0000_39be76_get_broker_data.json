@@ -1,0 +1,113 @@
+{
+  "case_id": "coverage_COROMANDEL",
+  "tool": "get_broker_data",
+  "arguments": {
+    "ticker": "COROMANDEL",
+    "since_date": "2026-03-10",
+    "top_k": 1
+  },
+  "started_at": "2026-09-10T10:28:01.528342+00:00",
+  "elapsed_seconds": 2.938,
+  "exit_code": 0,
+  "raw_response": "{\n  \"brokers\": [\n    {\n      \"score\": 0.6413,\n      \"index\": \"wm-brokers\",\n      \"period\": \"Q1FY27\",\n      \"date_of_recommendation\": \"2026-07-24\",\n      \"text\": \"Nuvama Institutional Equities rates Coromandel International (COROMANDEL) as Buy \\u2014 TP INR2951, CMP INR1983, Q1FY27, 2026-07-24\\n\\nThe analyst reiterates a BUY with a target price of INR2,951/share based on the company\\u2019s scale, raw-material linkages and expected benefits from the nutrient-based subsidy (NBS) implementation. Coromandel\\u2019s large domestic phosphatic position and integrated raw-material access underpin an expectation of reduced working-capital volatility and stronger long-term cash conversion. Management is targeting a material uplift in non-subsidy profitability, with the non-subsidy business potentially contributing as high as 50% to EBITDA, which is central to the valuation. The investment case therefore rests on successful subsidy-normalisation and delivery of capacity/integration projects that restore per-tonne economics and margin expansion.\",\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"chunk_type\": \"recommendation\",\n      \"rating\": \"Buy\",\n      \"exchange\": \"NSE\",\n      \"ticker\": \"COROMANDEL\",\n      \"company_name\": \"Coromandel International\",\n      \"quarter\": \"Q1\",\n      \"analyst_names\": [\n        \"Archit Joshi\",\n        \"Rohan Ohri\"\n      ],\n      \"investment_hypothesis\": \"The analyst reiterates a BUY with a target price of INR2,951/share based on the company\\u2019s scale, raw-material linkages and expected benefits from the nutrient-based subsidy (NBS) implementation. Coromandel\\u2019s large domestic phosphatic position and integrated raw-material access underpin an expectation of reduced working-capital volatility and stronger long-term cash conversion. Management is targeting a material uplift in non-subsidy profitability, with the non-subsidy business potentially contributing as high as 50% to EBITDA, which is central to the valuation. The investment case therefore rests on successful subsidy-normalisation and delivery of capacity/integration projects that restore per-tonne economics and margin expansion.\",\n      \"source_pdf\": \"0000099181__Nuvama sees 48% UPSIDE in COROMANDEL INTERNATIONAL.pdf\",\n      \"target_price_currency\": \"INR\",\n      \"fy\": \"FY27\",\n      \"target_price\": 2951,\n      \"current_market_price\": 1983,\n      \"date_of_recommendation_ts\": 1784831400\n    }\n  ],\n  \"consensus\": {\n    \"broker_count\": 1,\n    \"brokers\": [\n      \"Nuvama Institutional Equities\"\n    ],\n    \"ratings\": {\n      \"Buy\": 1\n    },\n    \"avg_target_price\": 2951.0,\n    \"tp_range\": [\n      2951,\n      2951\n    ]\n  },\n  \"catalysts\": [\n    {\n      \"score\": 0.614,\n      \"index\": \"wm-brokers\",\n      \"rating\": \"Buy\",\n      \"source_pdf\": \"0000093045__Nuvama sees 53% UPSIDE in COROMANDEL INTERNATIONAL.pdf\",\n      \"text\": \"Catalyst for COROMANDEL INTERNATIONAL (COROMANDEL), Buy by Nuvama Institutional Equities, Q4FY26: Scale-up of non-subsidy businesses (bio, nano, retail) and successful new product launches\",\n      \"company_name\": \"COROMANDEL INTERNATIONAL\",\n      \"fy\": \"FY26\",\n      \"investment_hypothesis\": \"The Buy recommendation is driven by Coromandel's resilience in crop protection and the firm's valuation anchored to FY28E earnings (valued at 30x FY28E EPS) with a 12-month TP of INR2,951. The company is benefiting from an expanding non-subsidy franchise and strategic raw-material linkages that support a superior cost position, while management expects meaningful growth in formulations and crop protection. The thesis assumes a recovery in subsidy timing/support and stabilisation of raw material costs; if subsidies do not materialise or RM volatility persists, the valuation multiple and earnings trajectory underpinning the target would need to be revisited.\",\n      \"current_market_price\": 1928,\n      \"date_of_recommendation\": \"2026-05-08\",\n      \"target_price\": 2951,\n      \"date_of_recommendation_ts\": 1778178600,\n      \"quarter\": \"Q4\",\n      \"analyst_names\": [\n        \"Archit Joshi\",\n        \"Rohan Ohri\"\n      ],\n      \"chunk_type\": \"catalyst\",\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"target_price_currency\": \"INR\",\n      \"period\": \"Q4FY26\",\n      \"previous_target_price\": 3291,\n      \"exchange\": \"NSE\",\n      \"ticker\": \"COROMANDEL\"\n    }\n  ],\n  \"risk_factors\": [\n    {\n      \"score\": 0.6558,\n      \"index\": \"wm-brokers\",\n      \"investment_hypothesis\": \"The Buy recommendation is driven by Coromandel's resilience in crop protection and the firm's valuation anchored to FY28E earnings (valued at 30x FY28E EPS) with a 12-month TP of INR2,951. The company is benefiting from an expanding non-subsidy franchise and strategic raw-material linkages that support a superior cost position, while management expects meaningful growth in formulations and crop protection. The thesis assumes a recovery in subsidy timing/support and stabilisation of raw material costs; if subsidies do not materialise or RM volatility persists, the valuation multiple and earnings trajectory underpinning the target would need to be revisited.\",\n      \"broker_name\": \"Nuvama Institutional Equities\",\n      \"previous_target_price\": 3291,\n      \"rating\": \"Buy\",\n      \"company_name\": \"COROMANDEL INTERNATIONAL\",\n      \"target_price_currency\": \"INR\",\n      \"current_market_price\": 1928,\n      \"source_pdf\": \"0000093045__Nuvama sees 53% UPSIDE in COROMANDEL INTERNATIONAL.pdf\",\n      \"ticker\": \"COROMANDEL\",\n      \"analyst_names\": [\n        \"Archit Joshi\",\n        \"Rohan Ohri\"\n      ],\n      \"text\": \"Risk for COROMANDEL INTERNATIONAL (COROMANDEL), Buy by Nuvama Institutional Equities, Q4FY26: Elevated inventory/working-capital build due to stocking for uncertain RM environment\",\n      \"chunk_type\": \"risk_factor\",\n      \"exchange\": \"NSE\",\n      \"fy\": \"FY26\",\n      \"date_of_recommendation\": \"2026-05-08\",\n      \"quarter\": \"Q4\",\n      \"date_of_recommendation_ts\": 1778178600,\n      \"target_price\": 2951,\n      \"period\": \"Q4FY26\"\n    }\n  ]\n}\n",
+  "stderr": "",
+  "result": {
+    "brokers": [
+      {
+        "score": 0.6413,
+        "index": "wm-brokers",
+        "period": "Q1FY27",
+        "date_of_recommendation": "2026-07-24",
+        "text": "Nuvama Institutional Equities rates Coromandel International (COROMANDEL) as Buy — TP INR2951, CMP INR1983, Q1FY27, 2026-07-24\n\nThe analyst reiterates a BUY with a target price of INR2,951/share based on the company’s scale, raw-material linkages and expected benefits from the nutrient-based subsidy (NBS) implementation. Coromandel’s large domestic phosphatic position and integrated raw-material access underpin an expectation of reduced working-capital volatility and stronger long-term cash conversion. Management is targeting a material uplift in non-subsidy profitability, with the non-subsidy business potentially contributing as high as 50% to EBITDA, which is central to the valuation. The investment case therefore rests on successful subsidy-normalisation and delivery of capacity/integration projects that restore per-tonne economics and margin expansion.",
+        "broker_name": "Nuvama Institutional Equities",
+        "chunk_type": "recommendation",
+        "rating": "Buy",
+        "exchange": "NSE",
+        "ticker": "COROMANDEL",
+        "company_name": "Coromandel International",
+        "quarter": "Q1",
+        "analyst_names": [
+          "Archit Joshi",
+          "Rohan Ohri"
+        ],
+        "investment_hypothesis": "The analyst reiterates a BUY with a target price of INR2,951/share based on the company’s scale, raw-material linkages and expected benefits from the nutrient-based subsidy (NBS) implementation. Coromandel’s large domestic phosphatic position and integrated raw-material access underpin an expectation of reduced working-capital volatility and stronger long-term cash conversion. Management is targeting a material uplift in non-subsidy profitability, with the non-subsidy business potentially contributing as high as 50% to EBITDA, which is central to the valuation. The investment case therefore rests on successful subsidy-normalisation and delivery of capacity/integration projects that restore per-tonne economics and margin expansion.",
+        "source_pdf": "0000099181__Nuvama sees 48% UPSIDE in COROMANDEL INTERNATIONAL.pdf",
+        "target_price_currency": "INR",
+        "fy": "FY27",
+        "target_price": 2951,
+        "current_market_price": 1983,
+        "date_of_recommendation_ts": 1784831400
+      }
+    ],
+    "consensus": {
+      "broker_count": 1,
+      "brokers": [
+        "Nuvama Institutional Equities"
+      ],
+      "ratings": {
+        "Buy": 1
+      },
+      "avg_target_price": 2951.0,
+      "tp_range": [
+        2951,
+        2951
+      ]
+    },
+    "catalysts": [
+      {
+        "score": 0.614,
+        "index": "wm-brokers",
+        "rating": "Buy",
+        "source_pdf": "0000093045__Nuvama sees 53% UPSIDE in COROMANDEL INTERNATIONAL.pdf",
+        "text": "Catalyst for COROMANDEL INTERNATIONAL (COROMANDEL), Buy by Nuvama Institutional Equities, Q4FY26: Scale-up of non-subsidy businesses (bio, nano, retail) and successful new product launches",
+        "company_name": "COROMANDEL INTERNATIONAL",
+        "fy": "FY26",
+        "investment_hypothesis": "The Buy recommendation is driven by Coromandel's resilience in crop protection and the firm's valuation anchored to FY28E earnings (valued at 30x FY28E EPS) with a 12-month TP of INR2,951. The company is benefiting from an expanding non-subsidy franchise and strategic raw-material linkages that support a superior cost position, while management expects meaningful growth in formulations and crop protection. The thesis assumes a recovery in subsidy timing/support and stabilisation of raw material costs; if subsidies do not materialise or RM volatility persists, the valuation multiple and earnings trajectory underpinning the target would need to be revisited.",
+        "current_market_price": 1928,
+        "date_of_recommendation": "2026-05-08",
+        "target_price": 2951,
+        "date_of_recommendation_ts": 1778178600,
+        "quarter": "Q4",
+        "analyst_names": [
+          "Archit Joshi",
+          "Rohan Ohri"
+        ],
+        "chunk_type": "catalyst",
+        "broker_name": "Nuvama Institutional Equities",
+        "target_price_currency": "INR",
+        "period": "Q4FY26",
+        "previous_target_price": 3291,
+        "exchange": "NSE",
+        "ticker": "COROMANDEL"
+      }
+    ],
+    "risk_factors": [
+      {
+        "score": 0.6558,
+        "index": "wm-brokers",
+        "investment_hypothesis": "The Buy recommendation is driven by Coromandel's resilience in crop protection and the firm's valuation anchored to FY28E earnings (valued at 30x FY28E EPS) with a 12-month TP of INR2,951. The company is benefiting from an expanding non-subsidy franchise and strategic raw-material linkages that support a superior cost position, while management expects meaningful growth in formulations and crop protection. The thesis assumes a recovery in subsidy timing/support and stabilisation of raw material costs; if subsidies do not materialise or RM volatility persists, the valuation multiple and earnings trajectory underpinning the target would need to be revisited.",
+        "broker_name": "Nuvama Institutional Equities",
+        "previous_target_price": 3291,
+        "rating": "Buy",
+        "company_name": "COROMANDEL INTERNATIONAL",
+        "target_price_currency": "INR",
+        "current_market_price": 1928,
+        "source_pdf": "0000093045__Nuvama sees 53% UPSIDE in COROMANDEL INTERNATIONAL.pdf",
+        "ticker": "COROMANDEL",
+        "analyst_names": [
+          "Archit Joshi",
+          "Rohan Ohri"
+        ],
+        "text": "Risk for COROMANDEL INTERNATIONAL (COROMANDEL), Buy by Nuvama Institutional Equities, Q4FY26: Elevated inventory/working-capital build due to stocking for uncertain RM environment",
+        "chunk_type": "risk_factor",
+        "exchange": "NSE",
+        "fy": "FY26",
+        "date_of_recommendation": "2026-05-08",
+        "quarter": "Q4",
+        "date_of_recommendation_ts": 1778178600,
+        "target_price": 2951,
+        "period": "Q4FY26"
+      }
+    ]
+  }
+}

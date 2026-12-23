@@ -1,0 +1,52 @@
+{
+  "case_id": "ACUTAAS_02",
+  "task_resolution": "partially_resolved",
+  "critical_flags": [],
+  "unsupported_claims": [],
+  "omissions": [
+    "Actual CFO/FCF, standalone/consolidated basis, complete segments and adjusted PAT bridge unavailable.",
+    "No explicit guidance-versus-actuals comparison table despite available two-quarter evidence."
+  ],
+  "strengths": [
+    "Accurate financial metrics and calculated margins; dates net cash and labels prior working-capital comparator.",
+    "Separates inventory working-capital consumption from earnings and net cash balance from current cash flow.",
+    "Does not classify planned business-mix transition as an accounting one-off or current 34.3% margin as durable guidance."
+  ],
+  "failure_attribution": [
+    {
+      "category": "retrieval_or_tool",
+      "finding": "Raw PPT NoSuchBucket; financial slide lookup timed out."
+    },
+    {
+      "category": "source_coverage",
+      "finding": "Operating slides and broker lookup empty; current call lacks full accounting statements."
+    }
+  ],
+  "recommended_improvements": [
+    "Restore primary financial tables and complete accounting/cash-flow basis.",
+    "Use two-quarter evidence to explicitly compare prior guidance with current progress."
+  ],
+  "dimension_scores": {
+    "factual_support": 4,
+    "completeness": 2,
+    "financial_reasoning": 4,
+    "citation_traceability": 4,
+    "recency": 4,
+    "uncertainty": 4,
+    "workflow_compliance": 3
+  },
+  "overall_score": 88.75,
+  "evidence_refs": [
+    "answers/ACUTAAS_02.json",
+    "calls/ACUTAAS_02/2026-09-10T103042700337+0000_efbbdb_health_check.json",
+    "calls/ACUTAAS_02/2026-09-10T103044024252+0000_241261_get_skill_playbook.json",
+    "calls/ACUTAAS_02/2026-09-10T103506540194+0000_1cca52_get_raw_document.json",
+    "calls/ACUTAAS_02/2026-09-10T103507320277+0000_e98256_get_presentation_data.json",
+    "calls/ACUTAAS_02/2026-09-10T103734490360+0000_520ac4_get_earnings_data.json",
+    "calls/ACUTAAS_02/2026-09-10T103736084113+0000_03e1e9_get_presentation_data.json",
+    "calls/ACUTAAS_02/2026-09-10T103737232847+0000_5f5336_track_over_time.json",
+    "calls/ACUTAAS_02/2026-09-10T103740579478+0000_7ac1ca_get_broker_data.json",
+    "calls/ACUTAAS_02/2026-09-10T103742650931+0000_89d25a_get_earnings_data.json"
+  ],
+  "assessment_scope": "Blind first pass against full answer and relevant exact supplied results; no application code or prior evaluations read."
+}

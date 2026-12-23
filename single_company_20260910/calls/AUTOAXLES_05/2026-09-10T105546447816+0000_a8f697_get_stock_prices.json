@@ -1,0 +1,117 @@
+{
+  "case_id": "AUTOAXLES_05",
+  "tool": "get_stock_prices",
+  "arguments": {
+    "mode": "by_ticker",
+    "ticker": "AUTOAXLES",
+    "start_date": "2026-08-04",
+    "end_date": "2026-08-14",
+    "limit": 20
+  },
+  "started_at": "2026-09-10T10:55:46.447816+00:00",
+  "elapsed_seconds": 0.625,
+  "exit_code": 0,
+  "raw_response": "[{\"date\": \"2026-08-04\", \"ticker\": \"AUTOAXLES\", \"ric\": \"ATOA.NS\", \"open\": 1880.0, \"high\": 1907.7, \"low\": 1850.0, \"close\": 1875.0, \"volume\": 25953, \"last_updated\": \"2026-08-04T13:44:51.859872\"}, {\"date\": \"2026-08-05\", \"ticker\": \"AUTOAXLES\", \"ric\": \"ATOA.NS\", \"open\": 1830.0, \"high\": 1974.3, \"low\": 1825.0, \"close\": 1940.0, \"volume\": 97463, \"last_updated\": \"2026-08-05T13:44:51.230262\"}, {\"date\": \"2026-08-06\", \"ticker\": \"AUTOAXLES\", \"ric\": \"ATOA.NS\", \"open\": 1900.0, \"high\": 1910.4, \"low\": 1837.8, \"close\": 1851.9, \"volume\": 32771, \"last_updated\": \"2026-08-06T13:44:57.250018\"}, {\"date\": \"2026-08-07\", \"ticker\": \"AUTOAXLES\", \"ric\": \"ATOA.NS\", \"open\": 1850.0, \"high\": 1878.0, \"low\": 1810.0, \"close\": 1843.0, \"volume\": 15617, \"last_updated\": \"2026-08-07T13:44:51.812144\"}, {\"date\": \"2026-08-10\", \"ticker\": \"AUTOAXLES\", \"ric\": \"ATOA.NS\", \"open\": 1827.9, \"high\": 1848.9, \"low\": 1812.0, \"close\": 1814.5, \"volume\": 5243, \"last_updated\": \"2026-08-10T13:44:44.376518\"}, {\"date\": \"2026-08-11\", \"ticker\": \"AUTOAXLES\", \"ric\": \"ATOA.NS\", \"open\": 1821.4, \"high\": 1830.5, \"low\": 1795.9, \"close\": 1795.9, \"volume\": 6087, \"last_updated\": \"2026-08-11T13:44:50.128100\"}, {\"date\": \"2026-08-12\", \"ticker\": \"AUTOAXLES\", \"ric\": \"ATOA.NS\", \"open\": 1803.8, \"high\": 1811.8, \"low\": 1788.3, \"close\": 1805.9, \"volume\": 3819, \"last_updated\": \"2026-08-12T13:44:52.283496\"}, {\"date\": \"2026-08-13\", \"ticker\": \"AUTOAXLES\", \"ric\": \"ATOA.NS\", \"open\": 1798.4, \"high\": 1804.9, \"low\": 1776.1, \"close\": 1782.0, \"volume\": 4407, \"last_updated\": \"2026-08-13T13:45:08.695194\"}, {\"date\": \"2026-08-14\", \"ticker\": \"AUTOAXLES\", \"ric\": \"ATOA.NS\", \"open\": 1790.0, \"high\": 1813.1, \"low\": 1779.5, \"close\": 1785.0, \"volume\": 3559, \"last_updated\": \"2026-08-14T13:44:55.271136\"}]\n",
+  "stderr": "[call_tool] HTTP mode -> https://wm-ai-api.util.smallcase.com/mcp/\n",
+  "result": [
+    {
+      "date": "2026-08-04",
+      "ticker": "AUTOAXLES",
+      "ric": "ATOA.NS",
+      "open": 1880.0,
+      "high": 1907.7,
+      "low": 1850.0,
+      "close": 1875.0,
+      "volume": 25953,
+      "last_updated": "2026-08-04T13:44:51.859872"
+    },
+    {
+      "date": "2026-08-05",
+      "ticker": "AUTOAXLES",
+      "ric": "ATOA.NS",
+      "open": 1830.0,
+      "high": 1974.3,
+      "low": 1825.0,
+      "close": 1940.0,
+      "volume": 97463,
+      "last_updated": "2026-08-05T13:44:51.230262"
+    },
+    {
+      "date": "2026-08-06",
+      "ticker": "AUTOAXLES",
+      "ric": "ATOA.NS",
+      "open": 1900.0,
+      "high": 1910.4,
+      "low": 1837.8,
+      "close": 1851.9,
+      "volume": 32771,
+      "last_updated": "2026-08-06T13:44:57.250018"
+    },
+    {
+      "date": "2026-08-07",
+      "ticker": "AUTOAXLES",
+      "ric": "ATOA.NS",
+      "open": 1850.0,
+      "high": 1878.0,
+      "low": 1810.0,
+      "close": 1843.0,
+      "volume": 15617,
+      "last_updated": "2026-08-07T13:44:51.812144"
+    },
+    {
+      "date": "2026-08-10",
+      "ticker": "AUTOAXLES",
+      "ric": "ATOA.NS",
+      "open": 1827.9,
+      "high": 1848.9,
+      "low": 1812.0,
+      "close": 1814.5,
+      "volume": 5243,
+      "last_updated": "2026-08-10T13:44:44.376518"
+    },
+    {
+      "date": "2026-08-11",
+      "ticker": "AUTOAXLES",
+      "ric": "ATOA.NS",
+      "open": 1821.4,
+      "high": 1830.5,
+      "low": 1795.9,
+      "close": 1795.9,
+      "volume": 6087,
+      "last_updated": "2026-08-11T13:44:50.128100"
+    },
+    {
+      "date": "2026-08-12",
+      "ticker": "AUTOAXLES",
+      "ric": "ATOA.NS",
+      "open": 1803.8,
+      "high": 1811.8,
+      "low": 1788.3,
+      "close": 1805.9,
+      "volume": 3819,
+      "last_updated": "2026-08-12T13:44:52.283496"
+    },
+    {
+      "date": "2026-08-13",
+      "ticker": "AUTOAXLES",
+      "ric": "ATOA.NS",
+      "open": 1798.4,
+      "high": 1804.9,
+      "low": 1776.1,
+      "close": 1782.0,
+      "volume": 4407,
+      "last_updated": "2026-08-13T13:45:08.695194"
+    },
+    {
+      "date": "2026-08-14",
+      "ticker": "AUTOAXLES",
+      "ric": "ATOA.NS",
+      "open": 1790.0,
+      "high": 1813.1,
+      "low": 1779.5,
+      "close": 1785.0,
+      "volume": 3559,
+      "last_updated": "2026-08-14T13:44:55.271136"
+    }
+  ]
+}
